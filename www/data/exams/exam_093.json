@@ -1,0 +1,421 @@
+{
+ "id": "exam_093",
+ "title": "Saunders Practice Set 93",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0231_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "A preoperative client expresses anxiety to the nurse about upcoming surgery. Which response by the nurse is most likely to stimulate further discussion between the client and the nurse?",
+   "options": [
+    "“If it’s any help, everyone is nervous before surgery.”",
+    "“I will be happy to explain the entire surgical procedure to you.”",
+    "“Can you share with me what you’ve been told about your surgery?”",
+    "“Let me tell you about the care you’ll receive after surgery and the amount of pain you can anticipate.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Explanations would begin with the information that the client knows. By providing the client with individualized explanations of care and procedures, the nurse can assist the client in handling anxiety and fear for a smooth preoperative experience. Clients who are calm and emotionally prepared for surgery withstand anesthesia better and experience fewer postoperative complications. Option 1 does not focus on the client’s anxiety. Explaining the entire surgical procedure may increase the client’s anxiety. Option 4 avoids the client’s anxiety and is focused on postoperative care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0297_q13",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to care for a dying client, and several family members are at the client’s bedside. Which therapeutic techniques would the nurse use when communicating with the family? Select all that apply.",
+   "options": [
+    "Discourage reminiscing.",
+    "Make the decisions for the family.",
+    "Encourage expression of feelings, concerns, and fears.",
+    "Explain everything that is happening to all family members.",
+    "Touch and hold the client’s or family member’s hand if appropriate.",
+    "Be honest and let the client and family know that they will not be abandoned by the nurse."
+   ],
+   "correct_indices": [
+    2,
+    4,
+    5
+   ],
+   "rationale": "The nurse must determine whether there is a spokesperson for the family and how much the client and family want to know. The nurse needs to allow the family and client the opportunity for informed choices and assist with the decision-making process if asked. The nurse should encourage expression of feelings, concerns, and fears and reminiscing. The nurse needs to be honest and let the client and family know that they will not be abandoned. The nurse should touch and hold the client’s or family member’s hand, if appropriate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 297,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0980_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has given medication instructions to a client receiving phenytoin. Which statement indicates that the client has an adequate understanding of the instructions?",
+   "options": [
+    "“Alcohol is not contraindicated while taking this medication.”",
+    "“Good oral hygiene is needed, including brushing and flossing.”",
+    "“The medication dose may be self-adjusted, depending on side effects.”",
+    "“The morning dose of the medication needs to be taken before a medication level is drawn.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Typical antiseizure medication instructions include taking the prescribed daily dosage to keep the blood level of the medication constant and having a sample drawn for serum medication level determination before taking the morning dose. The client is taught not to stop the medication abruptly, to avoid alcohol, to check with a primary health care provider before taking over-the-counter medications, to avoid activities in which alertness and coordination are required until medication effects are known, to provide good oral hygiene, and to obtain regular dental care. The client needs to also wear a MedicAlert bracelet.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 980,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0660_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with non-Hodgkin’s lymphoma is receiving daunorubicin. Which finding would indicate to the nurse that the client is experiencing an adverse effect related to the medication?",
+   "options": [
+    "Fever",
+    "Sores in the mouth and throat",
+    "Complaints of nausea and vomiting",
+    "Crackles on auscultation of the lungs"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cardiotoxicity noted by abnormal electrocardiographic findings or cardiomyopathy manifested as heart failure (lung crackles) is an adverse effect of daunorubicin. Bone marrow depression is also an adverse effect. Fever is a frequent side effect, and sores in the mouth and throat can occur occasionally. Nausea and vomiting are frequent side effects associated with the medication, generally beginning a few hours after administration and lasting 24 to 48 hours. Options 1, 2, and 3 are not adverse effects.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0687_q12",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse is admitting a client who is diagnosed with syndrome of inappropriate antidiuretic hormone secretion (SIADH) and has serum sodium of 118 mEq/L (118 mmol/L). Which primary health care provider prescriptions would the nurse anticipate receiving? Select all that apply.",
+   "options": [
+    "Initiate an infusion of 3% NaCl.",
+    "Administer intravenous furosemide.",
+    "Restrict fluids to 800 mL over 24 hours.",
+    "Elevate the head of the bed to high-Fowler’s.",
+    "Administer a vasopressin antagonist as prescribed."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "rationale": "Clients with SIADH experience excess secretion of antidiuretic hormone (ADH), which leads to excess intravascular volume, a declining serum osmolarity, and dilutional hyponatremia. Management is directed at correcting the hyponatremia and preventing cerebral edema. Hypertonic saline is prescribed when the hyponatremia is severe, less than 120 mEq/L (120 mmol/L). An intravenous (IV) infusion of 3% saline is hypertonic. Hypertonic saline must be infused slowly as prescribed, and an infusion pump must be used. Fluid restriction is a useful strategy aimed at correcting dilutional hyponatremia. Vasopressin is an ADH; vasopressin antagonists are used to treat SIADH. Furosemide may be used to treat extravascular volume and dilutional hyponatremia in SIADH, but it is only safe to use if the serum sodium is at least 125 mEq/L (125 mmol/L). When furosemide is used, potassium supplementation should also occur and serum potassium levels should be monitored. To promote venous return, the head of the bed should not be raised more than 10 degrees for the client with SIADH. Maximizing venous return helps avoid stimulating stretch receptors in the heart that signal to the pituitary that more ADH is needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0154_q14",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with peptic ulcer disease and a history of upper gastrointestinal bleeding has a platelet count of 300,000 mm3 (300 × 109/L). The nurse would plan to take which action after seeing the laboratory results?",
+   "options": [
+    "Report the abnormally low count.",
+    "Report the abnormally high count.",
+    "Place the client on bleeding precautions.",
+    "Place the normal report in the client’s medical record."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A normal platelet count ranges from 150,000 to 400,000 mm3 (150 to 400 × 109/L). The nurse should place the report containing the normal laboratory value in the client’s medical record. A platelet count of 300,000 mm3 (300 × 109/L) is not an elevated count. The count also is not low; therefore, bleeding precautions are not needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 154,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0518_q10",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is preparing for the admission of an infant with a diagnosis of bronchiolitis caused by respiratory syncytial virus (RSV). Which interventions would the nurse include in the plan of care? Select all that apply.",
+   "options": [
+    "Place the infant in a private room.",
+    "Ensure that the infant’s head is in a flexed position.",
+    "Wear a mask, gown, and gloves when in contact with the infant.",
+    "Place the infant in a tent that delivers warm humidified air.",
+    "Position the infant on the side, with the head lower than the chest.",
+    "Ensure that nurses caring for the infant with RSV do not care for other high-risk children."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    5
+   ],
+   "rationale": "RSV is a highly communicable disorder and is transmitted via droplets or contact with respiratory secretions. The use of contact, droplet, and standard precautions during care (wearing gloves, mask, and a gown) reduces nosocomial transmission of RSV. In addition, it is important to ensure that nurses caring for a child with RSV do not care for other high-risk children to prevent the transmission of the infection. An infant with RSV needs to be placed in a private room. The infant would be positioned with the head and chest at a 30- to 40-degree angle and the neck slightly extended to maintain an open airway and decrease pressure on the diaphragm. Cool humidified oxygen is delivered to relieve dyspnea, hypoxemia, and insensible water loss from tachypnea.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 518,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0688_q20",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on a client with pheochromocytoma. Which assessment data would indicate a potential complication associated with this disorder?",
+   "options": [
+    "A urinary output of 50 mL/hr",
+    "A coagulation time of 5 minutes",
+    "A heart rate that is 90 beats per minute and irregular",
+    "A blood urea nitrogen level of 20 mg/dL (7.1 mmol/L)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Pheochromocytoma is a catecholamine-producing tumor usually found in the adrenal medulla, but extra-adrenal locations include the chest, bladder, abdomen, and brain; it is typically a benign tumor but can be malignant. Excessive amounts of epinephrine and norepinephrine are secreted. The complications associated with pheochromocytoma include hypertensive retinopathy and nephropathy, myocarditis, increased platelet aggregation, and stroke. Death can occur from shock, stroke, kidney failure, dysrhythmias, or dissecting aortic aneurysm. An irregular heart rate indicates the presence of a dysrhythmia. A coagulation time of 5 minutes is normal. A urinary output of 50 mL/hr is an adequate output. A blood urea nitrogen level of 20 mg/dL (7.1 mmol/L) is a normal finding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 688,
+    "question_number": 20
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0400_q10",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is creating a plan of care for a postpartum client with a small vulvar hematoma. The nurse would include which specific action during the first 12 hours after delivery?",
+   "options": [
+    "Encourage ambulation hourly.",
+    "Assess vital signs every 4 hours.",
+    "Measure fundal height every 4 hours.",
+    "Prepare an ice pack for application to the area."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A hematoma is a localized collection of blood in the tissues of the reproductive tissues after delivery. Vulvar hematoma is the most common. Application of ice reduces swelling caused by hematoma formation in the vulvar area. Options 1, 2, and 3 are not interventions that are specific to the plan of care for a client with a small vulvar hematoma. Ambulation hourly increases the risk for bleeding. Client assessment every 4 hours is too infrequent.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0904_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Following kidney transplantation, cyclosporine is prescribed for a client. Which laboratory result would indicate an adverse effect from the use of this medication?",
+   "options": [
+    "Hemoglobin level of 14.0 g/dL (140 mmol/L)",
+    "Creatinine level of 0.6 mg/dL (53 mcmol/L)",
+    "Blood urea nitrogen level of 25 mg/dL (8.8 mmol/L)",
+    "Fasting blood glucose level of 99 mg/dL (5.5 mmol/L)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cyclosporine is an immunosuppressant. Nephrotoxicity can occur from the use of cyclosporine. Nephrotoxicity is evaluated by monitoring for elevated blood urea nitrogen and serum creatinine levels. The normal blood urea nitrogen level is 10 to 20 mg/dL (3.6 to 7.1 mmol/L). The normal creatinine level ranges from 0.5 to 1.2 mg/dL (44 to 106 mcmol/L). Cyclosporine can lower complete blood cell count levels. A normal hemoglobin ranges from12 to 18 g/dL (120 to 180 mmol/L). A normal hemoglobin is not an adverse effect. The normal fasting glucose is 70 to 99 mg/dL (3.9–5.5 mmol/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1118_q07",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A hospitalized client is started on a monoamine oxidase inhibitor (MAOI) for the treatment of depression. The nurse would instruct the client that which foods are acceptable to consume while taking this medication? Select all that apply.",
+   "options": [
+    "Figs",
+    "Yogurt",
+    "Crackers",
+    "Aged cheese",
+    "Tossed salad",
+    "Oatmeal raisin cookies"
+   ],
+   "correct_indices": [
+    2,
+    4
+   ],
+   "rationale": "With MAOIs, the client should avoid ingesting foods that are high in tyramine. Ingestion of these foods could trigger a potentially fatal hypertensive crisis. Foods to avoid include yogurt; aged cheeses; smoked or processed meats; red wines; and fruits such as avocados, raisins, or figs.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1118,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0391_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is planning care for a postpartum client who had a vaginal delivery 2 hours ago. The client required an episiotomy and has several hemorrhoids. What is the priority nursing consideration for this client?",
+   "options": [
+    "Client pain level",
+    "Inadequate urinary output",
+    "Client perception of body changes",
+    "Potential for imbalanced body fluid volume"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing consideration for a client who delivered 2 hours ago and who has an episiotomy and hemorrhoids is client pain level. Most clients have some degree of discomfort during the immediate postpartum period. There are no data in the question that indicate inadequate urinary output, the presence of client perception of body changes, and potential for imbalanced body fluid volume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0336_q02",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A pregnant client in the first trimester calls the nurse at a health care clinic and reports noticing a thin, colorless vaginal drainage. The nurse would make which statement to the client?",
+   "options": [
+    "“Come to the clinic immediately.”",
+    "“The vaginal discharge may be bothersome, but is a normal occurrence.”",
+    "“Report to the emergency department at the maternity center immediately.”",
+    "“Use tampons if the discharge is bothersome, but be sure to change the tampons every 2 hours.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Leukorrhea begins during the first trimester. Many clients notice a thin, colorless, or yellow vaginal discharge throughout pregnancy. Some clients become distressed about this condition, but it does not require that the client report to the health care clinic or emergency department immediately. If vaginal discharge is profuse, the client may use panty liners, but should not wear tampons because of the risk of infection. If the client uses panty liners, the client needs to change them frequently.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0773_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The emergency department nurse is assessing a client who has sustained a blunt injury to the chest wall. Which finding indicates the presence of a pneumothorax in this client?",
+   "options": [
+    "A low respiratory rate",
+    "Diminished breath sounds",
+    "The presence of a barrel chest",
+    "A sucking sound at the site of injury"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "This client has sustained a blunt or closed-chest injury. Basic symptoms of a closed pneumothorax are shortness of breath and chest pain. A larger pneumothorax may cause tachypnea, cyanosis, diminished breath sounds, and subcutaneous emphysema. Hyperresonance also may occur on the affected side. A sucking sound at the site of injury would be noted with an open chest injury.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 773,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0068_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is volunteering with an outreach program to provide basic health care for homeless people. Which finding, if noted, must be addressed first?",
+   "options": [
+    "Blood pressure 154/72 mm Hg",
+    "Visual acuity of 20/200 in both eyes",
+    "Random blood glucose level of 206 mg/dL (11.77 mmol/L)",
+    "Complaints of pain associated with numbness and tingling in both feet"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse needs to address the complaints of pain and numbness and tingling in both feet first with this population. If the client perceives value to the service provided and the complaint is addressed, the client will be more likely to return for follow-up care. While the blood pressure, blood glucose, and vision results need follow-up, the client’s stated concern must be addressed first.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 68,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "id": "exam_085",
+ "title": "Saunders Practice Set 85",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0232_q11",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client who has undergone preadmission testing has had blood drawn for serum laboratory studies, including a complete blood count, coagulation studies, and electrolytes and creatinine levels . Which laboratory result would be reported to the surgeon’s office by the nurse, knowing that it could cause surgery to be postponed?",
+   "options": [
+    "Hemoglobin, 8.0 g/dL (80 mmol/L)",
+    "Sodium, 145 mEq/L (145 mmol/L)",
+    "Serum creatinine, 0.8 mg/dL (70.6 mcmol/L)",
+    "Platelets, 210,000 cells/mm3 (210 × 109/L)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Routine screening tests include a complete blood count, serum electrolyte analysis, coagulation studies, and a serum creatinine test. The complete blood count includes the hemoglobin analysis. All of these values are within normal range except for hemoglobin. If a client has a low hemoglobin level, the surgery is likely to be postponed by the surgeon.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0190_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client suspected of having meningitis for meningeal irritation and elicits a positive Brudzinski’s sign. Which finding did the nurse observe?",
+   "options": [
+    "The client rigidly extends the arms with pronated forearms and plantar flexion of the feet.",
+    "The client flexes a leg at the hip and knee and reports pain in the vertebral column when the leg is extended.",
+    "The client passively flexes the hip and knee in response to neck flexion and reports pain in the vertebral column.",
+    "The client’s upper arms are flexed and held tightly to the sides of the body and the legs are extended and internally rotated."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Brudzinski’s sign is tested with the client in the supine position. The nurse flexes the client’s head (gently moves the head to the chest), and there should be no reports of pain or resistance to the neck flexion. A positive Brudzinski’s sign is observed if the client passively flexes the hip and knee in response to neck flexion and reports pain in the vertebral column. Kernig’s sign also tests for meningeal irritation and is positive when the client flexes the legs at the hip and knee and complains of pain along the vertebral column when the leg is extended. Decorticate posturing is abnormal flexion and is noted when the client’s upper arms are flexed and held tightly to the sides of the body and the legs are extended and internally rotated. Decerebrate posturing is abnormal extension and occurs when the arms are fully extended, forearms pronated, wrists and fingers flexed, jaws clenched, neck extended, and feet plantar-flexed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0584_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "Sulfisoxazole, 1 g orally twice daily, is prescribed for an adolescent with a urinary tract infection. The medication label reads “500-mg tablets.” The nurse has determined that the dosage prescribed is safe. The nurse administers how many tablets per dose to the adolescent?",
+   "options": [
+    "½ tablet",
+    "1 tablet",
+    "2 tablets",
+    "3 tablets"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Change 1 g to milligrams, knowing that 1000 mg = 1 g. Also, when converting from grams to milligrams (larger unit to smaller unit), move the decimal point 3 places to the right: 1 g = 1000 mg Next, use the formula to calculate the correct dose. Formula: DesiredAvailable × Tablet = 1000 mg500 mg × Tablet = 2 tablets",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 584,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "saunders_p0584_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A pediatrician’s prescription reads “ampicillin sodium 125 mg IV every 6 hours.” The medication label reads “when reconstituted with 7.4 mL of bacteriostatic water, the final concentration is 1 g/7.4 mL.” The nurse prepares to draw up how many milliliters to administer 1 dose?",
+   "options": [
+    "1.1 mL",
+    "0.54 mL",
+    "7.425 mL",
+    "0.925 mL"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Convert 1 g to milligrams. In the metric system, to convert a larger unit to a smaller unit, multiply by 1000 or move the decimal point 3 places to the right: 1 g = 1000 mg Formula: Desired Available × Volume = 125 mg 1000 mg × 7 4 mL = 0 925 mL per dose",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 584,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "saunders_p0836_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client in ventricular fibrillation is about to be defi- brillated. Which energy level (in joules, J) would the nurse set on the monophasic defibrillator machine for the first delivery?",
+   "options": [
+    "50 J",
+    "120 J",
+    "200 J",
+    "360 J"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The energy level used for all defibrillation attempts with a monophasic defibrillator is 360 joules.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0083_q02",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is brought to the emergency department by emergency medical services (EMS) after being hit by a car. The name of the client is unknown, and the client has sustained a severe head injury and multiple fractures and is unconscious. An emergency craniotomy is required. Regarding informed consent for the surgical procedure, which is the best action?",
+   "options": [
+    "Obtain a court order for the surgical procedure.",
+    "Ask the EMS team to sign the informed consent.",
+    "Transport the victim to the operating room for surgery.",
+    "Call the police to identify the client and locate the family."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In general, there are two situations in which informed consent of an adult client is not needed. One is when an emergency is present and delaying treatment for the purpose of obtaining informed consent would result in injury or death to the client. The second is when the client waives the right to give informed consent. Option 1 will delay emergency treatment, and option 2 is inappropriate. Although option 4 may be pursued, it is not the best action because it delays necessary emergency treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 83,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "saunders_p1000_q04",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Which cast care instructions would the nurse provide to a client who just had a plaster cast applied to the right forearm? Select all that apply.",
+   "options": [
+    "Keep the cast clean and dry.",
+    "Allow the cast 24 to 72 hours to dry.",
+    "Keep the cast and extremity elevated.",
+    "Expect tingling and numbness in the extremity.",
+    "Use a hair dryer set on a warm to hot setting to dry the cast.",
+    "Use a soft, padded object that will fit under the cast to scratch the skin under the cast."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "rationale": "A plaster cast takes 24 to 72 hours to dry (synthetic casts dry in 20 minutes). The cast and extremity need to be elevated to reduce edema if prescribed. A wet cast is handled with the palms of the hand until it is dry, and the extremity is turned (unless contraindicated) so that all sides of the wet cast will dry. A cool setting on the hair dryer can be used to dry a plaster cast (heat cannot be used on a plaster cast because the cast heats up and burns the skin). The cast needs to be kept clean and dry, and the client is instructed not to stick anything under the cast because of the risk of breaking skin integrity. The client is instructed to monitor the extremity for circulatory impairment, such as pain, swelling, discoloration, tingling, numbness, coolness, or diminished pulse. The primary health care provider is notified immediately if circulatory impairment occurs.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "saunders_p0375_q13",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is assisting a client undergoing induction of labor at 41 weeks of gestation. The client’s contractions are moderate and occurring every 2 to 3 minutes, with a duration of 60 seconds. An internal fetal heart rate monitor is in place. The baseline fetal heart rate has been 120 to 122 beats per minute for the past hour. What is the priority nursing action?",
+   "options": [
+    "Discontinue the infusion of oxytocin.",
+    "Notify the primary health care provider.",
+    "Place oxygen on at 8 to 10 L/minute via face mask.",
+    "Contact the client’s primary support person(s) if not currently present."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing action is to stop the infusion of oxytocin. Oxytocin can cause forceful uterine contractions and decrease oxygenation to the placenta, resulting in decreased variability. After stopping the oxytocin, the nurse would reposition the laboring client. Notifying the primary health care provider, applying oxygen, and increasing the rate of the intravenous (IV) fluid (the solution without the oxytocin) are also actions that are indicated in this situation, but not the priority action. Contacting the client’s primary support person(s) is not the priority action at this time.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0167_q07",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who is recovering from surgery has been advanced from a clear liquid diet to a full liquid diet. The client is looking forward to the diet change because they have been “bored” with the clear liquid diet. The nurse would prepare to offer which full liquid item to the client?",
+   "options": [
+    "Tea",
+    "Gelatin",
+    "Custard",
+    "Ice pop"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Full liquid food items include items such as plain ice cream, sherbet, breakfast drinks, milk, pudding and custard, soups that are strained, refined cooked cereals, and strained vegetable juices. A clear liquid diet consists of foods that are relatively transparent. The food items in the incorrect options are clear liquids.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 167,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0125_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "On review of the clients’ medical records, the nurse determines that which client is at risk for fluid volume excess?",
+   "options": [
+    "The client taking diuretics who has tenting of the skin",
+    "The client with an ileostomy from a recent abdominal surgery",
+    "The client who requires intermittent gastrointestinal suctioning",
+    "The client with kidney disease that developed as a complication of diabetes mellitus"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A fluid volume excess is also known as overhydration or fluid overload and occurs when fluid intake or fluid retention exceeds the fluid needs of the body. The causes of fluid volume excess include decreased kidney function, heart failure, use of hypotonic fluids to replace isotonic fluid losses, excessive irrigation of wounds and body cavities, and excessive ingestion of sodium. Kidney disease is a complication of diabetes mellitus and as a result of the kidney disease, the elimination of fluid is affected and the client retains fluid. The client taking diuretics, the client with an ileostomy, and the client who requires gastrointestinal suctioning are at risk for fluid volume deficit.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1000_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is assessing the casted extremity of a client. Which sign is indicative of infection?",
+   "options": [
+    "Dependent edema",
+    "Diminished distal pulse",
+    "Presence of a “hot spot” on the cast",
+    "Coolness and pallor of the extremity"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Signs of infection under a casted area include odor or purulent drainage from the cast or the presence of “hot spots,” which are areas of the cast that are warmer than others. The primary health care provider needs to be notified if any of these are noted. Signs of impaired circulation in the distal limb include coolness and pallor of the skin, diminished distal pulse, and edema.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p1101_q03",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is conducting an initial assessment of a client in crisis. When assessing the client’s perception of the precipitating event that led to the crisis, which is the most appropriate question?",
+   "options": [
+    "“With whom do you live?”",
+    "“Who is available to help you?”",
+    "“What leads you to seek help now?”",
+    "“What do you usually do to feel better?”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse’s initial task when assessing a client in crisis is to assess the individual or family and the problem. The more clearly the problem can be defined, the better the chance a solution can be found. The correct option would assist in determining data related to the precipitating event that led to the crisis. Options 1 and 2 assess situational supports. Option 4 assesses personal coping skills.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1101,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p0422_q14",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Which statement reflects a new birthing parent’s understanding of the teaching about the prevention of newborn abduction?",
+   "options": [
+    "“I will place my baby’s crib close to the door.”",
+    "“Some health care personnel won’t have name badges.”",
+    "“It’s okay to allow the nurse assistant to carry my newborn to the nursery.”",
+    "“I will ask the nurse to attend to my infant if I am napping and my partner is not here.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Precautions to prevent infant abduction include placing a newborn’s crib away from the door, transporting a newborn only in the crib and never carrying the newborn, expecting health care personnel to wear identification that is easily visible at all times, and asking the nurse to attend to the newborn if the parent is napping and no family member is available to watch the newborn (the newborn is never left unattended). If the parent states that the nurse will be asked to watch the newborn while sleeping, this indicates an understanding of the teaching. Options 1, 2, and 3 are incorrect and indicate that the parent needs further teaching.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.8"
+  },
+  {
+   "id": "saunders_p0642_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The home health care nurse is caring for a client with cancer who is complaining of acute pain. The most appropriate determination of the client’s pain needs to include which assessment?",
+   "options": [
+    "The client’s pain rating",
+    "Nonverbal cues from the client",
+    "The nurse’s impression of the client’s pain",
+    "Pain relief after appropriate nursing intervention"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The client’s self-report is a critical component of pain assessment. The nurse needs to ask the client to describe the pain and listen carefully to the words the client uses to describe the pain. Nonverbal cues from the client are important but are not the most appropriate pain assessment measure. The nurse’s impression of the client’s pain is inappropriate in determining the client’s level of pain. Assessing pain relief is an important measure, but this option is not related to the subject of the question.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0596_q04",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The clinic nurse assesses the skin of a client with psoriasis after the client has used a new topical treatment for 2 months. The nurse identifies which characteristics as improvement in the manifestations of psoriasis? Select all that apply.",
+   "options": [
+    "Presence of striae",
+    "Palpable radial pulses",
+    "Absence of any ecchymosis on the extremities",
+    "Thinner reddish papules and a decrease in their number",
+    "Scarce amount of silvery-white scaly patches on the arms"
+   ],
+   "correct_indices": [
+    3,
+    4
+   ],
+   "rationale": "Psoriasis skin lesions include thick reddened papules or plaques covered by silvery-white patches. A decrease in the severity of these skin lesions is noted as an improvement. The presence of striae (stretch marks), palpable pulses, or lack of ecchymosis is not related to psoriasis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

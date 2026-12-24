@@ -1,0 +1,481 @@
+{
+ "id": "exam_157",
+ "title": "Study PDF Practice Set 35",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0530_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Fecal incontinence",
+   "stem": "A nurse is caring for a child with fecal incontinence. Which cause accounts for most cases?",
+   "options": [
+    "Psychosocial triggers",
+    "Functional constipation",
+    "Increased fluid intake",
+    "Dietary fiber excess"
+   ],
+   "rationale": "Functional constipation causes most cases of retentive encopresis, while psychosocial triggers account for a smaller portion. Fiber excess and increased fluid intake are management measures, not causes.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 530
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0063_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "PICC hub care",
+   "stem": "A nurse is preparing to administer medication through a PICC. Which action reduces central line infection risk?",
+   "options": [
+    "Tape down a dressing that is loose and damp",
+    "Scrub the hub with alcohol or chlorhexidine/alcohol for 10-15 seconds",
+    "Flush the line only after medication administration",
+    "Use the PICC arm for blood pressure measurement"
+   ],
+   "rationale": "The hub should be scrubbed before medication administration. Flushing after medication alone is insufficient, a wet or loose dressing needs changing, and pressure on the affected arm can alter vein integrity.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 64
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.3"
+  },
+  {
+   "id": "studypdf_guide_0811_q3",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "brachytherapy radiation safety precautions",
+   "stem": "A client is receiving internal radiation brachytherapy for cervical cancer. Which actions protect staff and visitors from radiation exposure? Select all that apply.",
+   "options": [
+    "Permit individuals under age eighteen to visit if supervised.",
+    "Limit staff time in the room to thirty minutes per shift.",
+    "Maintain a distance of at least six feet from the radiation source.",
+    "Allow pregnant visitors to stay in the room for short visits.",
+    "Wear a lead apron when providing care requiring physical contact."
+   ],
+   "rationale": "Radiation protection uses time, distance, and shielding: limiting staff time to thirty minutes per shift, maintaining at least six feet of distance, and wearing a lead apron during physical contact. Pregnant individuals and those under age eighteen must not be in the room.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 812
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:14"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "studypdf_guide_0851_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "trazodone",
+   "stem": "A client taking trazodone reports an erection lasting several hours. Which action should the nurse instruct the client to take?",
+   "options": [
+    "Take an extra dose of trazodone",
+    "Wait until morning to contact the provider",
+    "Go to the hospital immediately",
+    "Apply ice packs to the area"
+   ],
+   "rationale": "An erection lasting several hours is priapism, a serious side effect of trazodone requiring emergency evaluation. Applying ice, taking extra medication, or waiting could delay treatment and increase the risk of tissue damage.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 851
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_book_0003_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Medication verification",
+   "stem": "A nurse finds an unfamiliar drug dosage in a reference while caring for a client. Which action is best?",
+   "options": [
+    "Independently verify the dosage",
+    "Skip the medication because it is unfamiliar",
+    "Ask the client to confirm the dose",
+    "Use the dosage exactly as remembered"
+   ],
+   "rationale": "The source directs practitioners to independently verify drug dosages because advances in medical science occur rapidly. Memorization, client confirmation, or omission does not replace professional verification.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 5
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0633_q3",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Amniotomy assessment",
+   "stem": "Immediately after amniotomy, the fetal heart rate becomes difficult to reassure. What should the nurse assess for based on this finding?",
+   "options": [
+    "Active labor at the latent phase.",
+    "Umbilical cord prolapse.",
+    "Placental accreta.",
+    "Normal amniotic fluid odor."
+   ],
+   "rationale": "Umbilical cord prolapse can occur after rupture and can cause fetal bradycardia through cord compression. The nurse should assess the fetal heart rate before and after amniotomy.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 637
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0248_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Vegan vitamin B12 nutrition",
+   "stem": "A vegan client asks how to reduce the risk of vitamin B12 deficiency. Which advice should the nurse provide?",
+   "options": [
+    "Increase iron-containing foods and supplements.",
+    "Use a vitamin B12 supplement when dietary intake is inadequate.",
+    "Drink extra fluid and elevate the legs.",
+    "Avoid all fortified breads and cereals."
+   ],
+   "rationale": "Vegans exclude all animal products and have the highest risk among vegetarian diet patterns. Vitamin B12 supplementation is recommended when dietary intake is inadequate. Iron supplements and extra fluids do not replace vitamin B12.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 252
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "3.7"
+  },
+  {
+   "id": "studypdf_guide_0415_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Bladder cancer risk factors",
+   "stem": "A nurse is teaching a community group about risk factors for bladder cancer. Which factors should the nurse include? Select all that apply.",
+   "options": [
+    "Family history of bladder cancer",
+    "Occupational exposure to printing or metal work",
+    "Cigarette smoking",
+    "High-fat diet",
+    "Regular cardiovascular exercise"
+   ],
+   "rationale": "Cigarette smoking is the primary cause of bladder cancer. Occupational carcinogen exposure is the second most common risk factor and includes printing, iron and aluminum processing, industrial painting, metal work, machining, and mining. Family history increases risk, and a high-fat diet is a risk factor. Regular cardiovascular exercise is not identified as a risk factor.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 417
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0243_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Hepatic encephalopathy",
+   "stem": "A client with cirrhosis has new confusion and a flapping tremor of the hands when the arms are extended. Which condition does the nurse suspect?",
+   "options": [
+    "Paralytic ileus",
+    "Hepatic encephalopathy",
+    "Refeeding syndrome",
+    "Peritonitis"
+   ],
+   "rationale": "Confusion with asterixis in a client with liver disease points to hepatic encephalopathy from ammonia buildup. Peritonitis, paralytic ileus, and refeeding syndrome do not explain this cluster of findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 243
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:28:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0609_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pregnancy urinary infection",
+   "stem": "A pregnant client reports urinary urgency and dysuria and now has flank pain and fever. Which complication is the priority concern?",
+   "options": [
+    "Pica",
+    "Pyelonephritis",
+    "Constipation",
+    "Gestational hypertension"
+   ],
+   "rationale": "Flank pain and fever are indicators of pyelonephritis, especially in a pregnant client with cystitis symptoms. Constipation, hypertension, and pica do not explain fever and flank pain.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 613
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0717_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Lactational mastitis",
+   "stem": "A client with lactational mastitis asks about the cause of the infection. Which organism is most commonly responsible?",
+   "options": [
+    "Group B Streptococcus",
+    "Escherichia coli",
+    "Candida albicans",
+    "Staphylococcus aureus"
+   ],
+   "rationale": "Staphylococcus aureus is the most common causative organism of lactational mastitis and requires antibiotic treatment. The other organisms are not identified as the most common cause in the source material.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 718
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0748_q3",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Schizophrenia thought processes",
+   "stem": "A nurse is reviewing documentation for a client with schizophrenia. Which are examples of impaired thought processes? Select all that apply.",
+   "options": [
+    "Concrete thinking",
+    "Insomnia",
+    "Neologisms",
+    "Loose associations",
+    "Word salad",
+    "Euphoric mood"
+   ],
+   "rationale": "Neologisms, concrete thinking, loose associations, and word salad are types of impaired thought processes seen in schizophrenia. Euphoric mood and insomnia are not thought process disturbances.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 753
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0270_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Tuberculosis specimen collection",
+   "stem": "A client has suspected tuberculosis. Which specimen collection instruction should the nurse provide?",
+   "options": [
+    "Collect an early-morning sputum specimen on 3 consecutive days",
+    "Collect one random saliva specimen",
+    "Collect a blood sample from the client",
+    "Collect sputum only after starting antitubercular medication"
+   ],
+   "rationale": "Source guidance specifies early-morning sputum specimens on three consecutive days for AFB smear and culture. Random saliva or a blood specimen does not replace the stated bacteriologic sputum testing.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 274
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0851_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "trazodone",
+   "stem": "A client taking trazodone asks about drinking alcohol. Which statement should the nurse include in teaching?",
+   "options": [
+    "Alcohol is safe in small amounts with trazodone",
+    "Alcohol improves the antidepressant effect of trazodone",
+    "Alcohol should be taken only in the morning",
+    "Alcohol can increase sedation and should be avoided"
+   ],
+   "rationale": "Combining trazodone with alcohol or other sedatives can be detrimental because of additive sedation. The client should avoid alcohol rather than using it to enhance effects or timing it during the day.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 851
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0449_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "airway management in trauma",
+   "stem": "A client arrives after a motor vehicle collision with suspected cervical spine injury. Which maneuver should the nurse use to open the airway while minimizing spinal movement?",
+   "options": [
+    "Abdominal thrusts",
+    "Finger sweep",
+    "Jaw thrust maneuver",
+    "Head tilt-chin lift maneuver"
+   ],
+   "rationale": "The jaw thrust maneuver opens the airway without extending the neck, reducing the risk of worsening an unstable spinal injury. Head tilt-chin lift moves the cervical spine and is inappropriate with suspected trauma. Finger sweep and abdominal thrusts are not airway-opening maneuvers for this situation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 453
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  }
+ ]
+}

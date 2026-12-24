@@ -1,0 +1,486 @@
+{
+ "id": "exam_147",
+ "title": "Study PDF Practice Set 25",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0894_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "schizophrenia negative symptoms",
+   "stem": "A client with schizophrenia continues to show social withdrawal and flat affect despite taking psychotropic medication. Which symptom category is most likely persisting?",
+   "options": [
+    "Positive symptoms",
+    "Cognitive improvement",
+    "Side effects of medication",
+    "Negative symptoms"
+   ],
+   "rationale": "Negative symptoms such as social withdrawal and flat affect tend to persist even with medication, while positive symptoms often improve. The other choices are not supported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 896
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0278_q1",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Influenza transmission precautions",
+   "stem": "A client is admitted with suspected influenza. Which precaution should the nurse implement in addition to standard precautions?",
+   "options": [
+    "Airborne precautions",
+    "Contact precautions",
+    "Protective environment",
+    "Droplet precautions"
+   ],
+   "rationale": "Influenza is spread by droplet transmission when infected persons cough or sneeze. Personnel caring for clients with influenza should adhere to droplet precautions in addition to standard precautions. Airborne precautions are not indicated for routine influenza care.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 280
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0778_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Accidentally removed nitroglycerin patch",
+   "stem": "A client's transdermal nitroglycerin patch accidentally comes off. What should the nurse do before applying a new one?",
+   "options": [
+    "Apply a second patch immediately",
+    "Apply the new patch over irritated skin",
+    "Have the client wait until the next scheduled day",
+    "Administer sublingual nitroglycerin first"
+   ],
+   "rationale": "When a patch is removed, sublingual nitroglycerin should be administered first before a new patch is applied. Applying immediately or over irritated skin does not follow the source guidance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 779
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0478_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Infant chest compression depth",
+   "stem": "A nurse is performing chest compressions on a four-month-old infant. At what depth should the sternum be compressed?",
+   "options": [
+    "One inch regardless of chest size.",
+    "One-third of the anteroposterior chest diameter.",
+    "Two inches regardless of chest size.",
+    "One-half of the anteroposterior chest diameter."
+   ],
+   "rationale": "Infant chest compressions should be delivered at a depth equal to one-third of the chest's anterior-posterior diameter, with recoil between compressions. Fixed depths such as one inch or two inches are not appropriate for all infants, and one-half depth is not recommended.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 481
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:19"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0543_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Allergic rhinitis",
+   "stem": "A client with chronic allergic rhinitis asks how to reduce exposure to environmental allergens. Which recommendation is appropriate?",
+   "options": [
+    "Keep windows closed and stay indoors during heavy pollen times",
+    "Use carpet and area rugs throughout the home",
+    "Open windows to increase fresh air circulation",
+    "Avoid HEPA filters because they trap allergens"
+   ],
+   "rationale": "Keeping windows closed and staying indoors during heavy pollen times reduces allergen exposure. Removing carpet and area rugs is recommended, not using them. HEPA air-conditioner filters are recommended. Opening windows increases pollen exposure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 543
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0730_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Bulimia nervosa physical signs",
+   "stem": "A client with bulimia nervosa may show which physical signs related to self-induced vomiting? Select all that apply.",
+   "options": [
+    "Erosion of tooth enamel",
+    "Enlarged parotid glands",
+    "Scars or calluses on the hand",
+    "Yellow discoloration of the fingernails",
+    "Dental caries"
+   ],
+   "rationale": "Self-induced vomiting can cause scars or calluses on the hand, enlarged parotid glands, erosion of tooth enamel, and dental caries. Yellow fingernail discoloration is not listed as a sign of bulimia-related vomiting.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 733
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0694_q2",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "ineffective breastfeeding",
+   "stem": "A nurse is caring for a mother experiencing ineffective breastfeeding. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Provide supplemental formula feeding routinely after each breastfeed",
+    "Encourage use of an artificial nipple to improve latch",
+    "Teach how to express milk by hand",
+    "Refer to a lactation consultant if ineffective breastfeeding continues longer than 24 hours",
+    "Assess the baby's sucking reflex and physical condition"
+   ],
+   "rationale": "Assessing sucking reflex, teaching hand expression, and referring to a lactation consultant are appropriate interventions. Supplemental formula and artificial nipples should be avoided unless medically indicated because they can interfere with exclusive breastfeeding.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 695
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0994_q2",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Acute transfusion reaction",
+   "stem": "A client receiving a transfusion becomes acutely unstable. Which complications may rapidly follow an untreated acute transfusion reaction? Select all that apply.",
+   "options": [
+    "Respiratory distress",
+    "Vascular collapse",
+    "Hypotension",
+    "Pyelonephritis",
+    "Opioid withdrawal",
+    "Disseminated intravascular coagulation"
+   ],
+   "rationale": "The first four options are the rapid complications identified with an untreated acute transfusion reaction. Opioid withdrawal can be painful but is not usually life-threatening, and pyelonephritis is a serious infection rather than a stated transfusion complication.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 996
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:54"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.2"
+  },
+  {
+   "id": "studypdf_guide_0471_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "basilar skull fracture",
+   "stem": "A client with a suspected basilar skull fracture has clear drainage from the nose. Which action should the nurse avoid?",
+   "options": [
+    "Apply a loose sterile dressing under the nose.",
+    "Document the amount and appearance of drainage.",
+    "Pack the nose tightly with gauze to stop drainage.",
+    "Notify the provider of cerebrospinal fluid leakage."
+   ],
+   "rationale": "Packing the nose can increase intracranial pressure and infection risk and is contraindicated when cerebrospinal fluid leakage is present. Loose drainage collection, provider notification, and documentation are appropriate nursing actions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 471
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0649_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Neonatal resuscitation positioning",
+   "stem": "During neonatal resuscitation, how should the nurse position the newborn's head and neck?",
+   "options": [
+    "Slightly extended in a neutral sniffing position",
+    "Flexed sharply toward the chest",
+    "Extended beyond neutral to open the airway",
+    "Turned fully to the side"
+   ],
+   "rationale": "The correct position is on the back with the neck slightly extended in a neutral sniffing position. Sharp flexion, full side turning, or excessive extension can compromise the airway.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 653
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0325_q3",
+   "type": "ordered_response",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Cane use",
+   "stem": "Place the cane-use steps in the order taught for maximum stability.",
+   "options": [
+    "Hold the cane on the stronger side with a slightly flexed elbow",
+    "Move the weaker leg forward to the level of the cane",
+    "Keep at least two points of support on the floor",
+    "Move the stronger leg forward past the cane and weaker leg",
+    "Place the cane in front of and to the side of the foot"
+   ],
+   "rationale": "These are the ordered steps for stable cane use: position, place, advance the weaker leg, advance the stronger leg, and maintain support. The sequence keeps the cane on the stronger side and distributes weight.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 327
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    4,
+    1,
+    3,
+    2
+   ],
+   "test_plan_topic": "5.1",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0311_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Rheumatoid arthritis pain",
+   "stem": "A client with rheumatoid arthritis reports worsening pain and says it prevents use of walking aids and daily activities. What concern should the nurse address first?",
+   "options": [
+    "Adequate pain control",
+    "The need for surgical joint replacement",
+    "Long-term footwear style",
+    "A history of morning stiffness"
+   ],
+   "rationale": "Assessing and supporting adequate pain control is the priority because inadequate control leads to joint disuse and further mobility loss. Footwear, surgery, and morning stiffness are not the source's immediate priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 314
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0936_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Mandatory reporting of elder abuse",
+   "stem": "A nurse suspects that an older adult client is being abused by a family caregiver. The client asks the nurse not to tell anyone. What is the nurse's legal obligation?",
+   "options": [
+    "Confront the family caregiver directly before taking any action.",
+    "Respect the client's wishes and keep the information confidential.",
+    "Report the suspected abuse to the appropriate authorities for investigation.",
+    "Wait until the client agrees to authorize the report."
+   ],
+   "rationale": "The nurse has a legal obligation to report suspected elder abuse regardless of the client's ability or willingness to advocate for themselves. Client confidentiality does not override mandatory reporting, and the nurse should not delay reporting or confront the caregiver first.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 937
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "1.14"
+  },
+  {
+   "id": "studypdf_guide_0839_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Lithium toxicity risk",
+   "stem": "A client taking lithium develops vomiting and diarrhea. Which nursing action should the nurse prioritize?",
+   "options": [
+    "Increase the lithium dose",
+    "Tell the client to continue lithium and avoid sodium monitoring",
+    "Hold the lithium dose and clarify the prescription with the provider",
+    "Encourage the client to stop drinking fluids"
+   ],
+   "rationale": "Vomiting and diarrhea can cause dehydration and low sodium, increasing lithium toxicity risk. The nurse should hold doses and clarify the prescription under these conditions rather than changing intake or dosing independently.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 841
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0429_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "UTI in older adults",
+   "stem": "A nurse is caring for a seventy-eight-year-old client with a urinary tract infection. Which assessment finding is most concerning and requires immediate follow-up?",
+   "options": [
+    "Slightly cloudy urine",
+    "Occasional urinary frequency",
+    "New onset confusion",
+    "Mild suprapubic discomfort"
+   ],
+   "rationale": "New onset confusion in an elderly client with a UTI is not a normal finding and requires follow-up to rule out other possible causes such as dehydration, decreased blood flow to the brain, decreased ability to metabolize medications, and concurrent infections. Mild suprapubic discomfort, occasional urinary frequency, and slightly cloudy urine are less concerning than a new neurological change.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 429
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

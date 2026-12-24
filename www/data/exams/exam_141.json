@@ -1,0 +1,495 @@
+{
+ "id": "exam_141",
+ "title": "Study PDF Practice Set 19",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0387_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Chest tube air leak",
+   "stem": "A nurse observes continuous bubbling in the chest tube air leak monitor. Which finding does this observation indicate?",
+   "options": [
+    "Incorrect chest tube placement",
+    "An air leak",
+    "Complete fluid drainage",
+    "Dark drainage in the collection chamber"
+   ],
+   "rationale": "Continuous bubbling in the air leak monitor indicates an air leak. The collection chamber is for assessing drainage amount and color, not for interpreting bubbling.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 387
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:39"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0434_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "BPH",
+   "stem": "A male client with benign prostatic hyperplasia reports urinary frequency and dribbling. Which finding indicates a possible urinary tract infection rather than BPH alone?",
+   "options": [
+    "Burning with urination",
+    "Weak urinary stream",
+    "Hesitancy",
+    "Nocturia"
+   ],
+   "rationale": "Nocturia, hesitancy, and a weak stream are expected findings with BPH. Burning with urination is a specific UTI symptom and requires further assessment and treatment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 435
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0755_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Oxycodone",
+   "stem": "A client with severe chronic pain is prescribed extended-release oxycodone. What should the nurse teach the caregiver about administration?",
+   "options": [
+    "Crush the tablet and mix it with food for easier swallowing.",
+    "Administer the medication on a scheduled basis even if the client does not report pain.",
+    "Double the dose if the client wakes up during the night in pain.",
+    "Give the medication only when the client reports severe pain."
+   ],
+   "rationale": "Extended-release oxycodone must be given as scheduled to maintain a therapeutic level and provide continuous relief. Giving it only when pain is reported leads to inadequate pain control. Crushing extended-release tablets alters the release mechanism and is unsafe. Doubling the dose without a prescription is dangerous.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 756
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.8"
+  },
+  {
+   "id": "studypdf_book_0010_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "education",
+   "stem": "A nursing student compares the graduate education of Angela E. Silvestri. Which degrees did she earn from the University of Nevada, Las Vegas?",
+   "options": [
+    "Post-master’s graduate certificate in advanced practice",
+    "Doctor of Nursing Practice degree",
+    "Master’s degree with a focus in nursing education and PhD",
+    "Bachelor’s in Nursing and Sociology"
+   ],
+   "rationale": "Angela earned her master’s degree with a focus in nursing education and her PhD from the University of Nevada, Las Vegas. She earned her bachelor’s in Nursing and Sociology from Salve Regina University. The post-master’s graduate certificate is not identified as being from UNLV, and no Doctor of Nursing Practice degree is listed.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 10
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:42"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.13",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0687_q1",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Newborn safe sleep",
+   "stem": "Which discharge instructions should the nurse provide to promote newborn safety? Select all that apply.",
+   "options": [
+    "Keep bulky clothing between the newborn and the harness",
+    "Use loose blankets and pillows for warmth",
+    "Use a federally approved rear-facing car seat",
+    "Always place the newborn prone during sleep",
+    "Place the newborn supine during sleep",
+    "Keep the crib free of stuffed toys"
+   ],
+   "rationale": "Supine sleep, a clear crib, and a rear-facing car seat are recommended. Loose bedding and stuffed toys create hazards, prone sleep is not appropriate, and bulky clothing can reduce harness effectiveness.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 688
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    4,
+    5
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0415_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "AV fistula",
+   "stem": "A nurse is teaching a client with a new arteriovenous fistula in the left arm about home care. Which statement by the client indicates understanding of the teaching?",
+   "options": [
+    "I can carry my grocery bags with my left arm if they weigh less than ten pounds.",
+    "I will wear a tight watch on my left wrist to remind me to exercise the fistula.",
+    "I should let any healthcare provider draw blood from my left arm.",
+    "I should avoid having my blood pressure taken on my left arm."
+   ],
+   "rationale": "Clients must not allow blood pressure measurements or blood draws on the vascular access arm to prevent thrombosis. They should avoid restrictive clothing or jewelry and not carry objects heavier than five pounds with the access arm.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 420
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0364_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pelvic inflammatory disease",
+   "stem": "Which infection-related finding best explains a client's increased risk for pelvic inflammatory disease and infertility?",
+   "options": [
+    "An untreated sexually transmitted infection",
+    "An isolated low-energy meal",
+    "A recent period of sleep disturbance",
+    "A history of weight-bearing exercise"
+   ],
+   "rationale": "The key is right because untreated STIs such as gonorrhea or chlamydia can spread upward and cause PID, reproductive damage, and infertility. Sleep disturbance, exercise, and a single meal are not identified by the source as causes of PID.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 366
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_book_0346_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "HELLP syndrome",
+   "stem": "A postpartum client has chest or abdominal pain, low platelets, and elevated liver enzymes. Which interpretation requires the most urgent action?",
+   "options": [
+    "Expected fatigue",
+    "HELLP syndrome",
+    "Temporary appetite change",
+    "Normal postpartum discomfort"
+   ],
+   "rationale": "This cluster matches hemolysis, elevated liver enzymes, and low platelets, the features of HELLP syndrome. HELLP is a medical emergency, while the other options do not fit the clinical cluster.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 347
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:49"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0114_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "IV site selection",
+   "stem": "A client had a left-sided mastectomy. Which site is best for starting an IV line?",
+   "options": [
+    "Left forearm",
+    "Left antecubital area",
+    "Right hand",
+    "Right forearm"
+   ],
+   "rationale": "The right forearm is best because the client had a left-sided mastectomy. The left side should be avoided due to impaired lymphatic drainage and risk of lymphedema.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 116
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "2.1",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0008_q1",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Pressure injury prevention",
+   "stem": "A client has increased pressure injury risk. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Use pillows or foam wedges for support",
+    "Use a turn sheet for repositioning",
+    "Massage inflamed or reddened skin",
+    "Reposition the client every 2 hours",
+    "Drag the client up in bed"
+   ],
+   "rationale": "A turn sheet, frequent repositioning, and supportive devices help relieve pressure and avoid shear. Massage is contraindicated with inflammation or fragile tissue, and dragging can cause shearing.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 10
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "studypdf_guide_0135_q3",
+   "type": "ordered_response",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Transfusion reaction response",
+   "stem": "Place the nurse's transfusion-reaction actions in the order listed by the source.",
+   "options": [
+    "Collect a urine specimen",
+    "Administer emergency or prescribed medications",
+    "Use new tubing to infuse normal saline",
+    "Document and send the remaining blood and tubing to the blood bank",
+    "Continue monitoring and notify the provider and blood bank",
+    "Stop the transfusion immediately"
+   ],
+   "rationale": "The source directs stopping the transfusion first, changing to new tubing for normal saline, continuing monitoring and notifying personnel, administering treatment, collecting urine, and documenting and returning supplies for analysis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 137
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    5,
+    2,
+    4,
+    1,
+    0,
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.2"
+  },
+  {
+   "id": "studypdf_guide_0347_q1",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Dysphagia aspiration prevention",
+   "stem": "The nurse is planning meal interventions for a client with dysphagia. Which actions should the nurse include? Select all that apply.",
+   "options": [
+    "Offer a large bite of food for each swallow.",
+    "Have the client swallow twice before another bite.",
+    "Use a chin-tuck while swallowing.",
+    "Leave the client flat after meals.",
+    "Use thickened liquids."
+   ],
+   "rationale": "Swallowing twice helps clear food, thickened liquids assist swallowing, and a chin-tuck can reduce tracheal aspiration. Large bites can increase aspiration risk, and upright positioning is preferred after meals.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 348
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_book_0017_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "analyze_cues",
+   "topic": "practice question resources",
+   "stem": "A nursing student wants a review product with more than 6000 unique practice questions focused on NCLEX Client Needs. Which product meets this need?",
+   "options": [
+    "HESI/Saunders Online Review",
+    "Saunders Clinical Judgment and Test-Taking Strategies",
+    "Saunders Q&A Review",
+    "Saunders Comprehensive Review"
+   ],
+   "rationale": "Saunders Q&A Review offers more than 6000 unique practice questions aligned with Client Needs and Integrated Processes, while the other products focus on content review, online modules, or test-taking strategies.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 17
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.13",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0142_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Basic life support sequence",
+   "stem": "A nurse finds an adult client unresponsive after an unwitnessed collapse. What is the first action according to the basic life support sequence?",
+   "options": [
+    "Check the client's pulse for 1 minute",
+    "Obtain an automated external defibrillator",
+    "Provide 2 minutes of CPR",
+    "Activate the emergency response system"
+   ],
+   "rationale": "For an unwitnessed collapse, the nurse should provide 2 minutes of CPR before activating the emergency response system and obtaining an AED. Checking the pulse for 1 minute is not the specified first action.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 142
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0999_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "asthma peak flow zones",
+   "stem": "A client with asthma reports a peak flow reading below fifty percent of personal best. What action should the nurse instruct the client to take?",
+   "options": [
+    "Use a short-acting bronchodilator and seek emergency medical care",
+    "Increase inhaled corticosteroid dose and monitor symptoms",
+    "Drink extra fluids and perform chest physiotherapy",
+    "Continue usual controller medications and recheck in four hours"
+   ],
+   "rationale": "A peak flow reading below fifty percent of personal best is the red zone and requires emergency medical care and short-acting bronchodilators, with possible hospital admission. Continuing usual medications or adjusting corticosteroids without emergency evaluation delays needed care. Extra fluids and chest physiotherapy are not the indicated response for a red-zone reading.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1004
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "id": "exam_058",
+ "title": "Saunders Practice Set 58",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0321_q09",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Which purposes of placental functioning would the nurse plan to include in a prenatal class? Select all that apply.",
+   "options": [
+    "It cushions and protects the baby.",
+    "It maintains the temperature of the baby.",
+    "It is the way the baby gets food and oxygen.",
+    "It prevents all antibodies and viruses from passing to the baby.",
+    "It provides an exchange of nutrients and waste products between the birthing parent and developing fetus."
+   ],
+   "correct_indices": [
+    2,
+    4
+   ],
+   "rationale": "The placenta provides an exchange of oxygen, nutrients, and waste products between the birthing parent and the fetus. The amniotic fluid surrounds, cushions, and protects the fetus and maintains the body temperature of the fetus. Nutrients, medications, antibodies, and viruses can pass through the placenta.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 321,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0659_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with small cell lung cancer is being treated with etoposide. The nurse monitors the client during administration, knowing that which adverse effect is specifically associated with this medication?",
+   "options": [
+    "Alopecia",
+    "Chest pain",
+    "Pulmonary fibrosis",
+    "Orthostatic hypotension"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "An adverse effect specific to etoposide is orthostatic hypotension. Etoposide needs to be administered slowly over 30 to 60 minutes to avoid hypotension. The client’s blood pressure is monitored during the infusion. Hair loss occurs with nearly all antineoplastic medications. Chest pain and pulmonary fibrosis are unrelated to this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 659,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0231_q04",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client with a gastric ulcer is scheduled for surgery. The client cannot sign the operative consent form because of sedation from opioid analgesics that have been administered. The nurse would take which most appropriate action in the care of this client?",
+   "options": [
+    "Obtain a court order for the surgery.",
+    "Have the charge nurse sign the informed consent immediately.",
+    "Send the client to surgery without the consent form being signed.",
+    "Obtain a telephone consent from a family member, following agency policy."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Every effort would be made to obtain permission from a responsible family member to perform surgery if the client is unable to sign the consent form. A telephone consent must be witnessed by two persons who hear the family member’s oral consent. The two witnesses then sign the consent with the name of the family member, noting that an oral consent was obtained. Consent is not informed if it is obtained from a client who is confused, unconscious, mentally incompetent, or under the influence of sedatives. In an emergency, a client may be unable to sign and family members may be unavailable. In this situation, a surgeon is permitted legally to perform surgery without consent, but the data in the question do not indicate an emergency. Options 1, 2, and 3 are inappropriate in this situation. Also, agency policies regarding informed consent would always be followed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "saunders_p1102_q15",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted with a recent history of severe anxiety following a home invasion and robbery . During the initial assessment interview, which statement by the client would indicate to the nurse the possible diagnosis of post-traumatic stress disorder? Select all that apply.",
+   "options": [
+    "“I’m afraid of spiders.”",
+    "“I keep reliving the robbery.”",
+    "“I see that face everywhere I go.”",
+    "“I don’t want anything to eat now.”",
+    "“I might have died over a few dollars in my pocket.”",
+    "“I have to wash my hands over and over again many times.”"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Reliving an event, experiencing emotional numbness (facing possible death), and having flashbacks of the event (seeing the same face everywhere) are all common occurrences with post-traumatic stress disorder. The statement “I’m afraid of spiders” relates more to having a phobia. The statement “I have to wash my hands over and over again many times” describes ritual compulsive behaviors to decrease anxiety for someone with obsessive-compulsive disorder. Stating “I don’t want anything to eat now” is vague and could relate to numerous conditions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0927_q17",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is preparing to test the visual acuity of a client, using a Snellen chart. Which identifies the accurate procedure for this visual acuity test?",
+   "options": [
+    "The right eye is tested, followed by the left eye, and then both eyes are tested.",
+    "Both eyes are assessed together, followed by an assessment of the right eye and then the left eye.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the largest line on the chart.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the line that can be read 200 feet (60 meters) away by an individual with unimpaired vision."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Visual acuity is assessed in one eye at a time, and then in both eyes together, with the client comfortably standing or sitting. The right eye is tested with the left eye covered; then the left eye is tested with the right eye covered. Both eyes are then tested together. Visual acuity is measured with or without corrective lenses, and the client stands at a distance of 20 feet (6 meters) from the chart.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0166_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting a dietary assessment on a client who is on a vegan diet. The nurse plans to provide dietary teaching and would focus on foods high in which vitamin that may be lacking in a vegan diet?",
+   "options": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin E"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vegans do not consume any animal products. Vitamin B12 is found in animal products and therefore would most likely be lacking in a vegan diet. Vitamins A, C, and E are found in fresh fruits and vegetables, which are consumed in a vegan diet.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 166,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0296_q03",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "Which car safety device should be used for a child who is 8 years old and 4 feet tall?",
+   "options": [
+    "Seat belt",
+    "Booster seat",
+    "Rear-facing convertible seat",
+    "Front-facing convertible seat"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "All children whose weight or height is above the forward-facing limit for their car safety seat should use a belt-positioning booster seat until the vehicle seat belt fits properly, typically when they have reached 4 feet, 9 inches in height (145 cm) and are between 8 and 12 years of age. Infants should ride in a car in a semireclined, rear-facing position in an infant-only seat or a convertible seat until they weigh at least 20 pounds (9 kg) and are at least 1 year of age. The transition point for switching to the forward-facing position is defined by the manufacturer of the convertible car safety seat but is generally at a body weight of 9 kilograms (20 pounds) and 1 year of age.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0435_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "An opioid analgesic is administered to a client in labor. The nurse assigned to care for the client ensures that which medication is readily accessible in the event that respiratory depression occurs?",
+   "options": [
+    "Naloxone",
+    "Morphine sulfate",
+    "Betamethasone",
+    "Hydromorphone hydrochloride"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Opioid analgesics may be prescribed to relieve moderate to severe pain associated with labor. Opioid toxicity can occur and cause respiratory depression. Naloxone is an opioid antagonist, which reverses the effects of opioids and is given for respiratory depression. Morphine sulfate and hydromorphone hydrochloride are opioid analgesics. Betamethasone is a corticosteroid administered to enhance fetal lung maturity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.8"
+  },
+  {
+   "id": "saunders_p0451_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse analyzes the laboratory results of a child with hemophilia. The nurse understands that which result will most likely be abnormal in this child?",
+   "options": [
+    "Platelet count",
+    "Hematocrit level",
+    "Hemoglobin level",
+    "Partial thromboplastin time"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hemophilia refers to a group of bleeding disorders resulting from a deficiency of specific coagulation proteins. Results of tests that measure platelet function are normal; results of tests that measure clotting factor function may be abnormal. Abnormal laboratory results in hemophilia indicate a prolonged partial thromboplastin time. The platelet count, hemoglobin level, and hematocrit level are normal in hemophilia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 451,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0736_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client who is experiencing an acute episode of cholecystitis. Which of these clinical manifestations support this diagnosis? Select all that apply.",
+   "options": [
+    "Fever",
+    "Positive Cullen’s sign",
+    "Complaints of indigestion",
+    "Palpable mass in the left upper quadrant",
+    "Pain in the upper right quadrant after a fatty meal",
+    "Vague lower right quadrant abdominal discomfort"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "rationale": "During an acute episode of cholecystitis, the client may complain of severe right upper quadrant pain that radiates to the right scapula or shoulder or experience epigastric pain after a fatty or high-volume meal. Fever and signs of dehydration would also be expected, as well as complaints of indigestion, belching, flatulence, nausea, and vomiting. Options 4 and 6 are incorrect because they are inconsistent with the anatomical location of the gallbladder. Option 2 (Cullen’s sign) is associated with pancreatitis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0308_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing medication instructions to an older client with chronic heart failure who is taking digoxin daily. The nurse explains to the client that decreased lean body mass and decreased glomerular filtration rate, which are age-related body changes, could place the client at risk for which complication with medication therapy?",
+   "options": [
+    "Decreased absorption of digoxin",
+    "Increased risk for digoxin toxicity",
+    "Decreased therapeutic effect of digoxin",
+    "Increased risk for side effects related to digoxin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The older client is at risk for medication toxicity because of decreased lean body mass and an age-associated decreased glomerular filtration rate. This age-related change is not specifically associated with decreased absorption, decreased therapeutic effect, or increased risk for side effects. Toxicity, or toxic effects, occurs as a result of excessive accumulation of the medication in the body.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 308,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0336_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse in a health care clinic is instructing a pregnant client how to perform “kick counts.” Which statement by the client indicates a need for further instruction?",
+   "options": [
+    "“I will record the number of movements or kicks.”",
+    "“I need to lie flat on my back to perform the procedure.”",
+    "“If I count fewer than 10 kicks in a 2-hour period, it could be because my baby is sleeping.”",
+    "“I need to place my hands on the largest part of my abdomen and concentrate on the fetal movements to count the kicks.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The client would sit or lie quietly on the side to perform kick counts. Lying flat on the back is not necessary to perform this procedure, can cause discomfort, and presents a risk of vena cava (supine hypotensive) syndrome. The client is instructed to place the hands on the largest part of the abdomen and concentrate on the fetal movements. The client records the number of movements felt during a specified time period. If the client feels fewer than 10 movements within a 2-hour period it could be because the baby is sleeping.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0706_q14",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse teaches the client who is newly diagnosed with diabetes insipidus about the prescribed intranasal desmopressin. Which statements by the client indicate understanding? Select all that apply.",
+   "options": [
+    "“This medication will turn my urine orange.”",
+    "“I need to decrease my oral fluids when I start this medication.”",
+    "“The amount of urine I make should increase if this medicine is working.”",
+    "“I need to follow a low-fat diet to avoid pancreatitis when taking this medicine.”",
+    "“I need to report headache and drowsiness to my doctor since these symptoms could be related to my desmopressin.”"
+   ],
+   "correct_indices": [
+    1,
+    4
+   ],
+   "rationale": "In diabetes insipidus, there is a deficiency in antidiuretic hormone (ADH), resulting in large urinary losses. Desmopressin is an antidiuretic hormone that enhances reabsorption of water in the kidney. Clients with diabetes insipidus drink high volumes of fluid (polydipsia) as a compensatory mechanism to counteract urinary losses and maintain fluid balance. Once desmopressin is started, oral fluids need to be decreased to prevent water intoxication. Therefore, clients with diabetes insipidus need to decrease their oral fluid intake when they start desmopressin. Headache and drowsiness are signs of water intoxication in the client taking desmopressin and need to be reported to the primary health care provider. Desmopressin does not turn urine orange. The amount of urine would decrease, not increase, when desmopressin is started. Desmopressin does not cause pancreatitis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0391_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is teaching a postpartum client about breast-feeding/chest-feeding. Which instruction would the nurse plan to include in the teaching session?",
+   "options": [
+    "The diet needs to include additional fluids.",
+    "Prenatal vitamins need to be discontinued.",
+    "Soap needs to be used to cleanse the breasts/ chest.",
+    "Birth control measures are unnecessary while breast-feeding/chest-feeding."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The diet for a breast-feeding/chest-feeding client needs to include additional fluids. Prenatal vitamins need to be taken as prescribed, and soap would not be used on the breasts/chest because it tends to remove natural oils, which increases the chance of cracked nipples. Breast-feeding/chestfeeding is not a method of contraception, so birth control measures should be resumed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0904_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Trimethoprim-sulfamethoxazole is prescribed for a client. The nurse would instruct the client to report which symptom if it develops during the course of this medication therapy?",
+   "options": [
+    "Nausea",
+    "Diarrhea",
+    "Headache",
+    "Sore throat"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients taking trimethoprim-sulfamethoxazole need to be informed about early signs and symptoms of blood disorders that can occur from this medication. These include sore throat, fever, and pallor, and the client needs to be instructed to notify the primary health care provider (PHCP) if these occur. The other options do not require PHCP notification.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

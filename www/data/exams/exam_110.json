@@ -1,0 +1,549 @@
+{
+ "id": "exam_110",
+ "title": "Web Practice Set 10",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_728bfc13258e34",
+   "type": "single_choice",
+   "stem": "To prevent parasitic infection from Trichinella spiralis, which food was historically the primary concern, requiring thorough cooking?",
+   "options": [
+    "Fish",
+    "Beef",
+    "Chicken",
+    "Pork"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Trichinosis is caused by parasitic roundworms found in undercooked pork (and game meats like bear). Modern farming has reduced this risk, but pork safety remains the classic context.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:23",
+    "original_correct_text": "Pork",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_0e6c8ce891f0db",
+   "type": "single_choice",
+   "stem": "An older adult in a nursing home is immunocompromised. Which of the following items should be removed from their menu to ensure food safety?",
+   "options": [
+    "Pasteurized apple cider",
+    "Canned peaches",
+    "Alfalfa sprouts",
+    "Well-done steak"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Raw sprouts (alfalfa, bean) pose a high risk for Salmonella and E. coli because the warm, humid conditions required for sprouting are ideal for bacterial growth. They are contraindicated for vulnerable populations.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:24",
+    "original_correct_text": "Alfalfa sprouts",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_fc66cb1968627f",
+   "type": "single_choice",
+   "stem": "Which term describes the process by which an immigrant group adopts the dietary habits of the host country, often leading to increased intake of processed foods and fats in the US?",
+   "options": [
+    "Cultural competence",
+    "Holistic nutrition",
+    "Acculturation",
+    "Ethnocentrism"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Acculturation (or dietary acculturation) refers to adopting the eating patterns of the host country. In the US, this often correlates with negative health outcomes due to the 'Western diet'.",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:25",
+    "original_correct_text": "Acculturation",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "web_samkarya_294e7a7f1898ba",
+   "type": "single_choice",
+   "stem": "A patient following a Kosher (Jewish) diet would strictly avoid which of the following combinations?",
+   "options": [
+    "Cheeseburger (Meat and Dairy)",
+    "Chicken and rice",
+    "Beef and potatoes",
+    "Fish and vegetables"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Kosher laws (Kashrut) prohibit the consumption of meat and dairy products in the same meal. A cheeseburger mixes beef and cheese, which is forbidden.",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:26",
+    "original_correct_text": "Cheeseburger (Meat and Dairy)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "web_samkarya_6bbc0f5e13400f",
+   "type": "single_choice",
+   "stem": "During the month of Ramadan, Muslims observe fasting (sawm) by abstaining from food and drink:",
+   "options": [
+    "From sunrise to sunset",
+    "Only on Fridays",
+    "Only from meat products",
+    "All day and night for 30 days"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Ramadan fasting involves total abstinence from food and fluids from dawn (fajr) until sunset (maghrib).",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:27",
+    "original_correct_text": "From sunrise to sunset",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "web_samkarya_b3cabfe204ba4e",
+   "type": "single_choice",
+   "stem": "Which of the following is a characteristic feature of the traditional Mediterranean Diet?",
+   "options": [
+    "High intake of red meat",
+    "Butter as the primary added fat",
+    "High intake of olive oil, fruits, and vegetables",
+    "Large portions of refined grains"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The Mediterranean Diet is characterized by plant-based foods, healthy fats (olive oil), moderate fish/poultry, and very limited red meat and sweets.",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:28",
+    "original_correct_text": "High intake of olive oil, fruits, and vegetables",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_2426bd10ad74b2",
+   "type": "single_choice",
+   "stem": "A Food Desert is best defined as:",
+   "options": [
+    "A diet lacking in dessert foods",
+    "A region where agriculture is impossible due to climate",
+    "A geographic area with limited access to affordable, nutritious food",
+    "An area with an overabundance of restaurants"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Food deserts are urban or rural areas where residents lack access to affordable, healthy food options (like grocery stores), often relying on convenience stores with processed foods.",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:29",
+    "original_correct_text": "A geographic area with limited access to affordable, nutritious food",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_1cd8d6a0666baf",
+   "type": "single_choice",
+   "stem": "Which nutrient is most likely to be deficient in a strict Vegan diet if not supplemented?",
+   "options": [
+    "Vitamin C",
+    "Magnesium",
+    "Folate",
+    "Vitamin B12"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Vitamin B12 is found naturally only in animal products. Vegans must consume fortified foods or supplements to avoid anemia and neurological damage.",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:30",
+    "original_correct_text": "Vitamin B12",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_b3718c81d87733",
+   "type": "single_choice",
+   "stem": "In traditional Asian dietary patterns, which food group is typically consumed in much lower quantities compared to the Western diet, often due to high rates of intolerance?",
+   "options": [
+    "Leafy greens",
+    "Dairy products",
+    "Grains",
+    "Soy products"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Many Asian populations have a high prevalence of lactose intolerance, so dairy is not a traditional staple (calcium is often sourced from tofu, greens, or fish bones).",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:31",
+    "original_correct_text": "Dairy products",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "web_samkarya_06ed4f82fa9e33",
+   "type": "single_choice",
+   "stem": "For a patient following a Halal diet, which of the following items is strictly prohibited?",
+   "options": [
+    "Shellfish",
+    "Eggs",
+    "Caffeine",
+    "Alcohol and Pork"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Halal guidelines (Islamic dietary laws) strictly prohibit pork (swine) and intoxicants like alcohol. Most seafood is permitted (unlike strict Kosher rules which ban shellfish).",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:32",
+    "original_correct_text": "Alcohol and Pork",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "web_samkarya_f89806d0997cea",
+   "type": "single_choice",
+   "stem": "Members of the Seventh-day Adventist church typically follow which dietary pattern?",
+   "options": [
+    "Paleo diet",
+    "Lacto-ovo vegetarian diet",
+    "High-protein carnivore diet",
+    "Gluten-free diet"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Seventh-day Adventists are encouraged to follow a vegetarian diet (often lacto-ovo). They also typically avoid alcohol, caffeine, and tobacco.",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:33",
+    "original_correct_text": "Lacto-ovo vegetarian diet",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "web_samkarya_d0da57b7abbc50",
+   "type": "single_choice",
+   "stem": "The concept of 'Hot' and 'Cold' foods (unrelated to temperature) to balance the body's humors is a traditional belief common in which culture?",
+   "options": [
+    "Australian",
+    "Inuit",
+    "Northern European",
+    "Hispanic / Latino"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The hot-cold theory of health (derived from humoral medicine) is prevalent in many Hispanic/Latino and Asian cultures, where illnesses are treated with foods of the opposing quality.",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:34",
+    "original_correct_text": "Hispanic / Latino",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "web_samkarya_56369fbd507261",
+   "type": "single_choice",
+   "stem": "A traditional Hindu diet usually avoids beef primarily because:",
+   "options": [
+    "The cow is considered sacred",
+    "Beef is too expensive",
+    "Beef is considered unhealthy",
+    "Cattle are considered scarce"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In Hinduism, the cow is revered as a symbol of life and is considered sacred, leading to the strict avoidance of beef (and often vegetarianism to practice Ahimsa/non-violence).",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:35",
+    "original_correct_text": "The cow is considered sacred",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "web_samkarya_3db34239c8dc6a",
+   "type": "single_choice",
+   "stem": "When counseling a client from a different culture, what is the first step in providing culturally competent care?",
+   "options": [
+    "Assume they eat only traditional foods",
+    "Assess their personal food habits and preferences",
+    "Hand them a standard meal plan",
+    "Tell them their traditional foods are unhealthy"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Cultural competence begins with assessment-asking questions to understand the individual's specific acculturation level, preferences, and constraints, rather than making assumptions.",
+   "topic": "HOSA Nutrition: Cultural Food Patterns & Food Choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:36",
+    "original_correct_text": "Assess their personal food habits and preferences",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "web_samkarya_0fbc5a16f280f1",
+   "type": "single_choice",
+   "stem": "A 45-year-old male with Type 2 Diabetes Mellitus visits the clinic. He has a BMI of 32 and reports consuming large portions of pasta and bread. Which of the following medical nutrition therapy (MNT) goals is the primary initial focus for this patient to improve glycemic control?",
+   "options": [
+    "Switch to a high-protein, ketogenic diet exclusively.",
+    "Achieve a 5-10% weight loss through calorie reduction and portion control.",
+    "Eliminate all carbohydrates from the diet immediately.",
+    "Start insulin therapy to cover his current carbohydrate intake."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "According to standard MNT guidelines (and texts like Roth), moderate weight loss (5-10%) is the primary goal for overweight patients with T2DM as it significantly improves insulin sensitivity and glycemic control. Eliminating carbs is not sustainable or recommended; portion control is key.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Diabetes",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:1",
+    "original_correct_text": "Achieve a 5-10% weight loss through calorie reduction and portion control.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  }
+ ]
+}

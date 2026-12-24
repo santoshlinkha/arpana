@@ -1,0 +1,417 @@
+{
+ "id": "exam_096",
+ "title": "Saunders Practice Set 96",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0736_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client diagnosed with viral hepatitis is complaining of “no appetite” and “losing my taste for food.” What instruction would the nurse give the client to provide adequate nutrition?",
+   "options": [
+    "Select foods high in fat.",
+    "Increase intake of fluids, including juices.",
+    "Eat a good supper, when anorexia is less severe.",
+    "Eat less often, preferably only three large meals daily."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Although no special diet is required to treat viral hepatitis, it is generally recommended that clients consume a low-fat diet, as fat may be tolerated poorly because of decreased bile production. Small, frequent meals are preferable and may even prevent nausea. Frequently, appetite is better in the morning, so it is easier to eat a good breakfast. An adequate fluid intake of 2500 to 3000 mL/day that includes nutritional juices is also important.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0167_q10",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse prepares to provide instructions to a client with a low potassium level about the foods that are high in potassium and plans to tell the client to consume which foods? Select all that apply.",
+   "options": [
+    "Peas",
+    "Raisins",
+    "Potatoes",
+    "Cantaloupe",
+    "Cauliflower",
+    "Strawberries"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "rationale": "The normal potassium level is 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L). Common food sources of potassium include avocado, bananas, cantaloupe, carrots, fish, mushrooms, oranges, potatoes, pork, beef, veal, raisins, spinach, strawberries, and tomatoes. Peas and cauliflower are high in magnesium.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 167,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0856_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who is receiving digoxin daily has a serum potassium level of 3 mEq/L (3 mmol/L) and reports anorexia. The cardiologist prescribes a serum digoxin level to be done. Which level would the nurse recognize as being outside of the therapeutic range?",
+   "options": [
+    "0.5 ng/mL (0.63 nmol/L)",
+    "0.8 ng/mL (1.02 nmol/L)",
+    "0.9 ng/mL (1.14 nmol/L)",
+    "2.2 ng/mL (2.8 nmol/L)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The optimal therapeutic range for digoxin is 0.5 to 2.0 ng/mL (0.63 to 2.56 nmol/L). If the client is experiencing symptoms such as anorexia and is experiencing hypokalemia as evidenced by a low potassium level, digoxin toxicity is a concern. Therefore, option 4 is correct because it is outside of the therapeutic level and elevated.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 856,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0069_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse planning care for a military veteran needs to prioritize nursing interventions targeted at managing which condition, if present, that commonly occurs in this population?",
+   "options": [
+    "Hypertension",
+    "Hyperlipidemia",
+    "Substance abuse disorder",
+    "Post-traumatic stress disorder"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Post-traumatic stress disorder (PTSD) is extremely common in this population. Identifying and treating mental health disorders assists in mitigating suicide risk. Treatment of comorbid conditions such as PTSD may also help to address any substance use disorder. Use of screening tools in identifying substance use disorder is helpful. Treatment of PTSD includes exposure therapy, psychotherapy, and family/group therapy. Hypertension and hyperlipidemia are important but are not the priority; the risk of suicide and other safety concerns associated with PTSD are the priority for this population.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p1037_q04",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is caring for a client who has been taking a sulfonamide and would monitor for signs and symptoms of which adverse effects of the medication? Select all that apply.",
+   "options": [
+    "Ototoxicity",
+    "Palpitations",
+    "Nephrotoxicity",
+    "Bone marrow suppression",
+    "Gastrointestinal (GI) effects",
+    "Increased white blood cell (WBC) count"
+   ],
+   "correct_indices": [
+    2,
+    3,
+    4
+   ],
+   "rationale": "Adverse effects of sulfonamides include nephrotoxicity, bone marrow suppression, GI effects, hepatotoxicity, dermatological effects, and some neurological symptoms including headache, dizziness, vertigo, ataxia, depression, and seizures. Options 1, 2, and 6 are unrelated to these medications.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1037,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0687_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is caring for a client admitted to the emergency department with diabetic ketoacidosis (DKA). In the acute phase, the nurse plans for which priority intervention?",
+   "options": [
+    "Correct the acidosis.",
+    "Administer 5% dextrose intravenously.",
+    "Apply a monitor for an electrocardiogram.",
+    "Administer short-duration insulin intravenously."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Lack of insulin (absolute or relative) is the primary cause of DKA. Treatment consists of insulin administration (short- or rapid-acting), intravenous fluid administration (normal saline initially, not 5% dextrose), and potassium replacement, followed by correcting acidosis. Cardiac monitoring is important due to alterations in potassium levels associated with DKA and its treatment, but applying an electrocardiogram monitor is not the priority action.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0540_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has provided discharge instructions to the parents of a 2-year-old child who underwent an orchiopexy to correct cryptorchidism. Which statement by the parents indicates a need for further instruction?",
+   "options": [
+    "“I’ll check my child’s temperature.”",
+    "“I’ll give medication so that my child will be comfortable.”",
+    "“I’ll check my child’s voiding to be sure there’s no problem.”",
+    "“I’ll let my child decide when to return to play activities.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cryptorchidism is a condition in which one or both testes fail to descend through the inguinal canal into the scrotal sac. Surgical correction may be necessary. All vigorous activities need to be restricted for 2 weeks after surgery to promote healing and prevent injury. This prevents dislodging of the suture, which is internal. Normally, 2-year-olds want to be active; allowing the child to decide when to return to play activities may prevent healing and cause injury. The parents would be taught to monitor the temperature, provide analgesics as needed, and monitor the urine output.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0153_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is explaining the appropriate methods for measuring an accurate temperature to an assistive personnel (AP). Which method, if noted by the AP as being an appropriate method, indicates the need for further teaching?",
+   "options": [
+    "Taking a rectal temperature for a client who has undergone nasal surgery",
+    "Taking an oral temperature for a client with a cough and nasal congestion",
+    "Taking an axillary temperature for a client who has just consumed hot coffee",
+    "Taking a temperature on the neck behind the ear using an electronic device for a client who is diaphoretic"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "An oral temperature should be avoided if the client has nasal congestion. One of the other methods of measuring the temperature should be used, according to the equipment available. Taking a rectal temperature for a client who has undergone nasal surgery is appropriate. Other, less invasive measures should be used if available; if not available, a rectal temperature is acceptable. Taking an axillary temperature on a client who just consumed coffee is also acceptable; however, the axillary method of measurement is the least reliable, and other methods should be used if available. If electronic equipment is available and the client is diaphoretic, it is acceptable to measure the temperature on the neck behind the ear, avoiding the forehead.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0965_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The client is admitted to the hospital with a diagnosis of Guillain-Barré syndrome. Which past medical history finding makes the client most at risk for this disease?",
+   "options": [
+    "Meningitis or encephalitis during the last 5 years",
+    "Seizures or trauma to the brain within the last year",
+    "Back injury or trauma to the spinal cord during the last 2 years",
+    "Respiratory or gastrointestinal infection during the previous month"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Guillain-Barré syndrome is a clinical syndrome of unknown origin that involves cranial and peripheral nerves. Many clients report a history of respiratory or gastrointestinal infection in the 1 to 4 weeks before the onset of neurological deficits. On occasion, the syndrome can be triggered by vaccination or surgery.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0069_q09",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse caring for a refugee considers which health care need a priority for this client?",
+   "options": [
+    "Access to housing",
+    "Access to clean water",
+    "Access to transportation",
+    "Access to mental health care services"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Mental health problems are the primary concern for this population as a result of difficult events. While all other options are important for all clients, they do not address the specific needs of this population.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.16"
+  },
+  {
+   "id": "saunders_p0232_q09",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring the status of a postoperative client in the immediate postoperative period. The nurse would become most concerned with which sign that could indicate an evolving complication?",
+   "options": [
+    "Increasing restlessness",
+    "A pulse of 86 beats per minute",
+    "Blood pressure of 110/70 mm Hg",
+    "Hypoactive bowel sounds in all four quadrants"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Increasing restlessness is a sign that requires continuous and close monitoring because it could indicate a potential complication such as hemorrhage, shock, or pulmonary embolism. A blood pressure of 110/70 mm Hg with a pulse of 86 beats per minute is within normal limits. Hypoactive bowel sounds heard in all four quadrants are a normal occurrence in the immediate postoperative period.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0793_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client has been taking isoniazid for 2 months. The client complains to the nurse about numbness, paresthesias, and tingling in the extremities. The nurse interprets that the client is experiencing which problem?",
+   "options": [
+    "Hypercalcemia",
+    "Peripheral neuritis",
+    "Small blood vessel spasm",
+    "Impaired peripheral circulation"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Isoniazid is an antitubercular medication. A common side effect of isoniazid is peripheral neuritis, manifested by numbness, tingling, and paresthesias in the extremities. This can be minimized with pyridoxine (vitamin B6) intake. Options 1, 3, and 4 are not associated with the information in the question.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0774_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has experienced pulmonary embolism. The nurse would assess for which symptom, which is most commonly reported?",
+   "options": [
+    "Hot, flushed feeling",
+    "Sudden chills and fever",
+    "Chest pain that occurs suddenly",
+    "Dyspnea when deep breaths are taken"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The most common initial symptom in pulmonary embolism is chest pain that is sudden in onset. The next most commonly reported symptom is dyspnea, which is accompanied by an increased respiratory rate. Other typical symptoms of pulmonary embolism include apprehension and restlessness, tachycardia, cough, and cyanosis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1001_q15",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is caring for a client who had an aboveknee amputation 2 days ago. The residual limb was wrapped with an elastic compression bandage, which has come off. Which immediate action would the nurse take?",
+   "options": [
+    "Apply ice to the site.",
+    "Call the primary health care provider (PHCP).",
+    "Rewrap the residual limb with an elastic compression bandage.",
+    "Apply a dry, sterile dressing, and elevate the residual limb on one pillow."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "If the client with an amputation has a cast or elastic compression bandage that slips off, the nurse must wrap the residual limb immediately with another elastic compression bandage. Otherwise, excessive edema will form rapidly, which could cause a significant delay in rehabilitation. If the client had a cast that slipped off, the nurse would have to call the PHCP so that a new one could be applied. Elevation on one pillow is not going to impede the development of edema greatly once compression is released. Ice would be of limited value in controlling edema from this cause. If the PHCP were called, the prescription likely would be to reapply the compression dressing anyway.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0263_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client with bladder cancer who had a cystectomy and creation of a ureterostomy. Which statement by the client indicates the need for more education about urinary stoma care?",
+   "options": [
+    "“I change my pouch every week.”",
+    "“I change the appliance in the morning.”",
+    "“I empty the urinary collection bag when it is two-thirds full.”",
+    "“When I’m in the shower, I direct the flow of water away from my stoma.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The urinary collection bag needs to be changed when it is one-third full to prevent pulling of the appliance and leakage. The remaining options identify correct statements about the care of a urinary stoma.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 263,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  }
+ ]
+}

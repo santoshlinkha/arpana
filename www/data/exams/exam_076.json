@@ -1,0 +1,418 @@
+{
+ "id": "exam_076",
+ "title": "Saunders Practice Set 76",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1028_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on a client who has been diagnosed with an allergy to latex. In determining the client’s risk factors, the nurse would question the client about an allergy to which food item?",
+   "options": [
+    "Eggs",
+    "Milk",
+    "Yogurt",
+    "Bananas"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Individuals who are allergic to kiwis, bananas, pineapples, tropical fruits, grapes, avocados, potatoes, hazelnuts, or water chestnuts are at risk for developing a latex allergy. This is thought to be the result of a possible crossreaction between the food and the latex allergen. Options 1, 2, and 3 are unrelated to latex allergy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0964_q10",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is instructing a client with Parkinson’s disease about preventing falls. Which client statement reflects a need for further teaching?",
+   "options": [
+    "“I can sit down to put on my pants and shoes.”",
+    "“I try to exercise every day and rest when I’m tired.”",
+    "“My son removed all loose rugs from my bedroom.”",
+    "“I don’t need to use my walker to get to the bathroom.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The client with Parkinson’s disease would be instructed regarding safety measures in the home. The client needs to use a walker as support to get to the bathroom because of bradykinesia. The client would sit down to put on pants and shoes to prevent falling. The client needs to exercise every day in the morning when energy levels are highest. The client needs to have all loose rugs in the home removed to prevent falling.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0644_q29",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Laboratory studies are performed for a client suspected to have iron-deficiency anemia. The nurse reviews the laboratory results, knowing that which result indicates this type of anemia?",
+   "options": [
+    "Elevated hemoglobin level",
+    "Decreased reticulocyte count",
+    "Elevated red blood cell count",
+    "Red blood cells that are microcytic and hypochromic"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In iron-deficiency anemia, iron stores are depleted, resulting in a decreased supply of iron for the manufacture of hemoglobin in red blood cells. The results of a complete blood cell count in clients with iron-deficiency anemia show decreased hemoglobin levels and microcytic and hypochromic red blood cells. The red blood cell count is decreased. The reticulocyte count is usually normal or slightly elevated.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 29
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0774_q11",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A client who is human immunodeficiency virus (HIV)–positive has had a tuberculin skin test (TST). The nurse notes a 7-mm area of induration at the site of the skin test and interprets the result as which finding?",
+   "options": [
+    "Positive",
+    "Negative",
+    "Inconclusive",
+    "Need for repeat testing"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The client with HIV infection is considered to have positive results on tuberculin skin testing with an area of induration larger than 5 mm. The client without HIV is positive with an induration larger than 10 mm. The client with HIV is immunosuppressed, making a smaller area of induration positive for this type of client. It is possible for the client infected with HIV to have false-negative readings because of the immunosuppression factor. Options 2, 3, and 4 are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0575_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse provides home care instructions to the parents of a child hospitalized with pertussis who is in the convalescent stage and is being prepared for discharge. Which statement by a parent indicates a need for further instruction?",
+   "options": [
+    "“We need to encourage our child to drink fluids.”",
+    "“Coughing spells may be triggered by dust or smoke.”",
+    "“Vomiting may occur when our child has coughing episodes.”",
+    "“We need to maintain droplet precautions and a quiet environment for at least 2 weeks.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pertussis is transmitted by direct contact or respiratory droplets from coughing. The communicable period occurs primarily during the catarrhal stage. Respiratory precautions are not required during the convalescent phase. Options 1, 2, and 3 are accurate components of home care instructions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0540_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for an infant with a diagnosis of bladder exstrophy. To protect the exposed bladder tissue, the nurse would plan which intervention?",
+   "options": [
+    "Cover the bladder with petroleum jelly gauze.",
+    "Cover the bladder with a nonadhering plastic wrap.",
+    "Apply sterile distilled water dressings over the bladder mucosa.",
+    "Keep the bladder tissue dry by covering it with dry sterile gauze."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In bladder exstrophy, the bladder is exposed and external to the body. In this disorder, one must take care to protect the exposed bladder tissue from drying, while allowing the drainage of urine. This is accomplished best by covering the bladder with a nonadhering plastic wrap. The use of petroleum jelly gauze needs to be avoided, because this type of dressing can dry out, adhere to the mucosa, and damage the delicate tissue when removed. Dry sterile dressings and dressings soaked in solutions (that can dry out) also damage the mucosa when removed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0445_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The school nurse is performing pediculosis capitis (head lice) assessments. Which assessment finding indicates that a child has a “positive” head check for lice?",
+   "options": [
+    "Maculopapular lesions behind the ears",
+    "Lesions in the scalp that extend to the hairline or neck",
+    "White flaky particles throughout the entire scalp region",
+    "White sacs attached to the hair shafts in the occipital area"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pediculosis capitis is an infestation of the hair and scalp with lice. The nits are visible and attached firmly to the hair shaft near the scalp. The occiput is an area in which nits can be seen. Maculopapular lesions behind the ears or lesions that extend to the hairline or neck are indicative of an infectious process, not pediculosis. White flaky particles are indicative of dandruff.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 445,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0103_q01",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse is assigned to care for four clients. In planning client rounds, which client would the nurse assess first?",
+   "options": [
+    "A postoperative client preparing for discharge with a new medication",
+    "A client requiring daily dressing changes of a recent surgical incision",
+    "A client scheduled for a chest x-ray after insertion of a nasogastric tube",
+    "A client with asthma who requested a breathing treatment during the previous shift"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Airway is always the highest priority, and the nurse would attend to the client with asthma who requested a breathing treatment during the previous shift. This could indicate that the client was experiencing difficulty breathing. The clients described in options 1, 2, and 3 have needs that would be identified as intermediate priorities.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "saunders_p0374_q04",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client arrives at a birthing center in active labor . After examination, it is determined that the client’s membranes are still intact and the client is at a −2 station. The primary health care provider prepares to perform an amniotomy. What will the nurse relay to the client as the most likely outcomes of the amniotomy? Select all that apply.",
+   "options": [
+    "Less pressure on the cervix",
+    "Decreased number of contractions",
+    "Increased efficiency of contractions",
+    "The need for increased maternal blood pressure monitoring",
+    "The need for frequent fetal heart rate monitoring to detect the presence of a prolapsed cord"
+   ],
+   "correct_indices": [
+    2,
+    4
+   ],
+   "rationale": "Amniotomy (artificial rupture of the membranes) can be used to induce labor when the condition of the cervix is favorable (ripe) or to augment labor if the progress begins to slow. Rupturing of the membranes allows the fetal head to contact the cervix more directly and may increase the efficiency of contractions. Increased monitoring of maternal blood pressure is unnecessary after this procedure. The fetal heart rate needs to be monitored frequently, as there is an increased likelihood of a prolapsed cord with ruptured membranes and a high presenting part.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 374,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0473_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A parent brings a 2-week-old infant to a clinic for a phenylketonuria rescreening blood test. The test indicates a serum phenylalanine level of 1 mg/dL (60.5 mcmol/L). The nurse reviews this result and makes which interpretation?",
+   "options": [
+    "It is positive.",
+    "It is negative.",
+    "It is inconclusive.",
+    "It requires rescreening at age 6 weeks."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Phenylketonuria is a genetic (autosomal recessive) disorder that results in central nervous system damage from toxic levels of phenylalanine (an essential amino acid) in the blood. It is characterized by blood phenylalanine levels greater than 20 mg/dL (1210 mcmol/L); normal level is 0 to 2 mg/dL (0 to 121 mcmol/L). A result of 1 mg/dL is a negative test result.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0706_q09",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with hyperthyroidism has been given methimazole. Which nursing considerations are associated with this medication? Select all that apply.",
+   "options": [
+    "Administer methimazole with food.",
+    "Place the client on a low-calorie, low-protein diet.",
+    "Assess the client for unexplained bruising or bleeding.",
+    "Instruct the client to report side and adverse effects such as sore throat, fever, or headaches.",
+    "Use special radioactive precautions when handling the client’s urine for the first 24 hours following initial administration."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Common side effects of methimazole include nausea, vomiting, and diarrhea. To address these side effects, this medication needs to be taken with food. Because of the increase in metabolism that occurs in hyperthyroidism, the client needs to consume a high-calorie diet. Antithyroid medications can cause agranulocytosis with leukopenia and thrombocytopenia. Sore throat, fever, headache, or bleeding may indicate agranulocytosis, and the primary health care provider needs to be notified immediately. Methimazole is not radioactive and would not be stopped abruptly, due to the risk of thyroid storm.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0154_q11",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a history of atrial fibrillation brought to the emergency department has accidentally been taking two times the prescribed dose of warfarin for the past week. After noting that the client has no evidence of obvious bleeding, the nurse plans to take which action?",
+   "options": [
+    "Prepare to administer an antidote.",
+    "Draw a sample for type and crossmatch and transfuse the client.",
+    "Draw a sample for an activated partial thromboplastin time (aPTT) level.",
+    "Draw a sample for prothrombin time (PT) and international normalized ratio (INR)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse would plan to draw a sample for PT and INR level to determine the client’s anticoagulation status and risk for bleeding. These results will provide information as to how to best treat this client (e.g., if an antidote such as vitamin K or a blood transfusion is needed). The aPTT monitors the effects of heparin therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 154,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0965_q13",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with Guillain-Barré syndrome has ascending paralysis and is intubated and receiving mechanical ventilation. Which strategy would the nurse incorporate in the plan of care to help the client cope with this illness?",
+   "options": [
+    "Giving client full control over care decisions and restricting visitors",
+    "Providing positive feedback and encouraging active range of motion",
+    "Providing information, giving positive feedback, and encouraging relaxation",
+    "Providing intravenously administered sedatives, reducing distractions, and limiting visitors"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client with Guillain-Barré syndrome experiences fear and anxiety from the ascending paralysis and sudden onset of the disorder. The nurse can alleviate these fears by providing accurate information about the client’s condition, giving expert care and positive feedback to the client, and encouraging relaxation and distraction. The family can become involved with selected care activities and provide diversion for the client as well.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.4"
+  },
+  {
+   "id": "saunders_p0125_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "On review of the clients’ medical records, the nurse determines that which client is at risk for fluid volume excess?",
+   "options": [
+    "The client taking diuretics who has tenting of the skin",
+    "The client with an ileostomy from a recent abdominal surgery",
+    "The client who requires intermittent gastrointestinal suctioning",
+    "The client with kidney disease that developed as a complication of diabetes mellitus"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A fluid volume excess is also known as overhydration or fluid overload and occurs when fluid intake or fluid retention exceeds the fluid needs of the body. The causes of fluid volume excess include decreased kidney function, heart failure, use of hypotonic fluids to replace isotonic fluid losses, excessive irrigation of wounds and body cavities, and excessive ingestion of sodium. Kidney disease is a complication of diabetes mellitus and as a result of the kidney disease, the elimination of fluid is affected and the client retains fluid. The client taking diuretics, the client with an ileostomy, and the client who requires gastrointestinal suctioning are at risk for fluid volume deficit.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0706_q07",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The home health care nurse is visiting a client who was recently diagnosed with type 2 diabetes mellitus. The client is prescribed repaglinide and metformin. The nurse would provide which instructions to the client? Select all that apply.",
+   "options": [
+    "Diarrhea may occur secondary to the metformin.",
+    "The repaglinide is not taken if a meal is skipped.",
+    "The repaglinide is taken 30 minutes before eating.",
+    "A simple sugar food item is carried and used to treat mild hypoglycemia episodes.",
+    "Muscle pain is an expected effect of metformin and may be treated with acetaminophen.",
+    "Metformin increases hepatic glucose production to prevent hypoglycemia associated with repaglinide."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "Repaglinide, a rapid-acting oral hypoglycemic agent that stimulates pancreatic insulin secretion, is to be taken before meals (approximately 30 minutes before meals) and would be withheld if the client does not eat. Hypoglycemia is a side effect of repaglinide, and the client needs to be prepared by carrying a simple sugar at all times. Metformin is an oral hypoglycemic given in combination with repaglinide and works by decreasing hepatic glucose production. A common side effect of metformin is diarrhea. Muscle pain may occur as an adverse effect from metformin, but it might signify a more serious condition that warrants primary health care provider notification, not the use of acetaminophen.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "id": "exam_081",
+ "title": "Saunders Practice Set 81",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1000_q08",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is admitting a client with multiple trauma injuries to the nursing unit. The client has a leg fracture and had a plaster cast applied. Which position would be best for the casted leg?",
+   "options": [
+    "Elevated for 3 hours, then flat for 1 hour",
+    "Flat for 3 hours, then elevated for 1 hour",
+    "Flat for 12 hours, then elevated for 12 hours",
+    "Elevated on pillows continuously for 24 to 48 hours"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A casted extremity is elevated continuously for the first 24 to 48 hours to minimize swelling and promote venous drainage. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "saunders_p0137_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a 3-day history of nausea and vomiting and suspected gastroenteritis presents to the emergency department. The client is hypoventilating and has a respiratory rate of 10 breaths per minute. The electrocardiogram (ECG) monitor displays tachycardia, with a heart rate of 120 beats per minute. Arterial blood gases are drawn, and the nurse reviews the results, expecting to note which finding?",
+   "options": [
+    "A decreased pH and an increased Paco2",
+    "An increased pH and a decreased Paco2",
+    "A decreased pH and a decreased HCO3",
+    "An increased pH and an increased HCO3"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients experiencing nausea and vomiting would most likely present with metabolic alkalosis resulting from loss of gastric acid, thus causing the pH and HCO3– to increase. Symptoms experienced by the client would include a decrease in the respiratory rate and depth, and tachycardia. Option 1 reflects a respiratory acidotic condition. Option 2 reflects a respiratory alkalotic condition, and option 3 reflects a metabolic acidotic condition.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0575_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A pediatrician prescribes laboratory studies for the infant of a birthing parent positive for human immunodeficiency virus (HIV). The nurse anticipates that which laboratory study will be prescribed for the infant?",
+   "options": [
+    "Chest x-ray",
+    "Western blot",
+    "CD4+ cell count",
+    "p24 antigen assay"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Infants born to HIV-infected mothers need to be screened for the HIV antigen. The detection of HIV in infants is confirmed by a p24 antigen assay, virus culture of HIV, or polymerase chain reaction. A Western blot test confirms the presence of HIV antibodies. The CD4+ cell count indicates how well the immune system is working. A chest x-ray evaluates the presence of other manifestations of HIV infection, such as pneumonia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0773_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing the respiratory status of a client who has suffered a fractured rib. The nurse would expect to note which finding?",
+   "options": [
+    "Slow, deep respirations",
+    "Rapid, deep respirations",
+    "Paradoxical respirations",
+    "Pain, especially with inspiration"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Rib fractures result from a blunt injury or a fall. Typical signs and symptoms include shallow respirations, splinting or guarding the chest protectively to minimize chest movement, pain and tenderness localized at the fracture site that is exacerbated by inspiration and palpation, and possible bruising at the fracture site. Paradoxical respirations are seen with flail chest.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 773,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0493_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse provides home care instructions to the parents of a child with celiac disease. The nurse would teach the parents to include which food item in the child’s diet?",
+   "options": [
+    "Rice",
+    "Oatmeal",
+    "Rye toast",
+    "Wheat bread"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Celiac disease also is known as gluten enteropathy or celiac sprue and refers to intolerance to gluten, the protein component of wheat, barley, rye, and oats. The important factor to remember is that all wheat, rye, barley, and oats need to be eliminated from the diet and replaced with corn, rice, or millet. Vitamin supplements—especially the fat-soluble vitamins, iron, and folic acid—may be needed to correct deficiencies. Dietary restrictions are likely to be lifelong.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 493,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1073_q04",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "When planning the discharge of a client with chronic anxiety, which is the most appropriate maintenance goal?",
+   "options": [
+    "Suppressing feelings of anxiety",
+    "Identifying anxiety-producing situations",
+    "Continuing contact with a crisis counselor",
+    "Eliminating all anxiety from daily situations"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Recognizing situations that produce anxiety allows the client to prepare to cope with anxiety or avoid a specific stimulus. Counselors will not be available for all anxietyproducing situations, and this option does not encourage the development of internal strengths. Suppressing feelings will not resolve anxiety. Elimination of all anxiety from life is impossible.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.13"
+  },
+  {
+   "id": "saunders_p0857_q08",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client for adverse effects of medications. Which findings are characteristic of adverse effects of hydrochlorothiazide? Select all that apply.",
+   "options": [
+    "Sulfa allergy",
+    "Osteoporosis",
+    "Hypokalemia",
+    "Hypouricemia",
+    "Hyperglycemia",
+    "Hypercalcemia"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "rationale": "Thiazide diuretics such as hydrochlorothiazide are sulfa-based medications, and a client with a sulfa allergy is at risk for an allergic reaction. Also, clients are at risk for hypokalemia, hyperglycemia, hypercalcemia, hyperlipidemia, and hyperuricemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0540_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse performing an admission assessment on a 2-year-old child who has been diagnosed with nephrotic syndrome notes that which most common characteristic is associated with this syndrome?",
+   "options": [
+    "Hypertension",
+    "Generalized edema",
+    "Increased urinary output",
+    "Frank, bright red blood in the urine"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Nephrotic syndrome is defined as massive proteinuria, hypoalbuminemia, hyperlipemia, and edema. Other manifestations include weight gain; periorbital and facial edema that is most prominent in the morning; leg, ankle, labial, or scrotal edema; decreased urine output and urine that is dark and frothy; abdominal swelling; and blood pressure that is normal or slightly decreased.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1102_q14",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client is admitted to the mental health unit after an attempted suicide by hanging. The nurse can best ensure client safety by which action?",
+   "options": [
+    "Requesting that a peer remain with the client at all times.",
+    "Removing the client’s clothing and placing the client in a hospital gown.",
+    "Assigning to the client a staff member who will remain with the client at all times.",
+    "Admitting the client to a seclusion room where all potentially dangerous articles are removed."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Hanging is a serious suicide attempt. The plan of care must reflect action that ensures the client’s safety. Constant observation status (one-to-one) with a staff member is the best choice. Placing the client in a hospital gown or requesting that a peer remain with the client would not ensure a safe environment. Seclusion would not be the initial intervention, and the least restrictive measure would be used.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p0400_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client in the fourth stage of labor and notes that the fundus is firm but that bleeding is excessive. Which would be the initial nursing action?",
+   "options": [
+    "Record the findings.",
+    "Massage the fundus.",
+    "Notify the obstetrician (OB).",
+    "Place the client in Trendelenburg’s position."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "If bleeding is excessive, the cause may be laceration of the cervix or birth canal. Massaging the fundus if it is firm would not assist in controlling the bleeding. Trendelenburg’s position needs to be avoided because it may interfere with cardiac and respiratory function. Although the nurse would record the findings, the initial nursing action would be to notify the OB.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0687_q17",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is teaching a client with hyperparathyroidism how to manage the condition at home. Which response by the client indicates the need for additional teaching?",
+   "options": [
+    "“I should consume less than 1 liter of fluid per day.”",
+    "“I should use my treadmill or go for walks daily.”",
+    "“I should follow a moderate-calcium, high-fiber diet.”",
+    "“My alendronate helps keep calcium from coming out of my bones.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In hyperparathyroidism, clients experience excess parathyroid hormone (PTH) secretion. A role of PTH in the body is to maintain serum calcium homeostasis. When PTH levels are high, there is excess bone resorption (calcium is pulled from the bones). In clients with elevated serum calcium levels, there is a risk of nephrolithiasis. One to two liters of fluids daily should be encouraged to protect the kidneys and decrease the risk of nephrolithiasis. Moderate physical activity, particularly weight-bearing activity, minimizes bone resorption and helps protect against pathological fracture. Walking, as an exercise, should be encouraged in the client with hyperparathyroidism. Even though serum calcium is already high, clients should follow a moderate-calcium diet, because a lowcalcium diet will surge PTH. Calcium causes constipation, so a diet high in fiber is recommended. Alendronate is a bisphosphate that inhibits bone resorption. In bone resorption, bone is broken down and calcium is deposited into the serum.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0391_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is planning care for a postpartum client who had a vaginal delivery 2 hours ago. The client required an episiotomy and has several hemorrhoids. What is the priority nursing consideration for this client?",
+   "options": [
+    "Client pain level",
+    "Inadequate urinary output",
+    "Client perception of body changes",
+    "Potential for imbalanced body fluid volume"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing consideration for a client who delivered 2 hours ago and who has an episiotomy and hemorrhoids is client pain level. Most clients have some degree of discomfort during the immediate postpartum period. There are no data in the question that indicate inadequate urinary output, the presence of client perception of body changes, and potential for imbalanced body fluid volume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0473_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A child has fluid volume deficit. The nurse performs an assessment and determines that the child is improving and the deficit is resolving if which finding is noted?",
+   "options": [
+    "The child has no tears.",
+    "Urine specific gravity is 1.035.",
+    "Capillary refill is less than 2 seconds.",
+    "Urine output is less than 1 mL/kg/hr."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Indicators that fluid volume deficit is resolving would be capillary refill less than 2 seconds, specific gravity of 1.003 to 1.030, urine output of at least 1 mL/kg/hr, and adequate tear production. A capillary refill time less than 2 seconds is the only indicator that the child is improving. Urine output of less than 1 mL/kg/hr, a specific gravity of 1.035, and no tears would indicate that the deficit is not resolving.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0383_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "The nurse in a labor room is preparing to care for a client with hypertonic uterine contractions. The nurse is told that the client is experiencing uncoordinated contractions that are erratic in their frequency, duration, and intensity. What is the priority nursing action?",
+   "options": [
+    "Provide pain relief measures.",
+    "Prepare the client for an amniotomy.",
+    "Promote ambulation every 30 minutes.",
+    "Monitor the oxytocin infusion closely."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hypertonic uterine contractions are painful, occur frequently, and are uncoordinated. Management of hypertonic labor depends on the cause. Relief of pain is the primary intervention to promote a normal labor pattern. An amniotomy and oxytocin infusion are not treatment measures for hypertonic contractions; however, these treatments may be used in clients with hypotonic dysfunction. A client with hypertonic uterine contractions would not be encouraged to ambulate every 30 minutes but would be encouraged to rest.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0275_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The clinic nurse is preparing to explain the concepts of Kohlberg’s theory of moral development with a parent. The nurse would plan to tell the parent that which factor motivates good and bad actions for the child at the preconventional level?",
+   "options": [
+    "Peer pressure",
+    "Social pressure",
+    "Parents’ behavior",
+    "Punishment and reward"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In the preconventional stage, morals are thought to be motivated by punishment and reward. If the child is obedient and is not punished, then the child is being moral. The child sees actions as good or bad. If the child’s actions are good, the child is praised. If the child’s actions are bad, the child is punished. Options 1, 2, and 3 are not associated factors for this stage of moral development.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  }
+ ]
+}

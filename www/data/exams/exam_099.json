@@ -1,0 +1,419 @@
+{
+ "id": "exam_099",
+ "title": "Saunders Practice Set 99",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0687_q18",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a diagnosis of addisonian crisis is being admitted to the intensive care unit. Which findings will the interprofessional health care team focus on? Select all that apply.",
+   "options": [
+    "Hypotension",
+    "Leukocytosis",
+    "Hyperkalemia",
+    "Hypercalcemia",
+    "Hypernatremia"
+   ],
+   "correct_indices": [
+    0,
+    2
+   ],
+   "rationale": "In Addison’s disease, also known as adrenal insufficiency, destruction of the adrenal gland leads to decreased production of adrenocortical hormones, including the glucocorticoid cortisol and the mineralocorticoid aldosterone. Addisonian crisis, also known as acute adrenal insufficiency, occurs when there is extreme physical or emotional stress and lack of sufficient adrenocortical hormones to manage the stressor. Addisonian crisis is a life-threatening emergency. One of the roles of endogenous cortisol is to enhance vascular tone and vascular response to the catecholamines epinephrine and norepinephrine. Hypotension occurs when vascular tone is decreased and blood vessels cannot respond to epinephrine and norepinephrine. The role of aldosterone in the body is to support the blood pressure by holding salt and water and excreting potassium. When there is insufficient aldosterone, salt and water are lost and potassium builds up; this leads to hypotension from decreased vascular volume, hyponatremia, and hyperkalemia. The remaining options are not associated with addisonian crisis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0203_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The community health nurse is providing a teaching session about anthrax to members of the community and asks the participants about the methods of transmission. Which answers by the participants would indicate that teaching was effective? Select all that apply.",
+   "options": [
+    "Bites from ticks or deer flies",
+    "Inhalation of bacterial spores",
+    "Through a cut or abrasion in the skin",
+    "Direct contact with an infected individual",
+    "Sexual contact with an infected individual",
+    "Ingestion of contaminated undercooked meat"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    5
+   ],
+   "rationale": "Anthrax is caused by Bacillus anthracis and can be contracted through the digestive system or abrasions in the skin, or inhaled through the lungs. It cannot be spread from person to person, and it is not contracted via bites from ticks or deer flies.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0400_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "A postpartum client is diagnosed with cystitis. The nurse would plan for which priority action in the care of the client?",
+   "options": [
+    "Providing sitz baths",
+    "Encouraging fluid intake",
+    "Placing ice on the perineum",
+    "Monitoring hemoglobin and hematocrit levels"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Cystitis is an infection of the bladder. The client need to consume 3000 mL of fluids per day if not contraindicated. Sitz baths and ice would be appropriate interventions for perineal discomfort. Hemoglobin and hematocrit levels would be monitored with hemorrhage.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0737_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client has developed hepatitis A after eating contaminated oysters. The nurse assesses the client for which expected assessment finding?",
+   "options": [
+    "Malaise",
+    "Dark stools",
+    "Weight gain",
+    "Left upper quadrant discomfort"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hepatitis causes gastrointestinal symptoms such as anorexia, nausea, right upper quadrant discomfort, and weight loss. Fatigue and malaise are common. Stools will be light- or clay-colored if conjugated bilirubin is unable to flow out of the liver because of inflammation or obstruction of the bile ducts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0926_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is developing a teaching plan for a client with glaucoma. Which instruction would the nurse include in the plan of care?",
+   "options": [
+    "Avoid overuse of the eyes.",
+    "Decrease the amount of salt in the diet.",
+    "Eye medications will need to be administered for life.",
+    "Decrease fluid intake to control the intraocular pressure."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The administration of eye drops is a critical component of the treatment plan for the client with glaucoma. Clients with glaucoma need to be instructed that medications will need to be taken for the rest of their lives. Options 1, 2, and 4 are inaccurate instructions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0084_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Management of Care",
+   "stem": "An older client is brought to the emergency department for treatment of a fractured arm. On physical assessment, the nurse notes old and new ecchymotic areas on the client’s chest and legs and asks the client how the bruises were sustained. The client, although reluctant, tells the nurse in confidence that a family member frequently hits the client if supper is not prepared on time when the family member arrives home from work. The nurse plans to make which most appropriate response?",
+   "options": [
+    "“Oh, really? I will discuss this situation with your family member.”",
+    "“Let’s talk about the ways you can manage your time to prevent this from happening.”",
+    "“Do you have any friends who can help you out until you resolve these important issues with your family member?”",
+    "“As a nurse, I am legally bound to report abuse. I will stay with you while you give the report and help find a safe place for you to stay.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse must report situations related to child or elder abuse, gunshot wounds and other criminal acts, and certain infectious diseases. Confidential issues are not to be discussed with nonmedical personnel or the client’s family or friends without the client’s permission. Clients need to be assured that information is kept confidential unless it places the nurse under a legal obligation. Options 1, 2, and 3 do not address the legal implications of the situation and do not ensure a safe environment for the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0892_q19",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is admitted to the hospital with a diagnosis of benign prostatic hyperplasia, and a transurethral resection of the prostate is performed. Four hours after surgery, the nurse takes the client’s vital signs and empties the urinary drainage bag. Which assessment finding indicates the need to notify the primary health care provider (PHCP)?",
+   "options": [
+    "Red, bloody urine",
+    "Pain rated as 2 on a 0 to 10 pain scale",
+    "Urinary output of 200 mL higher than intake",
+    "Blood pressure, 100/50 mm Hg; pulse, 130 beats per minute"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Frank bleeding (arterial or venous) may occur during the first day after surgery. Some hematuria is usual for several days after surgery. A urinary output of 200 mL more than intake is adequate. A client pain rating of 2 on a 0 to 10 scale indicates adequate pain control. A rapid pulse with a low blood pressure is a potential sign of excessive blood loss. The PHCP needs to be notified.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 892,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0275_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A nursing student is preparing to present a clinical conference to peers regarding Freud’s psychosexual stages of development, specifically the anal stage . The student would plan to explain to the group that which characteristic relates to the anal stage?",
+   "options": [
+    "This stage is associated with toilet training.",
+    "This stage is characterized by oral gratification.",
+    "This stage is characterized by repression of sexuality.",
+    "This stage is associated with identification with the same-sex parent."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In general, toilet training occurs during the anal stage. According to Freud, the child gains pleasure from the elimination of feces and from their retention. Option 2 relates to the oral stage. Option 3 relates to the latency period. Option 4 relates to the phallic stage.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p1088_q03",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse determines that the spouse of an alcoholic client is benefiting from attending an Al-Anon group if the nurse hears the spouse make which statement?",
+   "options": [
+    "“I no longer feel that I deserve the beatings m y partner infiicts on me.”",
+    "“My attendance at the meetings has helped me to see that I provoke my partner’s violence.”",
+    "“I enjoy attending the meetings because they get me out of the house and away from my partner.”",
+    "“I can tolerate my partner’s destructive behaviors now that I know they are common among alcoholics.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Al-Anon support groups are a protected, supportive opportunity for spouses and significant others to learn what to expect and to obtain excellent pointers about successful behavioral changes. The correct option is the healthiest response because it exemplifies an understanding that the alcoholic partner is responsible for their own behavior and cannot be allowed to blame family members for loss of control. Option 2 is incorrect because the nonalcoholic partner should not feel responsible when the spouse loses control. Option 3 indicates that the group is viewed as an escape, not as a place to work on issues. Option 4 indicates that the nonalcoholic partner remains codependent.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0375_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client in labor. The nurse suspects umbilical cord compression if which is noted on the external monitor tracing during a contraction?",
+   "options": [
+    "Variability",
+    "Accelerations",
+    "Early decelerations",
+    "Variable decelerations"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Variable decelerations occur if the umbilical cord becomes compressed, reducing blood flow between the placenta and the fetus. Variability refers to fluctuations in the baseline fetal heart rate. Accelerations are a reassuring sign and usually occur with fetal movement. Early decelerations result from pressure on the fetal head during a contraction.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1118_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client’s medication sheet contains a prescription for sertraline. To ensure safe administration of the medication, how would the nurse administer the dose?",
+   "options": [
+    "On an empty stomach",
+    "At the same time each evening",
+    "Evenly spaced around the clock",
+    "As needed when the client complains of depression"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Sertraline is classified as an antidepressant. Sertraline generally is administered once every 24 hours. It may be administered in the morning or evening, but evening administration may be preferable because drowsiness is a side effect. The medication may be administered without food or with food if gastrointestinal distress occurs. Sertraline is not prescribed for use as needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1118,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1102_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A depressed client on an inpatient unit says to the nurse, “My family would be better off without me.” Which is the nurse’s best response?",
+   "options": [
+    "“Have you talked to your family about this?”",
+    "“Everyone feels this way when they are depressed.”",
+    "“You will feel better once your medication begins to work.”",
+    "“You sound very upset. Are you thinking of hurting yourself?”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients who are depressed may be at risk for suicide. It is critical for the nurse to assess suicidal ideation and plan. The nurse would ask the client directly whether a plan for self-harm exists. Options 1, 2, and 3 do not deal directly with the client’s feelings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0296_q11",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The parent of a 3-year-old asks a clinic nurse about appropriate and safe toys for the child. The nurse would tell the parent that the most appropriate toy for a 3-year-old is which?",
+   "options": [
+    "A wagon",
+    "A golf set",
+    "A jack set with marbles",
+    "A farm set with small animals"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Toys for the toddler must be strong, safe, and too large to swallow or place in the ear or nose. Toddlers need supervision at all times. Push-pull toys, large balls, large crayons, large trucks, and dolls are some of the appropriate toys. A farm set, a golf set, and jacks with marbles may contain items that the child could swallow.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0321_q09",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Which purposes of placental functioning would the nurse plan to include in a prenatal class? Select all that apply.",
+   "options": [
+    "It cushions and protects the baby.",
+    "It maintains the temperature of the baby.",
+    "It is the way the baby gets food and oxygen.",
+    "It prevents all antibodies and viruses from passing to the baby.",
+    "It provides an exchange of nutrients and waste products between the birthing parent and developing fetus."
+   ],
+   "correct_indices": [
+    2,
+    4
+   ],
+   "rationale": "The placenta provides an exchange of oxygen, nutrients, and waste products between the birthing parent and the fetus. The amniotic fluid surrounds, cushions, and protects the fetus and maintains the body temperature of the fetus. Nutrients, medications, antibodies, and viruses can pass through the placenta.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 321,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1088_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with anorexia nervosa is a member of a predischarge support group. The client verbalizes an interest in buying new clothes, but expresses that money is limited. Group members have brought some used clothes to the client to replace the client’s old clothes. The client believes that the new clothes are much too tight and has reduced personal caloric intake to 800 calories daily. How would the nurse evaluate this behavior?",
+   "options": [
+    "Normal behavior",
+    "Evidence of the client’s disturbed body image",
+    "Regression as the client is moving toward the community",
+    "Indicative of the client’s ambivalence about hospital discharge"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Disturbed body image is a concern with clients with anorexia nervosa. Although the client may struggle with ambivalence and show regressed behavior, the client’s coping pattern relates to the basic issue of disturbed body image. The nurse should address this need in the support group.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  }
+ ]
+}

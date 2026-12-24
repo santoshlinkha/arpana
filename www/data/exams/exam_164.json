@@ -1,0 +1,475 @@
+{
+ "id": "exam_164",
+ "title": "Study PDF Practice Set 42",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0730_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Calming an out-of-control child",
+   "stem": "A school-age child is screaming and throwing objects in the classroom. What is the nurse's first intervention?",
+   "options": [
+    "Provide a reward for appropriate behavior",
+    "Stay calm and remove the child from the source of frustration or anger",
+    "Discuss acceptable ways of expressing anger",
+    "Ask the child to explain why the behavior is wrong"
+   ],
+   "rationale": "The first step is to stay calm and remove the child from the source of frustration or anger to prevent escalation. Discussing behavior, giving rewards, or asking for explanations should occur only after the child is calm.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 730
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0980_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "fat embolism",
+   "stem": "A nurse is caring for four clients. Which client should the nurse assess first?",
+   "options": [
+    "A client with moderate hyponatremia and altered mental status.",
+    "A client with a femur fracture and new confusion.",
+    "A client with an infection and confusion.",
+    "A client with heroin withdrawal and vomiting."
+   ],
+   "rationale": "The client with a femur fracture and new confusion may have a fat embolism, which is life-threatening because fat globules can block vessels in the brain and lungs. Heroin withdrawal is not life-threatening. Moderate hyponatremia is treated after the fat embolism client. Infection-related confusion improves as the infection resolves.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 980
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.10",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0164_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "hypertensive crisis end-organ damage",
+   "stem": "A client is experiencing a hypertensive crisis. Which end-organ damage risks should the nurse recognize? Select all that apply.",
+   "options": [
+    "Bone fracture",
+    "Hemorrhagic stroke",
+    "Heart failure",
+    "Papilledema",
+    "Kidney injury"
+   ],
+   "rationale": "Hypertensive crisis poses a high risk for end-organ damage including hemorrhagic stroke, kidney injury, heart failure, and papilledema. Bone fracture is not listed as an end-organ damage risk of hypertensive crisis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 166
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_book_0010_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "awards",
+   "stem": "A nursing student reviews professional recognition received by Linda Anne Silvestri. Which award did she receive in 2012?",
+   "options": [
+    "Sigma Theta Tau International Honor Society membership",
+    "School of Nursing’s Certificate of Recognition for Outstanding PhD Student",
+    "Fellow in the American Academy of Nursing",
+    "UNLV School of Nursing Alumna of the Year Award"
+   ],
+   "rationale": "Linda received the UNLV School of Nursing Alumna of the Year Award in 2012. She was inducted as a Fellow in the American Academy of Nursing in 2019 and received the Certificate of Recognition in 2010. Sigma Theta Tau membership is not an award received in 2012.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 10
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:42"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "1.14",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0347_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Autonomic dysreflexia",
+   "stem": "A client with a spinal cord injury reports a pounding headache. What should the nurse do first?",
+   "options": [
+    "Administer a prescribed sedative.",
+    "Check the client's blood pressure.",
+    "Assist the client to lie flat.",
+    "Offer oral fluids."
+   ],
+   "rationale": "A spinal cord injury client reporting headache requires a blood pressure check because autonomic dysreflexia often presents with severe hypertension. The other actions do not assess the immediate threat or address the likely elevated blood pressure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 347
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0320_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Cast care complications",
+   "stem": "A client with a new cast reports numbness and tingling in the fingers. What should the nurse do first?",
+   "options": [
+    "Apply ice to the casted extremity",
+    "Contact the health care provider",
+    "Reassure the client that this is normal",
+    "Encourage active range-of-motion exercises"
+   ],
+   "rationale": "Numbness or tingling is a symptom of impaired circulation and possible compartment syndrome, so the provider should be contacted. Ice, exercises, and reassurance are inappropriate when neurovascular compromise is suspected.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 322
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:45"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0224_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Colostomy stoma assessment",
+   "stem": "A nurse assesses a client's colostomy stoma and notes it is pale. Which action is the priority?",
+   "options": [
+    "Encourage the client to ambulate.",
+    "Document the finding as normal.",
+    "Apply a new pouch immediately.",
+    "Notify the health care provider immediately."
+   ],
+   "rationale": "A pale stoma indicates inadequate blood supply and possible ischemia, so the provider must be notified immediately to prevent necrosis. Documenting delays treatment, applying a pouch does not address vascular compromise, and ambulation is not the priority intervention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 228
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0806_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pancrelipase administration",
+   "stem": "A client with cystic fibrosis is scheduled to receive pancrelipase but is not eating at the scheduled time. What action should the nurse take?",
+   "options": [
+    "Give the dose with clear liquids only.",
+    "Administer the dose as scheduled.",
+    "Administer half the scheduled dose.",
+    "Hold the dose until the client eats."
+   ],
+   "rationale": "Pancrelipase must be given with every snack and meal so the client can digest and absorb nutrients. If the client is not eating, there are no nutrients to digest, so the dose should be held until the client eats. Administering without food provides no benefit, and partial dosing or giving with clear liquids is not supported.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 806
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0640_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "umbilical cord prolapse",
+   "stem": "A client with ruptured membranes reports feeling something protruding from the vagina. The nurse palpates a pulsating cord. What is the priority nursing action?",
+   "options": [
+    "Administer an oral analgesic",
+    "Encourage the client to push",
+    "Place the client in knee-chest position",
+    "Insert a urinary catheter"
+   ],
+   "rationale": "Positioning the client on the hands and knees with the buttocks elevated above the head or in Trendelenburg position relieves pressure on the compressed cord. Pushing or inserting a catheter could worsen compression, and analgesia does not address the emergency.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 642
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_book_0024_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Client needs categories",
+   "stem": "The nurse is planning assignments for a busy medical-surgical unit. Which NCSBN Client Needs subcategory focuses on prioritizing care and directing nursing care to ensure a safe care delivery setting?",
+   "options": [
+    "Reduction of Risk Potential",
+    "Health Promotion and Maintenance",
+    "Management of Care",
+    "Psychosocial Integrity"
+   ],
+   "rationale": "Management of Care is the subcategory that addresses prioritizing care and providing and directing nursing care to protect clients and health care personnel. The other options address wellness, coping, or risk reduction rather than care prioritization and direction.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 24
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0287_q0",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Tick removal",
+   "stem": "A nurse finds a tick attached to a client's skin. Which action should the nurse take?",
+   "options": [
+    "Cover the tick with petroleum jelly",
+    "Wait for the tick to detach naturally",
+    "Remove it promptly with tweezers close to the skin",
+    "Apply nail polish to the tick"
+   ],
+   "rationale": "Prompt removal with tweezers near the attachment site is the safest approach described. Petroleum jelly and nail polish increase infection risk by keeping the tick attached. Waiting allows it to remain on the skin longer.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 287
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:31"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0283_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Postoperative pneumonia symptoms",
+   "stem": "A nurse is assessing a postoperative client for pneumonia. Which finding should the nurse recognize as a symptom of pneumonia?",
+   "options": [
+    "Hypertension",
+    "Cough with or without sputum",
+    "Bradycardia",
+    "Increased urine output"
+   ],
+   "rationale": "Pneumonia symptoms include cough with or without sputum, tachypnea, and shortness of breath. Bradycardia, hypertension, and increased urine output are not listed symptoms.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 284
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:02"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0839_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Morphine IV administration",
+   "stem": "A client receiving morphine reports burning at the IV site. Which nursing action is appropriate?",
+   "options": [
+    "Dilute the morphine with normal saline and give it slowly",
+    "Apply a restrictive dressing over the IV site",
+    "Increase the IV infusion rate to shorten administration",
+    "Advise the client to get up independently to assess the discomfort"
+   ],
+   "rationale": "Diluting morphine with normal saline and administering it slowly can reduce burning. Increasing the infusion rate worsens the problem, and changing the dressing or encouraging independent walking does not address the burning or fall risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 839
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.7",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0209_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Ulcerative Colitis",
+   "stem": "A client with ulcerative colitis reports abdominal distension, bloody diarrhea, and fever. Which complication should the nurse suspect?",
+   "options": [
+    "Hemorrhoids",
+    "Toxic megacolon",
+    "Diverticulitis",
+    "Irritable bowel syndrome"
+   ],
+   "rationale": "Abdominal distension, bloody diarrhea, and fever in a client with ulcerative colitis indicate toxic megacolon, a life-threatening complication. Irritable bowel syndrome, diverticulitis, and hemorrhoids are not associated with this specific presentation in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 214
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:40:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0059_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Restraint monitoring",
+   "stem": "A client has a soft limb restraint in place. Which assessment is the priority for the nurse?",
+   "options": [
+    "The client's food preferences for the next meal",
+    "The client's ability to ambulate to the hallway",
+    "Peripheral neurovascular status and skin integrity of the restrained extremity",
+    "The client's visiting hours with family"
+   ],
+   "rationale": "Restrained extremities require close monitoring of neurovascular status and skin integrity to detect injury early. Food preferences, ambulation, and visiting hours are not priority safety assessments for a restrained client.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 59
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "2.10"
+  }
+ ]
+}

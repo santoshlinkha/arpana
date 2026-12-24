@@ -1,0 +1,412 @@
+{
+ "id": "exam_077",
+ "title": "Saunders Practice Set 77",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0836_q18",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing the neurovascular status of a client who returned to the surgical nursing unit 4 hours ago after undergoing aortoiliac bypass graft. The affected leg is warm, and the nurse notes redness and edema. The pedal pulse is palpable. How would the nurse interpret the client’s neurovascular status?",
+   "options": [
+    "The neurovascular status is expected because of increased blood flow through the leg.",
+    "The neurovascular status is moderately impaired, and the surgeon needs to be called.",
+    "The neurovascular status is slightly deteriorating and needs to be monitored for another hour.",
+    "The neurovascular status shows adequate arterial flow, but venous complications are arising."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "An expected outcome of aortoiliac bypass graft surgery is warmth, redness, and edema in the surgical extremity because of increased blood flow. The remaining options are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0451_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nursing student is presenting a clinical conference and discusses the cause of β-thalassemia. The nursing student informs the group that a child at greatest risk of developing this disorder is which of these?",
+   "options": [
+    "A child of Mexican descent",
+    "A child of Mediterranean descent",
+    "A child whose intake of iron is extremely poor",
+    "A breast-fed/chest fed child of a parent with chronic anemia"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "β-Thalassemia is an autosomal recessive disorder characterized by the reduced production of one of the globin chains in the synthesis of hemoglobin (both parents must be carriers to produce a child with β-thalassemia major). This disorder is found primarily in individuals of Mediterranean descent. Options 1, 3, and 4 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 451,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0531_q05",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is closely monitoring the intake and output of an infant with heart failure who is receiving diuretic therapy. The nurse would use which most appropriate method to assess the urine output?",
+   "options": [
+    "Weighing the diapers",
+    "Inserting a urinary catheter",
+    "Comparing intake with output",
+    "Measuring the amount of water added to formula"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Heart failure is the inability of the heart to pump a sufficient amount of blood to meet the oxygen and metabolic needs of the body. The most appropriate method for assessing urine output in an infant receiving diuretic therapy is to weigh the diapers. Comparing intake with output would not provide an accurate measure of urine output. Measuring the amount of water added to formula is unrelated to the amount of output. Although urinary catheter drainage is most accurate in determining output, it is not the most appropriate method in an infant and places the infant at risk for infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "saunders_p0358_q11",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse evaluates the ability of a hepatitis B–positive birthing parent to provide safe bottle- feeding to the newborn during postpartum hospitalization. Which action best exemplifies the birthing parent’s knowledge of potential disease transmission to the newborn?",
+   "options": [
+    "The birthing parent requests that the window be closed before feeding.",
+    "The birthing parent holds the newborn properly during feeding and burping.",
+    "The birthing parent tests the temperature of the formula before initiating feeding.",
+    "The birthing parent washes and dries the hands before and after self-care of the perineum and asks for a pair of gloves before feeding."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hepatitis B virus is highly contagious and is transmitted by direct contact with blood and body fluids of infected persons. The rationale for identifying childbearing clients with this disease is to provide adequate protection of the fetus and the newborn, to minimize transmission to other individuals, and to reduce complications in the birthing parent. The correct option provides the best evaluation of client understanding of disease transmission. Option 1 will not affect disease transmission since hepatitis B does not spread through airborne transmission. Options 2 and 3 are appropriate feeding techniques for bottle-feeding but do not minimize disease transmission for hepatitis B.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p1102_q07",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has been closely observing a client who has been displaying aggressive behaviors. The nurse observes that the behavior displayed by the client is escalating. Which nursing intervention is most helpful to this client at this time? Select all that apply.",
+   "options": [
+    "Initiate confinement measures.",
+    "Acknowledge the client’s behavior.",
+    "Assist the client to an area that is quiet.",
+    "Maintain a safe distance from the client.",
+    "Allow the client to take control of the situation."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "During the escalation period, the client’s behavior is moving toward loss of control. Nursing actions include taking control, maintaining a safe distance, acknowledging behavior, moving the client to a quiet area, and medicating the client if appropriate. To initiate confinement measures during this period is inappropriate. Initiation of confinement measures, if needed, is most appropriate during the crisis period.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p1001_q19",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a hip fracture asks the nurse what is involved with Buck’s (extension) traction, which is being applied before surgery. The nurse would provide which information to the client?",
+   "options": [
+    "Allows bony healing to begin before surgery and involves pins and screws",
+    "Provides rigid immobilization of the fracture site and involves pulleys and wheels",
+    "Lengthens the fractured leg to prevent severing of blood vessels and involves pins and screws",
+    "Provides comfort by reducing muscle spasms, provides fracture immobilization, and involves pulleys and wheels"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Buck’s (extension) traction is a type of skin traction often applied after hip fracture before the fracture is reduced in surgery. Traction reduces muscle spasms and helps immobilize the fracture. Traction does not allow for bony healing to begin or provide rigid immobilization. Traction does not lengthen the leg for the purpose of preventing blood vessel severance. This type of traction involves pulleys and wheels, not pins and screws.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "saunders_p0391_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The postpartum nurse is providing instructions to a client after the birth of a healthy newborn. Which time frame would the nurse relay to the client regarding the return of bowel function?",
+   "options": [
+    "3 days postpartum",
+    "7 days postpartum",
+    "On the day of birth",
+    "Within 2 weeks postpartum"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "After birth, the nurse would auscultate the client’s abdomen in all four quadrants to determine the return of bowel sounds. Normal bowel elimination usually returns 2 to 3 days postpartum. Surgery, anesthesia, and the use of opioids and pain control agents also contribute to the longer period of altered bowel functions. Options 2, 3, and 4 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0473_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The parents of a 6-year-old child who has type 1 diabetes mellitus call a clinic nurse and tell the nurse that the child has been sick. The parents report that the child’s urine is positive for ketones. The nurse would instruct the parents to take which action?",
+   "options": [
+    "Hold the next dose of insulin.",
+    "Come to the clinic immediately.",
+    "Encourage the child to drink liquids.",
+    "Administer an additional dose of regular insulin."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "When the child is sick, the parents need to test for urinary ketones with each voiding. If ketones are present, liquids are essential to aid in clearing the ketones. The child would be encouraged to drink liquids. Bringing the child to the clinic immediately is unnecessary. Insulin doses would not be adjusted or changed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0084_q09",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "A nursing instructor delivers a lecture to nursing students regarding the issue of clients’ rights and asks a nursing student to identify a situation that represents an example of invasion of client privacy. Which situation, if identified by the student, indicates an understanding of a violation of this client right?",
+   "options": [
+    "Performing a procedure without consent",
+    "Threatening to give a client a medication",
+    "Telling the client that they cannot leave the hospital",
+    "Observing care provided to the client without the client’s permission"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Invasion of privacy occurs with unreasonable intrusion into an individual’s private affairs. Performing a procedure without consent is an example of battery. Threatening to give a client a medication constitutes assault. Telling the client that the client cannot leave the hospital constitutes false imprisonment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.8"
+  },
+  {
+   "id": "saunders_p0642_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "During the admission assessment of a client with advanced ovarian cancer, the nurse recognizes which manifestation as typical of the disease?",
+   "options": [
+    "Diarrhea",
+    "Hypermenorrhea",
+    "Abnormal bleeding",
+    "Abdominal distention"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clinical manifestations of ovarian cancer include abdominal distention, urinary frequency and urgency, pleural effusion, malnutrition, pain from pressure caused by the growing tumor and the effects of urinary or bowel obstruction, constipation, ascites with dyspnea, and ultimately general severe pain. Abnormal bleeding, often resulting in hypermenorrhea, is associated with uterine cancer.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0400_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is preparing to care for four assigned clients. Which client is at most risk for hemorrhage?",
+   "options": [
+    "A primiparous client who delivered 4 hours ago",
+    "A multiparous client who delivered 6 hours ago",
+    "A multiparous client who delivered a large baby after oxytocin induction",
+    "A primiparous client who delivered 6 hours ago and had epidural anesthesia"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The causes of postpartum hemorrhage include uterine atony; laceration of the vagina; hematoma development in the cervix, perineum, or labia; and retained placental fragments. Predisposing factors for hemorrhage include a previous history of postpartum hemorrhage, placenta previa, abruptio placentae, overdistention of the uterus from polyhydramnios, multiple gestation, a large neonate, infection, multiparity, dystocia or labor that is prolonged, operative delivery such as a cesarean or forceps delivery, and intrauterine manipulation. The multiparous client who delivered a large fetus after oxytocin induction has more risk factors associated with postpartum hemorrhage than do the other three clients. In addition, there are no specific data in the client descriptions in options 1, 2, and 4 that present a risk for hemorrhage.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "saunders_p0103_q05",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is giving a bed bath to an assigned client when an assistive personnel (AP) enters the client’s room and tells the nurse that another assigned client is in pain and needs pain medication. Which is the most appropriate nursing action?",
+   "options": [
+    "Finish the bed bath and then administer the pain medication to the other client.",
+    "Ask the AP to find out when the last pain medication was given to the client.",
+    "Ask the AP to tell the client in pain that medication will be administered as soon as the bed bath is complete.",
+    "Cover the client, raise the side rails, tell the client that you will return shortly, and administer the pain medication to the other client."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse is responsible for the care provided to assigned clients. The appropriate action in this situation is to provide safety to the client who is receiving the bed bath and prepare to administer the pain medication. Options 1 and 3 delay the administration of medication to the client in pain. Option 2 is not a responsibility of the AP.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "saunders_p0904_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Bethanechol chloride is prescribed for a client with urinary retention. The nurse would contact the prescriber if which disorder, a contraindication to the medication, was documented in the client’s record?",
+   "options": [
+    "Gastric atony",
+    "Urinary strictures",
+    "Neurogenic atony",
+    "Gastroesophageal reflux"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Bethanechol chloride can be hazardous to clients with urinary tract obstruction or weakness of the bladder wall. The medication has the ability to contract the bladder and thereby increase pressure within the urinary tract. Elevation of pressure within the urinary tract could damage or rupture the bladder in clients with these conditions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1088_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is caring for a client who was admitted to the mental health unit recently for anorexia nervosa. The nurse enters the client’s room and notes that the client is engaged in rigorous push-ups. Which nursing action is most appropriate?",
+   "options": [
+    "Allow the client to complete the exercise program.",
+    "Interrupt the client and weigh the client immediately.",
+    "Tell the client that exercising rigorously is not allowed.",
+    "Interrupt the client and offer to take the client for a walk."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients with anorexia nervosa frequently are preoccupied with rigorous exercise and push themselves beyond normal limits to work off caloric intake. The nurse must provide for appropriate exercise and place limits on rigorous activities. The correct option stops the harmful behavior yet provides the client with an activity to decrease anxiety that is not harmful. Weighing the client immediately reinforces the client’s preoccupation with weight. Allowing the client to complete the exercise program can be harmful to the client. Telling the client that completing the exercise is not allowed will increase the client’s anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0501_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing the laboratory results for a child scheduled for a tonsillectomy. The nurse determines that which laboratory value is most signifi- cant to review?",
+   "options": [
+    "Creatinine level",
+    "Prothrombin time",
+    "Sedimentation rate",
+    "Blood urea nitrogen level"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Because the tonsillar area is so vascular, postoperative bleeding is a concern. Prothrombin time, partial thromboplastin time, platelet count, hemoglobin and hematocrit, white blood cell count, and urinalysis are performed preoperatively. The prothrombin time results would identify a potential for bleeding. Creatinine level, sedimentation rate, and blood urea nitrogen would not determine the potential for bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  }
+ ]
+}

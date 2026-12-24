@@ -1,0 +1,422 @@
+{
+ "id": "exam_062",
+ "title": "Saunders Practice Set 62",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0309_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The visiting nurse observes that an older client is confined by their child to the room. When the nurse suggests that he walk to the den and join the family, he says, “I’m in everyone’s way; my child needs me to stay here.” Which is the most important action for the nurse to take?",
+   "options": [
+    "Say to the child, “Confining your parent to their room is inhumane.”",
+    "Suggest to the client and child that they consider a nursing home for the client.",
+    "Say nothing, because it is best for the nurse to remain neutral and wait to be asked for help.",
+    "Suggest appropriate resources to the client and child, such as respite care and a senior citizens center."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Assisting clients and families to become aware of available community support systems is a role and responsibility of the nurse. Observing that the client has begun to be confined to their room makes it necessary for the nurse to intervene legally and ethically, so option 3 is not appropriate and is passive in terms of advocacy. Option 2 suggests committing the client to a nursing home and is a premature action on the nurse’s part. Although the data provided tell the nurse that this client requires nursing care, the nurse does not know the extent of the nursing care required. Option 1 is incorrect and judgmental.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 309,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.16"
+  },
+  {
+   "id": "saunders_p0596_q04",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The clinic nurse assesses the skin of a client with psoriasis after the client has used a new topical treatment for 2 months. The nurse identifies which characteristics as improvement in the manifestations of psoriasis? Select all that apply.",
+   "options": [
+    "Presence of striae",
+    "Palpable radial pulses",
+    "Absence of any ecchymosis on the extremities",
+    "Thinner reddish papules and a decrease in their number",
+    "Scarce amount of silvery-white scaly patches on the arms"
+   ],
+   "correct_indices": [
+    3,
+    4
+   ],
+   "rationale": "Psoriasis skin lesions include thick reddened papules or plaques covered by silvery-white patches. A decrease in the severity of these skin lesions is noted as an improvement. The presence of striae (stretch marks), palpable pulses, or lack of ecchymosis is not related to psoriasis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0375_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client in labor. The nurse suspects umbilical cord compression if which is noted on the external monitor tracing during a contraction?",
+   "options": [
+    "Variability",
+    "Accelerations",
+    "Early decelerations",
+    "Variable decelerations"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Variable decelerations occur if the umbilical cord becomes compressed, reducing blood flow between the placenta and the fetus. Variability refers to fluctuations in the baseline fetal heart rate. Accelerations are a reassuring sign and usually occur with fetal movement. Early decelerations result from pressure on the fetal head during a contraction.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0857_q15",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse would report which assessment finding to the primary health care provider (PHCP) before initiating thrombolytic therapy in a client with pulmonary embolism?",
+   "options": [
+    "Adventitious breath sounds",
+    "Temperature of 99.4° F (37.4° C) orally",
+    "Blood pressure of 198/110 mm Hg",
+    "Respiratory rate of 28 breaths per minute"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Thrombolytic therapy is contraindicated in severe uncontrolled hypertension because of the risk of cerebral hemorrhage. Therefore, the nurse would report the results of the blood pressure to the PHCP before initiating therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1028_q08",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Which interventions apply in the care of a client at high risk for an allergic response to a latex allergy? Select all that apply.",
+   "options": [
+    "Use nonlatex gloves.",
+    "Use medications from glass ampules.",
+    "Place the client in a private room only.",
+    "Keep a latex-safe supply cart available in the client’s area.",
+    "Avoid the use of medication vials that have rubber stoppers.",
+    "Use only a blood pressure cuff from an electronic device to measure the blood pressure."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "rationale": "Most health care facilities use latex-free products and supplies but there may be some supplies that are not available as latex-free. If a client is allergic to latex and is at high risk for an allergic response, the nurse would use nonlatex gloves and latex-safe supplies, and would keep a latex-safe supply cart available in the client’s area. Any supplies or materials that contain latex would be avoided. These include blood pressure cuffs and medication vials with rubber stoppers that require puncture with a needle. It is unnecessary to place the client in a private room.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0794_q16",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is caring for a client receiving an albuterol/ipratropium nebulized breathing treatment. Which report from the client would the nurse note as an expected side effect of this combination medication?",
+   "options": [
+    "“I feel as though my heart is racing.”",
+    "“I feel more bloated than usual.”",
+    "“My eyes have been watering lately.”",
+    "“I haven’t had a bowel movement in 4 days.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Albuterol/ipratropium is a combination agent— one is a β2-adrenergic agonist and the other is an anticholinergic medication. In combination they produce an overall bronchodilation effect. Common side and adverse effects include headache, dizziness, dry mouth, tremors, nervousness, and tachycardia. Therefore, option 1 is correct. Options 2, 3, and 4 are not specifically associated with this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0232_q10",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who has had abdominal surgery complains of feeling as though “something gave way” in the incisional site. The nurse removes the dressing and notes the presence of a loop of bowel protruding through the incision. Which interventions would the nurse take? Select all that apply.",
+   "options": [
+    "Contact the surgeon.",
+    "Instruct the client to remain quiet.",
+    "Prepare the client for wound closure.",
+    "Document the findings and actions taken.",
+    "Place a sterile saline dressing and ice packs over the wound.",
+    "Place the client in a supine position without a pillow under the head."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "Wound dehiscence is the separation of the wound edges. Wound evisceration is protrusion of the internal organs through an incision. If wound dehiscence or evisceration occurs, the nurse would call for help, stay with the client, ask another nurse to contact the surgeon, and obtain needed supplies to care for the client. The nurse places the client in a low- Fowler’s position, and the client is kept quiet and instructed not to cough. Protruding organs are covered with a sterile saline dressing. Ice is not applied because of its vasoconstrictive effect. The treatment for evisceration is usually immediate wound closure under local or general anesthesia. The nurse also documents the findings and actions taken.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0501_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is caring for a child after a tonsillectomy. The nurse monitors the child, knowing that which finding indicates the child is bleeding?",
+   "options": [
+    "Frequent swallowing",
+    "A decreased pulse rate",
+    "Complaints of discomfort",
+    "An elevation in blood pressure"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Frequent swallowing, restlessness, a fast and thready pulse, and vomiting bright red blood are signs of bleeding. An elevated blood pressure and complaints of discomfort are not indications of bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0644_q24",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The community health nurse is instructing a group of young clients about breast self-examination. The nurse would instruct the clients to perform the examination at which time?",
+   "options": [
+    "At the onset of menstruation",
+    "Every month during ovulation",
+    "Weekly at the same time of day",
+    "One week after menstruation begins"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The breast self-examination needs to be performed regularly, 7 days after the onset of the menstrual period. Performing the examination weekly is not recommended. At the onset of menstruation and during ovulation, hormonal changes occur that may alter breast tissue.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.5"
+  },
+  {
+   "id": "saunders_p0166_q06",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to instruct a client with hypertension on the importance of choosing foods low in sodium. The nurse would plan to teach the client to limit intake of which food?",
+   "options": [
+    "Apples",
+    "Bananas",
+    "Smoked salami",
+    "Steamed vegetables"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Smoked foods are high in sodium, which is noted in the correct option. The remaining options are fruits and vegetables, which are low in sodium.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 166,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0069_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is caring for a client in the emergency department who presents with a complaint of fatigue and shortness of breath. Which physical assessment finding, if noted by the nurse, warrants a need for follow-up?",
+   "options": [
+    "Reddened sclera of the eyes",
+    "Dry flaking noted on the scalp",
+    "A reddish-purple mark on the neck",
+    "A scaly rash noted on the elbows and knees"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client in this question must be screened for abuse. Battered persons experience bruises, particularly around the eyes, red or purple marks on the neck, sprained or broken wrists, chronic fatigue, shortness of breath, muscle tension, involuntary shaking, changes in eating and sleeping, sexual dysfunction, and fertility issues. Mental health problems can also arise, including post-traumatic stress disorder, nightmares, anxiety, uncontrollable thoughts, depression, low self-esteem, and alcohol and drug abuse. Reddened sclera, a dry rash on the elbows, and flaking of the scalp do not pose an indication of abuse.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0068_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse working in a correctional facility is caring for a new prisoner. The client asks about health risks associated with living in a prison. How would the nurse respond?",
+   "options": [
+    "“Health care is very limited in the prison setting.”",
+    "“Living in a prison isn’t different than living at home.”",
+    "“Living in a prison can predispose a person to different health conditions.”",
+    "“Living in a prison is similar to living in a condominium complex or dormitory.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The environment of a prison predisposes a person to different health conditions, such as tuberculosis, sexually transmitted infections, or other infectious diseases. Option 1 does not address the client’s question. Options 2 and 4 convey incorrect information.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 68,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.6"
+  },
+  {
+   "id": "saunders_p0275_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse notes that a 6-year-old child does not recognize that objects exist when the objects are outside of the visual field. Based on this observation, which action would the nurse take?",
+   "options": [
+    "Report the observation to the pediatrician.",
+    "Move the objects in the child’s direct field of vision.",
+    "Teach the child how to visually scan the environment.",
+    "Provide additional lighting for the child during play activities."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "According to Jean Piaget’s theory of cognitive development, it is normal for the infant or toddler not to recognize that objects continue to be in existence if out of the visual field; however, this is abnormal for the 6-year-old. If a 6-year-old child does not recognize that objects still exist even when outside the visual field, the child is not progressing normally through the developmental stages. The nurse would report this finding to the pediatrician so that both medical and psychosocial follow-up can be initiated. Options 2, 3, and 4 delay necessary follow-up and treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0706_q12",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse would tell the client who is taking levothyroxine to notify the primary health care provider (PHCP) if which problem occurs?",
+   "options": [
+    "Fatigue",
+    "Tremors",
+    "Cold intolerance",
+    "Excessively dry skin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Excessive doses of levothyroxine can produce signs and symptoms of hyperthyroidism. These include tachycardia, chest pain, tremors, nervousness, insomnia, hyperthermia, extreme heat intolerance, and sweating. The client would be instructed to notify the PHCP if these occur. Options 1, 3, and 4 are signs of hypothyroidism.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0891_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is collecting data from a client. Which symptom described by the client is characteristic of an early symptom of benign prostatic hyperplasia?",
+   "options": [
+    "Nocturia",
+    "Scrotal edema",
+    "Occasional constipation",
+    "Decreased force in the stream of urine"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Decreased force in the stream of urine is an early symptom of benign prostatic hyperplasia. The stream later becomes weak and dribbling. The client then may develop hematuria, frequency, urgency, urge incontinence, and nocturia. If untreated, complete obstruction and urinary retention can occur. Constipation or scrotal edema is not associated with benign prostatic hyperplasia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

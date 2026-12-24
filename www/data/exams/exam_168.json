@@ -1,0 +1,483 @@
+{
+ "id": "exam_168",
+ "title": "Study PDF Practice Set 46",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0955_q3",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Subarachnoid Hemorrhage",
+   "stem": "A nurse is triaging several clients with headache complaints. Which client is the highest priority?",
+   "options": [
+    "A client with severe epigastric pain radiating to the back after an alcohol binge.",
+    "A client with gout and severe joint pain.",
+    "A client with an abrupt onset of the worst headache of their life.",
+    "A client with a migraine headache similar to previous episodes."
+   ],
+   "rationale": "A subarachnoid hemorrhage is an emergent, serious presentation often described as the worst headache of my life, with abrupt onset and high mortality from recurrent bleeding. The other conditions are serious but not the highest priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 958
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0811_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "heparin-induced thrombocytopenia type II",
+   "stem": "A client receiving heparin has a platelet count that has dropped more than fifty percent from baseline. Which action is most important?",
+   "options": [
+    "Discontinue heparin and notify the health care provider.",
+    "Give vitamin K to reverse the anticoagulant effect.",
+    "Continue heparin and monitor platelets daily.",
+    "Administer a platelet transfusion immediately."
+   ],
+   "rationale": "A platelet drop of more than fifty percent from baseline indicates type II heparin-induced thrombocytopenia, which requires discontinuing heparin. Continuing heparin, transfusing platelets, or giving vitamin K are not the appropriate responses based on the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 811
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:14"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0434_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "renal calculi",
+   "stem": "A client with a kidney stone reports sudden severe flank pain and nausea. Which intervention should the nurse include in the plan of care?",
+   "options": [
+    "Apply ice packs directly to the flank for pain relief.",
+    "Restrict oral fluids to one liter per day.",
+    "Massage the flank area to relieve renal colic.",
+    "Encourage ambulation to facilitate stone passage."
+   ],
+   "rationale": "Ambulation is encouraged to help facilitate the passage of calculi. Flank massage should not be performed because it can worsen renal colic. Fluid restriction is not supported, and rehydration up to three liters per day is used unless contraindicated.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 434
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0421_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "peritoneal dialysis infection prevention",
+   "stem": "A nurse is caring for a client receiving peritoneal dialysis. Which actions help prevent infection? Select all that apply.",
+   "options": [
+    "Maintain asepsis during catheter connections",
+    "Attach dialysate bags using clean technique only",
+    "Report cloudy effluent to the provider",
+    "Document effluent characteristics as the sole priority",
+    "Use sterile technique when spiking dialysate bags"
+   ],
+   "rationale": "Sterile technique during spiking, attaching, and catheter connections prevents contamination and infection. Cloudy effluent should be reported because it may indicate peritonitis. Clean technique alone is insufficient, and documentation never replaces asepsis as the priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 424
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:23"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0951_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Signs of hemodynamic instability in GI bleeding",
+   "stem": "A nurse is monitoring a client with alcoholic cirrhosis and possible esophageal variceal bleeding. Which findings indicate hemodynamic instability? Select all that apply.",
+   "options": [
+    "Warm, flushed skin.",
+    "Pallor.",
+    "Peripheral vasoconstriction.",
+    "Hypotension.",
+    "Decreased urine output."
+   ],
+   "rationale": "Hypotension, decreased urine output, peripheral vasoconstriction, and pallor are listed signs of hemodynamic instability that require close monitoring and provider notification. Warm, flushed skin is not listed as a sign of hemodynamic instability in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 952
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "studypdf_guide_0778_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Warfarin bleeding risk",
+   "stem": "A client takes warfarin. Which items should the client avoid or stop using? Select all that apply.",
+   "options": [
+    "Alcohol",
+    "Aspirin",
+    "NSAIDs",
+    "Vitamin C",
+    "Acetaminophen"
+   ],
+   "rationale": "Aspirin, alcohol, and NSAIDs increase bleeding risk during warfarin therapy and should be avoided. The source does not identify acetaminophen or vitamin C as items the client must avoid.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 781
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0760_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Opioid Sedation",
+   "stem": "An adult postoperative client becomes difficult to awaken after IV hydromorphone. Which nursing action is priority?",
+   "options": [
+    "Encourage the client to walk to the bathroom",
+    "Administer a sedating medication for comfort",
+    "Withhold additional narcotics and reassess the client",
+    "Give another narcotic dose"
+   ],
+   "rationale": "Hard-to-arouse sedation signals possible respiratory depression, so another narcotic could worsen the risk. The client should not walk alone, and giving more sedation is inappropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 762
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0052_q3",
+   "type": "ordered_response",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "fire extinguisher use",
+   "stem": "A small fire starts in a client's room. The nurse obtains a fire extinguisher. Place the steps for operating the extinguisher in the correct order.",
+   "options": [
+    "Pull the pin on the handle to release the extinguisher's locking mechanism.",
+    "Aim the spray at the base of the fire.",
+    "Sweep the spray from side to side until the fire is extinguished.",
+    "Squeeze the handle to release the contents or extinguishing agent."
+   ],
+   "rationale": "The PASS sequence guides safe extinguisher use: pull the pin first, aim at the base, squeeze the handle, then sweep side to side until the fire is out. This order follows the source steps exactly.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 54
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    2
+   ],
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0002_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Hospice nutrition",
+   "stem": "A hospice client has anorexia and declines a meal, stating a desire to rest. What should the nurse do?",
+   "options": [
+    "Begin enteral feeding without discussion.",
+    "Insist that the client eat for strength.",
+    "Remove preferred foods from the plan.",
+    "Respect the client's decision to refuse food."
+   ],
+   "rationale": "The client should be allowed to refuse food and drink. Involving the client in preferred choices and comfort measures is appropriate, while forcing intake or removing autonomy does not support hospice goals.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 7
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:50:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "studypdf_guide_0530_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Dehydration signs",
+   "stem": "A nurse assesses an infant with vomiting and diarrhea. Which finding indicates severe dehydration?",
+   "options": [
+    "Moist mucous membranes",
+    "Increased wet diapers",
+    "Brisk capillary refill",
+    "Lethargy"
+   ],
+   "rationale": "Lethargy is a sign of severe dehydration. Increased wet diapers and moist mucous membranes suggest adequate hydration, while brisk capillary refill is not listed as a sign of severe dehydration.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 531
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0649_q2",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Newborn hypoglycemia management",
+   "stem": "A newborn is symptomatic with hypoglycemia and blood glucose remains low after feeding. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Give plain water orally",
+    "Notify the health care provider",
+    "Continue monitoring without intervention",
+    "Withhold all feedings",
+    "Prepare to administer IV glucose"
+   ],
+   "rationale": "A symptomatic newborn with persistent low blood glucose after feeding requires provider notification and preparation for IV glucose. Withholding feedings, giving plain water, or only monitoring would not treat the condition.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 653
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    4
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0177_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Synchronized Cardioversion",
+   "stem": "A nurse prepares to perform synchronized cardioversion on a client with supraventricular tachycardia and a pulse. Which action is essential before delivering the shock?",
+   "options": [
+    "Ensure the defibrillator sync feature is enabled",
+    "Disable the sync feature to allow asynchronous delivery",
+    "Deliver the shock during the T wave of the QRS complex",
+    "Wait until the client loses a pulse before shocking"
+   ],
+   "rationale": "The sync feature times the shock to the R wave when the ventricles depolarize. Disabling sync or shocking during the T wave can cause R-on-T phenomenon and lethal ventricular fibrillation. Synchronized cardioversion is for tachyarrhythmias with a pulse, so waiting for pulselessness is incorrect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 180
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "studypdf_guide_0425_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Medication management before hemodialysis",
+   "stem": "A client is scheduled for hemodialysis. Which medication is most appropriate for the nurse to hold before the treatment?",
+   "options": [
+    "Phosphate binder",
+    "Scheduled lispro",
+    "Vitamin E",
+    "Prescribed antihypertensive"
+   ],
+   "rationale": "Antihypertensives are commonly held before dialysis to prevent hypotension from fluid removal. Phosphate binders remain needed for phosphate absorption control, lispro may be given with scheduled meals, and vitamin E is fat-soluble and not affected by dialysis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 426
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0196_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Diabetic foot care",
+   "stem": "A nurse is teaching a client with diabetes mellitus about foot care. Which client statement indicates understanding of the teaching?",
+   "options": [
+    "I will walk barefoot at home to let my feet breathe.",
+    "I will trim my corns and calluses with nail scissors.",
+    "I will wear clean cotton socks with well-fitting leather shoes.",
+    "I will use a heating pad to warm my feet before bed."
+   ],
+   "rationale": "Cotton socks absorb moisture and well-fitting leather shoes protect against injury, which matches source guidance. Walking barefoot can cause unnoticed injury due to neuropathy. Heating pads can cause burns because the client may not feel temperature. Self-treating corns and calluses can lead to infection and should be reported to the provider instead.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 196
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_1005_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Cardiac catheterization",
+   "stem": "One hour after cardiac catheterization, a client reports back pain. What is the priority nursing action?",
+   "options": [
+    "Document the finding and continue routine monitoring",
+    "Encourage the client to ambulate",
+    "Assess for possible retroperitoneal bleeding",
+    "Administer a prescribed analgesic"
+   ],
+   "rationale": "Back pain after cardiac catheterization may indicate retroperitoneal bleeding, especially with tachycardia and hypotension. This requires immediate assessment rather than routine monitoring, ambulation, or analgesia first.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1010
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.5"
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "id": "exam_116",
+ "title": "Web Practice Set 16",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_68ad0dae03699b",
+   "type": "single_choice",
+   "stem": "An infant is born prematurely at 32 weeks gestation. Which reflex is most likely to be underdeveloped, potentially interfering with oral feeding?",
+   "options": [
+    "Suck-swallow-breathe coordination",
+    "Moro reflex",
+    "Grasp reflex",
+    "Babinski reflex"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The coordination of sucking, swallowing, and breathing typically matures around 34 weeks gestation. Premature infants often require tube feeding until this skill is acquired.",
+   "topic": "HOSA Nutrition: Infant Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:29",
+    "original_correct_text": "Suck-swallow-breathe coordination",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_f3defb3747c2f2",
+   "type": "single_choice",
+   "stem": "A 4-year-old child consumes a strict vegan diet. Which vitamin supplement is absolutely essential to prevent neurological damage?",
+   "options": [
+    "Vitamin C",
+    "Vitamin E",
+    "Folate",
+    "Vitamin B12"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Vitamin B12 is found naturally only in animal products. Strict vegans of any age require supplementation or fortified foods to prevent nerve damage and anemia.",
+   "topic": "HOSA Nutrition: Childhood Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:30",
+    "original_correct_text": "Vitamin B12",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_27e8d6d7f6dcde",
+   "type": "single_choice",
+   "stem": "Social isolation in the elderly often leads to poor nutritional intake. Which community-based program specifically addresses this by delivering prepared meals to homebound seniors?",
+   "options": [
+    "Head Start",
+    "EFNEP",
+    "Meals on Wheels",
+    "School Breakfast Program"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Meals on Wheels is a well-known program that provides home-delivered meals to seniors who are unable to shop or cook, addressing both nutrition and isolation.",
+   "topic": "HOSA Nutrition: Elderly Nutrition",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:31",
+    "original_correct_text": "Meals on Wheels",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "1.16"
+  },
+  {
+   "id": "web_samkarya_8ed9ad36e79a26",
+   "type": "single_choice",
+   "stem": "Menopause is associated with a rapid decline in estrogen, which accelerates bone loss. What is the recommended daily calcium intake for women over age 50?",
+   "options": [
+    "1000 mg",
+    "1200 mg",
+    "2000 mg",
+    "800 mg"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The RDA for calcium increases from 1000 mg to 1200 mg for women > 50 years to mitigate post-menopausal bone loss.",
+   "topic": "HOSA Nutrition: Adulthood Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:32",
+    "original_correct_text": "1200 mg",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "web_samkarya_ca104be8088ae0",
+   "type": "single_choice",
+   "stem": "Which of the following is considered the 'Gold Standard' for diagnosing food allergies in children, although it is done under medical supervision?",
+   "options": [
+    "Skin Prick Test",
+    "Elimination Diet",
+    "Double-blind, placebo-controlled food challenge",
+    "RAST blood test"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The double-blind, placebo-controlled food challenge is the most definitive way to diagnose a food allergy, removing bias.",
+   "topic": "HOSA Nutrition: Childhood Nutrition",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:33",
+    "original_correct_text": "Double-blind, placebo-controlled food challenge",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "web_samkarya_bf910aa94adf7d",
+   "type": "single_choice",
+   "stem": "Xerostomia is a common condition in the elderly, often caused by medications. How does it impact nutritional status?",
+   "options": [
+    "It improves taste acuity",
+    "It causes difficulty chewing and swallowing due to dry mouth",
+    "It increases appetite significantly",
+    "It enhances stomach acid production"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Xerostomia (dry mouth) reduces saliva, which is needed for lubricating food (bolus formation) and initial digestion, making eating difficult and reducing intake.",
+   "topic": "HOSA Nutrition: Elderly Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:34",
+    "original_correct_text": "It causes difficulty chewing and swallowing due to dry mouth",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_a5a7904da87356",
+   "type": "single_choice",
+   "stem": "Which food borne illness is of particular concern for pregnant women because it can cross the placenta and cause spontaneous abortion or stillbirth? (Often associated with soft cheeses and deli meats)",
+   "options": [
+    "Salmonella",
+    "E. coli",
+    "Norovirus",
+    "Listeriosis"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "*Listeria monocytogenes* can cross the placental barrier and cause severe fetal harm. Pregnant women are advised to avoid unpasteurized cheeses and heat deli meats.",
+   "topic": "HOSA Nutrition: Maternal Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:35",
+    "original_correct_text": "Listeriosis",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_ac581b40ab94d8",
+   "type": "single_choice",
+   "stem": "Breast milk is considered 'dynamic' because:",
+   "options": [
+    "Its composition changes during a feed (foremilk vs hindmilk) and over time to meet the infant's needs",
+    "Its composition remains exactly the same from birth to weaning",
+    "It is always identical between different mothers",
+    "It contains only water and lactose"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Breast milk changes from colostrum to mature milk, and during a single feed (foremilk is watery, hindmilk is fat-rich), adapting to the baby's hydration and energy needs.",
+   "topic": "HOSA Nutrition: Infant Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:36",
+    "original_correct_text": "Its composition changes during a feed (foremilk vs hindmilk) and over time to meet the infant's needs",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_809389f39e0359",
+   "type": "single_choice",
+   "stem": "Which of the following enzymes is primarily responsible for the initial chemical digestion of carbohydrates in the mouth?",
+   "options": [
+    "Trypsin",
+    "Lingual lipase",
+    "Pepsin",
+    "Salivary amylase"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Salivary amylase (ptyalin) initiates the hydrolysis of starch into shorter polysaccharides and maltose in the mouth. Source: Roth, Nutrition and Diet Therapy.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:1",
+    "original_correct_text": "Salivary amylase",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_63eda32710c259",
+   "type": "single_choice",
+   "stem": "A patient with severe liver disease may have difficulty digesting fats primarily due to a lack of which substance?",
+   "options": [
+    "Bile",
+    "Insulin",
+    "Lipase",
+    "Amylase"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The liver produces bile, which is stored in the gallbladder and is essential for the emulsification of fats, making them accessible to lipases.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:2",
+    "original_correct_text": "Bile",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_3f0fe40594a046",
+   "type": "single_choice",
+   "stem": "Which segment of the small intestine is the primary site for the absorption of most nutrients, including vitamins and minerals?",
+   "options": [
+    "Jejunum",
+    "Ileum",
+    "Duodenum",
+    "Cecum"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The jejunum is the middle section of the small intestine where the majority of nutrient absorption occurs. The ileum absorbs Vitamin B12 and bile salts.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:3",
+    "original_correct_text": "Jejunum",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_fdf665309c3b3c",
+   "type": "single_choice",
+   "stem": "During digestion, the pancreas secretes bicarbonate ions into the duodenum. What is the primary function of this secretion?",
+   "options": [
+    "To break down proteins",
+    "To activate pepsinogen",
+    "To emulsify lipids",
+    "To neutralize acidic chyme"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Bicarbonate neutralizes the acidic chyme arriving from the stomach, creating a neutral or slightly alkaline environment necessary for pancreatic enzymes to function.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:4",
+    "original_correct_text": "To neutralize acidic chyme",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_d864b57429a1b1",
+   "type": "single_choice",
+   "stem": "Which transport mechanism requires energy (ATP) to move nutrients like glucose and amino acids against their concentration gradient into the intestinal cells?",
+   "options": [
+    "Simple diffusion",
+    "Facilitated diffusion",
+    "Active transport",
+    "Osmosis"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Active transport requires energy in the form of ATP to move substances against a concentration gradient, which is how glucose and amino acids are often absorbed.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:5",
+    "original_correct_text": "Active transport",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_520616010e18cf",
+   "type": "single_choice",
+   "stem": "Which hormone is stimulated by the presence of fat in the small intestine and triggers the release of bile from the gallbladder?",
+   "options": [
+    "Gastrin",
+    "Cholecystokinin (CCK)",
+    "Ghrelin",
+    "Secretin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "CCK is released by the duodenal mucosa in response to fat and protein; it stimulates the gallbladder to contract and release bile.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:6",
+    "original_correct_text": "Cholecystokinin (CCK)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_e0de126a1e51b9",
+   "type": "single_choice",
+   "stem": "Following absorption, water-soluble nutrients such as monosaccharides and amino acids enter the portal circulation and travel directly to which organ?",
+   "options": [
+    "Heart",
+    "Liver",
+    "Lymphatic system",
+    "Kidneys"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Water-soluble nutrients are transported via the hepatic portal vein to the liver for processing before entering general circulation.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:7",
+    "original_correct_text": "Liver",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

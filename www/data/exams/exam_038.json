@@ -1,0 +1,422 @@
+{
+ "id": "exam_038",
+ "title": "Saunders Practice Set 38",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0644_q23",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "As part of chemotherapy education, the nurse teaches a client about the risk for bleeding and self-care during the period of greatest bone marrow suppression (the nadir). The nurse understands that further teaching is needed if the client makes which statement?",
+   "options": [
+    "“I should avoid blowing my nose.”",
+    "“I may need a platelet transfusion if my platelet count is too low.”",
+    "“I’m going to take aspirin for my headache as soon as I get home.”",
+    "“I will count the number of pads and tampons I use when menstruating.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "During the period of greatest bone marrow suppression (the nadir), the platelet count may be low, less than 20,000 cells mm3 (20.0 × 109/L). The correct option describes an incorrect statement by the client. Aspirin and nonsteroidal antiinflammatory drugs and products that contain aspirin need to be avoided because of their antiplatelet activity. Options 1, 2, and 4 are correct statements by the client to prevent and monitor bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 23
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0264_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "Thenurseisteachingaclientwithaurinarystomaabout how to change the collection bag and appliance at home. Which of the following client statements indicates an understanding of the procedure?",
+   "options": [
+    "“The stoma needs to be cleaned with only water.”",
+    "“The best time to change the appliance is at night.”",
+    "“The pouch needs to be changed every 5 to 7 days.”",
+    "“I’ll cut the skin barrier 10 millimeters larger than the stoma.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Clients with urinary diversions need to be educated on the proper care of the urinary stoma. An appliance with an attached collection bag is placed over the stoma to collect urine. The most ideal time to change the appliance is in the morning, not at night. The stoma needs to be cleaned with both nonresidue soap and water, not just water. The skin barrier needs to be cut no more than 3 millimeters larger than the stoma to prevent urine leakage and irritation of the exposed skin. The pouch needs to be changed every 5 to 7 days. Therefore, option 3 indicates client understanding of the procedure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 264,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0835_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse in a medical unit is caring for a client with heart failure. The client suddenly develops extreme dyspnea, tachycardia, and lung crackles. The nurse immediately asks another nurse to contact the primary health care provider and prepares to implement which priority interventions? Select all that apply.",
+   "options": [
+    "Administering oxygen",
+    "Inserting a Foley catheter",
+    "Administering furosemide",
+    "Administering morphine sulfate intravenously",
+    "Transporting the client to the coronary care unit",
+    "Placing the client in a low-Fowler’s side-lying position"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "Extreme dyspnea, tachycardia, and lung crackles in a client with heart failure indicate pulmonary edema, a life-threatening event. In pulmonary edema, the left ventricle fails to eject sufficient blood, and pressure increases in the lungs because of the accumulated blood. Oxygen is always prescribed, and the client is placed in a high-Fowler’s position to ease the work of breathing. Furosemide, a rapid-acting diuretic, will eliminate accumulated fluid. A Foley catheter is inserted to measure output accurately. Intravenously administered morphine sulfate reduces venous return (preload), decreases anxiety, and also reduces the work of breathing. Transporting the client to the coronary care unit is not a priority intervention. In fact, this may not be necessary at all if the client’s response to treatment is successful.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0705_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The primary health care provider (PHCP) prescribes semaglutide for a client with type 1 diabetes mellitus who takes insulin. The nurse would plan to take which most appropriate intervention?",
+   "options": [
+    "Withhold the medication and call the PHCP, questioning the prescription for the client.",
+    "Teach the client about the signs and symptoms of hypoglycemia and hyperglycemia.",
+    "Monitor the client for gastrointestinal side effects after administering the medication.",
+    "Withdraw the insulin from the prefilled pen into an insulin syringe to prepare for administration."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Semaglutide is a glucagon-like peptide-1 agonist used for type 2 diabetes mellitus only. It is not recommended for clients with type 1 diabetes. Hence the nurse would withhold the medication and question the PHCP regarding this prescription. Although options 2 and 3 are correct statements about the medication, in this situation the medication would not be administered. The medication is packaged in prefilled pens ready for injection without the need for drawing it up into another syringe.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 705,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0927_q17",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is preparing to test the visual acuity of a client, using a Snellen chart. Which identifies the accurate procedure for this visual acuity test?",
+   "options": [
+    "The right eye is tested, followed by the left eye, and then both eyes are tested.",
+    "Both eyes are assessed together, followed by an assessment of the right eye and then the left eye.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the largest line on the chart.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the line that can be read 200 feet (60 meters) away by an individual with unimpaired vision."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Visual acuity is assessed in one eye at a time, and then in both eyes together, with the client comfortably standing or sitting. The right eye is tested with the left eye covered; then the left eye is tested with the right eye covered. Both eyes are then tested together. Visual acuity is measured with or without corrective lenses, and the client stands at a distance of 20 feet (6 meters) from the chart.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0358_q10",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The clinic nurse is performing a psychosocial assessment of a client who is pregnant. Which assessment findings indicate to the nurse that the client is a t risk for contracting human immunodeficiency virus (HIV)? Select all that apply.",
+   "options": [
+    "The client has a history of intravenous drug use.",
+    "The client has a significant other who is heterosexual.",
+    "The client has a history of sexually transmitted infections.",
+    "The client has had one sexual partner for the past 10 years.",
+    "The client has a previous history of gestational diabetes mellitus."
+   ],
+   "correct_indices": [
+    0,
+    2
+   ],
+   "rationale": "HIV is transmitted by intimate sexual contact and the exchange of body fluids, exposure to infected blood, and passage from an infected birthing parent to the fetus. Clients who fall into the high-risk category for HIV infection include individuals who have used intravenous drugs, individuals who experience persistent and recurrent sexually transmitted infections, and individuals who have a history of multiple sexual partners. Gestational diabetes mellitus does not predispose the client to HIV. A client with a heterosexual partner, particularly a client who has had only one sexual partner in 10 years, does not have a high risk for contracting HIV.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.6"
+  },
+  {
+   "id": "saunders_p0392_q10",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring the amount of lochia drainage in a client who is 2 hours postpartum and notes that the client has saturated a perineal pad in 15 minutes. What action would the nurse take initially?",
+   "options": [
+    "Document the finding.",
+    "Encourage the client to ambulate.",
+    "Encourage the client to increase fluid intake.",
+    "Contact the obstetrician (OB) to report this finding."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Lochia is the discharge from the uterus in the postpartum period; it consists of blood from the vessels of the placental site and debris from the decidua. The following can be used as a guide to determine the amount of flow: scant = less than 2.5 cm (<1 inch) on menstrual pad in 1 hour; light = less than 10 cm (<4 inches) on menstrual pad in 1 hour; moderate = less than 15 cm (<6 inches) on menstrual pad in 1 hour; heavy = saturated menstrual pad in 1 hour; and excessive = menstrual pad saturated in 15 minutes. If the client is experiencing excessive bleeding, the nurse would contact the OB in the event that postpartum hemorrhage is occurring. It may be appropriate to encourage increased fluid intake, but this is not the initial action. It is not appropriate to encourage ambulation at this time. Documentation should occur once the client has been stabilized.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 392,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0836_q15",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is evaluating a client’s response to cardioversion. Which assessment would be the priority?",
+   "options": [
+    "Blood pressure",
+    "Airway patency",
+    "Oxygen flow rate",
+    "Level of consciousness"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Nursing responsibilities after cardioversion include maintenance first of a patent airway, and then oxygen administration, assessment of vital signs and level of consciousness, and dysrhythmia detection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0297_q15",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A child is receiving a series of the hepatitis B vaccine and arrives at the clinic with his parent for the second dose. Before administering the vaccine, the nurse would ask the child and parent about a history of a severe allergy to which substance?",
+   "options": [
+    "Eggs",
+    "Penicillin",
+    "Sulfonamides",
+    "A previous dose of hepatitis B vaccine or component"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A contraindication to receiving the hepatitis B vaccine is a previous anaphylactic reaction to a previous dose of hepatitis B vaccine or to a component (aluminum hydroxide or yeast protein) of the vaccine. An allergy to eggs, penicillin, or sulfonamides is unrelated to the contraindication to receiving this vaccine.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 297,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1192_q05",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is brought to the emergency department with partial-thickness burns to the face, neck, arms, and chest after trying to put out a car fire. The nurse needs to implement which nursing actions for this client? Select all that apply.",
+   "options": [
+    "Restrict fluids.",
+    "Assess for airway patency.",
+    "Administer oxygen as prescribed.",
+    "Place a cooling blanket on the client.",
+    "Elevate extremities if no fractures are present.",
+    "Prepare to give oral pain medication as pre-"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "The primary goal for a burn injury is to maintain a patent airway, administer intravenous (IV) fluids to prevent hypovolemic shock, and preserve vital organ functioning. Therefore, the priority actions are to assess for airway patency and maintain a patent airway. The nurse then prepares to administer oxygen. Oxygen is necessary to perfuse vital tissues and organs. An IV line should be obtained and fluid resuscitation started. The extremities are elevated to assist in preventing shock and decrease fluid moving to the extremities, especially in the burn-injured upper extremities. The client is kept warm, because the loss of skin integrity causes heat loss. The client is placed on NPO (nothing by mouth) status because of the altered gastrointestinal function that occurs as a result of a burn injury.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0445_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A topical corticosteroid is prescribed by the pediatrician for a child with contact dermatitis (eczema). Which instruction would the nurse give the parent about applying the cream?",
+   "options": [
+    "Apply the cream over the entire body.",
+    "Apply a thick layer of cream to affected areas only.",
+    "Avoid cleansing the area before application of the cream.",
+    "Apply a thin layer of cream and rub it into the area thoroughly."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Contact dermatitis is a superficial inflammatory process involving primarily the epidermis. A topical corticosteroid may be prescribed and would be applied sparingly (thin layer) and rubbed into the area thoroughly. The affected area would be cleaned gently before application. A topical corticosteroid would not be applied over extensive areas. Systemic absorption is more likely to occur with extensive application.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 445,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0492_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "An infant has just returned to the nursing unit after surgical repair of a cleft lip on the right side. The nurse would place the infant in which best position at this time?",
+   "options": [
+    "Prone position",
+    "On the stomach",
+    "Left lateral position",
+    "Right lateral position"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A cleft lip is a congenital anomaly that occurs as a result of failure of soft tissue or bony structure to fuse during embryonic development. After cleft lip repair, the nurse avoids positioning an infant on the side of the repair or in the prone position, because these positions can cause rubbing of the surgical site on the mattress. The nurse positions the infant on the side opposite the repair or on the back upright and positions the infant to prevent airway obstruction by secretions, blood, or the tongue. From the options provided, placing the infant on the left side immediately after surgery is best to prevent the risk of aspiration if the infant vomits.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0904_q11",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Tacrolimus is prescribed for a client who underwent a kidney transplant. Which instruction would the nurse include when teaching the client about this medication?",
+   "options": [
+    "Eat at frequent intervals to avoid hypoglycemia.",
+    "Take the medication with a full glass of grapefruit juice.",
+    "Change positions carefully due to risk of orthostatic hypotension.",
+    "Take the oral medication every 12 hours at the same times every day."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Tacrolimus is a potent immunosuppressant used to prevent organ rejection in transplant clients. It is important that the medication be taken at 12-hour intervals to maintain a stable blood level to prevent organ rejection. Adverse effects include hyperglycemia and hypertension, so the client does not eat frequently to avoid hypoglycemia or use precautions to avoid orthostatic hypotension. Tacrolimus is metabolized through the cytochrome P450 system, so grapefruit juice is not allowed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0124_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Which client is at risk for the development of a sodium level at 130 mEq/L (130 mmol/L)?",
+   "options": [
+    "The client who is taking diuretics",
+    "The client with hyperaldosteronism",
+    "The client with Cushing’s syndrome",
+    "The client who is taking corticosteroids"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum sodium level is 135 to 145 mEq/L (135 to 145 mmol/L). A serum sodium level of 130 mEq/L (130 mmol/L) indicates hyponatremia. Hyponatremia can occur in the client taking diuretics. The client taking corticosteroids and the client with hyperaldosteronism or Cushing’s syndrome are at risk for hypernatremia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0927_q18",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Management of Care",
+   "stem": "A client’s vision is tested with a Snellen chart. The results of the tests are documented as 20/60. What action would the nurse implement based on this finding?",
+   "options": [
+    "Provide the client with materials on legal blindness.",
+    "Instruct the client that glasses may be needed when driving.",
+    "Inform the client of where to purchase a white cane with a red tip.",
+    "Inform the client that it is best to sit near the back of the room when attending lectures."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vision that is 20/20 is normal—that is, the client is able to read from 20 feet (6 meters) what a person with normal vision can read from 20 feet (6 meters). A client with a visual acuity of 20/60 can only read at a distance of 20 feet (6 meters) what a person with normal vision can read at 60 feet (18 meters). With this vision, the client may need glasses while driving in order to read signs and to see far ahead. The client needs to be instructed to sit in the front of the room for lectures to aid in visualization. This is not considered to be legal blindness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.5"
+  }
+ ]
+}

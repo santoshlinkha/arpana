@@ -1,0 +1,420 @@
+{
+ "id": "exam_029",
+ "title": "Saunders Practice Set 29",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0518_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The clinic nurse reads the results of a tuberculin skin test (TST) on a 3-year-old child. The results indicate an area of induration measuring 10 mm . The nurse would interpret these results as which finding?",
+   "options": [
+    "Positive",
+    "Negative",
+    "Inconclusive",
+    "Definitive and requiring a repeat test"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Induration measuring 10 mm or more is considered to be a positive result in children younger than 4 years of age and in children with chronic illness or at high risk for exposure to tuberculosis. A reaction of 5 mm or more is considered to be a positive result for the highest risk groups, such as a child with an immunosuppressive condition or a child with human immunodeficiency virus (HIV) infection. A reaction of 15 mm or more is positive in children 4 years or older without any risk factors.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 518,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0321_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A 55-year-old client confides in the nurse about being concerned about sexual function. What is the nurse’s best response?",
+   "options": [
+    "“How often do you have sexual relations?”",
+    "“Please share with me more about your concerns.”",
+    "“You are still young and have nothing to be concerned about.”",
+    "“You should not have a decline in testosterone until you are in your 80s.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The nurse needs to establish trust when discussing sexual relationships. The nurse would open the conversation with broad statements to determine the true nature of the client’s concerns. The frequency of intercourse is not a relevant first question to establish trust. Testosterone declines with the aging process.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 321,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0336_q04",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A rubella titer result of a 1-day postpartum client is less than 1:8, and a rubella virus vaccine is prescribed to be administered before discharge. The nurse provides which information to the client about the vaccine? Select all that apply.",
+   "options": [
+    "Breast/chest-feeding needs to be stopped for 3 months.",
+    "Pregnancy needs to be avoided for 1 to 3 months.",
+    "The vaccine is administered by the subcutaneous route.",
+    "Exposure to immunosuppressed individuals needs to be avoided.",
+    "A hypersensitivity reaction can occur if the client has an allergy to eggs.",
+    "The area of the injection needs to be covered with a sterile gauze for 1 week."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "rationale": "Rubella vaccine is administered to those who have not had rubella or who are not serologically immune. The vaccine may be administered in the immediate postpartum period to prevent the possibility of contracting rubella in future pregnancies. The live attenuated rubella virus is not communicable in breast milk; Breast/chest-feeding does not need to be stopped. The client is counseled not to become pregnant for 1 to 3 months after immunization or as specified by the obstetrician because of a possible risk to a fetus from the live virus vaccine; the client must be using effective birth control at the time of the immunization. The client needs to avoid contact with immunosuppressed individuals because of their low immunity toward live viruses and because the virus is shed in the urine and other body fluids. The vaccine is administered by the subcutaneous route. A hypersensitivity reaction can occur if the client has an allergy to eggs because the vaccine is made from duck eggs. There is no useful or necessary reason for covering the area of the injection with a sterile gauze.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0965_q15",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is instituting seizure precautions for a client who is being admitted from the emergency department. Which measures would the nurse include in planning for the client’s safety? Select all that apply.",
+   "options": [
+    "Padding the side rails of the bed.",
+    "Placing an airway at the bedside.",
+    "Placing the bed in the high position.",
+    "Putting a padded tongue blade at the head of the bed.",
+    "Placing oxygen and suction equipment at the bedside.",
+    "Flushing the intravenous catheter to ensure that the site is patent."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "rationale": "Seizure precautions may vary from agency to agency, but they generally have some common features. Usually, an airway, oxygen, and suctioning equipment are kept available at the bedside. The side rails of the bed are padded, and the bed is kept in the lowest position. The client has an intravenous access in place to have a readily accessible route if antiseizure medications must be administered, and as part of the routine assessment the nurse would be checking patency of the catheter. The use of padded tongue blades is highly controversial, and they would not be kept at the bedside. Forcing a tongue blade into the mouth during a seizure more likely will harm the client who bites down during seizure activity. Risks include blocking the airway from improper placement, chipping the client’s teeth, and subsequent risk of aspirating tooth fragments. If the client has an aura before the seizure, it may give the nurse enough time to place an oral airway before seizure activity begins.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0737_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client has developed hepatitis A after eating contaminated oysters. The nurse assesses the client for which expected assessment finding?",
+   "options": [
+    "Malaise",
+    "Dark stools",
+    "Weight gain",
+    "Left upper quadrant discomfort"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hepatitis causes gastrointestinal symptoms such as anorexia, nausea, right upper quadrant discomfort, and weight loss. Fatigue and malaise are common. Stools will be light- or clay-colored if conjugated bilirubin is unable to flow out of the liver because of inflammation or obstruction of the bile ducts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0891_q16",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with severe back pain and hematuria is found to have hydronephrosis due to urolithiasis. The nurse anticipates that which treatment will be done to relieve the obstruction? Select all that apply.",
+   "options": [
+    "Peritoneal dialysis",
+    "Analysis of the urinary stone",
+    "Intravenous opioid analgesics",
+    "Insertion of a nephrostomy tube",
+    "Placement of a ureteral stent with ureteroscopy"
+   ],
+   "correct_indices": [
+    3,
+    4
+   ],
+   "rationale": "Urolithiasis is the condition that occurs when a stone forms in the urinary system. Hydronephrosis develops when the stone has blocked the ureter and urine backs up and dilates and damages the kidney. Priority treatment is to allow the urine to drain and relieve the obstruction in the ureter. This is accomplished by placement of a percutaneous nephrostomy tube to drain urine from the kidney and placement of a ureteral stent to keep the ureter open. Peritoneal dialysis is not needed, since the kidney is functioning. Stone analysis will be done later when the stone has been retrieved and analyzed. Opioid analgesics are necessary for pain relief but do not treat the obstruction.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1028_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client presents at the primary health care provider’s office with complaints of a ringlike rash on the upper leg. Which question would the nurse ask first?",
+   "options": [
+    "“Do you have any cats in your home?”",
+    "“Have you been camping in the last month?”",
+    "“Have you or close contacts had any flulike symptoms within the last few weeks?”",
+    "“Have you been in physical contact with anyone who has the same type of rash?”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The nurse would ask questions to assist in identifying a cause of Lyme disease, which is a multisystem infection that results from a bite by a tick carried by several species of deer. The rash from a tick bite can be a ringlike rash occurring 3 to 4 weeks after a bite and is commonly seen on the groin, buttocks, axillae, trunk, and upper arms or legs. Option 1 is referring to toxoplasmosis, which is caused by the inhalation of cysts from contaminated cat feces. Lyme disease cannot be transmitted from one person to another.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0501_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "After a tonsillectomy, the nurse reviews the surgeon’s postoperative prescriptions. Which prescription would the nurse question?",
+   "options": [
+    "Monitor for bleeding.",
+    "Suction every 2 hours.",
+    "Give no milk or milk products.",
+    "Give clear, cool liquids when awake and alert."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. After tonsillectomy, suction equipment needs to be available, but suctioning is not performed unless there is an airway obstruction because of the risk of trauma to the surgical site. Monitoring for bleeding is an important nursing intervention after any type of surgery. Milk and milk products are avoided initially because they coat the throat, cause the child to clear the throat, and increase the risk of bleeding. Clear, cool liquids are encouraged.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0383_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse in a birthing room is monitoring a client with dystocia for signs of fetal or maternal compromise. Which assessment finding would alert the nurse to a compromise?",
+   "options": [
+    "Maternal fatigue",
+    "Coordinated uterine contractions",
+    "Progressive changes in the cervix",
+    "Persistent nonreassuring fetal heart rate"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Signs of fetal or maternal compromise include a persistent, nonreassuring fetal heart rate, fetal acidosis, and the passage of meconium. Maternal fatigue and infection can occur if the labor is prolonged but do not indicate fetal or maternal compromise. Coordinated uterine contractions and progressive changes in the cervix are a reassuring pattern in labor.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0383_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "The nurse in a labor room is preparing to care for a client with hypertonic uterine contractions. The nurse is told that the client is experiencing uncoordinated contractions that are erratic in their frequency, duration, and intensity. What is the priority nursing action?",
+   "options": [
+    "Provide pain relief measures.",
+    "Prepare the client for an amniotomy.",
+    "Promote ambulation every 30 minutes.",
+    "Monitor the oxytocin infusion closely."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hypertonic uterine contractions are painful, occur frequently, and are uncoordinated. Management of hypertonic labor depends on the cause. Relief of pain is the primary intervention to promote a normal labor pattern. An amniotomy and oxytocin infusion are not treatment measures for hypertonic contractions; however, these treatments may be used in clients with hypotonic dysfunction. A client with hypertonic uterine contractions would not be encouraged to ambulate every 30 minutes but would be encouraged to rest.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0774_q14",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is taking the history of a client with occupational lung disease (silicosis). The nurse would ask the client whether the client wears which item during periods of exposure to silica particles?",
+   "options": [
+    "Mask",
+    "Gown",
+    "Gloves",
+    "Eye protection"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Silicosis results from chronic, excessive inhalation of particles of free crystalline silica dust. The client needs to wear a mask to limit inhalation of this substance, which can cause restrictive lung disease after years of exposure. Options 2, 3, and 4 are not necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0751_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with gastroenteritis has an as-needed prescription for ondansetron. For which condition(s) would the nurse administer this medication?",
+   "options": [
+    "Paralytic ileus",
+    "Incisional pain",
+    "Urinary retention",
+    "Nausea and vomiting"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Ondansetron is an antiemetic used to treat postoperative nausea and vomiting, as well as nausea and vomiting associated with chemotherapy. The other options are incorrect reasons for administering this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p1088_q09",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The spouse of a client admitted to the mental health unit for alcohol withdrawal says to the nurse, “I need to get out of this bad situation.” Which is the most helpful response by the nurse?",
+   "options": [
+    "“Why don’t you tell your spouse about this?”",
+    "“What do you find difficult about this situation?”",
+    "“This is not the best time to make that decision.”",
+    "“I agree with you. You should get out of this situation.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The most helpful response is one that encourages the client to solve problems. Giving advice implies that the nurse knows what is best and can foster dependency. The nurse would not agree with the client, and the nurse would not request that the client provide explanations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0463_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a 3-year-old child for signs and symptoms of increased intracranial pressure (ICP) after a craniotomy. The nurse would plan to monitor for which early sign or symptom of increased ICP?",
+   "options": [
+    "Vomiting",
+    "Bulging anterior fontanel",
+    "Increasing head circumference",
+    "Complaints of a frontal headache"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The brain, although well protected by the solid bony cranium, is highly susceptible to pressure that may accumulate within the enclosure. Volume and pressure must remain constant within the brain. A change in the size of the brain, such as occurs with edema or increased volume of intracranial blood or cerebrospinal fluid without a compensatory change, leads to an increase in ICP, which may be life-threatening. Vomiting, an early sign of increased ICP, can become excessive as pressure builds up and stimulates the medulla in the brainstem, which houses the vomiting center. Children with open fontanels (posterior fontanel closes at 2 to 3 months; anterior fontanel closes at 12 to 18 months) compensate for ICP changes by skull expansion and subsequent bulging fontanels. When the fontanels have closed, nausea, excessive vomiting, diplopia, and headaches become pronounced, with headaches becoming more prevalent in older children.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0660_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with non-Hodgkin’s lymphoma is receiving daunorubicin. Which finding would indicate to the nurse that the client is experiencing an adverse effect related to the medication?",
+   "options": [
+    "Fever",
+    "Sores in the mouth and throat",
+    "Complaints of nausea and vomiting",
+    "Crackles on auscultation of the lungs"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cardiotoxicity noted by abnormal electrocardiographic findings or cardiomyopathy manifested as heart failure (lung crackles) is an adverse effect of daunorubicin. Bone marrow depression is also an adverse effect. Fever is a frequent side effect, and sores in the mouth and throat can occur occasionally. Nausea and vomiting are frequent side effects associated with the medication, generally beginning a few hours after administration and lasting 24 to 48 hours. Options 1, 2, and 3 are not adverse effects.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

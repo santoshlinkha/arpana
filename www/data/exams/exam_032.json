@@ -1,0 +1,418 @@
+{
+ "id": "exam_032",
+ "title": "Saunders Practice Set 32",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0125_q15",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Which client is at risk for the development of a potassium level of 5.5 mEq/L (5.5 mmol/L)?",
+   "options": [
+    "The client with colitis",
+    "The client with Cushing’s syndrome",
+    "The client who has been overusing laxatives",
+    "The client who has sustained a traumatic burn"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The normal potassium level is 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L). A serum potassium level higher than 5.0 mEq/L (5.0 mmol/L) indicates hyperkalemia. Clients who experience cellular shifting of potassium in the early stages of massive cell destruction, such as with trauma, burns, sepsis, or metabolic or respiratory acidosis, are at risk for hyperkalemia. The client with Cushing’s syndrome or colitis and the client who has been overusing laxatives are at risk for hypokalemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0642_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "During the admission assessment of a client with advanced ovarian cancer, the nurse recognizes which manifestation as typical of the disease?",
+   "options": [
+    "Diarrhea",
+    "Hypermenorrhea",
+    "Abnormal bleeding",
+    "Abdominal distention"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clinical manifestations of ovarian cancer include abdominal distention, urinary frequency and urgency, pleural effusion, malnutrition, pain from pressure caused by the growing tumor and the effects of urinary or bowel obstruction, constipation, ascites with dyspnea, and ultimately general severe pain. Abnormal bleeding, often resulting in hypermenorrhea, is associated with uterine cancer.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0643_q20",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with carcinoma of the lung develops syndrome of inappropriate antidiuretic hormone (SI- ADH) as a complication of the cancer. The nurse anticipates that the primary health care provider will request which prescriptions? Select all that apply.",
+   "options": [
+    "Radiation",
+    "Chemotherapy",
+    "Increased fluid intake",
+    "Decreased oral sodium intake",
+    "Serum sodium level determination",
+    "Medication that is antagonistic to antidiuretic hormone"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "rationale": "Cancer is a common cause of SIADH. In SIADH, excessive amounts of water are reabsorbed by the kidney and put into the systemic circulation. The increased water causes hyponatremia (decreased serum sodium levels) and some degree of fluid retention. The syndrome is managed by treating the condition and cause and usually includes fluid restriction, increased sodium intake, and medication with a mechanism of action that is antagonistic to antidiuretic hormone. Sodium levels are monitored closely because hypernatremia can develop suddenly as a result of treatment. The immediate institution of appropriate cancer therapy, usually radiation or chemotherapy, can cause tumor regression so that antidiuretic hormone synthesis and release processes return to normal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 20
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1101_q02",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is reviewing the assessment data of a client admitted to the mental health unit. The nurse notes that the admission nurse documented that the client is experiencing anxiety as a result of a situational crisis. The nurse plans care for the client, determining that this type of crisis could be caused by which event?",
+   "options": [
+    "Witnessing a murder",
+    "The death of a loved one",
+    "A fire that destroyed the client’s home",
+    "A recent rape episode experienced by the client"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A situational crisis arises from external rather than internal sources. External situations that could precipitate a crisis include loss or change of a job, the death of a loved one, abortion, change in financial status, divorce, addition of new family members, pregnancy, and severe illness. Options 1, 3, and 4 identify adventitious crises. An adventitious crisis refers to a crisis or disaster, is not a part of everyday life, and is unplanned and accidental. Adventitious crises may result from a natural disaster (e.g., floods, fires, tornadoes, earthquakes), a national disaster (e.g., war, riots, airplane crashes), or a crime of violence (e.g., rape, assault, murder in the workplace or school, bombings, or spousal or child abuse).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1101,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p0926_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is diagnosed with a problem involving the inner ear. Which is the most common client com - plaint associated with a problem involving this part of the ear?",
+   "options": [
+    "Pruritus",
+    "Tinnitus",
+    "Hearing loss",
+    "Burning in the ear"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Tinnitus is the most common complaint of clients with otological problems, especially problems involving the inner ear. Symptoms of tinnitus range from mild ringing in the ear, which can go unnoticed during the day, to a loud roaring in the ear, which can interfere with the client’s thinking process and attention span. Options 1, 3, and 4 are not associated specifically with problems of the inner ear.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0309_q06",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is performing an assessment on an older client who is having difficulty sleeping at night. Which statement by the client indicates the need for further teaching regarding measures to improve sleep?",
+   "options": [
+    "“I swim 3 times a week.”",
+    "“I have stopped smoking cigars.”",
+    "“I drink hot chocolate before bedtime.”",
+    "“I read for 40 minutes before bedtime.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Many nonpharmacological sleep aids can be used to influence sleep. However, the client should avoid caffeinated beverages and stimulants such as tea, cola, and chocolate. The client needs to exercise regularly, because exercise promotes sleep by burning off tension that accumulates during the day. A 20- to 30-minute walk, swim, or bicycle ride 3 times a week is helpful. Smoking and alcohol need to be avoided. Reading is also a helpful measure and is relaxing.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 309,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "5.7"
+  },
+  {
+   "id": "saunders_p1037_q04",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is caring for a client who has been taking a sulfonamide and would monitor for signs and symptoms of which adverse effects of the medication? Select all that apply.",
+   "options": [
+    "Ototoxicity",
+    "Palpitations",
+    "Nephrotoxicity",
+    "Bone marrow suppression",
+    "Gastrointestinal (GI) effects",
+    "Increased white blood cell (WBC) count"
+   ],
+   "correct_indices": [
+    2,
+    3,
+    4
+   ],
+   "rationale": "Adverse effects of sulfonamides include nephrotoxicity, bone marrow suppression, GI effects, hepatotoxicity, dermatological effects, and some neurological symptoms including headache, dizziness, vertigo, ataxia, depression, and seizures. Options 1, 2, and 6 are unrelated to these medications.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1037,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0686_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "The nurse provides instructions to a client newly diagnosed with type 1 diabetes mellitus about measures to take if feeling sick to prevent diabetic ketoacidosis (DKA). The nurse recognizes accurate understanding of measures to prevent DKA when the client makes which statement?",
+   "options": [
+    "“I will stop taking my insulin if I’m too sick to eat.”",
+    "“I will decrease my insulin dose during times of illness.”",
+    "“I will adjust my insulin dose according to the level of glucose in my urine.”",
+    "“I will notify my primary health care provider (PHCP) if my blood glucose level is higher than 250 mg/dL (13.9 mmol/L).”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "During illness, the client with type 1 diabetes mellitus is at increased risk of diabetic ketoacidosis, due to hyperglycemia associated with the stress response and due to a typically decreased caloric intake. As part of sick day management, the client with diabetes should monitor blood glucose levels and should notify the PHCP if the level is higher than 250 mg/dL (13.9 mmol/L). Insulin should never be stopped. In fact, insulin may need to be increased during times of illness. Doses should not be adjusted without the PHCP’s advice and are usually adjusted on the basis of blood glucose levels, not urinary glucose readings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0774_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A client with acquired immunodeficiency syndrome (AIDS) has histoplasmosis. The nurse would assess the client for which expected finding?",
+   "options": [
+    "Dyspnea",
+    "Headache",
+    "Weight gain",
+    "Hypothermia"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Histoplasmosis is an opportunistic fungal infection that can occur in the client with AIDS. The infection begins as a respiratory infection and can progress to disseminated infection. Typical signs and symptoms include fever, dyspnea, cough, and weight loss. Enlargement of the client’s lymph nodes, liver, and spleen may occur as well.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0905_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with chronic kidney disease is receiving epoetin alfa. Which laboratory result would indicate a therapeutic effect of the medication?",
+   "options": [
+    "Hematocrit of 33% (0.33)",
+    "Platelet count of 400,000 mm3 (400 × 109/L)",
+    "White blood cell count of 6000 mm3 (6.0 × 109/L)",
+    "Blood urea nitrogen level of 15 mg/dL (5.4 mmol/L)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Epoetin alfa is synthetic erythropoietin, which the kidneys produce to stimulate red blood cell production in the bone marrow. It is used to treat anemia associated with chronic kidney disease. The normal hematocrit level ranges from 37% to 52% (0.37 to 0.52). Therapeutic effect is seen when the hematocrit reaches between 30% and 33% (0.30 and 0.33). The normal platelet count is 150,000 to 400,000 mm3 (150 to 400 × 109/L). The normal blood urea nitrogen level is 10 to 20 mg/dL (3.6 to 7.1 mmol/L). The normal white blood cell count is 5000 to 10,000 mm3 (5 to 10 × 109/L). Platelet production, white blood cell production, and blood urea nitrogen do not respond to erythropoietin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 905,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0421_q02",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The parent of a newborn calls the clinic and reports that when cleaning the umbilical cord, it was noted that the cord was moist and that discharge was present. What is the most appropriate nursing instruction for this parent?",
+   "options": [
+    "Bring the infant to the clinic.",
+    "This is a normal occurrence and no further action is needed.",
+    "Increase the number of times that the cord is cleaned per day.",
+    "Monitor the cord for another 24 to 48 hours, and call the clinic if the discharge continues."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Signs of umbilical cord infection are moistness, oozing, discharge, and a reddened base around the cord. If signs of infection occur, the client needs to be instructed to notify the primary health care provider (PHCP). If these symptoms occur, antibiotics may be necessary. Options 2, 3, and 4 are not the most appropriate nursing interventions for an umbilical cord infection as described in the question.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 421,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0575_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A pediatrician prescribes laboratory studies for the infant of a birthing parent positive for human immunodeficiency virus (HIV). The nurse anticipates that which laboratory study will be prescribed for the infant?",
+   "options": [
+    "Chest x-ray",
+    "Western blot",
+    "CD4+ cell count",
+    "p24 antigen assay"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Infants born to HIV-infected mothers need to be screened for the HIV antigen. The detection of HIV in infants is confirmed by a p24 antigen assay, virus culture of HIV, or polymerase chain reaction. A Western blot test confirms the presence of HIV antibodies. The CD4+ cell count indicates how well the immune system is working. A chest x-ray evaluates the presence of other manifestations of HIV infection, such as pneumonia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0596_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The clinic nurse notes that the health care provider has documented a diagnosis of herpes zoster (shingles) in the client’s chart. Based on an understanding of the cause of this disorder, the nurse determines that this definitive diagnosis was made by which diagnostic test?",
+   "options": [
+    "Positive patch test",
+    "Positive culture results",
+    "Abnormal biopsy results",
+    "Wood’s light examination indicative of infection"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "With the classic presentation of herpes zoster, the clinical examination is diagnostic. However, a viral culture of the lesion provides the definitive diagnosis. Herpes zoster (shingles) is caused by a reactivation of the varicella-zoster virus, the virus that causes chicken pox. A patch test is a skin test that involves the administration of an allergen to the surface of the skin to identify specific allergies. A biopsy would provide a cytological examination of tissue. In a Wood’s light examination, the skin is viewed under ultraviolet light to identify superficial infections of the skin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0137_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a 3-day history of nausea and vomiting and suspected gastroenteritis presents to the emergency department. The client is hypoventilating and has a respiratory rate of 10 breaths per minute. The electrocardiogram (ECG) monitor displays tachycardia, with a heart rate of 120 beats per minute. Arterial blood gases are drawn, and the nurse reviews the results, expecting to note which finding?",
+   "options": [
+    "A decreased pH and an increased Paco2",
+    "An increased pH and a decreased Paco2",
+    "A decreased pH and a decreased HCO3",
+    "An increased pH and an increased HCO3"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients experiencing nausea and vomiting would most likely present with metabolic alkalosis resulting from loss of gastric acid, thus causing the pH and HCO3– to increase. Symptoms experienced by the client would include a decrease in the respiratory rate and depth, and tachycardia. Option 1 reflects a respiratory acidotic condition. Option 2 reflects a respiratory alkalotic condition, and option 3 reflects a metabolic acidotic condition.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1000_q08",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is admitting a client with multiple trauma injuries to the nursing unit. The client has a leg fracture and had a plaster cast applied. Which position would be best for the casted leg?",
+   "options": [
+    "Elevated for 3 hours, then flat for 1 hour",
+    "Flat for 3 hours, then elevated for 1 hour",
+    "Flat for 12 hours, then elevated for 12 hours",
+    "Elevated on pillows continuously for 24 to 48 hours"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A casted extremity is elevated continuously for the first 24 to 48 hours to minimize swelling and promote venous drainage. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "id": "exam_113",
+ "title": "Web Practice Set 13",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_087ae709c5a73b",
+   "type": "single_choice",
+   "stem": "A patient with hyperlipidemia is advised to use therapeutic lifestyle changes (TLC). Which fat substitution is most effective for lowering LDL cholesterol?",
+   "options": [
+    "Eliminating all cholesterol from diet.",
+    "Replacing butter with coconut oil.",
+    "Replacing saturated fats with mono- and polyunsaturated fats (e.g., olive oil, avocado).",
+    "Replacing fats with refined carbohydrates."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Replacing saturated fats with unsaturated fats lowers LDL. Coconut oil is high in saturated fat. Refined carbs can increase triglycerides.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Lipids",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "evaluate_outcomes",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:32",
+    "original_correct_text": "Replacing saturated fats with mono- and polyunsaturated fats (e.g., olive oil, avocado).",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_c85077c8b3ae69",
+   "type": "single_choice",
+   "stem": "A patient has been on Total Parenteral Nutrition (TPN) for two weeks. The physician orders a gradual transition to enteral feeding. Why is the TPN not stopped abruptly?",
+   "options": [
+    "To prevent rebound hypoglycemia.",
+    "To allow the stomach to shrink.",
+    "To prevent hyperkalemia.",
+    "To avoid dehydration."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "TPN contains high concentrations of dextrose, stimulating high insulin levels. Abrupt cessation can cause rapid hypoglycemia (rebound) because insulin levels remain high while glucose supply stops.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Parenteral Nutrition",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:33",
+    "original_correct_text": "To prevent rebound hypoglycemia.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.9"
+  },
+  {
+   "id": "web_samkarya_b7f873d6792fce",
+   "type": "single_choice",
+   "stem": "A 16-year-old female with Anorexia Nervosa is being re-fed. The medical team is monitoring for 'Refeeding Syndrome.' Which electrolyte imbalance is the hallmark warning sign of this condition?",
+   "options": [
+    "Hypochloremia",
+    "Hypophosphatemia",
+    "Hypernatremia",
+    "Hypercalcemia"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Refeeding syndrome is characterized by a dangerous drop in electrolytes (especially Phosphorus, also Potassium and Magnesium) as cells rapidly take up nutrients after starvation. Hypophosphatemia can lead to cardiac failure.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Eating Disorders",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:34",
+    "original_correct_text": "Hypophosphatemia",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_a3c7fe0260d7eb",
+   "type": "single_choice",
+   "stem": "Which vitamin is primarily responsible for blood clotting and is synthesized by bacteria in the gut?",
+   "options": [
+    "Vitamin D",
+    "Vitamin E",
+    "Vitamin K",
+    "Vitamin A"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Vitamin K is essential for the synthesis of clotting factors. About half of the body's requirement is synthesized by intestinal bacteria.",
+   "topic": "HOSA Nutrition: Recall - Sources",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:35",
+    "original_correct_text": "Vitamin K",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_b1dff58279ae8c",
+   "type": "single_choice",
+   "stem": "Wilson's Disease is a genetic disorder characterized by the accumulation of which mineral in the liver and brain?",
+   "options": [
+    "Magnesium",
+    "Zinc",
+    "Copper",
+    "Iron"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Wilson's disease involves defective copper metabolism, leading to toxicity. MNT involves low-copper diet and chelating agents.",
+   "topic": "HOSA Nutrition: Recall - Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:36",
+    "original_correct_text": "Copper",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_ca38ae2e0713e2",
+   "type": "single_choice",
+   "stem": "The medical term for 'difficulty swallowing' is:",
+   "options": [
+    "Dysgeusia",
+    "Dyspepsia",
+    "Dysphagia",
+    "Dyspnea"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Dysphagia = difficulty swallowing. Dyspepsia = indigestion. Dysgeusia = altered taste. Dyspnea = shortness of breath.",
+   "topic": "HOSA Nutrition: Recall - GI",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:37",
+    "original_correct_text": "Dysphagia",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_12080e1c80c807",
+   "type": "single_choice",
+   "stem": "What is the primary difference between Peripheral Parenteral Nutrition (PPN) and Total Parenteral Nutrition (TPN)?",
+   "options": [
+    "TPN has a higher dextrose concentration and requires a central line; PPN is more dilute.",
+    "PPN is for long-term use; TPN is for short-term.",
+    "PPN uses the gut; TPN uses veins.",
+    "TPN contains no fat."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "TPN (Total Parenteral Nutrition) is hypertonic (high dextrose/osmolarity) and requires a large central vein. PPN (Peripheral) has lower osmolarity to prevent damaging smaller peripheral veins.",
+   "topic": "HOSA Nutrition: Recall - Parenteral",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:38",
+    "original_correct_text": "TPN has a higher dextrose concentration and requires a central line; PPN is more dilute.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.9"
+  },
+  {
+   "id": "web_samkarya_edd7df0e83a473",
+   "type": "single_choice",
+   "stem": "Which type of fiber is known to lower blood cholesterol levels?",
+   "options": [
+    "Synthetic fiber",
+    "Insoluble fiber",
+    "Crude fiber",
+    "Soluble fiber"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Soluble fiber (found in oats, beans, fruits) binds bile acids in the gut, promoting their excretion and forcing the liver to use cholesterol to make more bile, thus lowering blood cholesterol.",
+   "topic": "HOSA Nutrition: Recall - Fiber",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:39",
+    "original_correct_text": "Soluble fiber",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_e48ec40f394f58",
+   "type": "single_choice",
+   "stem": "Pernicious anemia is caused by a deficiency in which nutrient, often due to a lack of Intrinsic Factor?",
+   "options": [
+    "Vitamin B6",
+    "Iron",
+    "Vitamin B12",
+    "Folic Acid"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Vitamin B12 (Cobalamin) requires Intrinsic Factor (gastric secretion) for absorption. Lack of IF leads to Pernicious Anemia.",
+   "topic": "HOSA Nutrition: Recall - Deficiencies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:40",
+    "original_correct_text": "Vitamin B12",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_de1bda79e989cf",
+   "type": "single_choice",
+   "stem": "In a nutritional assessment, albumin is often used as a lab marker. However, its reliability is affected because it is a:",
+   "options": [
+    "Negative acute-phase reactant",
+    "Direct measure of fat stores",
+    "Positive acute-phase reactant",
+    "Marker of short-term intake"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Albumin decreases during inflammation/stress (negative acute-phase reactant), so low levels may reflect illness rather than just malnutrition. Prealbumin is better for shorter-term changes.",
+   "topic": "HOSA Nutrition: Recall - Assessment",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:41",
+    "original_correct_text": "Negative acute-phase reactant",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "web_samkarya_184042c1898070",
+   "type": "single_choice",
+   "stem": "The RQ (Respiratory Quotient) for pure fat oxidation is approximately:",
+   "options": [
+    "1.2",
+    "1.0",
+    "0.85",
+    "0.7"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "RQ is the ratio of CO2 produced to O2 consumed. Fat = 0.7, Protein = 0.8, Carbohydrate = 1.0. An RQ > 1.0 indicates lipogenesis (overfeeding).",
+   "topic": "HOSA Nutrition: Recall - Metabolism",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:42",
+    "original_correct_text": "0.7",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_ee60616fa83c90",
+   "type": "single_choice",
+   "stem": "Which class of diabetes medication works by inhibiting the enzyme alpha-glucosidase, thereby delaying carbohydrate absorption?",
+   "options": [
+    "Sulfonylureas",
+    "Insulin",
+    "Biguanides (Metformin)",
+    "Starch Blockers (e.g., Acarbose)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Alpha-glucosidase inhibitors (like Acarbose) block the breakdown of starches in the intestine, slowing glucose absorption.",
+   "topic": "HOSA Nutrition: Recall - Diabetes",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:43",
+    "original_correct_text": "Starch Blockers (e.g., Acarbose)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "web_samkarya_c394179682f8a1",
+   "type": "single_choice",
+   "stem": "A patient weighs 80 kg and is 1.75 meters tall. Calculate their Body Mass Index (BMI). (Formula: BMI = \\frac{kg}{m^2})",
+   "options": [
+    "26.1",
+    "45.7",
+    "22.9",
+    "28.5"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "$BMI = \\frac{80}{1.75^2} = \\frac{80}{3.0625} \\approx 26.1$",
+   "topic": "HOSA Nutrition: Calculation - BMI",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:44",
+    "original_correct_text": "26.1",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_56ae92a68edd8c",
+   "type": "single_choice",
+   "stem": "A diabetic patient plans to eat the following lunch: 1 cup of cooked pasta (45g carbs), 1 slice of bread (15g carbs), and 1 small apple (15g carbs). How many carbohydrate exchanges (servings) does this represent?",
+   "options": [
+    "5",
+    "6",
+    "3",
+    "4"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "One carb exchange/serving is 15g. Total grams = 45 (pasta) + 15 (bread) + 15 (apple) = 75g. $75g / 15g = 5$ servings.",
+   "topic": "HOSA Nutrition: Calculation - Carb Counting",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:45",
+    "original_correct_text": "5",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_ec1ee75cbb4680",
+   "type": "single_choice",
+   "stem": "Using the standard estimation of 30 ml/kg for a stable adult, calculate the daily fluid requirement for a patient weighing 70 kg.",
+   "options": [
+    "2500 ml",
+    "2100 ml",
+    "1800 ml",
+    "1500 ml"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "$70 \\text{ kg} \\times 30 \\text{ ml/kg} = 2100 \\text{ ml}$",
+   "topic": "HOSA Nutrition: Calculation - Fluid Needs",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:46",
+    "original_correct_text": "2100 ml",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  }
+ ]
+}

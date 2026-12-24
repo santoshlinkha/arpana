@@ -1,0 +1,434 @@
+{
+ "id": "exam_056",
+ "title": "Saunders Practice Set 56",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0359_q18",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment on a client diagnosed with placenta previa. Which assessment findings would the nurse expect to note? Select all that apply.",
+   "options": [
+    "Uterine rigidity",
+    "Uterine tenderness",
+    "Severe abdominal pain",
+    "Bright red vaginal bleeding",
+    "Soft, relaxed, nontender uterus",
+    "Fundal height may be greater than expected for gestational age"
+   ],
+   "correct_indices": [
+    3,
+    4,
+    5
+   ],
+   "rationale": "Placenta previa is an improperly implanted placenta in the lower uterine segment near or over the internal cervical os. Painless, bright red vaginal bleeding in the second or third trimester of pregnancy is a sign of placenta previa. The client has a soft, relaxed, nontender uterus, and fundal height may be more than expected for gestational age. In abruptio placentae, severe abdominal pain is present. Uterine tenderness accompanies placental abruption. In addition, in abruptio placentae, the abdomen feels hard and boardlike on palpation, as the blood penetrates the myometrium and causes uterine irritability.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 359,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0706_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing instructions to the client newly diagnosed with diabetes mellitus who has been prescribed pramlintide. Which instruction would the nurse include in the discharge teaching?",
+   "options": [
+    "“Inject the pramlintide at the same time you take your other medications.”",
+    "“Take your prescribed pills 1 hour before or 2 hours after the injection.”",
+    "“Be sure to take the pramlintide with food so that you don’t upset your stomach.”",
+    "“Make sure you take your pramlintide immediately after you eat so that you don’t experience a low blood sugar.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Pramlintide is used for clients with types 1 and 2 diabetes mellitus who use insulin. It is administered subcutaneously before meals to lower blood glucose level after meals, leading to less fluctuation during the day and better long-term glucose control. Because pramlintide delays gastric emptying, any prescribed oral medications would be taken 1 hour before or 2 hours after an injection of pramlintide; therefore, instructing clients to take their pills 1 hour before or 2 hours after the injection is correct. Pramlintide would not be taken at the same time as other medications. Pramlintide is given immediately before the meal in order to control postprandial rise in blood glucose, not necessarily to prevent stomach upset. It is incorrect to instruct the client to take the medication after eating, as it will not achieve its full therapeutic effect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0606_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Isotretinoin is prescribed for a client with severe acne. Before the administration of this medication, the nurse anticipates that which laboratory test will be prescribed?",
+   "options": [
+    "Potassium level",
+    "Triglyceride level",
+    "Hemoglobin A1c",
+    "Total cholesterol level"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Isotretinoin can elevate triglyceride levels. Blood triglyceride levels should be measured before treatment and periodically thereafter until the effect on the triglycerides has been evaluated. There is no indication that isotretinoin affects potassium, hemoglobin A1c, or total cholesterol levels.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0606_q02",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The health education nurse plans to provide instructions to a group of clients regarding measures that will assist in preventing skin cancer. Which instructions would the nurse provide? Select all that apply.",
+   "options": [
+    "Sunscreen should be applied every 8 hours.",
+    "Use sunscreen when participating in outdoor activities.",
+    "Wear a hat, opaque clothing, and sunglasses when in the sun.",
+    "Avoid sun exposure in the late afternoon and early evening hours.",
+    "Examine your body monthly for any lesions that may be suspicious."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "The client should be instructed to avoid sun exposure between the hours of brightest sunlight: 10 a.m. and 4 p.m. Sunscreen, a hat, opaque clothing, and sunglasses should be worn for outdoor activities. The client should be instructed to examine the body monthly for the appearance of any cancerous or precancerous lesions. Sunscreen should be applied 30 minutes to 1 hour before sun exposure and reapplied every 2 to 3 hours and after swimming or sweating; otherwise, the duration of protection is reduced.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "saunders_p0794_q11",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has a prescription to give a client salmeterol, 2 puffs, and beclomethasone dipropionate, 2 puffs, by metered-dose inhaler. The nurse would administer the medication using which procedure?",
+   "options": [
+    "Beclomethasone first and then the salmeterol",
+    "Salmeterol first and then the beclomethasone",
+    "Alternating a single puff of each, beginning with the salmeterol",
+    "Alternating a single puff of each, beginning with the beclomethasone"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Salmeterol is an adrenergic type of bronchodilator, and beclomethasone dipropionate is a glucocorticoid. Bronchodilators are always administered before glucocorticoids when both are to be given on the same time schedule. This allows for widening of the air passages by the bronchodilator, which then makes the glucocorticoid more effective.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0473_q09",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse would implement which interventions for a child older than 2 years with type 1 diabetes mellitus who has a blood glucose level of 60 mg/dL (3.4 mmol/L)? Select all that apply.",
+   "options": [
+    "Administer regular insulin.",
+    "Encourage the child to ambulate.",
+    "Give the child a teaspoon of honey.",
+    "Provide electrolyte replacement therapy intravenously.",
+    "Wait 30 minutes and confirm the blood glucose reading.",
+    "Prepare to administer glucagon subcutaneously if unconsciousness occurs."
+   ],
+   "correct_indices": [
+    2,
+    5
+   ],
+   "rationale": "Hypoglycemia is defined as a blood glucose level of less than 70 mg/dL (4 mmol/L). Hypoglycemia occurs as a result of too much insulin, not enough food, or excessive activity. If possible, the nurse needs to confirm hypoglycemia with a blood glucose reading. Glucose is administered orally immediately; rapid-releasing glucose is followed by a complex carbohydrate and protein, such as a slice of bread or a peanut butter cracker. An extra snack is given if the next meal is not planned for more than 30 minutes or if activity is planned. If the child becomes unconscious, cake frosting or glucose paste is squeezed onto the gums, and the blood glucose level is retested in 15 minutes; if the reading remains low, additional glucose is administered. If the child remains unconscious, administration of glucagon may be necessary, and the nurse needs to be prepared for this intervention. Encouraging the child to ambulate and administering regular insulin would result in a lowered blood glucose level. Providing electrolyte replacement therapy intravenously is an intervention to treat diabetic ketoacidosis. Waiting 30 minutes to confirm the blood glucose level delays necessary intervention.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1051_q13",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse in the mental health unit plans to use which therapeutic communication techniques when communicating with a client? Select all that apply.",
+   "options": [
+    "Restating",
+    "Active listening",
+    "Asking the client “Why?”",
+    "Maintaining neutral responses",
+    "Providing acknowledgment and feedback",
+    "Giving advice and approval or disapproval"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "rationale": "Therapeutic communication techniques include listening, maintaining silence, maintaining neutral responses, using broad openings and open-ended questions, focusing and refocusing, restating, clarifying and validating, sharing perceptions, reflecting, providing acknowledgment and feedback, giving information, presenting reality, encouraging formulation of a plan of action, providing nonverbal encouragement, and summarizing. Asking “why” is often interpreted by the client as being accusatory and would also be avoided. Providing advice and giving approval or disapproval are barriers to communication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0492_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse provides feeding instructions to the parent of an infant diagnosed with gastroesophageal reflux disease. Which instruction would the nurse give to the parent to assist in reducing the episodes of emesis?",
+   "options": [
+    "Provide less frequent, larger feedings.",
+    "Burp the infant less frequently during feedings.",
+    "Thin the feedings by adding water to the formula.",
+    "Thicken the feedings by adding rice cereal to the formula."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Gastroesophageal reflux is backflow of gastric contents into the esophagus as a result of relaxation or incompetence of the lower esophageal or cardiac sphincter. Small , more frequent feedings with frequent burping often are prescribed in the treatment of gastroesophageal reflux. Feeding s thickened with ri ce cereal may reduce episodes of emesis. I f thickened formula is used, cross-cutting of the nipple may be required.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0125_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "On review of the clients’ medical records, the nurse determines that which client is at risk for fluid volume excess?",
+   "options": [
+    "The client taking diuretics who has tenting of the skin",
+    "The client with an ileostomy from a recent abdominal surgery",
+    "The client who requires intermittent gastrointestinal suctioning",
+    "The client with kidney disease that developed as a complication of diabetes mellitus"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A fluid volume excess is also known as overhydration or fluid overload and occurs when fluid intake or fluid retention exceeds the fluid needs of the body. The causes of fluid volume excess include decreased kidney function, heart failure, use of hypotonic fluids to replace isotonic fluid losses, excessive irrigation of wounds and body cavities, and excessive ingestion of sodium. Kidney disease is a complication of diabetes mellitus and as a result of the kidney disease, the elimination of fluid is affected and the client retains fluid. The client taking diuretics, the client with an ileostomy, and the client who requires gastrointestinal suctioning are at risk for fluid volume deficit.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0835_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "A client is wearing a continuous cardiac monitor, which begins to sound its alarm. The nurse sees no electrocardiographic complexes on the screen. Which is the priority nursing action?",
+   "options": [
+    "Call a code.",
+    "Check the client’s status.",
+    "Call the primary health care provider.",
+    "Document the lack of complexes."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Sudden loss of electrocardiographic complexes indicates ventricular asystole or possibly electrode displacement. Accurate assessment of the client is necessary to determine the cause and identify the appropriate intervention. The remaining options are secondary to client assessment. Test-Taking Strategy: Note the strategic word, priority. Use the steps of the nursing process. Always assess the client directly before taking any action related to equipment. The correct option is the only one that addresses assessment. Reference: Lewis, S., Harding, M., Kwong, J., Roberts, D., Hagler, D., & Reinisch, C. (2020). Medical-surgical nursing: Assessment and management of clinical problems. (11th ed.). St. Louis: Elsevier. p. 669.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p1000_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client has sustained a closed fracture and has just had a cast applied to the affected arm. The client is complaining of intense pain. The nurse elevates the limb, applies an ice bag, and administers an analgesic, with little relief. Which problem may be causing this pain?",
+   "options": [
+    "Infection under the cast",
+    "The anxiety of the client",
+    "Impaired tissue perfusion",
+    "The recent occurrence of the fracture"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Most pain associated with fractures can be minimized with rest, elevation, application of cold, and administration of analgesics. Pain that is not relieved by these measures needs to be reported to the primary health care provider because pain unrelieved by medications and other measures may indicate neurovascular compromise. Because this is a new closed fracture and cast, infection would not have had time to set in. Intense pain after casting is normally not associated with anxiety or the recent occurrence of the injury. Treatment following the fracture should assist in relieving the pain associated with the injury.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0084_q08",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "Which notations indicate accurate nursing documentation by the nurse? Select all that apply.",
+   "options": [
+    "The client slept through the night.",
+    "Abdominal wound dressing is dry and intact without drainage.",
+    "The client seemed angry when awakened for measurement of vital signs.",
+    "The client appears to become anxious when it is time for respiratory treatments.",
+    "The client’s left lower medial leg wound is 3 cm in length without redness, drainage, or edema."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "Factual documentation contains descriptive, objective information about what the nurse sees, hears, feels, or smells. The use of inferences without supporting factual data is not acceptable because it can be misunderstood. The use of vague terms, such as seemed or appears, is not acceptable because these words suggest that the nurse is stating an opinion.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.9"
+  },
+  {
+   "id": "saunders_p0153_q07",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Several laboratory tests are prescribed for a client, and the nurse reviews the results of the tests. Which laboratory test results would the nurse report? Select all that apply.",
+   "options": [
+    "Platelets 35,000 mm3 (35 × 109/L)",
+    "Sodium 150 mEq/L (150 mmol/L)",
+    "Potassium 5.0 mEq/L (5.0 mmol/L)",
+    "Segmented neutrophils 40% (0.40)",
+    "Serum creatinine, 1 mg/dL (88.3 mcmol/L)",
+    "White blood cells, 3000 mm3 (3.0 × 109/L)"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "rationale": "The normal values include the following: platelets 150,000 to 400,000 mm3 (150 to 400 × 109/L); sodium 135 to 145 mEq/L (135 to 145 mmol/L); potassium 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L); segmented neutrophils 62% to 68% (0.62 to 0.68); serum creatinine male: 0.6 to 1.2 mg/ dL (53 to 106 mcmol/L); female: 0.5 to 1.1 mg/dL (44 to 97 mcmol/L); and white blood cells 5000 to 10,000 mm3 (5.0 to 10.0 × 109/L). The platelet level noted is low; the sodium level noted is high; the potassium level noted is normal; the segmented neutrophil level noted is low; the serum creatinine level noted is normal; and the white blood cell level is low.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0597_q10",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse manager is planning the clinical assignments for the day. Which staff members cannot be assigned to care for a client with herpes zoster? Select all that apply.",
+   "options": [
+    "The nurse who never had roseola",
+    "The nurse who never had mumps",
+    "The nurse who never had chicken pox",
+    "The nurse who never had German measles",
+    "The nurse who never received the varicellazoster vaccine"
+   ],
+   "correct_indices": [
+    2,
+    4
+   ],
+   "rationale": "The nurses who have not had chicken pox or did not receive the varicella-zoster vaccine are susceptible to the herpes zoster virus and should not be assigned to care for the client with herpes zoster. Nurses who have not contracted roseola, mumps, or rubella are not necessarily susceptible to herpes zoster. Herpes zoster (shingles) is caused by a reactivation of the varicella-zoster virus, the causative virus of chicken pox. Individuals who have not been exposed to the varicella-zoster virus or who did not receive the varicellazoster vaccine are susceptible to chicken pox. Health care workers who are unsure of their immune status should have varicella titers done before exposure to a person with herpes zoster.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 597,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0773_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The emergency department nurse is assessing a client who has sustained a blunt injury to the chest wall. Which finding indicates the presence of a pneumothorax in this client?",
+   "options": [
+    "A low respiratory rate",
+    "Diminished breath sounds",
+    "The presence of a barrel chest",
+    "A sucking sound at the site of injury"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "This client has sustained a blunt or closed-chest injury. Basic symptoms of a closed pneumothorax are shortness of breath and chest pain. A larger pneumothorax may cause tachypnea, cyanosis, diminished breath sounds, and subcutaneous emphysema. Hyperresonance also may occur on the affected side. A sucking sound at the site of injury would be noted with an open chest injury.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 773,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

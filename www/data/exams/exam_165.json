@@ -1,0 +1,480 @@
+{
+ "id": "exam_165",
+ "title": "Study PDF Practice Set 43",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_1028_q3",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Neutropenic fever",
+   "stem": "A client receiving chemotherapy has a low neutrophil count. Which actions are priorities? Select all that apply.",
+   "options": [
+    "Monitor for signs of infection",
+    "Take any fever seriously",
+    "Encourage crowded social visits",
+    "Delay reporting a low-grade fever",
+    "Obtain blood cultures as prescribed"
+   ],
+   "rationale": "Fever in neutropenia can rapidly progress to sepsis, so fever and infection signs must be taken seriously and reported promptly. Blood cultures help identify infection. Crowded visits increase exposure risk, and delaying reporting a low-grade fever is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1032
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "test_plan_topic": "7.4"
+  },
+  {
+   "id": "studypdf_guide_0283_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Postoperative pneumonia prevention",
+   "stem": "A postoperative client is at risk for pneumonia due to atelectasis. Which intervention should the nurse include in the care plan to help prevent pneumonia?",
+   "options": [
+    "Apply a tight abdominal binder to support breathing.",
+    "Limit fluid intake to reduce secretions.",
+    "Encourage incentive spirometry, ambulation, and coughing and deep breathing exercises.",
+    "Keep the client on bed rest to conserve energy."
+   ],
+   "rationale": "Postoperative incentive spirometry, ambulation, and cough/deep breathing exercises help keep alveoli open and prevent pneumonia. Bed rest, fluid restriction, and abdominal binders are not supported preventive measures.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 284
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:02"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_guide_0471_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "basilar skull fracture",
+   "stem": "A client is suspected of having a basilar skull fracture. Which actions are appropriate? Select all that apply.",
+   "options": [
+    "Place gastric tubes under fluoroscopic guidance if needed.",
+    "Assess nasal drainage for a halo or ring pattern.",
+    "Insert a nasogastric tube blindly to decompress the stomach.",
+    "Pack the nose with gauze to control cerebrospinal fluid drainage.",
+    "Monitor for signs of infection such as fever or meningismus."
+   ],
+   "rationale": "Halo or ring assessment helps identify cerebrospinal fluid, fluoroscopic guidance prevents brain penetration, and infection monitoring is essential because CSF leakage increases infection risk. Packing the nose and blind gastric tube insertion are unsafe and contraindicated.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 471
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0438_q4",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Initial postoperative urinary retention intervention",
+   "stem": "A client who has not voided since surgery is able to stand. What is the nurse's most appropriate initial intervention?",
+   "options": [
+    "Help the client out of bed to urinate.",
+    "Insert an indwelling urinary catheter.",
+    "Offer the client fluid restriction.",
+    "Perform a bladder scan immediately."
+   ],
+   "rationale": "Men often urinate more readily while standing, so helping the client out of bed is the appropriate first intervention. Bladder scanning follows if the client is unable to void; catheterization is reserved for failure or significant retention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 442
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:35"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "studypdf_guide_0526_q3",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "analyze_cues",
+   "topic": "Toddler Snack Safety",
+   "stem": "The nurse is teaching a caregiver about safe snacks for a toddler under age three. Which foods should the nurse advise avoiding because of choking risk? Select all that apply.",
+   "options": [
+    "Whole-wheat crackers",
+    "Banana slices",
+    "Yogurt",
+    "Hot dogs",
+    "Raw carrot sticks",
+    "Grapes"
+   ],
+   "rationale": "Hot dogs, grapes, and raw carrot sticks are small, hard, sticky, or slippery foods that pose a choking risk for children under age three. Banana slices, yogurt, and whole-wheat crackers are listed as healthy snack examples.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 529
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3,
+    4,
+    5
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0340_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Epidural hematoma presentation",
+   "stem": "A client with a head injury loses consciousness at impact, then regains consciousness and feels well for some time before a quick decline in mental function. What is this transient period of well-being called?",
+   "options": [
+    "Seizure phase",
+    "Concussion stage",
+    "Lucid interval",
+    "Recovery period"
+   ],
+   "rationale": "The transient period of well-being after regaining consciousness is called a lucid interval. It is followed by a quick decline in mental function that can progress into coma and death. The other options are not terms used in the source for this presentation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 340
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:35"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0748_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "School phobia",
+   "stem": "A parent reports that their child refuses to go to school due to intense fear. What is the best nursing recommendation?",
+   "options": [
+    "Allow the child to stay home until anxiety decreases",
+    "Have the child return to school immediately",
+    "Begin homeschooling permanently",
+    "Schedule a psychiatric evaluation before returning"
+   ],
+   "rationale": "Having the child return to school immediately is the best approach for resolving school phobia and is associated with faster recovery. Allowing the child to remain out of school can worsen the problem and lead to deterioration in academic performance and social relationships.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 748
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0543_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Sickle cell crisis",
+   "stem": "A child with sickle cell disease develops left upper quadrant abdominal pain and a rapidly enlarging spleen. Which complication is the priority concern?",
+   "options": [
+    "Dactylitis",
+    "Splenic sequestration crisis",
+    "Chronic anemia",
+    "Stroke"
+   ],
+   "rationale": "A rapidly enlarging spleen is the classic assessment finding of splenic sequestration crisis, which is immediately life-threatening because it can lead to severe hypovolemic shock. Dactylitis causes hand and foot swelling but is not the priority. Chronic anemia causes fatigue but is not acutely life-threatening. Stroke must be assessed, but splenic sequestration takes priority when present.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 546
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0151_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Hypokalemia after MI",
+   "stem": "A client with a myocardial infarction has a potassium level below the expected reference range. What is the priority action?",
+   "options": [
+    "Administer prescribed potassium replacement.",
+    "Monitor for occasional premature ventricular contractions.",
+    "Obtain a twelve-lead electrocardiogram.",
+    "Assess the apical-radial pulse for a pulse deficit."
+   ],
+   "rationale": "Hypokalemia increases the risk for dysrhythmias, so prompt potassium replacement is the priority. An electrocardiogram and pulse assessment are useful but do not correct the electrolyte imbalance. Occasional premature ventricular contractions are not significant by themselves.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 154
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:06"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "studypdf_guide_0335_q4",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "topic": "Cerebellar stroke fall precautions",
+   "stem": "A client has a stroke affecting the cerebellum. Which nursing intervention is most important?",
+   "options": [
+    "Assess gag reflex before feeding",
+    "Implement fall precautions",
+    "Speak loudly to improve comprehension",
+    "Place objects in the left visual field only"
+   ],
+   "rationale": "Cerebellar deficits affect balance and equilibrium, so fall precautions are appropriate. Assessing the gag reflex relates to cranial nerves IX and X, placing objects in the visual field relates to homonymous hemianopsia, and speaking loudly does not help receptive aphasia.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 335
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "studypdf_guide_0748_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Acute mania",
+   "stem": "A client with acute mania is admitted to the inpatient unit. Which intervention should the nurse include in the plan of care?",
+   "options": [
+    "Provide a quiet, calm environment with low lighting",
+    "Encourage participation in group therapy sessions",
+    "Place the client in a busy area near the nurses station",
+    "Allow the client to skip meals to reduce stimulation"
+   ],
+   "rationale": "A quiet, calm environment with low lighting reduces environmental stimuli and helps the client with acute mania stay focused. Group therapy and busy areas increase stimulation, which can worsen manic symptoms. Skipping meals neglects nutritional needs and is not appropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 748
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0506_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Thumb sucking",
+   "stem": "The nurse teaches parents about thumb sucking and pacifier use. Which statements are accurate? Select all that apply.",
+   "options": [
+    "Punishing may increase the child's anxiety.",
+    "Thumb sucking always causes permanent tooth misalignment.",
+    "Teasing helps the child stop the behavior.",
+    "Stopping before permanent teeth erupt can avoid malocclusion.",
+    "Nonnutritive sucking helps the infant feel secure."
+   ],
+   "rationale": "Punishing can increase anxiety and worsen the behavior. Stopping before permanent teeth erupt can avoid misalignment. Nonnutritive sucking helps the infant feel secure. Teasing is not effective, and thumb sucking does not always cause permanent misalignment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 513
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:59"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_guide_0932_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Blood Transfusion",
+   "stem": "A client is about to receive a blood transfusion. Which action is within the scope of unlicensed assistive personnel?",
+   "options": [
+    "Obtain the blood product from the blood bank and deliver it to the unit.",
+    "Verify the blood product and client identification with the RN.",
+    "Stay with the client during the first fifteen minutes of the infusion.",
+    "Measure vital signs during the first fifteen minutes of the infusion."
+   ],
+   "rationale": "Unlicensed assistive personnel may obtain and transport the blood product, but only nurses verify the product and client identification. The RN must remain with the client during the first fifteen minutes, and vital sign measurement during that period is an RN responsibility.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 933
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "studypdf_guide_0196_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Hypoglycemia treatment",
+   "stem": "A client with hypoglycemia is difficult to arouse and has trouble swallowing. What is the priority nursing action?",
+   "options": [
+    "Give oral glucose gel between the cheek and gum.",
+    "Recheck blood glucose in one hour.",
+    "Administer IV glucose replacement immediately.",
+    "Give a glass of orange juice by mouth."
+   ],
+   "rationale": "Altered mental status and dysphagia make oral intake unsafe due to aspiration risk. IV glucose acts quickly to restore blood glucose and prevent neurological damage. Oral glucose and juice are inappropriate because the client cannot swallow safely. Waiting one hour to recheck delays lifesaving treatment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 198
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0059_q1",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physical restraints",
+   "stem": "The nurse applies a soft wrist restraint to a client. Which action ensures the restraint is applied safely?",
+   "options": [
+    "Apply it loosely enough for two fingers to fit underneath",
+    "Leave it in place until the client is discharged",
+    "Tie it directly to the side rail with a square knot",
+    "Secure it tightly so the client cannot remove it"
+   ],
+   "rationale": "Limb restraints must be loose enough to insert two fingers underneath to protect circulation and skin. Tight application can cause injury, tying directly to side rails is unsafe, and restraints should be discontinued as soon as safe rather than left until discharge.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 59
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "2.10"
+  }
+ ]
+}

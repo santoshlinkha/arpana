@@ -1,0 +1,485 @@
+{
+ "id": "exam_143",
+ "title": "Study PDF Practice Set 21",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0142_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pacemaker ECG interpretation",
+   "stem": "A nurse reviews an ECG strip for a client with a pacemaker. Which findings indicate failure to capture? Select all that apply.",
+   "options": [
+    "Pacer spikes occur before the QRS complex with no QRS complex following",
+    "Pacer spikes appear randomly on the T wave",
+    "Pacer spikes are asynchronous and in inappropriate locations",
+    "Pacer spikes occur before every P wave",
+    "Pacer spikes are present with no QRS complex after the spike"
+   ],
+   "rationale": "Failure to capture means pacer spikes are in appropriate locations but no electrical response follows, such as no QRS complex after a spike. Random spikes on the T wave and asynchronous inappropriate spikes indicate failure to sense, not failure to capture.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 145
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "studypdf_guide_0999_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "pediatric stroke",
+   "stem": "A nurse is assessing a child with sickle cell disease. Which finding is the most common presentation of an ischemic stroke in children?",
+   "options": [
+    "Fever, headache, and neck stiffness",
+    "Brown stool followed by bilious emesis",
+    "Spontaneous bleeding into the knee, ankle, or elbow",
+    "Sudden numbness or weakness of an arm and/or leg"
+   ],
+   "rationale": "Sudden numbness or weakness of an arm and/or leg is the most common presentation of an ischemic stroke in children. Fever, headache, and neck stiffness suggest viral meningitis. Brown stool followed by bilious emesis suggests intussusception. Spontaneous joint bleeding suggests hemophilia.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1004
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_book_0142_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "rectal temperature contraindications",
+   "stem": "An older adult client has active rectal bleeding. Which temperature route is contraindicated?",
+   "options": [
+    "Axillary",
+    "Oral",
+    "Rectal",
+    "Temporal artery"
+   ],
+   "rationale": "Rectal measurement is contraindicated when rectal bleeding is present. Oral, axillary, and temporal methods may be considered when appropriate, but rectal measurement should not be used in this client.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 142
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "studypdf_guide_0142_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pacemaker malfunction",
+   "stem": "A client with a pacemaker has an ECG showing asynchronous pacer spikes in random locations, including one on the T wave. Which pacemaker malfunction does this indicate?",
+   "options": [
+    "Oversensing",
+    "Failure to sense",
+    "Normal pacemaker function",
+    "Failure to capture"
+   ],
+   "rationale": "Asynchronous pacer spikes in inappropriate or random locations, such as on the T wave, indicate failure to sense. Failure to capture would show appropriate spikes with no QRS complex after them.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 145
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "studypdf_guide_0142_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Pacemaker discharge teaching",
+   "stem": "A client with a permanent pacemaker is reviewing discharge instructions with the nurse. Which finding should the client report to the health care provider immediately?",
+   "options": [
+    "Occasional palpitations at rest",
+    "Slight bruising near the incision",
+    "Mild fatigue after walking",
+    "Fever with redness and drainage at the incision site"
+   ],
+   "rationale": "Fever together with redness, swelling, or drainage at the incision site may indicate infection and must be reported immediately. Mild fatigue, occasional palpitations, and slight bruising are not the specific warning signs identified for immediate reporting.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 142
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_guide_0765_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "NSAID adverse effects",
+   "stem": "A client taking naproxen reports black tarry stools. Which action should the nurse take first?",
+   "options": [
+    "Continue the medication and monitor.",
+    "Encourage increased fluid intake.",
+    "Administer an antacid.",
+    "Notify the health care provider."
+   ],
+   "rationale": "Black tarry stools indicate gastrointestinal bleeding, a serious NSAID adverse effect, so the nurse should notify the health care provider. Antacids or fluids do not address bleeding, and continuing the medication could worsen injury.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 765
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0883_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Obsession and compulsive ritual",
+   "stem": "A client is repeatedly completing a ritual and becomes distressed when another person tries to stop it. Which nursing approach is appropriate?",
+   "options": [
+    "Interrupt the ritual repeatedly to demonstrate that it is unnecessary.",
+    "Give reflective, nonjudgmental feedback and offer another activity.",
+    "Argue that the ritual has no logical purpose.",
+    "Promise to remove every schedule change."
+   ],
+   "rationale": "Reflective feedback acknowledges the behavior without judgment, and involvement in another activity supports coping. Repeated interruption raises anxiety, while arguing or promises unrelated to this source are not therapeutic.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 887
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:52"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0118_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "EpiPen emergency use",
+   "stem": "A client with a history of anaphylaxis is preparing for a trip away from home. Which teaching points should the nurse include? Select all that apply.",
+   "options": [
+    "Give it when early anaphylactic symptoms are noticed",
+    "Keep the EpiPen available for emergency use",
+    "Wait for severe distress before contacting emergency care",
+    "It may be injected through clothing",
+    "Inject it into the mid-outer thigh"
+   ],
+   "rationale": "The key points include carrying the EpiPen, giving it at early symptoms, using the mid-outer thigh through clothing, and obtaining emergency care promptly. Waiting for severe distress can allow deterioration.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 120
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:11"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0022_q1",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "NG tube medication administration",
+   "stem": "The nurse is planning 9:00 AM medications for a client with an NG tube. Which prescriptions should the nurse clarify with the primary health care provider? Select all that apply.",
+   "options": [
+    "Enteric-coated ibuprofen",
+    "Metoprolol extended release",
+    "Sulfamethoxazole double strength",
+    "Acetaminophen extra strength",
+    "Tamsulosin slow release"
+   ],
+   "rationale": "Enteric-coated ibuprofen can lose its protective barrier when crushed and may clog the NG tube. Metoprolol extended release and tamsulosin slow release can release rapidly if crushed. Double- or extra-strength sulfamethoxazole and acetaminophen may be crushed and administered separately if they are not enteric-coated.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 24
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0465_q1",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Guillain-Barre syndrome",
+   "stem": "A client with Guillain-Barré syndrome has lower-extremity weakness progressing toward the chest. Which findings and assessments should the nurse identify or perform? Select all that apply.",
+   "options": [
+    "Apply a rigid cervical collar and immobilize the spine",
+    "Obtain serial bedside forced vital capacity measurements",
+    "Monitor the cardiac rhythm for bradycardia during therapeutic hypothermia",
+    "Monitor respiratory rate and breathing depth",
+    "Assess for ascending weakness and absent reflexes"
+   ],
+   "rationale": "Respiratory monitoring, serial forced vital capacity, ascending weakness, and absent reflexes reflect the source's recognized complications and assessment priorities. Therapeutic hypothermia monitoring and cervical immobilization belong to different neurologic emergencies.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 469
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3,
+    4
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0449_q3",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "post-extubation interventions",
+   "stem": "A client has just been extubated. Which actions should the nurse implement? Select all that apply.",
+   "options": [
+    "Perform oral care to decrease bacteria.",
+    "Place the client in high Fowler position.",
+    "Keep the client NPO until swallow is evaluated.",
+    "Encourage immediate oral intake to test the airway.",
+    "Administer warmed, humidified oxygen."
+   ],
+   "rationale": "High Fowler position promotes lung expansion and reduces aspiration risk. Warmed, humidified oxygen protects the mucosa. Keeping the client NPO prevents aspiration until swallowing is assessed. Oral care decreases bacteria and promotes comfort. Immediate oral intake is unsafe before swallow evaluation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 455
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "studypdf_guide_0171_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "mediastinal chest tube management",
+   "stem": "A client has a mediastinal chest tube after cardiac surgery. The nurse notes markedly decreased drainage and no signs of cardiac tamponade. Which action is appropriate?",
+   "options": [
+    "Increase suction to maximum pressure",
+    "Clamp the chest tube and notify the provider",
+    "Strip or milk the chest tube immediately",
+    "Troubleshoot other possible causes of chest tube occlusion"
+   ],
+   "rationale": "When drainage is markedly decreased and tamponade signs are absent, the nurse should troubleshoot other possible causes of occlusion. Stripping or milking should not be performed unless specifically prescribed because it can create excessively high negative pressure and traumatize mediastinal tissues. Clamping or increasing suction without provider direction is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 171
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0526_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Lead Poisoning",
+   "stem": "A family lives in an older home with lead plumbing. Which instruction should the nurse give to reduce lead exposure from water?",
+   "options": [
+    "Use cold tap water for drinking and cooking.",
+    "Run the tap for ten seconds before use.",
+    "Use hot tap water for preparing infant formula.",
+    "Boil tap water before giving it to the child."
+   ],
+   "rationale": "Cold water should be used for consumption because hot tap water dissolves lead from older pipes. Boiling does not remove lead, and a ten-second flush is not supported as sufficient.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 526
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "2.5"
+  },
+  {
+   "id": "studypdf_guide_0196_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Hospital glucose targets",
+   "stem": "A nurse is caring for a critically ill client with stress-induced hyperglycemia. Which blood glucose target range should the nurse use to minimize complications while avoiding hypoglycemia?",
+   "options": [
+    "140-180 mg/dL",
+    "Less than 140 mg/dL fasting",
+    "70-110 mg/dL",
+    "Less than 180 mg/dL random"
+   ],
+   "rationale": "The source specifies 140-180 mg/dL as the recommended range for critically ill clients to balance complication risk and hypoglycemia avoidance. The 70-110 mg/dL range is not recommended because aggressive control increases hypoglycemia risk and worsens outcomes. Fasting under 140 mg/dL and random under 180 mg/dL apply to non-critically ill clients, not critically ill clients.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 197
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "studypdf_guide_0236_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Salem sump tube",
+   "stem": "A client has a double-lumen Salem sump tube attached to continuous suction for gastric decompression. Which action should the nurse avoid?",
+   "options": [
+    "Turn off suction briefly during abdominal auscultation.",
+    "Keep the air vent open to the atmosphere.",
+    "Check gastric residual volume before medication administration.",
+    "Place the client in semi-Fowler's position."
+   ],
+   "rationale": "Checking residual volume is not appropriate because the Salem sump is attached to continuous suction for decompression and is not used for enteral feeding. Keeping the vent open, using semi-Fowler's, and pausing suction during auscultation are appropriate actions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 236
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.1"
+  }
+ ]
+}

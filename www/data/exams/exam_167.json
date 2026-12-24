@@ -1,0 +1,478 @@
+{
+ "id": "exam_167",
+ "title": "Study PDF Practice Set 45",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0429_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "CKD prioritization",
+   "stem": "A clinic nurse receives messages from four clients. Which client should the nurse call back first?",
+   "options": [
+    "Client with chronic kidney disease reporting nausea, vomiting, and headache",
+    "Client requesting a routine medication refill",
+    "Client asking about dietary potassium restrictions",
+    "Client reporting mild ankle swelling"
+   ],
+   "rationale": "A client with chronic kidney disease reporting nausea, vomiting, and headache may be experiencing hypertensive encephalopathy, a hypertensive crisis requiring urgent treatment within one hour to prevent damage to the heart, kidney, and brain. The other clients have non-urgent needs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 431
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0486_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Congenital hypothyroidism",
+   "stem": "A newborn is diagnosed with congenital hypothyroidism after screening. Which treatment should the nurse anticipate?",
+   "options": [
+    "Atrial septal repair",
+    "Levothyroxine",
+    "Surgical ligation",
+    "IV indomethacin"
+   ],
+   "rationale": "Levothyroxine is the treatment identified for congenital hypothyroidism. Indomethacin and surgical ligation treat a patent ductus arteriosus, while atrial septal repair addresses a different defect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 487
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0347_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Neurologic assessment",
+   "stem": "During serial neurologic checks, which finding is the nurse's most important indicator of neurologic status?",
+   "options": [
+    "Skin temperature",
+    "Peripheral edema",
+    "Bowel sounds",
+    "Level of consciousness"
+   ],
+   "rationale": "Level of consciousness is identified as the most important, sensitive, and reliable neurologic indicator. Skin temperature, edema, and bowel sounds do not serve this central monitoring role.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 352
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "studypdf_guide_0566_q2",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Febrile Seizures",
+   "stem": "A parent asks when to call emergency services during a child's febrile seizure. What should the nurse instruct?",
+   "options": [
+    "Call 911 for any seizure lasting more than 2 minutes",
+    "Call 911 for a seizure lasting more than 5 minutes",
+    "Call 911 after the seizure ends",
+    "Call 911 only if the child turns blue"
+   ],
+   "rationale": "The source instructs parents to call 911 for a seizure lasting more than 5 minutes because neurologic damage can occur with frequent and prolonged seizures. The other options are not supported.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 569
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0790_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Licorice root and diuretics",
+   "stem": "A client with hypertension takes hydrochlorothiazide daily and asks the nurse about using licorice root for heartburn. Which response by the nurse is most appropriate?",
+   "options": [
+    "Take licorice root at a different time of day than the diuretic",
+    "It is safe to use licorice root as long as blood pressure is monitored",
+    "Licorice root is recommended to treat heartburn in clients with hypertension",
+    "Discourage use because licorice root can increase potassium loss and cause dangerous dysrhythmias"
+   ],
+   "rationale": "Licorice root can increase potassium loss, especially with a potassium-wasting diuretic, leading to hypokalemia and dangerous cardiac dysrhythmias. The nurse should discourage use and report it to the provider. Timing the doses differently does not eliminate the risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 790
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0883_q2",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Immediate intervention for out-of-control behavior",
+   "stem": "A child with ADHD becomes out of control after frustration. Which intervention should the nurse use first?",
+   "options": [
+    "Ignore the behavior until it ends on its own.",
+    "Use slow deep breathing and stay calm.",
+    "Ask the child to explain the childhood history.",
+    "Restrict all enjoyable activities immediately."
+   ],
+   "rationale": "Deep breathing relaxes the body and distracts the child from inappropriate behavior. The nurse should also remain calm and remove the frustration source, but historical discussion and punishment are not immediate calming interventions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 885
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:52"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0380_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Chest drainage system",
+   "stem": "A nurse is caring for a client with a chest drainage system. Which actions are appropriate? Select all that apply.",
+   "options": [
+    "Keep wall suction disconnected indefinitely",
+    "Clamp the tube during transport",
+    "Secure all connections with tape",
+    "Add sterile water to maintain the prescribed suction level",
+    "Hang the collection unit below the level of the chest",
+    "Expect continuous gentle bubbling in the suction control chamber"
+   ],
+   "rationale": "The collection unit should hang below chest level to promote drainage and prevent fluid re-entry. All connections should be taped to prevent disconnection or air entry. Continuous gentle bubbling in the suction control chamber indicates appropriate suction, and sterile water should be added as needed to maintain the prescribed level. Clamping during transport is contraindicated, and wall suction should not remain disconnected indefinitely.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 385
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.1",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0029_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Ophthalmic Ointment Administration",
+   "stem": "A nurse is teaching a client how to self-administer ophthalmic ointment. Which statement by the client indicates understanding of the teaching?",
+   "options": [
+    "I will gently close my eyes for two to three minutes to distribute the medication.",
+    "I will tightly close my eyes and rub my lid for two to three minutes.",
+    "I will let the tube touch my eye to ensure accurate placement.",
+    "I will apply a thick strip of ointment from the outer to the inner edge."
+   ],
+   "rationale": "Tightly closing the eyes and rubbing the lid can squeeze the ointment out and cause injury. The client should gently close the eyes for two to three minutes. The tube should not touch the eye to prevent contamination, and a thin strip should be applied from the inner to the outer edge.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 29
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0035_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Medications before surgery",
+   "stem": "A client scheduled for surgery tells the nurse they took clopidogrel 48 hours ago. What should the nurse do?",
+   "options": [
+    "Administer acetaminophen for pain",
+    "Notify the health care provider",
+    "Encourage the client to void",
+    "Proceed with preoperative teaching as planned"
+   ],
+   "rationale": "Clopidogrel increases bleeding risk and should be stopped 5-7 days before surgery; because the client took it 48 hours ago, the nurse must notify the provider, as surgery may be postponed.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 35
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "studypdf_guide_0615_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Relieving back labor",
+   "stem": "A laboring client in right occiput posterior position reports severe back pain. Which position should the nurse suggest first to decrease back pain and encourage fetal rotation?",
+   "options": [
+    "Hands and knees.",
+    "Sitting upright in a chair.",
+    "Supine with legs elevated.",
+    "Standing still beside the bed."
+   ],
+   "rationale": "Positioning the woman on her hands and knees often helps decrease back pain and facilitates fetal rotation into an anterior position. Supine positioning is less favorable for uteroplacental blood flow, and sitting or standing still is not the specific measure described for back labor.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 617
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0329_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Rotator cuff injury symptoms",
+   "stem": "A client reports shoulder pain and weakness after repetitive overhead swimming. Which assessment finding is characteristic of a rotator cuff injury?",
+   "options": [
+    "Pain and paresthesia over the first three and one-half fingers.",
+    "Tenderness over the lateral epicondyle.",
+    "Complete stiffness of active and passive shoulder range of motion.",
+    "Severe pain when the arm is abducted between sixty and one hundred twenty degrees."
+   ],
+   "rationale": "A painful arc during abduction between sixty and one hundred twenty degrees is characteristic of rotator cuff injury. Complete stiffness suggests frozen shoulder, finger paresthesia suggests carpal tunnel syndrome, and lateral epicondyle tenderness suggests tennis elbow.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 329
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0096_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "blood transfusion reaction monitoring",
+   "stem": "A nurse is initiating a blood transfusion. How long should the nurse remain with the client to monitor for a transfusion reaction?",
+   "options": [
+    "Sixty minutes",
+    "Fifteen minutes",
+    "Five minutes",
+    "Thirty minutes"
+   ],
+   "rationale": "The nurse should remain with the client for at least the first fifteen minutes and watch for signs of transfusion reaction, including fever, chills, nausea, vomiting, pruritus, hypotension, decreased urine output, back pain, and dyspnea. The first fifteen minutes should be slow to watch for these reactions. Five, thirty, or sixty minutes do not match the required initial monitoring period.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 97
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.2"
+  },
+  {
+   "id": "studypdf_guide_0042_q0",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Pertussis",
+   "stem": "A 6-year-old child is admitted with paroxysms of rapid coughing that lead to vomiting. Which precaution should the nurse implement?",
+   "options": [
+    "Airborne precautions",
+    "Protective environment",
+    "Contact precautions",
+    "Droplet precautions"
+   ],
+   "rationale": "Pertussis is highly contagious and requires droplet precautions. Airborne precautions are for diseases spread by small particles over long distances, contact precautions are for direct or indirect contact transmission, and a protective environment is for immunocompromised clients.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 42
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:11"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0585_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "cystic fibrosis",
+   "stem": "A nurse is caring for a client with cystic fibrosis. Which complication should the nurse expect related to thick respiratory secretions and frequent infections?",
+   "options": [
+    "Chronic hypoxemia",
+    "Hyperglycemia",
+    "Hypertension",
+    "Hyperkalemia"
+   ],
+   "rationale": "Thick sputum is difficult to clear, causing frequent respiratory infections and inflammation that damage lung tissue and may lead to chronic hypoxemia. Hyperglycemia, hypertension, and hyperkalemia are not described in the source as direct results of these pulmonary changes.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 585
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0790_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Levothyroxine administration",
+   "stem": "A nurse is teaching a client about levothyroxine therapy. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Take the medication with prenatal vitamins for better absorption",
+    "Report symptoms such as palpitations, tachycardia, weight loss, or insomnia",
+    "Separate calcium and iron supplements by at least four hours",
+    "Take the medication at bedtime with a snack",
+    "Take the medication first thing in the morning on an empty stomach"
+   ],
+   "rationale": "Levothyroxine is best absorbed on an empty stomach in the morning and should be separated from calcium, iron, antacids, and prenatal vitamins. Signs of excess hormone such as palpitations, tachycardia, weight loss, or insomnia should be reported. Taking it with food, at bedtime with a snack, or with prenatal vitamins can reduce absorption or effectiveness.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 793
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "6.6"
+  }
+ ]
+}

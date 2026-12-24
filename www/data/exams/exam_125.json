@@ -1,0 +1,487 @@
+{
+ "id": "exam_125",
+ "title": "Study PDF Practice Set 3",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0680_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Phototherapy newborn care",
+   "stem": "A newborn is receiving phototherapy for hyperbilirubinemia. Which action is essential to protect the newborn during treatment?",
+   "options": [
+    "Apply lotion to the newborn's skin before placing under the lights",
+    "Cover the newborn's eyes with patches or guards",
+    "Remove the newborn from the lights for cuddling between feedings",
+    "Give plain water between feedings to prevent dehydration"
+   ],
+   "rationale": "Eye patches or guards prevent retinal damage or cataracts during phototherapy. Lotions can absorb heat and cause burns, removing the newborn reduces treatment effectiveness, and water is not used for hydration because human milk or infant formula is recommended.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 681
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0594_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Rubella Titer and MMR Vaccine",
+   "stem": "A nurse reviews prenatal laboratory results for a client at ten weeks gestation. The rubella titer is negative. Which action should the nurse anticipate?",
+   "options": [
+    "Administer MMR vaccine in the second trimester",
+    "Administer MMR vaccine today",
+    "Tell the client to avoid pregnancy for one week after vaccination",
+    "Administer MMR vaccine postpartum before discharge"
+   ],
+   "rationale": "A negative rubella titer means the client is nonimmune and susceptible to rubella. Because MMR is a live attenuated vaccine, it is contraindicated during pregnancy. The best time to administer it is in the postpartum period just prior to discharge. Pregnancy should be avoided for at least one to three months after immunization, not one week.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 594
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0100_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Central venous catheter air embolism",
+   "stem": "A client with a central venous catheter develops sudden dyspnea and the nurse suspects an air embolism. What is the nurse's priority action?",
+   "options": [
+    "Clamp the catheter immediately",
+    "Call the rapid response team before intervening",
+    "Place the client in high-Fowler's position",
+    "Administer a prescribed sedative"
+   ],
+   "rationale": "The nurse should not delay emergency treatment to contact the health care provider or rapid response team. The priority is to clamp the catheter immediately to prevent more air from entering the venous circulation. High-Fowler's position is not the recommended positioning, and a sedative does not address the embolism.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 104
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0920_q2",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "analyze_cues",
+   "topic": "Room assignment and infection control",
+   "stem": "A charge nurse is making room assignments. Which client placements are appropriate? Select all that apply.",
+   "options": [
+    "A post-operative client in a room where standard precautions are being taken for another client.",
+    "Two stable, noninfectious clients of different age groups during a disaster.",
+    "An infectious client with a client receiving chemotherapy.",
+    "Two clients infected with the same causative pathogen in one room.",
+    "An infectious client with a client who has diabetes."
+   ],
+   "rationale": "Clients infected with the same causative pathogens can be placed together. An infectious client should not be placed with immunosuppressed clients, including those receiving chemotherapy or with diabetes. During a disaster, stable noninfectious clients of different age groups can share a room. Every client is on universal precautions, so a vulnerable post-operative client can be in a room where standard precautions are being taken.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 921
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:42"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "studypdf_book_0066_q2",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychotropic medication effects",
+   "stem": "A client receives a psychotropic medication and reports new body changes. Which findings should the nurse recognize as possible medication effects? Select all that apply.",
+   "options": [
+    "Improved mental health screening access",
+    "Sedation",
+    "Increased salivary flow",
+    "Weight gain",
+    "Increased appetite"
+   ],
+   "rationale": "Sedation, weight gain, and increased appetite are listed effects of psychotropic medications. Increased salivary flow is the opposite of medication-related xerostomia, and screening access is a support strategy rather than a medication effect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 66
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0823_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "nystatin administration",
+   "stem": "A client with oral candidiasis is prescribed nystatin liquid suspension. Which instruction should the nurse include in the teaching plan?",
+   "options": [
+    "Rinse the mouth with water immediately after swallowing the medication.",
+    "Swish and spit the suspension out after each dose.",
+    "Swish the suspension in the mouth for several minutes and then swallow it.",
+    "Dilute the suspension with water before swishing."
+   ],
+   "rationale": "The correct option directs the client to swish and swallow so the medication coats the oral cavity and treats esophageal candida. Spitting out the medication removes it before it can work. Diluting or rinsing afterward reduces contact time and effectiveness.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 823
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0209_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Peptic Ulcer Disease",
+   "stem": "A client with peptic ulcer disease asks which medication type to avoid. Which medication should the nurse instruct the client to avoid?",
+   "options": [
+    "Omeprazole",
+    "Acetaminophen",
+    "Docusate",
+    "Aspirin"
+   ],
+   "rationale": "Clients with PUD should avoid NSAIDs such as aspirin because they inhibit prostaglandin synthesis, increase gastric secretion, and reduce mucosal barrier integrity. Acetaminophen, omeprazole, and docusate are not identified in the source as medications to avoid for this reason.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 212
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:40:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_1028_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Tricyclic antidepressant overdose",
+   "stem": "A client who took an overdose of amitriptyline with alcohol arrives in the emergency department. Which finding indicates the highest priority concern?",
+   "options": [
+    "Serious cardiac arrhythmias",
+    "Mild drowsiness",
+    "Nausea and vomiting",
+    "Dry mouth and blurred vision"
+   ],
+   "rationale": "Serious cardiac arrhythmias cause death in tricyclic antidepressant overdose and require immediate intervention. Nausea, dry mouth, blurred vision, and mild drowsiness are less immediately life-threatening than a lethal dysrhythmia.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1028
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0955_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Acute Epiglottitis",
+   "stem": "The registered nurse is performing triage at a pediatric emergency department. Which client should be seen first?",
+   "options": [
+    "A child with cystic fibrosis and blood-tinged sputum.",
+    "A child with acute epiglottitis showing restlessness, stridor, and drooling.",
+    "A child with acute appendicitis requiring antibiotics and surgery.",
+    "A child with immune thrombocytopenia and petechiae."
+   ],
+   "rationale": "Acute epiglottitis can cause airway obstruction and is a medical emergency. Although appendicitis is emergent, impending airway obstruction must be seen immediately.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 956
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0202_q4",
+   "type": "ordered_response",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Guaiac fecal occult blood test steps",
+   "stem": "Put these steps of the guaiac fecal occult blood test in the correct order.",
+   "options": [
+    "Open the slide's flap and apply the stool samples to the boxes",
+    "Open the back of the slide and apply developing solution to the boxes",
+    "Assess the color of the test paper within 30-60 seconds",
+    "Close the slide cover and let the stool dry"
+   ],
+   "rationale": "The sample is applied first, then the slide is closed to dry, developer is added through the back of the slide, and the color is read within 30-60 seconds.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 208
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:28:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    1,
+    2
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0970_q3",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Sharps safety",
+   "stem": "Which actions promote safe sharps disposal and reduce the risk of needle stick injury? Select all that apply.",
+   "options": [
+    "Follow Occupational Safety and Health Administration standards for bloodborne pathogen exposure.",
+    "Replace the sharps container on a regular basis.",
+    "Allow the sharps container to become completely full before replacing it.",
+    "Use a sharps container that is not overfilled.",
+    "Force additional sharps into an overfilled container."
+   ],
+   "rationale": "Sharps containers should be replaced regularly and not overfilled to reduce needle stick risk during disposal. Health care workers must follow OSHA standards to reduce exposure to bloodborne pathogens such as HIV, hepatitis B, and hepatitis C. Forcing sharps into an overfilled container or waiting until it is completely full increases injury risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 973
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "studypdf_guide_0760_q4",
+   "type": "ordered_response",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Allopurinol Rash",
+   "stem": "Place the nurse's actions for a client with a new allopurinol rash in the appropriate order.",
+   "options": [
+    "Notify the health care provider",
+    "Direct the client to stop taking allopurinol",
+    "Schedule an appointment"
+   ],
+   "rationale": "The source directs the client to stop the medication immediately, schedule an appointment, and notify the health care provider. These steps address the possible progression to severe hypersensitivity.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 763
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_book_0209_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Liquid medication measurement",
+   "stem": "A nurse is preparing to measure a liquid medication in a medicine cup for a client. Which action is accurate?",
+   "options": [
+    "Read the markings while the cup is angled",
+    "Place the cup on a level surface at eye level",
+    "Hold the cup above eye level",
+    "Place the cup below eye level"
+   ],
+   "rationale": "The source says to place the medication cup on a level surface at eye level and read the markings. Holding or tilting the cup does not ensure the described accurate method.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 209
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0408_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Preoxygenation before suctioning",
+   "stem": "A nurse is preparing to suction a mechanically ventilated client. What is the recommended preoxygenation practice?",
+   "options": [
+    "One hundred percent oxygen for thirty seconds",
+    "One hundred percent oxygen for five minutes",
+    "No preoxygenation",
+    "Room air for one minute"
+   ],
+   "rationale": "The source recommends preoxygenation with one hundred percent oxygen for thirty seconds before suctioning unless otherwise specified to reduce risks such as hypoxemia and dysrhythmias. The other timings and room air are not supported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 413
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0701_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "cleft palate feeding schedule",
+   "stem": "A caregiver asks how long each feeding should take for an infant with a cleft palate. Which response by the nurse is most accurate?",
+   "options": [
+    "Feed as quickly as possible to prevent tiring the infant",
+    "Feed slowly over 20 to 30 minutes",
+    "Limit each feeding to ten minutes",
+    "Feed only when the infant shows signs of hunger"
+   ],
+   "rationale": "Feeding slowly over 20 to 30 minutes reduces aspiration risk and promotes adequate intake. Rapid feeding increases aspiration risk, hunger cues alone may not ensure adequate intake, and ten minutes is too short.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 701
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

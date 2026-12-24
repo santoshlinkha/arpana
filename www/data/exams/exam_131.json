@@ -1,0 +1,478 @@
+{
+ "id": "exam_131",
+ "title": "Study PDF Practice Set 9",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_book_0010_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "professional roles",
+   "stem": "A nursing student identifies the professional role Linda Anne Silvestri serves in relation to the Next Generation NCLEX. Which role is correct?",
+   "options": [
+    "Elsevier Subject Matter Expert for the Next Generation NCLEX",
+    "Program Director for the undergraduate BSN program at UNLV",
+    "Family Nurse Practitioner at UNLV’s Student Wellness Center",
+    "TeleHealth ICU RN at Banner Health"
+   ],
+   "rationale": "Linda serves as an Elsevier Subject Matter Expert for the Next Generation NCLEX. Angela works as a Family Nurse Practitioner and is the BSN program director. Diana Rabbani Hagler is the TeleHealth ICU RN.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 10
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:42"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.7"
+  },
+  {
+   "id": "studypdf_guide_0457_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "COPD and BIPAP mental status changes",
+   "stem": "A client with COPD exacerbation receiving BIPAP becomes drowsy and confused. What is the most likely interpretation?",
+   "options": [
+    "The client needs immediate intubation",
+    "The client is experiencing oxygen toxicity",
+    "The BIPAP settings are too high",
+    "The client is retaining more CO2 than BIPAP can remove"
+   ],
+   "rationale": "Drowsiness or confusion suggests CO2 retention beyond what BIPAP can remove, requiring provider notification and arterial blood gas evaluation. The source does not support oxygen toxicity or immediate intubation based solely on these findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 464
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:31"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0368_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Genital Herpes Care",
+   "stem": "A client with genital herpes asks the nurse how to manage lesions at home. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Use sitz baths and oatmeal baths for comfort and relief of itching and burning.",
+    "Avoid touching the lesions to prevent spreading.",
+    "Apply ice packs continuously to the lesions.",
+    "Use perfumed soaps to cleanse the area thoroughly.",
+    "Keep the area with lesions clean and dry."
+   ],
+   "rationale": "The source instructs to keep the area with lesions clean and dry, avoid touching the lesions to prevent spreading, and use sitz baths and oatmeal baths for comfort and relief of itching and burning. Perfumed soaps are to be avoided, and continuous ice packs are not mentioned.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 370
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:59"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0800_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Dicyclomine contraindication",
+   "stem": "A client scheduled to receive dicyclomine reports a bowel obstruction. Which concern is the priority?",
+   "options": [
+    "Dicyclomine will eliminate the risk of diarrhea.",
+    "Dicyclomine can further relax the intestines and worsen constipation.",
+    "Dicyclomine will improve all bowel obstruction symptoms.",
+    "Dicyclomine will prevent urinary retention."
+   ],
+   "rationale": "Dicyclomine is anticholinergic, and constipation is an expected effect. In bowel ileus or atony, further intestinal relaxation can worsen the condition, making dicyclomine contraindicated. It does not improve obstruction or prevent urinary retention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 803
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0294_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Psoriasis",
+   "stem": "A client with psoriasis is prescribed a systemic medication to control the condition. The nurse should monitor which organs because they are specifically affected by these medications?",
+   "options": [
+    "Stomach, intestines, and pancreas",
+    "Liver, kidneys, and bone marrow",
+    "Heart, lungs, and spleen",
+    "Brain, eyes, and ears"
+   ],
+   "rationale": "Systemic medications commonly used to control psoriasis specifically affect the liver, kidneys, and bone marrow, so these organs require monitoring. The heart, lungs, spleen, brain, eyes, ears, stomach, intestines, and pancreas are not identified as specifically affected by these medications.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 294
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0772_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "ACE inhibitor angioedema",
+   "stem": "A client taking an ACE inhibitor reports rapid swelling of the lips and tongue. What should the nurse instruct the client to do first?",
+   "options": [
+    "Discontinue the drug and notify the health care provider immediately",
+    "Take an antihistamine and wait one hour",
+    "Drink a glass of water and lie down",
+    "Continue the medication and monitor the swelling"
+   ],
+   "rationale": "Angioedema can progress to airway obstruction and death, so the client must stop the ACE inhibitor and contact the provider right away. Waiting or continuing the drug is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 773
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0438_q2",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Overflow urinary incontinence management",
+   "stem": "The nurse is planning care for a client with overflow urinary incontinence. Which interventions should the nurse implement? Select all that apply.",
+   "options": [
+    "Measure postvoid residual only if the client requests.",
+    "Instruct the client to attempt double voiding.",
+    "Delay voiding until the bladder feels completely full.",
+    "Assess the perineal area for skin breakdown.",
+    "Restrict fluids to prevent bladder overfilling.",
+    "Implement a fixed voiding schedule."
+   ],
+   "rationale": "A fixed voiding schedule, perineal skin assessment, and double voiding help manage overfilling and incomplete emptying. Fluid restriction can cause dehydration and concentrated urine; postvoid residual measurement is prescribed regardless of whether the client requests it.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 440
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:35"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3,
+    5
+   ],
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "studypdf_guide_0449_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "spinal trauma precautions",
+   "stem": "A client falls and injures the upper back. Until clearance is obtained, how should the nurse treat this injury?",
+   "options": [
+    "As spinal trauma",
+    "As a condition that does not require immobilization",
+    "As a minor musculoskeletal strain",
+    "As a neurological emergency requiring immediate surgery"
+   ],
+   "rationale": "An upper back injury must be treated as spinal trauma until an advanced trauma life support-qualified provider clears the client. This includes backboard placement and stabilization. It should not be managed as a minor strain or left without immobilization.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 453
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0329_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Osteoarthritis knee manifestations",
+   "stem": "A client with knee osteoarthritis reports morning stiffness. How long does this stiffness typically last?",
+   "options": [
+    "It subsides within thirty minutes of arising.",
+    "It lasts for several hours.",
+    "It persists all day.",
+    "It occurs only after exercise."
+   ],
+   "rationale": "In osteoarthritis, morning stiffness typically subsides within thirty minutes of arising. Prolonged stiffness is not characteristic of OA.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 330
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0443_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "UTI prevention",
+   "stem": "A nurse is teaching a client how to prevent urinary tract infections. Which perineal hygiene practice should the nurse recommend?",
+   "options": [
+    "Use a feminine deodorant spray daily",
+    "Wipe from back to front after voiding",
+    "Take a bubble bath every evening",
+    "Wipe from front to back after voiding"
+   ],
+   "rationale": "Wiping from front to back prevents bacteria from the vagina and anus from entering the urethra. Wiping back to front can move bacteria toward the urethra. Feminine deodorant sprays and bubble baths can alter vaginal pH and irritate the urethra, increasing infection risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 443
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0572_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Visual acuity testing procedure",
+   "stem": "A school-age child undergoes visual acuity testing with the Snellen letter chart. Which actions are correct? Select all that apply.",
+   "options": [
+    "Require identification of four of six letters per line",
+    "Test one eye at a time",
+    "Keep the child's glasses in place",
+    "Position the child 10 ft from the chart",
+    "Cover both eyes at the same time",
+    "Refer if unable to read the 10/15 line with either eye"
+   ],
+   "rationale": "The child is positioned ten feet from the chart, keeps glasses in place, and has both eyes open while one eye at a time is covered. The child must identify four of six letters on each line before advancing. A referral is made if the child cannot identify four correct letters on the 10/15 line with either eye. Covering both eyes at once is not part of standard testing.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 574
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0177_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Cardiomyopathy",
+   "stem": "A nurse cares for a client in cardiogenic shock with hypotension, narrow pulse pressure, tachypnea, and bibasilar crackles. Which action should the nurse question?",
+   "options": [
+    "Give a rapid IV fluid bolus to increase circulating volume",
+    "Obtain an ECG and test cardiac enzymes if chest pain is present",
+    "Hold nitroglycerin if blood pressure is low",
+    "Administer supplemental oxygen for low oxygen saturation"
+   ],
+   "rationale": "Rapid IV fluid boluses suddenly increase circulating volume and cardiac workload, which may precipitate pulmonary edema. Oxygen, cardiac diagnostics, and holding nitroglycerin in hypotension are appropriate actions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 182
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "studypdf_guide_0561_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Dental avulsion storage",
+   "stem": "A permanent avulsed tooth cannot be reinserted. Which storage plan is appropriate while arranging immediate dentist transfer?",
+   "options": [
+    "Submerge it in a commercially prepared storage solution",
+    "Wrap it in sterile gauze",
+    "Place it in plain water",
+    "Keep it dry in a tissue"
+   ],
+   "rationale": "A tooth should remain moist in a commercially prepared solution or another approved solution. Plain water is hypotonic and may lyse cells, while gauze or tissue dries the tooth.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 565
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0883_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Caregiver role strain",
+   "stem": "A spouse reports exhaustion, sadness, and isolation while providing daily care. Which response best explores the caregiver's stress?",
+   "options": [
+    "Ask about the nature and demands of providing daily care.",
+    "Recommend that the spouse end caregiving immediately.",
+    "Explain that these feelings are expected and require no follow-up.",
+    "Change the topic to avoid causing emotional discomfort."
+   ],
+   "rationale": "Inquiry about daily-care demands encourages the caregiver to verbalize needs and helps identify stressors and resources. A dismissive statement, ending caregiving, or changing the topic does not assess the strain or unmet needs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 884
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:52"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "studypdf_guide_0325_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "External fixation",
+   "stem": "A client with a femur external fixator has loose pins during assessment. What should the nurse do?",
+   "options": [
+    "Tighten the pins and resume movement",
+    "Notify the health care provider immediately",
+    "Manipulate the pins into position",
+    "Clean the pins with gauze and observe"
+   ],
+   "rationale": "Loose pins require prompt notification because the nurse must not manipulate them. Cleaning or repositioning does not address the loose device and could worsen compromise.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 325
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.5"
+  }
+ ]
+}

@@ -1,0 +1,474 @@
+{
+ "id": "exam_162",
+ "title": "Study PDF Practice Set 40",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0105_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Medications via feeding tube",
+   "stem": "A client with a nasogastric tube needs several medications. Which practice is correct?",
+   "options": [
+    "Crush all tablets together and give them in one syringe",
+    "Choose a liquid form when available and give each medication separately",
+    "Mix the medications into the feeding bag for convenience",
+    "Flush the tube only once, after the last medication"
+   ],
+   "rationale": "The nurse should check whether a medication is available as a liquid, since liquids are less likely to clog the tube, and each medication should be given individually. Mixing drugs into the feeding and flushing only once are unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 108
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:27:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0730_q2",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "PTSD readiness",
+   "stem": "A nurse is caring for a client with posttraumatic stress disorder. What must the nurse assess before encouraging the client to discuss the traumatic event?",
+   "options": [
+    "The client's readiness to discuss the event without high anxiety",
+    "The client's ability to recall every detail of the event",
+    "Whether the client has avoided all trauma reminders for one week",
+    "Whether the client has experienced physical reactions to reminders"
+   ],
+   "rationale": "Resolution begins with the client's readiness, meaning ability and willingness, to discuss the trauma without high anxiety. The nurse should assess this first and allow the client to talk at their own pace.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 731
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0833_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "malignant hyperthermia",
+   "stem": "A client in the postoperative period develops muscle rigidity of the jaw and upper body after general anesthesia. Which condition should the nurse suspect first?",
+   "options": [
+    "Opioid overdose",
+    "Sepsis",
+    "Hypoglycemia",
+    "Malignant hyperthermia"
+   ],
+   "rationale": "Jaw and upper body rigidity is an early sign of malignant hyperthermia following triggering anesthetic agents. Sepsis, hypoglycemia, and opioid overdose do not typically present with this specific early pattern of muscle rigidity after anesthesia.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 833
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0772_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "ARBs",
+   "stem": "A pregnant client with hypertension asks whether she can continue losartan. What is the nurse's best action?",
+   "options": [
+    "Suggest switching to an ACE inhibitor instead",
+    "Advise the client to take losartan with food",
+    "Reassure the client that losartan is safe in pregnancy",
+    "Tell the client to stop losartan and notify the provider"
+   ],
+   "rationale": "ARBs are teratogenic and contraindicated in pregnancy, so the nurse should not administer losartan and should notify the provider to select a pregnancy-safe alternative. ACE inhibitors are also unsafe in pregnancy.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 772
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_book_0003_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Lifelong professional learning",
+   "stem": "A newly registered nurse asks how to view continued education after licensure. Which response is best?",
+   "options": [
+    "Limit learning to early career goals",
+    "Depend only on prior classroom experience",
+    "Stop learning when work becomes familiar",
+    "Treat learning as a lifelong process"
+   ],
+   "rationale": "The source describes learning in nursing as a lifelong process that continues as the profession evolves. The other responses conflict with that continuing-growth principle.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 9
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_guide_0105_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Heart auscultation in aortic stenosis",
+   "stem": "A client with aortic stenosis is being assessed. Where should the nurse auscultate for the classic murmur?",
+   "options": [
+    "Posterior to the scapula, below the shoulder",
+    "Over the carotid artery in the neck",
+    "The aortic area, second intercostal space at the right sternal border",
+    "Directly over the mitral valve at the apex"
+   ],
+   "rationale": "The aortic area is preferred because heart sounds travel in the direction blood flows. Listening directly over the valve, posterior to the scapula, or over the carotid artery does not target the aortic murmur.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 109
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:27:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0018_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Oxygen Delivery Devices",
+   "stem": "A client with COPD has tachypnea, shallow breathing with decreased tidal volume, hypercarbia, and hypoxemia. Which oxygen delivery device is most appropriate?",
+   "options": [
+    "Oxymizer device",
+    "Non-rebreathing reservoir mask",
+    "Venturi mask",
+    "Nasal cannula"
+   ],
+   "rationale": "The Venturi mask delivers a guaranteed oxygen concentration regardless of respiratory rate, depth, or tidal volume, making it most appropriate for this unstable COPD client. Nasal cannula, non-rebreather, and oxymizer do not guarantee inspired oxygen concentration with varying tidal volumes.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 18
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0908_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Histrionic Personality Disorder",
+   "stem": "A nurse is caring for a client with histrionic personality disorder. Which behavior is most characteristic of this disorder?",
+   "options": [
+    "Shows pervasive distrust and suspicion of others",
+    "Maintains rigid adherence to rules and order",
+    "Displays self-dramatizing and exaggerated emotional expression",
+    "Consistently avoids eye contact and social interaction"
+   ],
+   "rationale": "Histrionic personality disorder is characterized by self-dramatizing, exaggerated or shallow emotional expression and attention-seeking behavior. Avoiding eye contact and social interaction is not characteristic. Rigid adherence to rules and order is associated with obsessive-compulsive personality disorder. Pervasive distrust and suspicion of others is associated with paranoid personality disorder.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 908
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0114_q3",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "recognize_cues",
+   "topic": "mastectomy precautions",
+   "stem": "A client has a history of left-sided mastectomy with lymph node removal. Which precautions should the nurse implement for the affected arm? Select all that apply.",
+   "options": [
+    "Start an IV line in the affected arm",
+    "Place a restricted extremity armband on the affected arm",
+    "Avoid venipuncture in the affected arm",
+    "Post a sign above the bed notifying staff of mastectomy precautions",
+    "Perform blood pressure measurements on the affected arm"
+   ],
+   "rationale": "The affected arm should not be used for blood pressure measurements, venipuncture, or IV lines due to risk of infection and lymphedema. An armband and sign alert staff to these precautions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 116
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0191_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "RAIU preparation",
+   "stem": "A client is scheduled for a radioactive iodine uptake test. Which instruction is essential before the procedure?",
+   "options": [
+    "Avoid fluids for 24 hours before the scan.",
+    "Hold antithyroid or thyroid hormone medication for 5-7 days before the test.",
+    "Resume thyroid hormone medication the morning of the test.",
+    "Schedule a CT scan with iodine contrast on the same day."
+   ],
+   "rationale": "Antithyroid or thyroid hormone medication must be held for 5-7 days before RAIU because it can alter results. Recent iodine contrast can also alter results, and fluids are encouraged after the procedure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 193
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:41:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0561_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Emergency burn care",
+   "stem": "After a burn, a parent asks how to care for the area before arriving at the emergency department. Which action is appropriate?",
+   "options": [
+    "Apply a home ointment",
+    "Briefly soak the area in cool water",
+    "Wrap the area tightly with ice",
+    "Place ice directly on the open skin"
+   ],
+   "rationale": "Brief cooling stops the burning process. Ice is harmful because it can increase tissue damage and hypothermia, and ointments should not be applied until prescribed.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 563
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0253_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "mastectomy arm care",
+   "stem": "The nurse is teaching a client about lymphedema prevention after a left-sided mastectomy. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Elevate the left arm above heart level",
+    "Avoid injections in the left arm",
+    "Allow blood pressure measurements on the left arm",
+    "Use the left arm for routine blood draws",
+    "Perform gradual hand and arm exercises"
+   ],
+   "rationale": "Elevation and gradual exercises help prevent lymphedema and restore arm function. Venipunctures, blood pressure measurements, and injections on the affected limb should be avoided because they can increase lymphedema risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 253
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0035_q3",
+   "type": "ordered_response",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "PPE removal order",
+   "stem": "A nurse is exiting the room of a client on both contact and airborne precautions. Place the actions in the correct order.",
+   "options": [
+    "Exit the negative pressure room and immediately close the door",
+    "Discard the gown and gloves and perform hand hygiene",
+    "Remove the gown and gloves from most to least contaminated",
+    "Remove and discard the N95 respirator mask and perform final hand hygiene"
+   ],
+   "rationale": "PPE is removed from most to least contaminated, with the N95 respirator removed only after exiting the room to prevent airborne microorganisms from escaping.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 41
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    1,
+    0,
+    3
+   ],
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0236_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "celiac disease",
+   "stem": "A client with celiac disease asks whether eating a small amount of gluten occasionally is acceptable if no symptoms occur. What is the nurse's best response?",
+   "options": [
+    "Gluten can be reintroduced once symptoms resolve.",
+    "No, even small amounts of gluten can damage the intestinal villi.",
+    "Yes, small amounts are safe if the client has no symptoms.",
+    "Only wheat products need to be avoided; barley and rye are acceptable."
+   ],
+   "rationale": "The correct answer is that even small amounts of gluten can damage the intestinal villi, even without clinical symptoms. Small amounts are not safe, wheat is not the only grain to avoid, and gluten should not be reintroduced after symptoms resolve.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 238
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0989_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "head injury",
+   "stem": "A client with a traumatic head injury is being monitored for delayed complications. When should the nurse expect symptoms of a subdural hematoma to appear?",
+   "options": [
+    "Immediately after injury",
+    "Within one hour",
+    "24-48 hours later",
+    "One week later"
+   ],
+   "rationale": "A subdural hematoma is typically a slower venous bleed, so symptoms are delayed and appear twenty-four to forty-eight hours later. Immediate symptoms are not typical for this slower bleed. One hour and one week do not match the expected delayed onset window.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 991
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "id": "exam_019",
+ "title": "Saunders Practice Set 19",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1119_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A hospitalized client has begun taking bupropion as an antidepressant agent. The nurse determines that which is an adverse effect, indicating that the client is taking an excessive amount of medication?",
+   "options": [
+    "Constipation",
+    "Seizure activity",
+    "Increased weight",
+    "Dizziness when getting upright"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Seizure activity can occur in clients taking bupropion dosages greater than 450 mg daily. Weight gain is an occasional side effect, whereas constipation is a common side effect of this medication. This medication does not cause significant orthostatic blood pressure changes.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1119,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0687_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing a plan of care for a client with diabetes mellitus who has hyperglycemia. The nurse places priority on which client problem?",
+   "options": [
+    "Lack of knowledge",
+    "Inadequate fluid volume",
+    "Compromised family coping",
+    "Inadequate consumption of nutrients"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "An increased blood glucose level will cause the kidneys to excrete the glucose in the urine. This glucose is accompanied by fluids and electrolytes, causing an osmotic diuresis leading to dehydration. This fluid loss must be replaced when it becomes severe. Options 1, 3, and 4 are not related specifically to the information in the question.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1192_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with chronic kidney disease on continuous renal replacement therapy (CRRT) without the use of a hemodialysis machine. The nurse determines that which parameter is most important in ensuring success of this treatment?",
+   "options": [
+    "Mean arterial pressure (MAP)",
+    "Systolic blood pressure (SBP)",
+    "Diastolic blood pressure (DBP)",
+    "Central venous pressure (CVP)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Continuous renal replacement therapy (CRRT ) provides continuous ultrafiltration of extracellular fluid and clearance of urinary toxins over a period of 8 to 24 hours; i t is used primarily for clients with acute kidney injury (AKI) or critically ill clients with chronic kidney disease (CKD) who cannot tolerate hemodialysis. Water , electrolytes, and other solutes are removed as the client’s blood passes through a hemofilter. If CRRT does not require a hemodialysis machine, the client’s MAP needs to be maintained above 60 mm Hg , and arterial and venous access sites are necessary. The SBP , DBP, and CVP may be monitored but each of these measures a component of the cardiovascular status rather than the complete cardiac cycle.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0275_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The clinic nurse is preparing to explain the concepts of Kohlberg’s theory of moral development with a parent. The nurse would plan to tell the parent that which factor motivates good and bad actions for the child at the preconventional level?",
+   "options": [
+    "Peer pressure",
+    "Social pressure",
+    "Parents’ behavior",
+    "Punishment and reward"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In the preconventional stage, morals are thought to be motivated by punishment and reward. If the child is obedient and is not punished, then the child is being moral. The child sees actions as good or bad. If the child’s actions are good, the child is praised. If the child’s actions are bad, the child is punished. Options 1, 2, and 3 are not associated factors for this stage of moral development.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0584_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A pediatric client with ventricular septal defect repair is placed on a maintenance dosage of digoxin. The dosage is 8 mcg/kg/day, and the client’s weight is 7.2 kg. The pediatrician prescribes the digoxin to be given twice daily. The nurse prepares how many mcg of digoxin to administer to the child at each dose?",
+   "options": [
+    "12.6 mcg",
+    "21.4 mcg",
+    "28.8 mcg",
+    "32.2 mcg"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Calculate the daily dosage by weight first: 8 mcg × 7 2 kg = 57 6 mcg/day The pediatrician prescribes digoxin twice daily; 2 doses in 24 hours will be administered: 57 6 mcg / day 2 doses = 28 8 mcg for each dose",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 584,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "saunders_p0336_q01",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The nurse is providing instructions to a pregnant client who is scheduled for an amniocentesis. What instruction would the nurse provide?",
+   "options": [
+    "Strict bed rest is required after the procedure.",
+    "Hospitalization is necessary for 24 hours after the procedure.",
+    "An informed consent needs to be signed before the procedure.",
+    "A fever is expected after the procedure because of the trauma to the abdomen."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Because amniocentesis is an invasive procedure, informed consent needs to be obtained before the procedure. After the procedure, the client is instructed to rest, but may resume light activity after the cramping subsides. The client is instructed to keep the puncture site clean and to report any complications, such as chills, fever, bleeding, leakage of fluid at the needle insertion site, decreased fetal movement, uterine contractions, or cramping. Amniocentesis is an outpatient procedure and may be done in the obstetrician’s office or in a special prenatal testing unit. Hospitalization is not necessary after the procedure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "saunders_p0773_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is preparing a list of home care instructions for a client who has been hospitalized and treated for tuberculosis. Which instructions would the nurse include on the list? Select all that apply.",
+   "options": [
+    "Activities should be resumed gradually.",
+    "Avoid contact with other individuals, except family members, for at least 6 months.",
+    "A sputum culture is needed every 2 to 4 weeks once medication therapy is initiated.",
+    "Respiratory isolation is not necessary, because family members already have been exposed.",
+    "Cover the mouth and nose when coughing or sneezing and put used tissues in plastic bags.",
+    "When one sputum culture is negative, the client is no longer considered infectious and usually can return to former employment."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "rationale": "The nurse would provide the client and family with information about tuberculosis and allay concerns about the contagious aspect of the infection. The client needs to follow the medication regimen exactly as prescribed and always have a supply of the medication on hand. Side and adverse effects of the medication and ways of minimizing them to ensure compliance need to be explained. After 2 to 3 weeks of medication therapy, it is unlikely that the client will infect anyone. Activities need to be resumed gradually, and a wellbalanced diet that is rich in iron, protein, and vitamin C to promote healing and prevent recurrence of infection needs to be consumed. Respiratory isolation is not necessary, because family members already have been exposed. Instruct the client about thorough handwashing, to cover the mouth and nose when coughing or sneezing, and to put used tissues into plastic bags. A sputum culture is needed every 2 to 4 weeks once medication therapy is initiated. When the results of three sputum cultures are negative, the client is no longer considered infectious and can usually return to former employment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 773,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0296_q11",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The parent of a 3-year-old asks a clinic nurse about appropriate and safe toys for the child. The nurse would tell the parent that the most appropriate toy for a 3-year-old is which?",
+   "options": [
+    "A wagon",
+    "A golf set",
+    "A jack set with marbles",
+    "A farm set with small animals"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Toys for the toddler must be strong, safe, and too large to swallow or place in the ear or nose. Toddlers need supervision at all times. Push-pull toys, large balls, large crayons, large trucks, and dolls are some of the appropriate toys. A farm set, a golf set, and jacks with marbles may contain items that the child could swallow.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0642_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "During the admission assessment of a client with advanced ovarian cancer, the nurse recognizes which manifestation as typical of the disease?",
+   "options": [
+    "Diarrhea",
+    "Hypermenorrhea",
+    "Abnormal bleeding",
+    "Abdominal distention"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clinical manifestations of ovarian cancer include abdominal distention, urinary frequency and urgency, pleural effusion, malnutrition, pain from pressure caused by the growing tumor and the effects of urinary or bowel obstruction, constipation, ascites with dyspnea, and ultimately general severe pain. Abnormal bleeding, often resulting in hypermenorrhea, is associated with uterine cancer.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0562_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A 1-month-old infant is seen in a clinic and is diagnosed with developmental dysplasia of the hip. On assessment, the nurse understands that which finding would be noted in this condition?",
+   "options": [
+    "Limited range of motion in the affected hip",
+    "An apparent lengthened femur on the affected side",
+    "Asymmetrical adduction of the affected hip when the infant is placed supine with the knees and hips flexed",
+    "Symmetry of the gluteal skinfolds when the infant is placed prone and the legs are extended against the examining table"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In developmental dysplasia of the hip, the head of the femur is seated improperly in the acetabulum or hip socket of the pelvis. Asymmetrical and restricted abduction of the affected hip when the child is placed supine with the knees and hips flexed would be an assessment finding in developmental dysplasia of the hip in infants beyond the newborn period. Other findings include an apparent short femur on the affected side, asymmetry of the gluteal skinfolds, and limited range of motion in the affected extremity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 562,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0069_q07",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse working in a community outreach program for foster children plans care, knowing that which health conditions are common in this population? Select all that apply.",
+   "options": [
+    "Asthma",
+    "Claustrophobia",
+    "Sleep problems",
+    "Bipolar disorder",
+    "Aggressive behavior",
+    "Attention-deficit/hyperactivity disorder (ADHD)"
+   ],
+   "correct_indices": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "rationale": "Foster children are at risk for a variety of health conditions, including ADHD, aggressive behavior, anxiety disorder, bipolar disorder, depression, mood disorder, posttraumatic stress disorder, reactive detachment disorder, sleep problems, and personality disorder. Asthma and claustrophobia are not specifically associated with foster children.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0336_q09",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client arrives at the clinic for the first prenatal assessment. The client tells the nurse that the first day of the last normal menstrual period was October 19, 2023. Using Näegele’s rule, which expected date of delivery would the nurse plan to document in the client’s chart?",
+   "options": [
+    "July 12, 2024",
+    "July 26, 2024",
+    "August 12, 2024",
+    "August 26, 2024"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Accurate use of Näegele’s rule requires that the pregnant individual have a regular 28-day menstrual cycle. Subtract 3 months and add 7 days to the first day of the last menstrual period, and then add 1 year to that date if necessary: first day of the last menstrual period, October 19, 2023; subtract 3 months, July 19, 2023; add 7 days, July 26, 2023; add 1 year, July 26, 2024.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0644_q29",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Laboratory studies are performed for a client suspected to have iron-deficiency anemia. The nurse reviews the laboratory results, knowing that which result indicates this type of anemia?",
+   "options": [
+    "Elevated hemoglobin level",
+    "Decreased reticulocyte count",
+    "Elevated red blood cell count",
+    "Red blood cells that are microcytic and hypochromic"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In iron-deficiency anemia, iron stores are depleted, resulting in a decreased supply of iron for the manufacture of hemoglobin in red blood cells. The results of a complete blood cell count in clients with iron-deficiency anemia show decreased hemoglobin levels and microcytic and hypochromic red blood cells. The red blood cell count is decreased. The reticulocyte count is usually normal or slightly elevated.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 29
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1074_q12",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is caring for a client just admitted to the mental health unit and diagnosed with catatonic stupor. The client is lying on the bed in a fetal position. Which is the most appropriate nursing intervention?",
+   "options": [
+    "Ask direct questions to encourage talking.",
+    "Leave the client alone so as to minimize external stimuli.",
+    "Sit beside the client in silence with simple openended questions.",
+    "Take the client into the dayroom with other clients to provide stimulation."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Clients who are withdrawn may be immobile and mute and may require consistent, repeated approaches. Communication with withdrawn clients requires much patience from the nurse. Interventions include the establishment of interpersonal contact. The nurse facilitates communication with the client by sitting in silence, asking simple openended questions rather than direct questions, and pausing to provide opportunities for the client to respond. Although overstimulation is not appropriate, there is no therapeutic value in ignoring the client. The client’s safety is not the responsibility of other clients.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p1037_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is reviewing the results of serum laboratory studies drawn on a client with acquired immunode- ficiency syndrome who is receiving didanosine. The nurse interprets that the client may have the medication discontinued by the primary health care provider if which elevated result is noted?",
+   "options": [
+    "Serum protein level",
+    "Blood glucose level",
+    "Serum amylase level",
+    "Serum creatinine level"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Didanosine can cause pancreatitis. A serum amylase level that is increased to 1.5 to 2 times normal may signify pancreatitis in the client with acquired immunodeficiency syndrome and is potentially fatal. The medication may have to be discontinued. The medication is also hepatotoxic and can result in liver failure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1037,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

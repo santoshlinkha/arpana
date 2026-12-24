@@ -1,0 +1,414 @@
+{
+ "id": "exam_082",
+ "title": "Saunders Practice Set 82",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0891_q15",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is performing an assessment on a client who has returned from the dialysis unit following hemodialysis. The client is complaining of headache and nausea and is extremely restless. Which is the priority nursing action?",
+   "options": [
+    "Monitor the client.",
+    "Elevate the head of the bed.",
+    "Assess the fistula site and dressing.",
+    "Notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Disequilibrium syndrome may be caused by rapid removal of solutes from the body during hemodialysis. These changes can cause cerebral edema that leads to increased intracranial pressure. The client is exhibiting early signs and symptoms of disequilibrium syndrome, and appropriate treatments with anticonvulsive medications and barbiturates may be necessary to prevent a life-threatening situation. The PHCP must be notified. Monitoring the client, elevating the head of the bed, and assessing the fistula site are correct actions, but the priority action is to notify the PHCP.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0686_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client newly diagnosed with diabetes mellitus for signs of complications. Which sign or symptom, if frequently exhibited in the client, indicates that the client is at risk for chronic complications of diabetes if the blood glucose is not adequately managed?",
+   "options": [
+    "Polyuria",
+    "Diaphoresis",
+    "Pedal edema",
+    "Decreased respiratory rate"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Chronic hyperglycemia, resulting from poor glycemic control, contributes to the microvascular and macrovascular complications of diabetes mellitus. Classic symptoms of hyperglycemia include polydipsia, polyuria, and polyphagia. Diaphoresis may occur in hypoglycemia. Hypoglycemia is an acute complication of diabetes mellitus; however, it does not predispose a client to the chronic complications of diabetes mellitus. Therefore, option 2 can be eliminated because this finding is characteristic of hypoglycemia. Options 3 and 4 are not associated with diabetes mellitus.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1051_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client admitted voluntarily for treatment of an anxiety problem demands to be released from the hospital. Which action would the nurse take initially?",
+   "options": [
+    "Contact the client’s primary health care provider.",
+    "Call the client’s family to arrange for transportation.",
+    "Attempt to persuade the client to stay “for only a few more days.”",
+    "Tell the client that leaving would likely result in an involuntary commitment."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In general, clients seek voluntary admission. Voluntary clients have the right to demand and obtain release, unless they pose an immediate danger to themselves or others, in which case the admission could become involuntary, depending on the circumstances and regulations in that area and facility. The nurse needs to be familiar with the state and facility policies and procedures. The initial nursing action is to contact the PHCP, who has the authority to discuss discharge with the client. While arranging for safe transportation is appropriate, it is premature in this situation and would be done only with the client’s permission. While it is appropriate to discuss why the client feels the need to leave and the possible outcomes of leaving against medical advice, attempting to get the client to agree to staying “for only a few more days” has little value and is unlikely to be successful. Many states require that the client submit a written release notice to the facility psychiatrist, who reevaluates the client’s condition for possible conversion to involuntary status if necessary, according to criteria established by law. While this is a possibility, it would not be used as a threat with the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "saunders_p0705_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is teaching a client with diabetes mellitus how to mix regular insulin and NPH insulin in the same syringe. Which action, if performed by the client, indicates the need for further teaching?",
+   "options": [
+    "Withdraws the NPH insulin first",
+    "Withdraws the regular insulin first",
+    "Injects air into NPH insulin vial first",
+    "Injects an amount of air equal to the desired dose of insulin into each vial"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "When preparing a mixture of short-acting insulin, such as regular insulin, with another insulin preparation, the short-acting insulin is drawn into the syringe first. This sequence will avoid contaminating the vial of short-acting insulin with insulin of another type. Options 2, 3, and 4 identify correct actions for preparing NPH and short-acting insulin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 705,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0596_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A client is being admitted to the hospital for treatment of acute cellulitis of the lower left leg. During the admission assessment, the nurse expects to note which finding?",
+   "options": [
+    "An inflammation of the epidermis only",
+    "A skin infection of the dermis and underlying hypodermis",
+    "An acute superficial infection of the upper layers of the skin",
+    "An epidermal and lymphatic infection caused by Staphylococcus"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Cellulitis is an infection of the dermis and underlying hypodermis that results in a deep red erythema without sharp borders and spreads widely throughout tissue spaces. The skin is erythematous, edematous, tender, and sometimes nodular. Erysipelas is an acute, superficial, infection affecting the upper layers of the skin. Cellulitis is not superficial and extends deeper than the epidermis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0231_q04",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client with a gastric ulcer is scheduled for surgery. The client cannot sign the operative consent form because of sedation from opioid analgesics that have been administered. The nurse would take which most appropriate action in the care of this client?",
+   "options": [
+    "Obtain a court order for the surgery.",
+    "Have the charge nurse sign the informed consent immediately.",
+    "Send the client to surgery without the consent form being signed.",
+    "Obtain a telephone consent from a family member, following agency policy."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Every effort would be made to obtain permission from a responsible family member to perform surgery if the client is unable to sign the consent form. A telephone consent must be witnessed by two persons who hear the family member’s oral consent. The two witnesses then sign the consent with the name of the family member, noting that an oral consent was obtained. Consent is not informed if it is obtained from a client who is confused, unconscious, mentally incompetent, or under the influence of sedatives. In an emergency, a client may be unable to sign and family members may be unavailable. In this situation, a surgeon is permitted legally to perform surgery without consent, but the data in the question do not indicate an emergency. Options 1, 2, and 3 are inappropriate in this situation. Also, agency policies regarding informed consent would always be followed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "saunders_p0492_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse provides feeding instructions to the parent of an infant diagnosed with gastroesophageal reflux disease. Which instruction would the nurse give to the parent to assist in reducing the episodes of emesis?",
+   "options": [
+    "Provide less frequent, larger feedings.",
+    "Burp the infant less frequently during feedings.",
+    "Thin the feedings by adding water to the formula.",
+    "Thicken the feedings by adding rice cereal to the formula."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Gastroesophageal reflux is backflow of gastric contents into the esophagus as a result of relaxation or incompetence of the lower esophageal or cardiac sphincter. Small , more frequent feedings with frequent burping often are prescribed in the treatment of gastroesophageal reflux. Feeding s thickened with ri ce cereal may reduce episodes of emesis. I f thickened formula is used, cross-cutting of the nipple may be required.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0068_q02",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Which is most appropriate when communicating with a transgender person?",
+   "options": [
+    "Using identified pronouns",
+    "Using their first name to address them",
+    "Using pronouns associated with birth sex",
+    "Anticipating the client’s needs and making suggestions"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The nurse needs to address the client with the name and pronouns that the client identifies with, and the first name may not necessarily be what they use. For the transgender person, it is likely that they would expect to be addressed using pronouns associated with the sex they identify with now, which typically is not their birth sex. Anticipating the client’s needs and making suggestions may be seen as judgmental, so the nurse needs to refrain from doing this.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 68,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "saunders_p0320_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A pregnant client tells the clinic nurse that they want to know the sex of the baby as soon as it can be determined. The nurse plans to inform the client that they will be able to find out the sex at 16 weeks’ gestation because of which factor?",
+   "options": [
+    "The appearance of the fetal external genitalia",
+    "The beginning of differentiation in the fetal groin",
+    "The fetal testes are descended into the scrotal sac.",
+    "The internal differences in different genders become apparent."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Between weeks 16 and 20, the external genitalia of the fetus have developed to such a degree that the sex of the fetus can be determined visually. Differentiation of the external genitalia occurs at the end of the ninth week. Testes begin to descend into the scrotal sac at the end of the 38th week. Internal differences in the genders occur at the end of the seventh week.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0359_q17",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse in the postpartum unit is caring for a client who has just delivered a newborn infant following a pregnancy with placenta previa. The nurse reviews the plan of care and prepares to monitor the client for which risk associated with placenta previa?",
+   "options": [
+    "Infection",
+    "Hemorrhage",
+    "Chronic hypertension",
+    "Disseminated intravascular coagulation"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In placenta previa, the placenta is implanted in the lower uterine segment. The lower uterine segment does not contain the same intertwining musculature as the fundus of the uterus, and this site is more prone to bleeding. Options 1, 3, and 4 are not risks that are related specifically to placenta previa.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 359,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0263_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with ulcerative colitis had a new colostomy created 2 days earlier and is beginning to pass malodorous flatus from the stoma. What is the correct interpretation by the nurse?",
+   "options": [
+    "This is a normal, expected event.",
+    "The client is experiencing early signs of ischemic bowel.",
+    "The client should not have the nasogastric tube removed.",
+    "This indicates inadequate preoperative bowel preparation."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "As peristalsis returns following creation of a colostomy, the client begins to pass malodorous flatus. This indicates returning bowel function and is an expected event. Within 72 hours of surgery, the client should begin passing stool via the colostomy. Options 2, 3, and 4 are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 263,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0794_q12",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Rifabutin is prescribed for a client with active Mycobacterium avium complex (MAC) disease and tuberculosis. The nurse would monitor for which side and adverse effects of rifabutin? Select all that apply.",
+   "options": [
+    "Signs of hepatitis",
+    "Flulike syndrome",
+    "Low neutrophil count",
+    "Vitamin B6 deficiency",
+    "Ocular pain or blurred vision",
+    "Tingling and numbness of the fingers"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "rationale": "Rifabutin may be prescribed for a client with active MAC disease and tuberculosis. It inhibits mycobacterial DNAdependent RNA polymerase and suppresses protein synthesis. Side and adverse effects include rash, gastrointestinal disturbances, neutropenia (low neutrophil count), red-orange–colored body secretions, uveitis (blurred vision and eye pain), myositis, arthralgia, hepatitis, chest pain with dyspnea, and flulike syndrome. Vitamin B6 deficiency and numbness and tingling in the extremities are associated with the use of isoniazid.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0584_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing medication instructions to a parent. Which statement by the parent indicates a need for further instruction?",
+   "options": [
+    "“I need to cuddle my child after giving the medication.”",
+    "“I can give my child a frozen juice bar after my child swallows the medication.”",
+    "“I need to mix the medication in the baby food and give it when I feed my child.”",
+    "“If my child does not like the taste of the medicine, I need to encourage my child to pinch the nose and drink the medication through a straw.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse would teach the parent to avoid putting medications in foods because it may give an unpleasant taste to the food, and the child may refuse to accept the same food in the future. In addition, the child may not consume the entire serving and would not receive the required medication dosage. The parent needs to provide comfort measures— such as touching, holding, cuddling, or providing a favorite toy—immediately after medication administration. The parent could offer juice, a soft drink, or a frozen juice bar to the child after the child swallows the medication. If the taste of the medication is unpleasant, the child would pinch the nose and drink the medication through a straw.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 584,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0891_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is collecting data from a client. Which symptom described by the client is characteristic of an early symptom of benign prostatic hyperplasia?",
+   "options": [
+    "Nocturia",
+    "Scrotal edema",
+    "Occasional constipation",
+    "Decreased force in the stream of urine"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Decreased force in the stream of urine is an early symptom of benign prostatic hyperplasia. The stream later becomes weak and dribbling. The client then may develop hematuria, frequency, urgency, urge incontinence, and nocturia. If untreated, complete obstruction and urinary retention can occur. Constipation or scrotal edema is not associated with benign prostatic hyperplasia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0501_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is caring for a child after a tonsillectomy. The nurse monitors the child, knowing that which finding indicates the child is bleeding?",
+   "options": [
+    "Frequent swallowing",
+    "A decreased pulse rate",
+    "Complaints of discomfort",
+    "An elevation in blood pressure"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Frequent swallowing, restlessness, a fast and thready pulse, and vomiting bright red blood are signs of bleeding. An elevated blood pressure and complaints of discomfort are not indications of bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  }
+ ]
+}

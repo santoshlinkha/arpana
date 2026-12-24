@@ -1,0 +1,480 @@
+{
+ "id": "exam_172",
+ "title": "Study PDF Practice Set 50",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0164_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "atropine",
+   "stem": "A client receives atropine for symptomatic bradycardia. Which finding indicates the medication has had the desired effect?",
+   "options": [
+    "Normal sinus rhythm and reversal of clinical symptoms",
+    "Respiratory rate decreases",
+    "Heart rate decreases",
+    "Blood pressure increases"
+   ],
+   "rationale": "A normal sinus rhythm and reversal of clinical symptoms indicate that atropine has had the desired effect. Blood pressure increase, heart rate decrease, and respiratory rate decrease are not the stated indicators of the desired effect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 166
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "studypdf_guide_0530_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Acute diarrhea",
+   "stem": "A child has acute diarrhea with occasional vomiting. What is the first-line treatment?",
+   "options": [
+    "Oral rehydration solution in small frequent amounts",
+    "Clear liquids until diarrhea stops",
+    "Antidiarrheal medication",
+    "BRAT diet only"
+   ],
+   "rationale": "Oral rehydration solution remains first-line even when vomiting occurs, offered in small amounts frequently. Antidiarrheals may be harmful, BRAT lacks protein and energy, and clear liquids alone do not replace electrolytes optimally.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 531
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0353_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "status epilepticus medications",
+   "stem": "A nurse is caring for a client in status epilepticus. Which medications are used acutely to control seizures? Select all that apply.",
+   "options": [
+    "Lorazepam",
+    "Phenytoin",
+    "Mannitol",
+    "Diazepam",
+    "Atropine"
+   ],
+   "rationale": "IV benzodiazepines, specifically diazepam or lorazepam, are used acutely to control seizures. Mannitol treats cerebral edema, phenytoin is not listed as the acute agent here, and atropine is used for cholinergic crisis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 354
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3
+   ],
+   "test_plan_topic": "6.5",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0142_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Heart failure pathophysiology",
+   "stem": "A client with heart failure has decreased renal blood flow. Which compensatory response does the nurse expect?",
+   "options": [
+    "Increased sodium excretion only",
+    "Decreased activation of the renin-angiotensin system",
+    "Decreased blood volume",
+    "Increased water resorption by the kidneys"
+   ],
+   "rationale": "Decreased renal blood flow causes the kidneys to activate the renin-angiotensin system, increasing water resorption and blood volume. The other options describe responses opposite to this compensatory mechanism.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 142
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0760_q0",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Isotretinoin Safety",
+   "stem": "An adult client with severe cystic acne is beginning isotretinoin. Which actions should the nurse include in the teaching? Select all that apply.",
+   "options": [
+    "Stop using sunscreen during therapy.",
+    "Avoid tetracycline during treatment.",
+    "Use two forms of contraception.",
+    "Avoid vitamin A supplements.",
+    "Donate blood routinely while taking the medication.",
+    "Use tetracycline for acne while taking isotretinoin."
+   ],
+   "rationale": "Vitamin A supplements can cause toxicity, two forms of contraception address teratogenic risk, and tetracycline raises intracranial hypertension risk. Blood donation is prohibited during therapy and afterward. Tetracycline is not a safe acne addition in this setting. Sunscreen is advised for photosensitivity.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 760
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0014_q1",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Fecal incontinence",
+   "stem": "A client with fecal incontinence has stool on the perineal skin. Which action should the nurse take first?",
+   "options": [
+    "Place an adult brief over the area without cleaning it",
+    "Refer the client to a wound specialist before any care",
+    "Insert a rectal tube to contain the stool",
+    "Gently cleanse the perineum with mild soap and water"
+   ],
+   "rationale": "Stool should be removed promptly by gentle cleansing because skin integrity is the highest priority. Rectal tubes are a later option, briefs can irritate skin when used without cleaning, and a specialist is a resource rather than the first step.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 14
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:27:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "5.6"
+  },
+  {
+   "id": "studypdf_guide_0270_q3",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Teletherapy skin protection",
+   "stem": "A client receiving external beam radiation asks how to care for the treatment skin. Which instruction is appropriate?",
+   "options": [
+    "Apply an unapproved scented lotion",
+    "Cover the area tightly with adhesive bandages",
+    "Rub the area gently with a washcloth",
+    "Pat the skin dry after bathing"
+   ],
+   "rationale": "Patting the skin dry is gentle and limits friction. Rubbing, scented lotions, and adhesive bandages can worsen irritation or impair skin protection.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 271
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "studypdf_guide_0014_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Vesicant extravasation",
+   "stem": "A client receiving a vesicant IV drug has swelling and redness at the insertion site. Which action should the nurse avoid?",
+   "options": [
+    "Stopping the infusion right away",
+    "Applying heat to the affected site",
+    "Notifying the health care provider",
+    "Elevating the affected extremity"
+   ],
+   "rationale": "Heat is avoided when a vesicant, a drug capable of causing tissue necrosis, leaks into the tissue. Stopping the infusion, notifying the provider, and elevating the limb are all appropriate steps.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 14
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:27:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "studypdf_guide_0500_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Failure to Thrive",
+   "stem": "A nurse cares for an infant diagnosed with failure to thrive. Which action is most important to identify factors contributing to inadequate intake?",
+   "options": [
+    "Observe the child during a feeding",
+    "Measure head circumference daily",
+    "Tell the parent to stop breastfeeding",
+    "Give a high-calorie formula immediately"
+   ],
+   "rationale": "Observing the child during feeding allows the nurse to assess food type, quantity, positioning, timing, and parent-child interaction. Head circumference does not identify feeding behavior, giving formula skips assessment, and stopping breastfeeding is not supported without evaluation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 502
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0800_q0",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Corticosteroid client teaching",
+   "stem": "A client taking long-term corticosteroid therapy asks how to stay safe. Which teaching points should the nurse include? Select all that apply.",
+   "options": [
+    "Report fever or other possible infection immediately.",
+    "Discuss corticosteroid dose adjustment during major stress.",
+    "Continue checking blood glucose if the client has diabetes.",
+    "Avoid yearly eye examinations.",
+    "Do not stop the medication suddenly.",
+    "Take each dose on an empty stomach."
+   ],
+   "rationale": "Abrupt withdrawal can cause addisonian crisis. Infection must be reported quickly because corticosteroids suppress immunity and may hide inflammation. Stress can require dose adjustment, and diabetes requires glucose monitoring. Taking corticosteroids on an empty stomach is discouraged, and regular eye assessment is appropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 800
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0790_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Clonidine discontinuation",
+   "stem": "A client who has been taking clonidine for hypertension tells the nurse they stopped the medication two days ago because they felt better. Which finding is the priority for the nurse to assess?",
+   "options": [
+    "Pedal edema",
+    "Blood pressure for rebound hypertension",
+    "Blood glucose level",
+    "Respiratory rate"
+   ],
+   "rationale": "Stopping clonidine abruptly can cause a rapid surge of catecholamines and serious rebound hypertension, so assessing blood pressure is the priority. Blood glucose, respiratory rate, and pedal edema are not the primary risks associated with sudden clonidine withdrawal.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 790
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0029_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "IV Medication Compatibility",
+   "stem": "A nurse is preparing to administer two IV medications concurrently through the same line. What is the priority action?",
+   "options": [
+    "Assess the IV site for infiltration.",
+    "Verify two client identifiers.",
+    "Perform hand hygiene.",
+    "Determine drug compatibility."
+   ],
+   "rationale": "The priority is to determine drug compatibility because incompatible drugs can deteriorate or form a precipitate. Site assessment, hand hygiene, and client identification are important but occur after or separately from the compatibility check.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 29
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "studypdf_guide_1017_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Phlebitis",
+   "stem": "A nurse assesses a client's peripheral IV site and notes pain, swelling, warmth, and redness extending along the vein. Which action should the nurse take first?",
+   "options": [
+    "Continue the infusion and reassess in one hour.",
+    "Remove the catheter immediately.",
+    "Apply a warm compress to the site.",
+    "Administer an analgesic for pain."
+   ],
+   "rationale": "Pain, swelling, warmth, and redness extending along the vein are signs of phlebitis, which can progress to thrombophlebitis, emboli, or bloodstream infection. The nurse must remove the catheter immediately. Applying a warm compress, giving an analgesic, or continuing the infusion delays removal and increases risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1017
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "studypdf_guide_0851_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "phenytoin",
+   "stem": "A client taking phenytoin asks how to reduce the risk of gum overgrowth. Which instruction should the nurse provide?",
+   "options": [
+    "Use a hard-bristle toothbrush twice daily",
+    "Avoid dental visits while taking phenytoin",
+    "Perform good oral hygiene with a soft-bristle toothbrush",
+    "Rinse only with alcohol-based mouthwash"
+   ],
+   "rationale": "Phenytoin can cause gingival hyperplasia. Good oral hygiene with a soft-bristle toothbrush and regular dental visits are recommended. Hard bristles, avoiding the dentist, or alcohol-based rinses are not supported and may worsen irritation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 852
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0857_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Fluid overload during sodium polystyrene therapy",
+   "stem": "A client receiving sodium polystyrene sulfonate therapy develops bilateral swelling and crackles in the lungs. Which additional finding should the nurse monitor for as evidence of fluid overload?",
+   "options": [
+    "Metallic taste",
+    "Jugular venous distension",
+    "Dark-colored urine",
+    "Bright red-orange urine"
+   ],
+   "rationale": "Jugular venous distension is a recognized sign of fluid overload associated with excess sodium absorption. Metallic taste and dark urine can relate to metronidazole, while red-orange urine occurs with phenazopyridine; none are the key fluid-overload cue here.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 857
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.2"
+  }
+ ]
+}

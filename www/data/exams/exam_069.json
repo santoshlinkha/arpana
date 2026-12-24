@@ -1,0 +1,419 @@
+{
+ "id": "exam_069",
+ "title": "Saunders Practice Set 69",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0203_q08",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A parent calls a neighbor who is a nurse and tells the nurse that their 3-year-old child has just ingested liquid furniture polish. The nurse would direct the parent to take which immediate action?",
+   "options": [
+    "Induce vomiting.",
+    "Call an ambulance.",
+    "Call the Poison Control Center.",
+    "Bring the child to the emergency department."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "If a poisoning occurs, the Poison Control Center needs to be contacted immediately. Vomiting would not be induced if the victim is unconscious or if the substance ingested is a strong corrosive or petroleum product. Bringing the child to the emergency department or calling an ambulance would not be the initial action because this would delay treatment. The Poison Control Center may advise the parent to bring the child to the emergency department; if this is the case, the parent needs to call an ambulance.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0927_q11",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client was working in the garden when insecticide accidentally sprayed into the right eye. The client calls the emergency department, frantic and screaming for help. The nurse would instruct the client to take which immediate action?",
+   "options": [
+    "Irrigate the eyes with water.",
+    "Come to the emergency department.",
+    "Call the primary health care provider (PHCP).",
+    "Irrigate the eyes with diluted hydrogen peroxide."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In this type of accident, the client is instructed to irrigate the eyes immediately with running water for at least 20 minutes, or until the emergency medical services personnel arrive. In the emergency department, the cleansing agent of choice is usually normal saline. Calling the PHCP or going to the emergency department delays necessary intervention. Hydrogen peroxide is never placed in the eyes.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0125_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "On review of the clients’ medical records, the nurse determines that which client is at risk for fluid volume excess?",
+   "options": [
+    "The client taking diuretics who has tenting of the skin",
+    "The client with an ileostomy from a recent abdominal surgery",
+    "The client who requires intermittent gastrointestinal suctioning",
+    "The client with kidney disease that developed as a complication of diabetes mellitus"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A fluid volume excess is also known as overhydration or fluid overload and occurs when fluid intake or fluid retention exceeds the fluid needs of the body. The causes of fluid volume excess include decreased kidney function, heart failure, use of hypotonic fluids to replace isotonic fluid losses, excessive irrigation of wounds and body cavities, and excessive ingestion of sodium. Kidney disease is a complication of diabetes mellitus and as a result of the kidney disease, the elimination of fluid is affected and the client retains fluid. The client taking diuretics, the client with an ileostomy, and the client who requires gastrointestinal suctioning are at risk for fluid volume deficit.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0500_q02",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The parent of a 6-year-old child arrives at a clinic because the child has been experiencing itchy, red, and swollen eyes. The nurse notes a discharge from the eyes and sends a culture to the laboratory for analysis. Chlamydial conjunctivitis is diagnosed. On the basis of this diagnosis, the nurse determines that which requires further investigation?",
+   "options": [
+    "Possible trauma",
+    "Possible sexual abuse",
+    "Presence of an allergy",
+    "Presence of a respiratory infection"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Conjunctivitis is an inflammation of the conjunctiva. A diagnosis of chlamydial conjunctivitis in a child who is not sexually active would signal the health care provider to assess the child for possible sexual abuse. Trauma, allergy, and infection can cause conjunctivitis, but the causative organism is not likely to be Chlamydia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 500,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0232_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is reviewing a surgeon’s prescription sheet for a preoperative client that states that the client must be nothing by mouth (NPO) after midnight. The nurse needs to call the surgeon to clarify that which medication would be given to the client and not withheld?",
+   "options": [
+    "Prednisone",
+    "Ferrous sulfate",
+    "Cyclobenzaprine",
+    "Conjugated estrogen"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Prednisone is a corticosteroid. With prolonged use, corticosteroids cause adrenal atrophy, which reduces the ability of the body to withstand stress. When stress is severe, corticosteroids are essential to life. Before and during surgery, dosages may be increased temporarily and may be given parenterally rather than orally. Ferrous sulfate is an oral iron preparation used to treat iron-deficiency anemia. Cyclobenzaprine is a skeletal muscle relaxant. Conjugated estrogen is an estrogen used for hormone replacement therapy in postmenopausal individuals. These last three medications may be withheld before surgery without undue effects on the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0686_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is admitted to a hospital with a diagnosis of diabetic ketoacidosis (DKA). The initial blood glucose level is 950 mg/dL (52.9 mmol/L). A continuous intravenous (IV) infusion of short-acting insulin is initiated, along with IV rehydration with normal saline. The serum glucose level is now decreased to 240 mg/dL (13.3 mmol/L). The nurse would next prepare to administer which medication?",
+   "options": [
+    "An ampule of 50% dextrose",
+    "NPH insulin subcutaneously",
+    "IV fluids containing dextrose",
+    "Phenytoin for the prevention of seizures"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Emergency management of DKA focuses on correcting fluid and electrolyte imbalances and normalizing the serum glucose level. If the corrections occur too quickly, serious consequences, including hypoglycemia and cerebral edema, can occur. During management of DKA, when the blood glucose level falls to 250 to 300 mg/dL (13.9 to 16.7 mmol/L), the IV infusion rate is reduced and a dextrose solution is added to maintain a blood glucose level of about 250 mg/dL (13.9 mmol/L), or until the client recovers from ketosis. Fifty percent dextrose is used to treat hypoglycemia. NPH insulin is not used to treat DKA. Phenytoin is not a usual treatment measure for DKA.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0905_q15",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client with a urinary tract infection is receiving ciprofloxacin by the intravenous (IV) route. The nurse appropriately administers the medication by performing which action?",
+   "options": [
+    "Infusing slowly over 60 minutes",
+    "Infusing in a light-protective bag",
+    "Infusing only through a central line",
+    "Infusing rapidly as a direct IV push medication"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Ciprofloxacin is prescribed for treatment of mild, moderate, severe, and complicated infections of the urinary tract, lower respiratory tract, and skin and skin structure. A single dose is administered slowly over 60 minutes to minimize discomfort and vein irritation. Ciprofloxacin is not lightsensitive, may be infused through a peripheral IV access, and is not given by IV push method.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 905,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0167_q11",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing laboratory results and notes that a client’s serum sodium level is 150 mEq/L (150 mmol/L). The nurse reports the serum sodium level to the primary health care provider (PHCP), and the PHCP prescribes dietary instructions based on the sodium level. Which acceptable food items does the nurse instruct the client to consume? Select all that apply.",
+   "options": [
+    "Peas",
+    "Nuts",
+    "Cheese",
+    "Cauliflower",
+    "Processed oat cereals"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "The normal serum sodium level is 135 to 145 mEq/L (135 to 145 mmol/L). A serum sodium level of 150 mEq/L (150 mmol/L) indicates hypernatremia. On the basis of this finding, the nurse would instruct the client to avoid foods high in sodium. Peas, nuts, and cauliflower are good food sources of phosphorus and are not high in sodium (unless they are canned or labeled as salted). Peas and cauliflower are also a good source of magnesium. Processed foods such as cheese and processed oat cereals are high in sodium content.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 167,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0644_q27",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is providing dietary teaching for a client with a diagnosis of chronic gastritis who is at risk for vitamin B12 deficiency. The nurse instructs the client to include which foods rich in vitamin B12 in the diet? Select all that apply.",
+   "options": [
+    "Meat",
+    "Corn",
+    "Liver",
+    "Apples",
+    "Bananas"
+   ],
+   "correct_indices": [
+    0,
+    2
+   ],
+   "rationale": "Chronic gastritis causes deterioration and atrophy of the lining of the stomach, leading to the loss of function of the parietal cells. The source of intrinsic factor is lost, which results in an inability to absorb vitamin B12, leading to development of pernicious anemia. Clients must increase their intake of vitamin B12 by increasing consumption of foods rich in this vitamin, such as meats and liver.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 27
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0518_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The parent of a hospitalized 2-year-old child with viral laryngotracheobronchitis (croup) asks the nurse why the pediatrician did not prescribe antibiotics. Which response would the nurse make?",
+   "options": [
+    "“The child may be allergic to antibiotics.”",
+    "“The child is too young to receive antibiotics.”",
+    "“Antibiotics are not indicated unless a bacterial infection is present.”",
+    "“The child still has the maternal antibodies from birth and does not need antibiotics.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Laryngotracheobronchitis (croup) is the inflammation of the larynx, trachea, and bronchi and is the most common type of croup. It can be viral or bacterial. Antibiotics are not indicated in the treatment of croup unless a bacterial infection is present. Options 1, 2, and 4 are incorrect. I n addition, no supporting data in the question indicate that the child may be allergic to antibiotics.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 518,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1101_q02",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is reviewing the assessment data of a client admitted to the mental health unit. The nurse notes that the admission nurse documented that the client is experiencing anxiety as a result of a situational crisis. The nurse plans care for the client, determining that this type of crisis could be caused by which event?",
+   "options": [
+    "Witnessing a murder",
+    "The death of a loved one",
+    "A fire that destroyed the client’s home",
+    "A recent rape episode experienced by the client"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A situational crisis arises from external rather than internal sources. External situations that could precipitate a crisis include loss or change of a job, the death of a loved one, abortion, change in financial status, divorce, addition of new family members, pregnancy, and severe illness. Options 1, 3, and 4 identify adventitious crises. An adventitious crisis refers to a crisis or disaster, is not a part of everyday life, and is unplanned and accidental. Adventitious crises may result from a natural disaster (e.g., floods, fires, tornadoes, earthquakes), a national disaster (e.g., war, riots, airplane crashes), or a crime of violence (e.g., rape, assault, murder in the workplace or school, bombings, or spousal or child abuse).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1101,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p0422_q11",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is preparing to care for a newborn receiving phototherapy. Which interventions would be included in the plan of care? Select all that apply.",
+   "options": [
+    "Avoid stimulation.",
+    "Decrease fluid intake.",
+    "Expose all of the newborn’s skin.",
+    "Monitor skin temperature closely.",
+    "Reposition the newborn every 2 hours.",
+    "Cover the newborn’s eyes with eye shields or patches."
+   ],
+   "correct_indices": [
+    3,
+    4,
+    5
+   ],
+   "rationale": "Phototherapy (bili-light or bili-blanket) is the use of intense fluorescent light to reduce serum bilirubin levels in the newborn. Adverse effects from treatment, such as eye damage, dehydration, or sensory deprivation, can occur. Interventions include exposing as much of the newborn’s skin as possible; however, the genital area is covered. The newborn’s eyes are also covered with eye shields or patches, ensuring that the eyelids are closed when shields or patches are applied. The shields or patches are removed at least once per shift to inspect the eyes for infection or irritation and to allow eye contact. The nurse measures the lamp energy output to ensure efficacy of the treatment (done with a special device known as a photometer), monitors skin temperature closely, and increases fluids to compensate for water loss. The newborn may have loose green stools and green-colored urine. The newborn’s skin color is monitored with the fluorescent light turned off every 4 to 8 hours and is monitored for bronze baby syndrome, a grayish brown discoloration of the skin. The newborn is repositioned every 2 hours, and stimulation is provided. After treatment, the newborn is monitored for signs of hyperbilirubinemia because rebound elevations can occur after therapy is discontinued.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0336_q09",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client arrives at the clinic for the first prenatal assessment. The client tells the nurse that the first day of the last normal menstrual period was October 19, 2023. Using Näegele’s rule, which expected date of delivery would the nurse plan to document in the client’s chart?",
+   "options": [
+    "July 12, 2024",
+    "July 26, 2024",
+    "August 12, 2024",
+    "August 26, 2024"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Accurate use of Näegele’s rule requires that the pregnant individual have a regular 28-day menstrual cycle. Subtract 3 months and add 7 days to the first day of the last menstrual period, and then add 1 year to that date if necessary: first day of the last menstrual period, October 19, 2023; subtract 3 months, July 19, 2023; add 7 days, July 26, 2023; add 1 year, July 26, 2024.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0357_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is providing instructions to a pregnant client with human immunodeficiency virus (HIV) infection regarding care of the newborn after delivery. The client asks the nurse about the feeding options that are available. Which response would the nurse make to the client?",
+   "options": [
+    "“You will need to bottle-feed your newborn.”",
+    "“You will need to feed your newborn by nasogastric tube feeding.”",
+    "“You will be able to breast/chest-feed for 6 months and then will need to switch to bottle-feeding.”",
+    "“You will be able to breast/chest-feed for 9 months and then will need to switch to bottle-feeding.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Perinatal transmission of HIV can occur during the antepartum period, during labor and birth, or in the postpartum period if the birthing parent is breast/chest-feeding. Clients who have HIV will most likely be advised not to breast/chestfeed; however, the PHCP’s recommendations regarding breast/ chest-feeding are always followed. There is no physiological reason why the newborn needs to be fed by nasogastric tube.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 357,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0190_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse notes documentation that a client is exhibiting Cheyne-Stokes respirations. On assessment of the client, the nurse would expect to note which finding?",
+   "options": [
+    "Rhythmic respirations with periods of apnea",
+    "Regular rapid and deep, sustained respirations",
+    "Totally irregular respiration in rhythm and depth",
+    "Irregular respirations with pauses at the end of inspiration and expiration"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Cheyne-Stokes respirations are rhythmic respirations with periods of apnea and can indicate a metabolic dysfunction in the cerebral hemisphere or basal ganglia. Neurogenic hyperventilation is a regular rapid and deep, sustained respiration that can indicate a dysfunction in the low midbrain and middle pons. Ataxic respirations are totally irregular in rhythm and depth and indicate a dysfunction in the medulla. Apneustic respirations are irregular respirations with pauses at the end of inspiration and expiration and can indicate a dysfunction in the middle or caudal pons.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

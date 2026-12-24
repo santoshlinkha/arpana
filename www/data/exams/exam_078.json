@@ -1,0 +1,417 @@
+{
+ "id": "exam_078",
+ "title": "Saunders Practice Set 78",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0552_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A child is diagnosed with Reye’s syndrome. The nurse creates a nursing care plan for the child and would include which intervention in the plan?",
+   "options": [
+    "Assessing hearing loss",
+    "Monitoring urine output",
+    "Changing body position every 2 hours",
+    "Providing a quiet atmosphere with dimmed lighting"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Reye’s syndrome is an acute encephalopathy that follows a viral illness and is characterized pathologically by cerebral edema and fatty changes in the liver. In Reye’s syndrome, supportive care is directed toward monitoring and managing cerebral edema. Decreasing stimuli in the envi - ronment by providing a quiet environment with dimme d lighting would decrease the stress on the cerebral tissue and neuron responses. Hearing and urine output are not affected. Changing the body position every 2 hours would not affect the cerebral edema directly. The child needs to be positioned with the head elevated to decrease the progression of the cerebral edema and promote drainage of cerebrospinal fluid.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0793_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A cromolyn sodium inhaler is prescribed for a client with allergic asthma. The nurse provides instructions regarding the adverse effects of this medication and would tell the client that which undesirable effect is associated with this medication?",
+   "options": [
+    "Insomnia",
+    "Constipation",
+    "Hypotension",
+    "Bronchospasm"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cromolyn sodium is an inhaled nonsteroidal antiallergy agent and a mast cell stabilizer. Undesirable effects associated with inhalation therapy of cromolyn sodium are bronchospasm, cough, nasal congestion, throat irritation, and wheezing. Clients receiving this medication orally may experience pruritus, nausea, diarrhea, and myalgia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1050_q06",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "On review of the client’s record, the nurse notes that the admission was voluntary. Based on this information, the nurse plans care, anticipating which client behavior?",
+   "options": [
+    "Fearfulness regarding treatment measures",
+    "Anger and aggressiveness directed toward others",
+    "An understanding of the pathology and symptoms of the diagnosis",
+    "A willingness to participate in the planning of the care and treatment plan"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In general, clients seek voluntary admission. If a client seeks voluntary admission, the most likely expectation is that the client will participate in the treatment program since the client is actively seeking help. The remaining options are not characteristics of this type of admission. Fearfulness, anger, and aggressiveness are more characteristic of an involuntary admission. Voluntary admission does not guarantee that clients understand their mental health problems; it only indicates the client’s desire for help.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1050,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "saunders_p0751_q10",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with gastroesophageal reflux disease has a new prescription for metoclopramide. On review of the chart, the nurse identifies that this medication can be safely administered with which condition?",
+   "options": [
+    "Intestinal obstruction",
+    "Peptic ulcer with melena",
+    "Diverticulitis with perforation",
+    "Vomiting following cancer chemotherapy"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Metoclopramide is a gastrointestinal stimulant and antiemetic. Because it is a gastrointestinal stimulant, it is contraindicated with gastrointestinal obstruction, hemorrhage, or perforation. It is used in the treatment of vomiting after surgery, chemotherapy, or radiation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0435_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse asks a nursing student to describe the procedure for administering erythromycin ointment to the eyes of a newborn. Which student statement indicates that further teaching is needed about administration of the eye medication?",
+   "options": [
+    "“I will flush the eyes after instilling the ointment.”",
+    "“I will clean the newborn’s eyes before instilling ointment.”",
+    "“I need to administer the eye ointment within 1 hour after delivery.”",
+    "“I will instill the eye ointment into each of the newborn’s conjunctival sacs.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Eye prophylaxis protects the newborn against Neisseria gonorrhoeae and Chlamydia trachomatis. The eyes are not flushed after instillation of the medication because the flush would wash away the administered medication. Options 2, 3, and 4 are correct statements regarding the procedure for administering eye medication to the newborn.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0154_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a postoperative client who is receiving demand-dose hydromorphone via a patient-controlled analgesia (PCA) pump for pain control. The nurse enters the client’s room and finds the client drowsy and records the following vital signs: temperature 97.2° F (36.2° C) orally, pulse 52 beats per minute, blood pressure 101/58 mm Hg, respiratory rate 1 1 breaths per minute, and SpO 2 of 93% on 3 liters of oxygen via nasal cannula. Which action would the nurse take first?",
+   "options": [
+    "Document the findings.",
+    "Attempt to arouse the client.",
+    "Contact the primary health care provider (PHCP).",
+    "Check the medication administration history on the PCA pump."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The primary concern with opioid analgesics is respiratory depression and hypotension. Based on the assessment findings, the nurse would suspect opioid overdose. The nurse would first attempt to arouse the client and then reassess the vital signs. The vital signs may begin to normalize once the client is aroused, because sleep can also cause decreased heart rate, blood pressure, respiratory rate, and oxygen saturation. The nurse would also check to see how much medication has been taken via the PCA pump and would continue to monitor the client closely to determine whether further action is needed. The nurse would contact the PHCP and document the findings after all data are collected, after the client is stabilized, and if an abnormality still exists after arousing the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 154,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0125_q15",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Which client is at risk for the development of a potassium level of 5.5 mEq/L (5.5 mmol/L)?",
+   "options": [
+    "The client with colitis",
+    "The client with Cushing’s syndrome",
+    "The client who has been overusing laxatives",
+    "The client who has sustained a traumatic burn"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The normal potassium level is 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L). A serum potassium level higher than 5.0 mEq/L (5.0 mmol/L) indicates hyperkalemia. Clients who experience cellular shifting of potassium in the early stages of massive cell destruction, such as with trauma, burns, sepsis, or metabolic or respiratory acidosis, are at risk for hyperkalemia. The client with Cushing’s syndrome or colitis and the client who has been overusing laxatives are at risk for hypokalemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1028_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The client with acquired immunodeficiency syndrome is diagnosed with cutaneous Kaposi’ s sarcoma. Based on this diagnosis, the nurse understands that this has been confirmed by which finding?",
+   "options": [
+    "Swelling in the genital area",
+    "Swelling in the lower extremities",
+    "Positive punch biopsy of the cutaneous lesions",
+    "Appearance of reddish-blue lesions noted on the skin"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Kaposi’s sarcoma lesions begin as red, dark blue, or purple macules on the lower legs that change into plaques. These large plaques ulcerate or open and drain. The lesions spread by metastasis through the upper body and then to the face and oral mucosa. They can move to the lymphatic system, lungs, and gastrointestinal tract. Late disease results in swelling and pain in the lower extremities, penis, scrotum, or face. Diagnosis is made by punch biopsy of cutaneous lesions and biopsy of pulmonary and gastrointestinal lesions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0541_q10",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on a child admitted to the hospital with a probable diagnosis of nephrotic syndrome. Which assessment findings would the nurse expect to observe? Select all that apply.",
+   "options": [
+    "Pallor",
+    "Edema",
+    "Anorexia",
+    "Proteinuria",
+    "Weight loss",
+    "Decreased serum lipids"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "Nephrotic syndrome is a kidney disorder characterized by massive proteinuria, hypoalbuminemia, edema, elevated serum lipids, anorexia, and pallor. The child gains weight.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 541,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0738_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse provides instructions to a client about measures to treat irritable bowel syndrome (IBS). Which statement by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to limit my intake of dietary fiber.”",
+    "“I need to drink plenty, at least 8 to 10 cups daily.”",
+    "“I need to eat regular meals and chew my food well.”",
+    "“I will take the prescribed medications because they will regulate my bowel patterns.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "IBS is a functional gastrointestinal disorder that causes chronic or recurrent diarrhea, constipation, and/or abdominal pain and bloating. Dietary fiber and bulk help produce bulky, soft stools and establish regular bowel elimination habits. Therefore, the client would consume a highfiber diet. Eating regular meals, drinking 8 to 10 cups of liquid a day, and chewing food slowly help promote normal bowel function. Medication therapy depends on the main symptoms of IBS. Bulk-forming laxatives or antidiarrheal agents or other agents may be prescribed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0083_q02",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is brought to the emergency department by emergency medical services (EMS) after being hit by a car. The name of the client is unknown, and the client has sustained a severe head injury and multiple fractures and is unconscious. An emergency craniotomy is required. Regarding informed consent for the surgical procedure, which is the best action?",
+   "options": [
+    "Obtain a court order for the surgical procedure.",
+    "Ask the EMS team to sign the informed consent.",
+    "Transport the victim to the operating room for surgery.",
+    "Call the police to identify the client and locate the family."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In general, there are two situations in which informed consent of an adult client is not needed. One is when an emergency is present and delaying treatment for the purpose of obtaining informed consent would result in injury or death to the client. The second is when the client waives the right to give informed consent. Option 1 will delay emergency treatment, and option 2 is inappropriate. Although option 4 may be pursued, it is not the best action because it delays necessary emergency treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 83,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "saunders_p0435_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Methylergonovine is prescribed for a client to treat postpartum hemorrhage. Before administration of methylergonovine, what is the priority assessment?",
+   "options": [
+    "Uterine tone",
+    "Blood pressure",
+    "Amount of lochia",
+    "Deep tendon reflexes"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Methylergonovine, an ergot alkaloid, is used to prevent or control postpartum hemorrhage by contracting the uterus. Methylergonovine causes continuous uterine contractions and may elevate the blood pressure. A priority assessment before the administration of the medication is to check the blood pressure. The obstetrician needs to be notified if hypertension is present. Although options 1, 3, and 4 may be components of the postpartum assessment, blood pressure is related specifically to the administration of this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0399_q02",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is preparing a list of self-care instructions for a postpartum client who was diagnosed with mastitis. Which instructions would be included on the list? Select all that apply.",
+   "options": [
+    "Wear a supportive bra.",
+    "Rest during the acute phase.",
+    "Maintain a fluid intake of at least 3000 mL/day.",
+    "Take the prescribed antibiotics until the soreness subsides.",
+    "Continue to breast-feed/chest-feed if the breasts/chest are not too sore.",
+    "Avoid decompression of the breasts/chest by breast/chest-feeding or breast/chest pump."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "rationale": "Mastitis is an inflammation of the lactating breast/ chest as a result of infection. Client instructions include resting during the acute phase, maintaining a fluid intake of at least 3000 mL/day (if not contraindicated), and taking analgesics to relieve discomfort. Antibiotics may be prescribed and are taken until the complete prescribed course is finished. They are not stopped when the soreness subsides. Additional supportive measures include the use of moist heat or ice packs and wearing a supportive bra. Continued decompression of the breast/chest by breast/chest-feeding or breast/chest pump is important to empty the breast/chest and prevent the formation of an abscess.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 399,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0965_q11",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has given suggestions to a client with trigeminal neuralgia about strategies to minimize episodes of pain. The nurse determines that the client needs further teaching if the client makes which statement?",
+   "options": [
+    "“I will wash my face with cotton pads.”",
+    "“I’ll have to start chewing on my unaffected side.”",
+    "“I should rinse my mouth if toothbrushing is painful.”",
+    "“I’ll try to eat my food either very warm or very cold.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Facial pain can be minimized by using cotton pads to wash the face and using room temperature water. The client needs to chew on the unaffected side of the mouth, eat a soft diet, and take in foods and beverages at room temperature. If brushing the teeth triggers pain, an oral rinse after meals may be helpful instead.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0125_q11",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is reading a physician’s progress notes in the client’s record and reads that the physician has documented “insensible fluid loss of approximately 800 mL daily.” The nurse plans to monitor the client, knowing that insensible fluid loss occurs through which type of excretion?",
+   "options": [
+    "Urinary output",
+    "Wound drainage",
+    "Integumentary output",
+    "The gastrointestinal tract"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Insensible losses may occur without the person’s awareness. Insensible losses occur daily through the skin and the lungs. Sensible losses are those of which the person is aware, such as through urination, wound drainage, and gastrointestinal tract losses.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  }
+ ]
+}

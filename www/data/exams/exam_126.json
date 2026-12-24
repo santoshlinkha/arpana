@@ -1,0 +1,478 @@
+{
+ "id": "exam_126",
+ "title": "Study PDF Practice Set 4",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0230_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Upper gastrointestinal bleeding",
+   "stem": "A client with known gastroesophageal varices needs gastric decompression. What action is safest?",
+   "options": [
+    "Clarify whether insertion can wait until esophageal visualization is available",
+    "Use the tube to remove all stomach contents rapidly",
+    "Insert the nasogastric tube immediately",
+    "Advance the tube during coughing"
+   ],
+   "rationale": "Without esophageal visualization, nasogastric insertion may traumatize and rupture varices. Delaying until visualization is safer than immediate, coughing-associated, or rapid insertion.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 233
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "studypdf_guide_0951_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "analyze_cues",
+   "topic": "Alcoholic cirrhosis hemorrhage",
+   "stem": "A nurse is performing beginning-of-shift assessments on four clients. Which client's assessment findings should the nurse immediately report to the health care provider?",
+   "options": [
+    "A client with bacterial peritonitis and elevated temperature from a ruptured appendix.",
+    "A client with paralytic ileus and absent bowel sounds after abdominal surgery.",
+    "A client with a nasogastric tube and mild sore throat discomfort.",
+    "A client with alcoholic cirrhosis, hypotension, tachycardia, and coffee ground emesis."
+   ],
+   "rationale": "Alcoholic cirrhosis increases the risk for esophageal variceal hemorrhage and clotting abnormalities. Hypotension and tachycardia with coffee ground emesis may indicate hypovolemia from bleeding and require immediate provider notification. Paralytic ileus with absent bowel sounds is an expected postoperative finding. Elevated temperature is expected with bacterial peritonitis from a ruptured appendix. Sore throat discomfort is expected with a nasogastric tube.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 952
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0158_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Venous thromboembolism prevention",
+   "stem": "A client with venous thromboembolism risk is sitting for a long period. Which action should the nurse recommend?",
+   "options": [
+    "Wear restrictive clothing",
+    "Cross the legs at the knees",
+    "Increase caffeine and alcohol intake",
+    "Elevate the legs and dorsiflex the feet"
+   ],
+   "rationale": "Elevating the legs and dorsiflexing the feet improve venous return and reduce edema. Crossing the legs, restrictive clothing, and dehydration-promoting intake impair circulation or worsen clot risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 161
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.4"
+  },
+  {
+   "id": "studypdf_guide_0100_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Indwelling urinary catheter obstruction",
+   "stem": "A nurse is caring for a client with an indwelling urinary catheter who is leaking urine around the insertion site. Which action should the nurse take first?",
+   "options": [
+    "Administer medication for bladder spasms",
+    "Inspect the catheter tubing for kinking or compression",
+    "Notify the health care provider",
+    "Irrigate the catheter with sterile solution"
+   ],
+   "rationale": "The nurse must first assess for a mechanical obstruction by inspecting the catheter tubing because kinking or compression is a common cause of leakage. Notifying the provider is appropriate only if initial interventions fail. Irrigation is usually avoided and is not the first action. Medication for bladder spasms does not address the immediate need to identify and relieve a mechanical blockage.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 100
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "studypdf_guide_0680_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Infant reflux feeding",
+   "stem": "A nurse is teaching a caregiver about feeding an infant with gastroesophageal reflux. Which feeding strategy should the nurse recommend?",
+   "options": [
+    "Give smaller but more frequent feeds",
+    "Give large feeds less often",
+    "Add cereal to every bottle without provider instruction",
+    "Feed only when the infant cries"
+   ],
+   "rationale": "Smaller but more frequent feeds prevent the stomach from becoming too full and allow more complete emptying before the next feed. Large feeds increase the risk of expelling extra milk, feeding only on crying may miss nutritional needs, and adding cereal is not supported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 682
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0164_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "hypertensive crisis",
+   "stem": "A client arrives with a hypertensive crisis. Which assessment should the nurse prioritize?",
+   "options": [
+    "Level of consciousness",
+    "Pedal pulses",
+    "Breath sounds",
+    "Bowel sounds"
+   ],
+   "rationale": "The nurse should prioritize neurological assessment including level of consciousness because decreased level of consciousness may indicate onset of hemorrhagic stroke, which requires immediate surgical intervention. Bowel sounds, pedal pulses, and breath sounds are not the priority assessment for hypertensive crisis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 166
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "studypdf_guide_0071_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "dobutamine administration",
+   "stem": "A client is prescribed dobutamine for heart failure. What is the primary therapeutic effect of this medication?",
+   "options": [
+    "Increases cardiac muscle contractility",
+    "Decreases heart rate",
+    "Dilates peripheral blood vessels",
+    "Reduces blood volume"
+   ],
+   "rationale": "Dobutamine is a positive inotropic drug that increases cardiac muscle contractility. It does not primarily decrease heart rate, dilate peripheral vessels, or reduce blood volume.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 78
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "studypdf_book_0142_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "oral temperature timing",
+   "stem": "An adult client drank a hot beverage shortly before an oral temperature is due. What should the nurse do?",
+   "options": [
+    "Wait 15 to 30 minutes, then take the temperature",
+    "Take the temperature immediately",
+    "Ask the client to chew gum before measurement",
+    "Measure the rectal temperature instead"
+   ],
+   "rationale": "Hot or cold intake can affect an oral temperature, so the nurse should wait 15 to 30 minutes before measuring orally. Immediate measurement may be inaccurate, rectal measurement is not automatically required, and chewing gum may add another interference.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 142
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0883_q3",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Posttraumatic stress disorder readiness and support",
+   "stem": "A client with posttraumatic stress disorder becomes anxious when discussing the traumatic event. Which nursing actions are appropriate? Select all that apply.",
+   "options": [
+    "Assess readiness to discuss the experience.",
+    "Force discussion until the client identifies every detail.",
+    "Tell the client to stop thinking about the event.",
+    "Encourage the client to discuss details at their own pace.",
+    "Use active listening to build trust.",
+    "Identify triggers and the client's coping strategies."
+   ],
+   "rationale": "Readiness, paced discussion, active listening, and identifying triggers and coping mechanisms support trauma recovery. Forced detailed discussion is likely to increase anxiety, and telling the client to stop thinking does not provide coping support.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 887
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:52"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0980_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "ALS",
+   "stem": "A nurse is prioritizing visits for several clients. Which client should the nurse see first?",
+   "options": [
+    "A client with COPD and peripheral edema.",
+    "A client with urolithiasis and flank pain.",
+    "A client with ALS who has worsening slurred speech.",
+    "A client with strep throat and fever."
+   ],
+   "rationale": "Worsening dysarthria in ALS may indicate dysphagia and respiratory distress, which can lead to aspiration and respiratory failure, so this client is seen first. COPD with edema is seen second. Strep throat is seen last. Urolithiasis is seen third.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 982
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0941_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Emergent notification",
+   "stem": "A client's condition changes with significant deterioration. Which action is appropriate?",
+   "options": [
+    "Document the change without notifying anyone",
+    "Make an emergent call to the health care provider",
+    "Contact only the client's family",
+    "Wait for the next scheduled care discussion"
+   ],
+   "rationale": "Significant deterioration is an emergent circumstance requiring the health care provider to be contacted. Waiting or notifying only family is not adequate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 942
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_1022_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "SIRS priority",
+   "stem": "The nurse cares for several clients. Which client requires priority intervention?",
+   "options": [
+    "A client with persistent diarrhea",
+    "A client with hyperglycemia and diabetes",
+    "A client with fever, tachycardia, and tachypnea",
+    "A client with postoperative pain"
+   ],
+   "rationale": "Signs of SIRS should be addressed first because SIRS can rapidly progress to hemodynamic instability and multiorgan dysfunction. Fever, tachycardia, and tachypnea are SIRS manifestations. Diarrhea, postoperative pain, and hyperglycemia are important but lower priorities.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1026
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0071_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "chair transfers",
+   "stem": "A nurse is teaching a client with left-sided weakness how to rise from a chair. Which action should the nurse instruct the client to perform first?",
+   "options": [
+    "Move to the edge of the chair and flex the unaffected leg for support",
+    "Lean forward and stand up quickly",
+    "Push off with both hands on the armrests",
+    "Use the hand on the injured side to grip the armrest"
+   ],
+   "rationale": "The client should move to the edge of the chair and flex the unaffected leg for support to rise safely. Using both hands, standing quickly, or using the injured side hand does not follow the safe transfer sequence.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 71
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "studypdf_guide_0515_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Marfan syndrome activity safety",
+   "stem": "A teenager with Marfan syndrome asks to join the competitive football team. Which recommendation should the nurse make?",
+   "options": [
+    "Suggest participation only during practice",
+    "Discourage competitive or contact sports",
+    "Encourage the sport if the student feels well",
+    "Recommend any sport that avoids running"
+   ],
+   "rationale": "The key is correct because Marfan cardiovascular abnormalities increase the risk of cardiac injury and sudden death during competitive or contact sports. The other options ignore this known risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 516
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:51:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0270_q1",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Septic shock manifestations",
+   "stem": "A client with infection has findings suggesting septic shock. Which findings should the nurse identify? Select all that apply.",
+   "options": [
+    "Systolic blood pressure below 90 mm Hg",
+    "Low body temperature",
+    "Capillary refill longer than 3-4 seconds",
+    "Resting heart rate above 90/min",
+    "White blood cell count below 12,000/mm3"
+   ],
+   "rationale": "Low systolic pressure, compensatory tachycardia, prolonged refill, and hypothermia can all occur in septic shock. These findings reflect altered perfusion or worsening metabolic stress. A low WBC count is not the stated abnormal finding.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 272
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "test_plan_topic": "8.3"
+  }
+ ]
+}

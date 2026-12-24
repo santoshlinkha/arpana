@@ -1,0 +1,421 @@
+{
+ "id": "exam_004",
+ "title": "Saunders Practice Set 4",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0738_q18",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing the laboratory results for a client with cirrhosis and notes that the ammonia level is 85 mcg/dL (51 mcmol/L). Which dietary selection does the nurse suggest to the client?",
+   "options": [
+    "Roast pork",
+    "Cheese omelet",
+    "Pasta with sauce",
+    "Tuna fish sandwich"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cirrhosis is a chronic, progressive disease of the liver characterized by diffuse degeneration and destruction of hepatocytes. The serum ammonia level assesses the ability of the liver to deaminate protein byproducts. Normal reference interval is 10 to 80 mcg/dL (6 to 47 mcmol/L). Most of the ammonia in the body is found in the gastrointestinal tract. Protein provided by the diet is transported to the liver by the portal vein. The liver breaks down protein, which results in the formation of ammonia. Foods high in protein would be avoided since the client’s ammonia level is elevated above the normal range; therefore, pasta with sauce would be the best selection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0069_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse planning care for a military veteran needs to prioritize nursing interventions targeted at managing which condition, if present, that commonly occurs in this population?",
+   "options": [
+    "Hypertension",
+    "Hyperlipidemia",
+    "Substance abuse disorder",
+    "Post-traumatic stress disorder"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Post-traumatic stress disorder (PTSD) is extremely common in this population. Identifying and treating mental health disorders assists in mitigating suicide risk. Treatment of comorbid conditions such as PTSD may also help to address any substance use disorder. Use of screening tools in identifying substance use disorder is helpful. Treatment of PTSD includes exposure therapy, psychotherapy, and family/group therapy. Hypertension and hyperlipidemia are important but are not the priority; the risk of suicide and other safety concerns associated with PTSD are the priority for this population.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p1088_q05",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to perform an admission assessment on a client with a diagnosis of bulimia nervosa. Which assessment findings would the nurse expect to note? Select all that apply.",
+   "options": [
+    "Dental decay",
+    "Moist, oily skin",
+    "Loss of tooth enamel",
+    "Electrolyte imbalances",
+    "Body weight well below ideal range"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Clients with bulimia nervosa initially may not appear to be physically or emotionally ill. They are often at or slightly below ideal body weight. On further inspection, a client exhibits dental decay and loss of tooth enamel if the client has been inducing vomiting. Electrolyte imbalances are present. Dry, scaly skin (rather than moist, oily skin) is present.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p1102_q15",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted with a recent history of severe anxiety following a home invasion and robbery . During the initial assessment interview, which statement by the client would indicate to the nurse the possible diagnosis of post-traumatic stress disorder? Select all that apply.",
+   "options": [
+    "“I’m afraid of spiders.”",
+    "“I keep reliving the robbery.”",
+    "“I see that face everywhere I go.”",
+    "“I don’t want anything to eat now.”",
+    "“I might have died over a few dollars in my pocket.”",
+    "“I have to wash my hands over and over again many times.”"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Reliving an event, experiencing emotional numbness (facing possible death), and having flashbacks of the event (seeing the same face everywhere) are all common occurrences with post-traumatic stress disorder. The statement “I’m afraid of spiders” relates more to having a phobia. The statement “I have to wash my hands over and over again many times” describes ritual compulsive behaviors to decrease anxiety for someone with obsessive-compulsive disorder. Stating “I don’t want anything to eat now” is vague and could relate to numerous conditions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0124_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with heart failure who is receiving high doses of a diuretic. On assessment, the nurse notes that the client has flat neck veins , generalized muscle weakness, and diminished deep tendon reflexes. The nurse suspects hyponatremia. What additional sign would the nurse expect to note in a client with hyponatremia?",
+   "options": [
+    "Muscle twitches",
+    "Decreased urinary output",
+    "Hyperactive bowel sounds",
+    "Increased specific gravity of the urine"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The normal serum sodium level is 135 to 145 mEq/L (135 to 145 mmol/L). Hyponatremia is evidenced by a serum sodium level lower than 135 mEq/L (135 mmol/L). Hyperactive bowel sounds indicate hyponatremia. The remaining options are signs of hypernatremia. In hyponatremia, muscle weakness, increased urinary output, and decreased specific gravity of the urine would be noted.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0275_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is preparing to describe Piaget’s cognitive developmental theory to pediatric nursing staff. The nurse would plan to tell the staff that which child behavior is characteristic of the formal operations stage?",
+   "options": [
+    "The child’s basic abilities to think abstractly and problem-solve are similar to an adult’s.",
+    "The child learns to think in a concrete fashion and expects others to view the world in the same way.",
+    "The child begins to understand the environment and conceptualize objects that are no longer visible.",
+    "The child is able to classify, order, and sort facts and is able to see a variety of solutions to a problem."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In the formal operations stage, the child’s basic abilities to think abstractly and problem-solve are similar to an adult’s. Option 2 identifies the preoperational stage; the child learns to think in a concrete fashion and expects others to view the world in the same way, called egocentric thinking. Option 3 identifies the sensorimotor stage; object permanence is achieved around 9 months of age and the child can conceptualize objects that are no longer visible. Option 4 identifies the concrete operational stage; the child is able to see another’s point of view and is able to classify, order, and sort facts and see a variety of solutions to a problem.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0296_q03",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "Which car safety device should be used for a child who is 8 years old and 4 feet tall?",
+   "options": [
+    "Seat belt",
+    "Booster seat",
+    "Rear-facing convertible seat",
+    "Front-facing convertible seat"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "All children whose weight or height is above the forward-facing limit for their car safety seat should use a belt-positioning booster seat until the vehicle seat belt fits properly, typically when they have reached 4 feet, 9 inches in height (145 cm) and are between 8 and 12 years of age. Infants should ride in a car in a semireclined, rear-facing position in an infant-only seat or a convertible seat until they weigh at least 20 pounds (9 kg) and are at least 1 year of age. The transition point for switching to the forward-facing position is defined by the manufacturer of the convertible car safety seat but is generally at a body weight of 9 kilograms (20 pounds) and 1 year of age.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0137_q07",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse notes that a client’s arterial blood gas (ABG) results reveal a pH of 7.50 and a Paco2 of 30 mm Hg. The nurse monitors the client for which clinical manifestations associated with these ABG results? Select all that apply.",
+   "options": [
+    "Nausea",
+    "Confusion",
+    "Bradypnea",
+    "Tachycardia",
+    "Hyperkalemia",
+    "Light-headedness"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "rationale": "Respiratory alkalosis is defined as a deficit of carbonic acid or a decrease in hydrogen ion concentration that results from the accumulation of base or from a loss of acid without a comparable loss of base in the body fluids. This occurs in conditions that cause overstimulation of the respiratory system. Clinical manifestations of respiratory alkalosis include lethargy, light-headedness, confusion, tachycardia, dysrhythmias related to hypokalemia, nausea, vomiting, epigastric pain, and numbness and tingling of the extremities. Hyperventilation (tachypnea) occurs. Bradypnea describes respirations that are regular but abnormally slow. Hyperkalemia is associated with acidosis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1119_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client receiving tricyclic antidepressants arrives at the mental health clinic. Which observation would indicate that the client is following the medication plan correctly?",
+   "options": [
+    "Client reports not going to work for the past week.",
+    "Client complains of not being able to “do anything” anymore.",
+    "Client arrives at the clinic neat and appropriate in appearance.",
+    "Client reports sleeping 12 hours per night and 3 to 4 hours during the day."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Depressed individuals sleep for long periods, are unable to go to work, and feel as if they cannot “do anything.” When these clients have had some therapeutic effect from their medication, they report resolution of many of these complaints and exhibit an improvement in their appearance. Options 1, 2, and 4 identify continued depression.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1119,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0358_q11",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse evaluates the ability of a hepatitis B–positive birthing parent to provide safe bottle- feeding to the newborn during postpartum hospitalization. Which action best exemplifies the birthing parent’s knowledge of potential disease transmission to the newborn?",
+   "options": [
+    "The birthing parent requests that the window be closed before feeding.",
+    "The birthing parent holds the newborn properly during feeding and burping.",
+    "The birthing parent tests the temperature of the formula before initiating feeding.",
+    "The birthing parent washes and dries the hands before and after self-care of the perineum and asks for a pair of gloves before feeding."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hepatitis B virus is highly contagious and is transmitted by direct contact with blood and body fluids of infected persons. The rationale for identifying childbearing clients with this disease is to provide adequate protection of the fetus and the newborn, to minimize transmission to other individuals, and to reduce complications in the birthing parent. The correct option provides the best evaluation of client understanding of disease transmission. Option 1 will not affect disease transmission since hepatitis B does not spread through airborne transmission. Options 2 and 3 are appropriate feeding techniques for bottle-feeding but do not minimize disease transmission for hepatitis B.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0125_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is assigned to care for a group of clients . On review of the clients’ medical records, the nurse determines that which client is most likely at risk for a fluid volume deficit?",
+   "options": [
+    "A client with an ileostomy",
+    "A client with heart failure",
+    "A client on long-term corticosteroid therapy",
+    "A client receiving frequent wound irrigations"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A fluid volume deficit occurs when the fluid intake is insufficient to meet the fluid needs of the body. Causes of a fluid volume deficit include vomiting, diarrhea, conditions that cause increased respirations or increased urinary output, insufficient intravenous fluid replacement, draining fistulas, and the presence of an ileostomy or colostomy. A client with heart failure or on long-term corticosteroid therapy or a client receiving frequent wound irrigations is most at risk for fluid volume excess.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1118_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is teaching a client who is being started on imipramine about the medication. The nurse would inform the client to expect maximum desired effects at which time period following initiation of the medication?",
+   "options": [
+    "In 2 months",
+    "In 2 to 3 weeks",
+    "During the first week",
+    "During the sixth week of administration"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The maximum therapeutic effects of imipramine may not occur for 2 to 3 weeks after antidepressant therapy has been initiated. Options 1, 3, and 4 are incorrect time periods.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1118,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0927_q15",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse notes that the primary health care provider has documented a diagnosis of presbycusis on a client’s chart. Based on this information, what action would the nurse take?",
+   "options": [
+    "Speak loudly but mumble or slur the words.",
+    "Speak loudly and clearly while facing the client.",
+    "Speak at normal tone and pitch, slowly and clearly.",
+    "Speak loudly and directly into the client’s affected ear."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Presbycusis is a type of hearing loss that occurs with aging. Presbycusis is a gradual sensorineural loss caused by nerve degeneration in the inner ear or auditory nerve. When communicating with a client with this condition, the nurse would speak at a normal tone and pitch, slowly and clearly. It is inappropriate to speak loudly, to mumble or slur words, or to speak into the client’s affected ear.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.12"
+  },
+  {
+   "id": "saunders_p0500_q02",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The parent of a 6-year-old child arrives at a clinic because the child has been experiencing itchy, red, and swollen eyes. The nurse notes a discharge from the eyes and sends a culture to the laboratory for analysis. Chlamydial conjunctivitis is diagnosed. On the basis of this diagnosis, the nurse determines that which requires further investigation?",
+   "options": [
+    "Possible trauma",
+    "Possible sexual abuse",
+    "Presence of an allergy",
+    "Presence of a respiratory infection"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Conjunctivitis is an inflammation of the conjunctiva. A diagnosis of chlamydial conjunctivitis in a child who is not sexually active would signal the health care provider to assess the child for possible sexual abuse. Trauma, allergy, and infection can cause conjunctivitis, but the causative organism is not likely to be Chlamydia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 500,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0125_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "On review of the clients’ medical records, the nurse determines that which client is at risk for fluid volume excess?",
+   "options": [
+    "The client taking diuretics who has tenting of the skin",
+    "The client with an ileostomy from a recent abdominal surgery",
+    "The client who requires intermittent gastrointestinal suctioning",
+    "The client with kidney disease that developed as a complication of diabetes mellitus"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A fluid volume excess is also known as overhydration or fluid overload and occurs when fluid intake or fluid retention exceeds the fluid needs of the body. The causes of fluid volume excess include decreased kidney function, heart failure, use of hypotonic fluids to replace isotonic fluid losses, excessive irrigation of wounds and body cavities, and excessive ingestion of sodium. Kidney disease is a complication of diabetes mellitus and as a result of the kidney disease, the elimination of fluid is affected and the client retains fluid. The client taking diuretics, the client with an ileostomy, and the client who requires gastrointestinal suctioning are at risk for fluid volume deficit.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.2"
+  }
+ ]
+}

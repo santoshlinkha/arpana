@@ -1,0 +1,410 @@
+{
+ "id": "exam_024",
+ "title": "Saunders Practice Set 24",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0836_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client’s cardiac rhythm suddenly changes on the monitor. There are no P waves; instead, there are fibrillatory waves before each QRS complex. How would the nurse interpret the rhythm?",
+   "options": [
+    "Atrial fibrillation",
+    "Sinus tachycardia",
+    "Ventricular fibrillation",
+    "Ventricular tachycardia"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Atrial fibrillation is characterized by a loss of P waves and fibrillatory waves before each QRS complex. The atria quiver, which can lead to thrombus formation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0904_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Oxybutynin chloride is prescribed for a client with urge incontinence. Which sign would indicate a possible toxic effect related to this medication?",
+   "options": [
+    "Pallor",
+    "Drowsiness",
+    "Bradycardia",
+    "Restlessness"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Toxicity (overdosage) of oxybutynin produces central nervous system excitation, such as nervousness, restlessness, hallucinations, and irritability. Other signs of toxicity include hypotension or hypertension, confusion, tachycardia, flushed or red face, and signs of respiratory depression. Drowsiness is a frequent side effect of the medication but does not indicate overdosage.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0422_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse notes hypotonia, irritability, and a poor sucking reflex in a full-term newborn on admission to the nursery. The nurse suspects fetal alcohol syndrome and is aware that which additional sign would be consistent with this syndrome?",
+   "options": [
+    "Length of 19 inches",
+    "Abnormal palmar creases",
+    "Birth weight of 6 lb, 14 oz (3120 g)",
+    "Head circumference appropriate for gestational age"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Fetal alcohol syndrome, a diagnostic category of fetal alcohol spectrum disorders (FASDs), is caused by birthing parent alcohol use during pregnancy. Features of newborns diagnosed with fetal alcohol syndrome include craniofacial abnormalities, intrauterine growth restriction, cardiac abnormalities, abnormal palmar creases, and respiratory distress. Options 1, 3, and 4 are normal assessment findings in the full-term newborn infant.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0793_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Terbutaline is prescribed for a client with bronchitis. Which disorder in the client’s medical history requires caution by the nurse?",
+   "options": [
+    "Osteoarthritis",
+    "Hypothyroidism",
+    "Diabetes mellitus",
+    "Polycystic disease"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Terbutaline is a bronchodilator and is contraindicated in clients with hypersensitivity to sympathomimetics. It is used with caution in clients with impaired cardiac function, diabetes mellitus, hypertension, hyperthyroidism, or a history of seizures. The medication may increase blood glucose levels.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0552_q09",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is planning care for a child with acute bacterial meningitis. Based on the mode of transmission of this infection, which precautionary intervention would be included in the plan of care?",
+   "options": [
+    "Maintain enteric precautions.",
+    "Maintain neutropenic precautions.",
+    "No precautions are required as long as antibiotics have been started.",
+    "Maintain respiratory isolation precautions for at least 24 hours after the initiation of antibiotics."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Meningitis is an infectious process of the central nervous system caused by bacteria and viruses; it may be acquired as a primary disease or as a result of complications of neurosurgery, trauma, infection of the sinus or ears, or systemic infections. A major priority of nursing care for a child suspected to have meningitis is to administer the prescribed antibiotic as soon as a culture is obtained. The child also is placed on respiratory isolation precautions for at least 24 hours while culture results are obtained and the antibiotic is having an effect. Enteric precautions and neutropenic precautions are not associated with the mode of transmission of meningitis. Enteric precautions are instituted when the mode of transmission is through the gastrointestinal tract. Neutropenic precautions are instituted when a child has a low neutrophil count.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0435_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client in preterm labor (31 weeks) who is dilated to 4 cm has been started on magnesium sulfate, and contractions have stopped. If the client’s labor can be inhibited for the next 48 hours, the nurse anticipates a prescription for which medication?",
+   "options": [
+    "Nalbuphine",
+    "Betamethasone",
+    "Rho(D) immune globulin",
+    "Dinoprostone vaginal insert"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Betamethasone, a glucocorticoid, is given to increase the production of surfactant to stimulate fetal lung maturation. It is administered to clients in preterm labor at 28 to 32 weeks of gestation if the labor can be inhibited for 48 hours. Nalbuphine is an opioid analgesic. Rho(D) immune globulin is given to Rh-negative clients to prevent sensitization. Dinoprostone vaginal insert is a prostaglandin given to ripen and soften the cervix and to stimulate uterine contractions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0309_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The visiting nurse observes that an older client is confined by their child to the room. When the nurse suggests that he walk to the den and join the family, he says, “I’m in everyone’s way; my child needs me to stay here.” Which is the most important action for the nurse to take?",
+   "options": [
+    "Say to the child, “Confining your parent to their room is inhumane.”",
+    "Suggest to the client and child that they consider a nursing home for the client.",
+    "Say nothing, because it is best for the nurse to remain neutral and wait to be asked for help.",
+    "Suggest appropriate resources to the client and child, such as respite care and a senior citizens center."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Assisting clients and families to become aware of available community support systems is a role and responsibility of the nurse. Observing that the client has begun to be confined to their room makes it necessary for the nurse to intervene legally and ethically, so option 3 is not appropriate and is passive in terms of advocacy. Option 2 suggests committing the client to a nursing home and is a premature action on the nurse’s part. Although the data provided tell the nurse that this client requires nursing care, the nurse does not know the extent of the nursing care required. Option 1 is incorrect and judgmental.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 309,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.16"
+  },
+  {
+   "id": "saunders_p0793_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is to begin a 6-month course of therapy with isoniazid. The nurse would plan to teach the client to take which action?",
+   "options": [
+    "Use alcohol in small amounts only.",
+    "Report yellow eyes or skin immediately.",
+    "Increase intake of Swiss or aged cheeses.",
+    "Avoid vitamin supplements during therapy."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Isoniazid is hepatotoxic; therefore, the client is taught to immediately report signs and symptoms of hepatitis, which include yellow skin and sclera. For the same reason, alcohol needs to be avoided during therapy. The client needs to avoid intake of Swiss cheese, fish such as tuna, and foods containing tyramine because they may cause a reaction characterized by redness and itching of the skin, flushing, sweating, tachycardia, headache, or light-headedness. The client can avoid developing peripheral neuritis by increasing the intake of pyridoxine (vitamin B6) during the course of isoniazid therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0980_q11",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with trigeminal neuralgia tells the nurse that acetaminophen is taken daily for the relief of generalized discomfort. Which laboratory value would indicate toxicity associated with the medication?",
+   "options": [
+    "Sodium level of 140 mEq/L (140 mmol/L)",
+    "Platelet count of 400,000 mm3 (400 × 109/L)",
+    "Prothrombin time of 12 seconds (12 seconds)",
+    "Direct bilirubin level of 2 mg/dL (34 mcmol/L)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In adults, overdose of acetaminophen causes liver damage. The correct option is an indicator of liver function and is the only option that indicates an abnormal laboratory value. The normal direct bilirubin level is 0.1 to 0.3 mg/dL (1.7 to 5.1 mcmol/L). The normal sodium level is 135 to 145 mEq/L (135 to 145 mmol/L). The normal prothrombin time is 11 to 12.5 seconds (11 to 12.5 seconds). The normal platelet count is 150,000 to 400,000 mm3 (150 to 400 × 109/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 980,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0964_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "A client recovering from a head injury is participating in care. The nurse determines that the client understands measures to prevent elevations in intracranial pressure if the nurse observes the client doing which activity?",
+   "options": [
+    "Blowing the nose",
+    "Isometric exercises",
+    "Coughing vigorously",
+    "Exhaling during repositioning"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Activities that increase intrathoracic and intraabdominal pressures cause an indirect elevation of the intracranial pressure. Some of these activities include isometric exercises, Valsalva’s maneuver, coughing, sneezing, and blowing the nose. Exhaling during activities such as repositioning or pulling up in bed opens the glottis, which prevents intrathoracic pressure from rising.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0707_q16",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The client with hyperparathyroidism is taking alendronate. Which statements by the client indicate understanding of the proper way to take this medication? Select all that apply.",
+   "options": [
+    "“I need to take this medication with food.”",
+    "“I need to take this medication at bedtime.”",
+    "“I need to sit up for at least 30 minutes after taking this medication.”",
+    "“I need to take this medication first thing in the morning on an empty stomach.”",
+    "“I can pick a time to take this medication that best fits my lifestyle as long as I take it at the same time each day.”"
+   ],
+   "correct_indices": [
+    2,
+    3
+   ],
+   "rationale": "Alendronate is a bisphosphonate used in hyperparathyroidism to inhibit bone loss and normalize serum calcium levels. Esophagitis is an adverse effect of primary concern in clients taking alendronate. For this reason the client is instructed to take alendronate first thing in the morning with a full glass of water on an empty stomach, not to eat or drink anything else for at least 30 minutes after taking the medication, and to remain sitting upright for at least 30 minutes after taking it.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 707,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0231_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is creating a plan of care for a client scheduled for surgery. The nurse would include which activity in the nursing care plan for the client on the day of surgery?",
+   "options": [
+    "Avoid oral hygiene and rinsing with mouthwash.",
+    "Verify that the client has not eaten for the last 24 hours.",
+    "Have the client void immediately before going into surgery.",
+    "Report immediately any slight increase in blood pressure or pulse."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse would assist the client to void immediately before surgery so that the bladder will be empty. Oral hygiene is allowed, but the client would not swallow any water. The client usually has a restriction of food and fluids for 6 to 8 hours (or longer as prescribed) before surgery instead of 24 hours. A slight increase in blood pressure and pulse is common during the preoperative period and is usually the result of anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0320_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A pregnant client tells the clinic nurse that they want to know the sex of the baby as soon as it can be determined. The nurse plans to inform the client that they will be able to find out the sex at 16 weeks’ gestation because of which factor?",
+   "options": [
+    "The appearance of the fetal external genitalia",
+    "The beginning of differentiation in the fetal groin",
+    "The fetal testes are descended into the scrotal sac.",
+    "The internal differences in different genders become apparent."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Between weeks 16 and 20, the external genitalia of the fetus have developed to such a degree that the sex of the fetus can be determined visually. Differentiation of the external genitalia occurs at the end of the ninth week. Testes begin to descend into the scrotal sac at the end of the 38th week. Internal differences in the genders occur at the end of the seventh week.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0517_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The parent of an 8-year-old child being treated for right lower lobe pneumonia at home calls the clinic nurse. The parent tells the nurse that the child complains of discomfort on the right side and that ibuprofen is ineffective. Which instruction would the nurse provide to the parent?",
+   "options": [
+    "Increase the dose of ibuprofen.",
+    "Increase the frequency of ibuprofen.",
+    "Encourage the child to lie on the left side.",
+    "Encourage the child to lie on the right side."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pneumonia is an inflammation of the pulmonary parenchyma or alveoli, or both, caused by a virus, mycoplasmal agents, bacteria, or aspiration of foreign substances . Splinting of the affected side by lying on that side may decrease discomfort. It would be inappropriate to advise the parent to increase the dose or frequency of the ibuprofen. Lying on the left side would not be helpful in alleviating discomfort.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0584_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "Sulfisoxazole, 1 g orally twice daily, is prescribed for an adolescent with a urinary tract infection. The medication label reads “500-mg tablets.” The nurse has determined that the dosage prescribed is safe. The nurse administers how many tablets per dose to the adolescent?",
+   "options": [
+    "½ tablet",
+    "1 tablet",
+    "2 tablets",
+    "3 tablets"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Change 1 g to milligrams, knowing that 1000 mg = 1 g. Also, when converting from grams to milligrams (larger unit to smaller unit), move the decimal point 3 places to the right: 1 g = 1000 mg Next, use the formula to calculate the correct dose. Formula: DesiredAvailable × Tablet = 1000 mg500 mg × Tablet = 2 tablets",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 584,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.4"
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "id": "exam_127",
+ "title": "Study PDF Practice Set 5",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0816_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Ethambutol monitoring",
+   "stem": "A client is prescribed ethambutol as part of tuberculosis treatment. Which action is most important for the nurse to include in the plan of care?",
+   "options": [
+    "Infuse the medication over at least sixty minutes",
+    "Monitor serum trough levels before each dose",
+    "Instruct the client to remain for thirty minutes after administration",
+    "Schedule baseline and periodic eye examinations"
+   ],
+   "rationale": "Ethambutol can cause optic neuritis, a potentially reversible adverse effect, so the client must have baseline and periodic eye examinations. Serum trough levels are monitored for vancomycin. Infusing over at least sixty minutes applies to vancomycin. Remaining for thirty minutes after administration applies to allergy immunotherapy injections.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 816
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0421_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "arterial steal syndrome",
+   "stem": "A client with a new forearm AV fistula reports hand pain and numbness distal to the access. The hand appears pale with diminished pulses. Which complication should the nurse suspect?",
+   "options": [
+    "Arterial steal syndrome",
+    "Local infection at the incision",
+    "Venous hypertension",
+    "Expected fistula maturation discomfort"
+   ],
+   "rationale": "Pallor, pain, numbness, tingling, diminished pulses, and poor capillary refill distal to the fistula indicate arterial steal syndrome causing distal ischemia. Venous hypertension usually causes edema, infection presents with redness and warmth, and normal maturation discomfort does not cause ischemic signs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 421
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:23"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0335_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Receptive aphasia communication",
+   "stem": "A client with receptive aphasia has difficulty understanding spoken and written language. Which action by the nurse is most appropriate?",
+   "options": [
+    "Speak louder so the client can hear better",
+    "Speak clearly and use gestures and pictures",
+    "Provide written instructions only",
+    "Ask open-ended questions to encourage conversation"
+   ],
+   "rationale": "Speaking louder does not aid comprehension in receptive aphasia. The nurse should speak clearly, ask yes or no questions, and use gestures and pictures to increase understanding. Open-ended questions can overwhelm the client, and written instructions alone are not sufficient because comprehension of writing is impaired.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 335
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "studypdf_guide_0980_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "DIC",
+   "stem": "A client with sepsis develops disseminated intravascular coagulation. Which findings should the nurse expect? Select all that apply.",
+   "options": [
+    "Petechiae",
+    "Increased urine output",
+    "Warm, dry skin",
+    "Bloody stools",
+    "Respiratory distress",
+    "Hematuria"
+   ],
+   "rationale": "DIC causes internal bleeding signs such as petechiae, hematuria, and bloody stools, and can cause respiratory distress from bleeding or clotting in the lungs. Increased urine output and warm, dry skin are not listed signs of DIC.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 984
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    4,
+    5
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0537_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Rotavirus dehydration",
+   "stem": "A parent reports that a child has watery diarrhea and vomiting with no tears when crying. Which treatment should the nurse recommend?",
+   "options": [
+    "Stop breastfeeding during illness",
+    "Give an oral rehydration solution",
+    "Give antibiotics for the virus",
+    "Apply alcohol-based baby wipes"
+   ],
+   "rationale": "Oral rehydration solution helps replace fluid loss from rotavirus. Antibiotics do not treat this viral illness, breastfeeding should be maintained, and alcohol-based baby wipes can irritate skin.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 537
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0628_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Vaginal hematoma",
+   "stem": "A client who had a vacuum-assisted birth reports persistent, severe vaginal pain and a feeling of fullness. The uterus is firm and midline, and vaginal bleeding is unchanged. What condition should the nurse suspect?",
+   "options": [
+    "Vaginal hematoma",
+    "Retained placenta",
+    "Uterine atony",
+    "Endometritis"
+   ],
+   "rationale": "Persistent severe vaginal pain with a feeling of fullness, a firm midline uterus, and unchanged bleeding are classic clues of a vaginal hematoma after trauma such as vacuum-assisted birth. Uterine atony would cause a soft uterus and increased bleeding. Retained placenta and endometritis are not supported by these findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 630
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:49:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0828_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "tPA contraindications",
+   "stem": "A client with ischemic stroke is being evaluated for tPA. Which finding is a contraindication to tPA administration?",
+   "options": [
+    "Symptom onset two hours ago",
+    "Blood pressure one hundred forty over ninety",
+    "History of intracranial hemorrhage",
+    "Age sixty-five years"
+   ],
+   "rationale": "A history of intracranial hemorrhage is a contraindication because tPA increases hemorrhage risk. Symptom onset two hours ago is within the treatment window, and the other findings are not listed contraindications in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 830
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0866_q2",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Antimuscarinic side effects",
+   "stem": "A client is prescribed tolterodine for overactive bladder. Which findings should the nurse expect as common anticholinergic side effects? Select all that apply.",
+   "options": [
+    "Constipation",
+    "Cognitive dysfunction",
+    "Increased urinary frequency",
+    "Excessive salivation",
+    "Dry mouth"
+   ],
+   "rationale": "Dry mouth, constipation, and cognitive dysfunction are listed as common anticholinergic side effects of antimuscarinic medications. Increased urinary frequency is the symptom being treated, not a side effect, and excessive salivation is not listed.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 868
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0955_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Neurologic Assessment",
+   "stem": "A nurse is prioritizing assessments at the beginning of a shift. Which client should the nurse assess first?",
+   "options": [
+    "A client with COPD and a pulse oximeter reading of ninety percent.",
+    "A client with a change in level of consciousness after a closed head injury.",
+    "A client with heart failure and pitting edema in the lower extremities.",
+    "A client with chronic headaches scheduled for an MRI in two hours."
+   ],
+   "rationale": "A change in level of consciousness is a high priority problem because it can indicate a neurologic deficit associated with a closed head injury. The other clients have expected or nonurgent findings and can wait.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 955
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0135_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "IV catheter selection",
+   "stem": "An adult client in hypovolemic shock needs emergency IV access for fluids and drugs. Which catheter gauge is appropriate?",
+   "options": [
+    "24-gauge",
+    "14-gauge",
+    "18-gauge",
+    "20-gauge"
+   ],
+   "rationale": "The 14-gauge large-bore catheter is appropriate for emergency fluids and drugs or hypovolemic shock. The 18-gauge is preferred for stable adults needing large fluid or blood volumes. The 20-gauge is suitable for general adult use and blood, while 24-gauge is intended for small, fragile veins.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 135
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "studypdf_guide_0521_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Esophageal atresia and TEF",
+   "stem": "A newborn develops cyanosis and excessive oral secretions. What should the nurse do first?",
+   "options": [
+    "Suction the mouth.",
+    "Insert an intravenous catheter.",
+    "Place the infant prone.",
+    "Offer a feeding."
+   ],
+   "rationale": "Suctioning the oropharynx clears the airway and is the initial action for cyanosis with excess secretions. Feeding could worsen aspiration, and position or IV access does not address the airway first.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 525
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0394_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "peritonsillar abscess",
+   "stem": "A client with a sore throat has a muffled voice, drooling, and inability to open the mouth fully. Which assessment finding supports peritonsillar abscess?",
+   "options": [
+    "Hypertension",
+    "Uvula deviated to one side",
+    "Bilateral crackles",
+    "Bradycardia"
+   ],
+   "rationale": "Uvular deviation is a classic sign of peritonsillar abscess. Crackles suggest lung issues, bradycardia is not typical, and hypertension is not a defining feature.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 394
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_book_0066_q3",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Correctional facility screening",
+   "stem": "A nurse provides care in a correctional facility. Which approach should the nurse use when screening clients for health conditions?",
+   "options": [
+    "Screen only after symptoms become severe.",
+    "Screen only for immediate injuries.",
+    "Use inconsistent screening based on housing.",
+    "Use thorough, consistent, and regular screening."
+   ],
+   "rationale": "Screening protocols in prison settings need to be thorough, consistent, and performed regularly. The other approaches delay or limit needed detection.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 67
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.5"
+  },
+  {
+   "id": "studypdf_guide_0823_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "metronidazole teaching",
+   "stem": "A client is prescribed metronidazole. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Avoid all alcohol during therapy and for three days after.",
+    "Report rash or skin peeling immediately.",
+    "Dark urine is a harmless expected effect.",
+    "Expect a metallic taste in the mouth.",
+    "Take the medication on an empty stomach for better absorption."
+   ],
+   "rationale": "Alcohol must be avoided during and for three days after therapy because it can cause flushing, headache, nausea, vomiting, and abdominal cramping. A metallic taste and dark urine are common, harmless effects. Rash or skin peeling may indicate Stevens-Johnson syndrome and must be reported immediately. Taking the medication on an empty stomach is not mentioned in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 825
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0158_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Postoperative aneurysm graft leakage",
+   "stem": "Which finding should the nurse report immediately after abdominal aneurysm repair?",
+   "options": [
+    "Increasing abdominal girth",
+    "Stable urine output",
+    "Expected surgical discomfort",
+    "Mild fatigue"
+   ],
+   "rationale": "Increasing abdominal girth is a manifestation of graft leakage or separation. Fatigue, stable urine output, and expected surgical discomfort do not by themselves identify graft leakage.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 160
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "7.6"
+  }
+ ]
+}

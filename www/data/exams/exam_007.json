@@ -1,0 +1,416 @@
+{
+ "id": "exam_007",
+ "title": "Saunders Practice Set 7",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0501_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to care for a child after a tonsillectomy. The nurse documents on the plan of care to place the child in which position?",
+   "options": [
+    "Supine",
+    "Side-lying",
+    "High-Fowler’s",
+    "Trendelenburg’s"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. The child needs to be placed in a prone or side-lying position after the surgical procedure to facilitate drainage. Options 1, 3, and 4 would not achieve this goal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0737_q11",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client 24 hours after a cholecystectomy. The nurse notes that the T-tube has drained 750 mL of green-brown drainage since the surgery. Which nursing intervention is most appropriate?",
+   "options": [
+    "Clamp the T-tube.",
+    "Irrigate the T-tube.",
+    "Notify the surgeon.",
+    "Document the findings."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Following cholecystectomy, drainage from the T-tube is initially bloody and then turns a greenish-brown color. The drainage is measured as output. The amount of expected drainage will range from 500 to 1000 mL/day. The nurse would document the output.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0375_q09",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is admitting a pregnant client to the labor room and attaches an external electronic fetal monitor to the client’s abdomen. After attachment of the electronic fetal monitor, what is the next nursing action?",
+   "options": [
+    "Identify the types of accelerations.",
+    "Assess the baseline fetal heart rate.",
+    "Determine the intensity of the contractions.",
+    "Determine the frequency of the contractions."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Assessing the baseline fetal heart rate is important so that abnormal variations of the baseline rate can be identified if they occur. The intensity of contractions is assessed by an internal fetal monitor, not an external fetal monitor. Options 1 and 4 are important to assess, but not as the first priority. Fetal heart rate is evaluated by assessing baseline and periodic changes. Periodic changes occur in response to the intermittent stress of uterine contractions and the baseline beat-to-beat variability of the fetal heart rate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0083_q04",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Management of Care",
+   "stem": "The nurse arrives at work and is told to report (float) to the intensive care unit (ICU) for the day because the ICU is understaffed and needs additional nurses to care for the clients. The nurse has never worked in the ICU. The nurse would take which best action?",
+   "options": [
+    "Refuse to float to the ICU based on lack of unit orientation.",
+    "Clarify the ICU client assignment with the team leader to ensure that it is a safe assignment.",
+    "Ask the nursing supervisor to review the hospital policy on floating.",
+    "Submit a written protest to nursing administration, and then call the hospital lawyer."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Floating is an acceptable practice used by hospitals to solve understaffing problems. Legally, the nurse cannot refuse to float unless a union contract guarantees that nurses can work only in a specified area or the nurse can prove the lack of knowledge for the performance of assigned tasks. When encountering this situation, the nurse would set priorities and identify potential areas of harm to the client. That is why clarifying the client assignment with the team leader to ensure that it is a safe one is the best option. The nursing supervisor is called if the nurse is expected to perform tasks that they cannot safely perform. Submitting a written protest and calling the hospital lawyer are premature actions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 83,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0153_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with a history of heart failure is due for a morning dose of furosemide. Which serum potassium level, if noted in the client’s laboratory report, would the nurse report before administering the dose of furosemide?",
+   "options": [
+    "3.2 mEq/L (3.2 mmol/L)",
+    "3.8 mEq/L (3.8 mmol/L)",
+    "4.2 mEq/L (4.2 mmol/L)",
+    "4.8 mEq/L (4.8 mmol/L)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum potassium level in the adult is 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L). The correct option is the only value that falls below the therapeutic range. Administering furosemide to a client with a low potassium level and a history of cardiac problems could precipitate ventricular dysrhythmias. The remaining options are within the normal range.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0336_q07",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment on a client who suspects being pregnant and is checking the client for probable signs of pregnancy. The nurse would assess for which probable signs of pregnancy? Select all that apply.",
+   "options": [
+    "Ballottement",
+    "Chadwick’s sign",
+    "Uterine enlargement",
+    "Positive pregnancy test",
+    "Fetal heart rate detected by a nonelectronic device",
+    "Outline of fetus via radiography or ultrasonography"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "The probable signs of pregnancy include uterine enlargement, Hegar’s sign (compressibility and softening of the lower uterine segment that occurs at about week 6), Goodell’s sign (softening of the cervix that occurs at the beginning of the second month), Chadwick’s sign (violet coloration of the mucous membranes of the cervix, vagina, and vulva that occurs at about week 4), ballottement (rebounding of the fetus against the examiner’s fingers on palpation), Braxton Hicks contractions, and a positive pregnancy test for the presence of human chorionic gonadotropin. Positive signs of pregnancy include fetal heart rate detected by electronic device (Doppler transducer) at 10 to 12 weeks and by nonelectronic device (fetoscope) at 20 weeks of gestation, active fetal movements palpable by the examiner, and an outline of the fetus by radiography or ultrasonography.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0737_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client has developed hepatitis A after eating contaminated oysters. The nurse assesses the client for which expected assessment finding?",
+   "options": [
+    "Malaise",
+    "Dark stools",
+    "Weight gain",
+    "Left upper quadrant discomfort"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hepatitis causes gastrointestinal symptoms such as anorexia, nausea, right upper quadrant discomfort, and weight loss. Fatigue and malaise are common. Stools will be light- or clay-colored if conjugated bilirubin is unable to flow out of the liver because of inflammation or obstruction of the bile ducts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0687_q15",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "A client with type 1 diabetes mellitus who takes NPH daily in the morning calls the nurse to report recurrent episodes of hypoglycemia with exercising. Which statement by the client indicates an adequate understanding of the peak action of NPH insulin and exercise?",
+   "options": [
+    "“I should not exercise since I am taking insulin.”",
+    "“The best time for me to exercise is after breakfast.”",
+    "“The best time for me to exercise is mid- to late afternoon.”",
+    "“NPH is a basal insulin, so I should exercise in the evening.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Exercise is an important part of diabetes management. It promotes weight loss, decreases insulin resistance, and helps control blood glucose levels. A hypoglycemic reaction may occur in response to increased exercise, so clients should exercise either an hour after mealtime or after consuming a 10- to 15-g carbohydrate snack, and they should check their blood glucose level before exercising. Option 1 is incorrect because clients with diabetes should exercise, though they should check with their primary health care provider before starting a new exercise program. Option 3 is incorrect; clients should avoid exercise during the peak time of insulin. NPH insulin peaks at 4 to 12 hours; therefore, afternoon exercise takes place during the peak of the medication. Option 4 is incorrect; NPH insulin is an intermediate-acting insulin, not a basal insulin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0473_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A child with type 1 diabetes mellitus is brought to the emergency department by the parents, who state that the child has been complaining of abdominal pain and has been lethargic. Diabetic ketoacidosis is diagnosed. Anticipating the plan of care, the nurse prepares to administer which type of intravenous (IV) infusion?",
+   "options": [
+    "Potassium infusion",
+    "NPH insulin infusion",
+    "5% dextrose infusion",
+    "Normal saline infusion"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Diabetic ketoacidosis is a complication of diabetes mellitus that develops when a severe insulin deficiency occurs. Hyperglycemia occurs with diabetic ketoacidosis. Rehydration is the initial step in resolving diabetic ketoacidosis. Normal saline is the initial IV rehydration fluid. NPH insulin is never administered by the IV route. Dextrose solutions are added to the treatment when the blood glucose level decreases to an acceptable level. Intravenously administered potassium may be required, depending on the potassium level, but would not be part of the initial treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0540_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is planning care for a child with hemolyticuremic syndrome who has been anuric and will be receiving peritoneal dialysis treatment. The nurse would plan to implement which measure?",
+   "options": [
+    "Restrict fluids as prescribed.",
+    "Care for the arteriovenous fistula.",
+    "Encourage foods high in potassium.",
+    "Administer analgesics as prescribed."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hemolytic-uremic syndrome is thought to be associated with bacterial toxins, chemicals, and viruses that result in acute kidney injury in children. Clinical manifestations of the disease include acquired hemolytic anemia, thrombocytopenia, renal injury, and central nervous system symptoms. A child with hemolytic-uremic syndrome undergoing peritoneal dialysis because of anuria would be on fluid restriction. Pain is not associated with hemolytic-uremic syndrome, and potassium would be restricted, not encouraged, if the child is anuric. Peritoneal dialysis does not require an arteriovenous fistula (only hemodialysis).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p1119_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is performing a follow-up teaching session with a client discharged 1 month ago. The client is taking fluoxetine. Which information would be important for the nurse to obtain during this client visit regarding specific side and adverse effects of the medication?",
+   "options": [
+    "Renal dysfunctions",
+    "Gastrointestinal dysfunctions",
+    "Problems with mouth dryness",
+    "Problems with excessive sweating"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Specific side and adverse effects related to fluoxetine include central nervous system and gastrointestinal system dysfunction. Fluoxetine affects the gastrointestinal system by causing nausea and vomiting, cramping, and diarrhea. Renal dysfunctions, dry mouth, and excessive sweating are not side and adverse effects associated with this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1119,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0774_q17",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse performs an admission assessment on a client with a diagnosis of tuberculosis. The nurse would check the results of which diagnostic test that will confirm this diagnosis?",
+   "options": [
+    "Chest x-ray",
+    "Bronchoscopy",
+    "Sputum culture",
+    "Tuberculin skin test"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Tuberculosis is definitively diagnosed through culture and isolation of Mycobacterium tuberculosis. A presumptive diagnosis is made based on a tuberculin skin test, a sputum smear that is positive for acid-fast bacteria, a chest x-ray, and histological evidence of granulomatous disease on biopsy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0518_q10",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is preparing for the admission of an infant with a diagnosis of bronchiolitis caused by respiratory syncytial virus (RSV). Which interventions would the nurse include in the plan of care? Select all that apply.",
+   "options": [
+    "Place the infant in a private room.",
+    "Ensure that the infant’s head is in a flexed position.",
+    "Wear a mask, gown, and gloves when in contact with the infant.",
+    "Place the infant in a tent that delivers warm humidified air.",
+    "Position the infant on the side, with the head lower than the chest.",
+    "Ensure that nurses caring for the infant with RSV do not care for other high-risk children."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    5
+   ],
+   "rationale": "RSV is a highly communicable disorder and is transmitted via droplets or contact with respiratory secretions. The use of contact, droplet, and standard precautions during care (wearing gloves, mask, and a gown) reduces nosocomial transmission of RSV. In addition, it is important to ensure that nurses caring for a child with RSV do not care for other high-risk children to prevent the transmission of the infection. An infant with RSV needs to be placed in a private room. The infant would be positioned with the head and chest at a 30- to 40-degree angle and the neck slightly extended to maintain an open airway and decrease pressure on the diaphragm. Cool humidified oxygen is delivered to relieve dyspnea, hypoxemia, and insensible water loss from tachypnea.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 518,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0606_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Silver sulfadiazine is prescribed for a client with a partial-thickness burn, and the nurse provides teaching about the medication. Which statement made by the client indicates a need for further teaching about the treatments?",
+   "options": [
+    "“The medication is an antibacterial.”",
+    "“The medication will help heal the burn.”",
+    "“The medication should be applied directly to the wound.”",
+    "“The medication is likely to cause stinging every time it is applied.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Silver sulfadiazine is an antibacterial that has a broad spectrum of activity against gram-negative bacteria, gram-positive bacteria, and yeast. It is applied directly to the wound to assist in healing. It does not cause stinging when applied.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1051_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client admitted voluntarily for treatment of an anxiety problem demands to be released from the hospital. Which action would the nurse take initially?",
+   "options": [
+    "Contact the client’s primary health care provider.",
+    "Call the client’s family to arrange for transportation.",
+    "Attempt to persuade the client to stay “for only a few more days.”",
+    "Tell the client that leaving would likely result in an involuntary commitment."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In general, clients seek voluntary admission. Voluntary clients have the right to demand and obtain release, unless they pose an immediate danger to themselves or others, in which case the admission could become involuntary, depending on the circumstances and regulations in that area and facility. The nurse needs to be familiar with the state and facility policies and procedures. The initial nursing action is to contact the PHCP, who has the authority to discuss discharge with the client. While arranging for safe transportation is appropriate, it is premature in this situation and would be done only with the client’s permission. While it is appropriate to discuss why the client feels the need to leave and the possible outcomes of leaving against medical advice, attempting to get the client to agree to staying “for only a few more days” has little value and is unlikely to be successful. Many states require that the client submit a written release notice to the facility psychiatrist, who reevaluates the client’s condition for possible conversion to involuntary status if necessary, according to criteria established by law. While this is a possibility, it would not be used as a threat with the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.5"
+  }
+ ]
+}

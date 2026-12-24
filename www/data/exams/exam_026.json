@@ -1,0 +1,413 @@
+{
+ "id": "exam_026",
+ "title": "Saunders Practice Set 26",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0552_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is assigned to care for an 8-year-old child with a diagnosis of a basilar skull fracture. The nurse reviews the pediatrician’s prescriptions and would contact the pediatrician to question which prescription?",
+   "options": [
+    "Obtain daily weight.",
+    "Provide clear liquid intake.",
+    "Nasotracheal suction as needed.",
+    "Maintain a patent intravenous line."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A basilar skull fracture is a type of head injury. Nasotracheal suctioning is contraindicated in a child with a basilar skull fracture. Because of the nature of the injury, there is a possibility that the catheter will enter the brain through the fracture, creating a high risk of secondary infection. Fluid balance is monitored closely by daily weight determination, intake and output measurement, and serum osmolality determination to detect early signs of water retention, excessive dehydration, and states of hypertonicity or hypotonicity. The child is maintained on NPO (nothing by mouth) status or restricted to clear liquids until it is determined that vomiting will not occur. An intravenous line is maintained to administer fluids or medications, if necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0375_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The nurse is monitoring a client in active labor and notes that the client is having contractions every 3 minutes that last 45 seconds. The nurse notes that the fetal heart rate between contractions is 100 beats per minute. Which nursing action is most appropriate?",
+   "options": [
+    "Notify the primary health care provider (PHCP).",
+    "Continue to monitor the fetal heart rate.",
+    "Encourage the client to continue pushing with each contraction.",
+    "Instruct the client’s coach to continue to encourage breathing techniques."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A normal fetal heart rate is 110 to 160 beats per minute, and the fetal heart rate should be within this range between contractions. Fetal bradycardia between contractions may indicate the need for immediate medical management, and the PHCP needs to be notified. Options 2, 3, and 4 are inappropriate nursing actions in this situation and delay necessary intervention.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0153_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is explaining the appropriate methods for measuring an accurate temperature to an assistive personnel (AP). Which method, if noted by the AP as being an appropriate method, indicates the need for further teaching?",
+   "options": [
+    "Taking a rectal temperature for a client who has undergone nasal surgery",
+    "Taking an oral temperature for a client with a cough and nasal congestion",
+    "Taking an axillary temperature for a client who has just consumed hot coffee",
+    "Taking a temperature on the neck behind the ear using an electronic device for a client who is diaphoretic"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "An oral temperature should be avoided if the client has nasal congestion. One of the other methods of measuring the temperature should be used, according to the equipment available. Taking a rectal temperature for a client who has undergone nasal surgery is appropriate. Other, less invasive measures should be used if available; if not available, a rectal temperature is acceptable. Taking an axillary temperature on a client who just consumed coffee is also acceptable; however, the axillary method of measurement is the least reliable, and other methods should be used if available. If electronic equipment is available and the client is diaphoretic, it is acceptable to measure the temperature on the neck behind the ear, avoiding the forehead.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0890_q01",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with acute kidney injury has a serum potassium level of 7.0 mEq/L (7.0 mmol/L). The nurse would plan which actions as a priority? Select all that apply.",
+   "options": [
+    "Place the client on a cardiac monitor.",
+    "Notify the primary health care provider (PHCP).",
+    "Put the client on NPO (nothing by mouth) status except for ice chips.",
+    "Review the client’s medications to determine whether any contain or retain potassium.",
+    "Allow an extra 500 mL of intravenous fluid intake to dilute the electrolyte concentration."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "The normal potassium level is 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L). A potassium level of 7.0 mEq/L (7.0 mmol/L) is elevated. The client with hyperkalemia is at risk of developing cardiac dysrhythmias and cardiac arrest. Because of this, the client would be placed on a cardiac monitor. The nurse needs to notify the PHCP and also review medications to determine whether any contain potassium or are potassium sparing. The client does not need to be put on NPO status. Fluid intake is not increased because it contributes to fluid overload and would not affect the serum potassium level significantly.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0501_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is caring for a child after a tonsillectomy. The nurse monitors the child, knowing that which finding indicates the child is bleeding?",
+   "options": [
+    "Frequent swallowing",
+    "A decreased pulse rate",
+    "Complaints of discomfort",
+    "An elevation in blood pressure"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Frequent swallowing, restlessness, a fast and thready pulse, and vomiting bright red blood are signs of bleeding. An elevated blood pressure and complaints of discomfort are not indications of bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p1012_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Cyclobenzaprine is prescribed for a client for muscle spasms, and the nurse is reviewing the client’s record. Which disorder, if noted in the record, would indicate a need to contact the primary health care provider about the administration of this medication?",
+   "options": [
+    "Glaucoma",
+    "Emphysema",
+    "Hypothyroidism",
+    "Diabetes mellitus"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Because cyclobenzaprine has anticholinergic effects, it should be used with caution in clients with a his - tory of urinary retention, glaucoma, and increased intraocular pressure. Cyclobenzaprine should be used only for a short time (2 to 3 weeks). The conditions in options 2, 3, and 4 are not a concern with this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0979_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The home health nurse visits a client who is taking phenytoin for control of seizures. During the assessment, the nurse notes that the client is taking birth control pills. Which information would the nurse include in the teaching plan?",
+   "options": [
+    "Pregnancy must be avoided while taking phenytoin.",
+    "The client may stop the medication if it is causing severe gastrointestinal effects.",
+    "There is the potential of decreased effectiveness of birth control pills while taking phenytoin.",
+    "There is the increased risk of thrombophlebitis while taking phenytoin and birth control pills together."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Phenytoin enhances the rate of estrogen metabolism, which can decrease the effectiveness of some birth control pills. Options 1, 2, and 4 are inappropriate instructions. Pregnancy does not need to be “avoided” while taking phenytoin; however, because phenytoin may cause some risk to the fetus, consultation with the primary health care provider needs to be done if pregnancy is considered. Telling a client that there is an increased risk of thrombophlebitis is incorrect and inappropriate and could cause anxiety in the client. A client would not be instructed to stop antiseizure medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0391_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The postpartum nurse is taking the vital signs of a client who delivered a healthy newborn 4 hours ago. The nurse notes that the client’s temperature is 100.2° F (37.8°C). What is the priority nursing action?",
+   "options": [
+    "Document the findings.",
+    "Notify the obstetrician.",
+    "Retake the temperature in 15 minutes.",
+    "Increase hydration by encouraging oral fluids."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The client’s temperature would be taken every 4 hours while awake. Temperatures up to 100.4° F (38° C) in the first 24 hours after birth often are related to the dehydrating effects of labor. The appropriate action is to increase hydration by encouraging oral fluids, which should bring the temperature to a normal reading. Although the nurse also would document the findings, the appropriate action would be to increase hydration. Taking the temperature in another 15 minutes is an unnecessary action. Contacting the obstetrician is not necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1192_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client with a head injury for signs of increased intracranial pressure. The nurse would note which trend in vital signs if the intracranial pressure is rising?",
+   "options": [
+    "Increasing temperature, increasing pulse, increasing respirations, decreasing blood pressure",
+    "Increasing temperature, decreasing pulse, decreasing respirations, increasing blood pressure",
+    "Decreasing temperature, decreasing pulse, increasing respirations, decreasing blood pressure",
+    "Decreasing temperature, increasing pulse, decreasing respirations, increasing blood pressure"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A change in vital signs may be a late sign of increased intracranial pressure. Trends include increasing temperature and blood pressure and decreasing pulse and respirations. Respiratory irregularities also may occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0463_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A diagnosis of Hodgkin’s disease is suspected in a 12-year-old child. Several diagnostic studies are performed to determine the presence of this disease . Which diagnostic test result will confirm the diagnosis of Hodgkin’s disease?",
+   "options": [
+    "Elevated vanillylmandelic acid urinary levels",
+    "The presence of blast cells in the bone marrow",
+    "The presence of Epstein-Barr virus in the blood",
+    "The presence of Reed-Sternberg cells in the lymph nodes"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hodgkin’s disease (a type of lymphoma) is a malignancy of the lymph nodes. The presence of giant, multinucleated cells (Reed-Sternberg cells) is the classic characteristic of this disease. Elevated levels of vanillylmandelic acid in the urine may be found in children with neuroblastoma. The presence of blast cells in the bone marrow indicates leukemia. Epstein-Barr virus is associated with infectious mononucleosis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0574_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "An infant of a birth parent infected with human immunodeficiency virus (HIV) is seen in the clinic each month and is being monitored for symptoms indicative of HIV infection. With knowledge of the most common opportunistic infection of children infected with HIV, the nurse assesses the infant for which sign?",
+   "options": [
+    "Cough",
+    "Liver failure",
+    "Watery stool",
+    "Nuchal rigidity"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Acquired immunodeficiency syndrome (AIDS) is a disorder caused by HIV and characterized by generalized dysfunction of the immune system. The most common opportunistic infection of children infected with HIV is Pneumocystis jiroveci pneumonia, which occurs most frequently between the ages of 3 and 6 months, when HIV status may be indeterminate. Cough is a common sign of this opportunistic infection. Cytomegalovirus infection is also characteristic of HIV infection; however, it is not the most common opportunistic infection. Liver failure is a common sign of this complication. Although gastrointestinal disturbances and neurological abnormalities may occur in a child with HIV infection, options 3 and 4 are not specific opportunistic infections noted in the HIV-infected child. Watery stool is noted with gastroenteritis, and nuchal rigidity is seen in meningitis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 574,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0391_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The postpartum nurse is providing instructions to a client after the birth of a healthy newborn. Which time frame would the nurse relay to the client regarding the return of bowel function?",
+   "options": [
+    "3 days postpartum",
+    "7 days postpartum",
+    "On the day of birth",
+    "Within 2 weeks postpartum"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "After birth, the nurse would auscultate the client’s abdomen in all four quadrants to determine the return of bowel sounds. Normal bowel elimination usually returns 2 to 3 days postpartum. Surgery, anesthesia, and the use of opioids and pain control agents also contribute to the longer period of altered bowel functions. Options 2, 3, and 4 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1027_q01",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse prepares to give a bath and change the bed linens of a client with cutaneous Kaposi’s sarcoma lesions. The lesions are open and draining a scan t amount of serous fluid. Which would the nurse incorporate into the plan during the bathing of this client?",
+   "options": [
+    "Wearing gloves",
+    "Wearing a gown and gloves",
+    "Wearing a gown, gloves, and a mask",
+    "Wearing a gown and gloves to change the bed linens, and gloves only for the bath"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Gowns and gloves are required if the nurse anticipates contact with soiled items such as those with wound drainage or if the nurse is caring for a client who is incontinent with diarrhea or a client who has an ileostomy or colostomy. Masks are not required unless droplet or airborne precautions are necessary. Regardless of the amount of wound drainage, a gown and gloves must be worn.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1027,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0686_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client is brought to the emergency department in an unresponsive state, and a diagnosis of hyperosmolar hyperglycemic syndrome is made. The nurse would immediately prepare to initiate which anticipated primary health care provider’s prescription?",
+   "options": [
+    "Endotracheal intubation",
+    "100 units of NPH insulin",
+    "Intravenous infusion of normal saline",
+    "Intravenous infusion of sodium bicarbonate"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The primary goal of treatment in hyperosmolar hyperglycemic syndrome (HHS) is to rehydrate the client to restore fluid volume and to correct electrolyte deficiency. Intravenous (IV) fluid replacement is similar to that administered in diabetic ketoacidosis (DKA) and begins with IV infusion of normal saline. Regular insulin, not NPH insulin, would be administered. The use of sodium bicarbonate to correct acidosis is avoided because it can precipitate a further drop in serum potassium levels. Intubation and mechanical ventilation are not required to treat HHS.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1088_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with anorexia nervosa is a member of a predischarge support group. The client verbalizes an interest in buying new clothes, but expresses that money is limited. Group members have brought some used clothes to the client to replace the client’s old clothes. The client believes that the new clothes are much too tight and has reduced personal caloric intake to 800 calories daily. How would the nurse evaluate this behavior?",
+   "options": [
+    "Normal behavior",
+    "Evidence of the client’s disturbed body image",
+    "Regression as the client is moving toward the community",
+    "Indicative of the client’s ambivalence about hospital discharge"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Disturbed body image is a concern with clients with anorexia nervosa. Although the client may struggle with ambivalence and show regressed behavior, the client’s coping pattern relates to the basic issue of disturbed body image. The nurse should address this need in the support group.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  }
+ ]
+}

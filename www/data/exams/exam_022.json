@@ -1,0 +1,419 @@
+{
+ "id": "exam_022",
+ "title": "Saunders Practice Set 22",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0444_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The parent of a 3-year-old child arrives at a clinic and tells the nurse that the child has been scratching the skin continuously and has developed a rash. The nurse assesses the child and suspects the presence of scabies. The nurse bases this suspicion on which finding noted on assessment of the child’s skin?",
+   "options": [
+    "Fine grayish red lines",
+    "Purple-colored lesions",
+    "Thick, honey-colored crusts",
+    "Clusters of fluid-filled vesicles"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Scabies is a parasitic skin disorder caused by an infestation of Sarcoptes scabiei (itch mite). Scabies appears as burrows or fine, grayish red, threadlike lines. They may be difficult to see if they are obscured by excoriation and inflammation. Purple-colored lesions may indicate various disorders, including systemic conditions. Thick, honey-colored crusts are characteristic of impetigo or secondary infection in eczema. Clusters of fluid-filled vesicles are seen in herpesvirus infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 444,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0891_q15",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is performing an assessment on a client who has returned from the dialysis unit following hemodialysis. The client is complaining of headache and nausea and is extremely restless. Which is the priority nursing action?",
+   "options": [
+    "Monitor the client.",
+    "Elevate the head of the bed.",
+    "Assess the fistula site and dressing.",
+    "Notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Disequilibrium syndrome may be caused by rapid removal of solutes from the body during hemodialysis. These changes can cause cerebral edema that leads to increased intracranial pressure. The client is exhibiting early signs and symptoms of disequilibrium syndrome, and appropriate treatments with anticonvulsive medications and barbiturates may be necessary to prevent a life-threatening situation. The PHCP must be notified. Monitoring the client, elevating the head of the bed, and assessing the fistula site are correct actions, but the priority action is to notify the PHCP.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0794_q10",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with tuberculosis is starting antituberculosis therapy with isoniazid. Before giving the client the first dose, the nurse would ensure that which baseline study has been completed?",
+   "options": [
+    "Electrolyte levels",
+    "Coagulation times",
+    "Liver enzyme levels",
+    "Serum creatinine level"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Isoniazid therapy can cause an elevation of hepatic enzyme levels and hepatitis. Therefore, liver enzyme levels are monitored when therapy is initiated and during the first 3 months of therapy. They may be monitored longer in the client who is older than 50 years or who abuses alcohol. The laboratory tests in options 1, 2, and 4 are not necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0296_q10",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to care for a 5-year-old who has been placed in traction following a fracture of the femur. The nurse plans care, knowing that which is the most appropriate activity for this child?",
+   "options": [
+    "A radio",
+    "A sports video",
+    "Large picture books",
+    "Crayons and a coloring book"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In the preschooler, play is simple and imaginative and includes activities such as crayons and coloring books, puppets, felt and magnetic boards, and Play-Doh. A radio or a sports video is most appropriate for the adolescent. Large picture books are most appropriate for the infant.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0552_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse notes documentation that a child is exhibiting an inability to flex the leg when the thigh is flexed anteriorly at the hip. Which condition does the nurse suspect?",
+   "options": [
+    "Meningitis",
+    "Spinal cord injury",
+    "Intracranial bleeding",
+    "Decreased cerebral blood flow"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Meningitis is an infectious process of the central nervous system caused by bacteria and viruses. The inability to extend the leg when the thigh is flexed anteriorly at the hip is a positive Kernig’s sign, noted in meningitis. Kernig’s sign is not seen specifically with spinal cord injury, intracranial bleeding, or decreased cerebral blood flow.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0659_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A clinic nurse prepares a teaching plan for a client receiving an antineoplastic medication. When implementing the plan, the nurse would make which statement to the client?",
+   "options": [
+    "“You can take aspirin as needed for headache.”",
+    "“You can drink beverages containing alcohol in moderate amounts each evening.”",
+    "“You need to consult with the primary health care provider (PHCP) before receiving immunizations.”",
+    "“It is fine to receive a flu vaccine at the local health fair without PHCP approval because the flu is so contagious.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Because antineoplastic medications lower the resistance of the body, clients must be informed not to receive immunizations without the PHCP’s approval. Clients also need to avoid contact with individuals who have recently received a live virus vaccine. Clients need to avoid aspirin and aspirin-containing products to minimize the risk of bleeding, and they need to avoid alcohol to minimize the risk of toxicity and side/adverse effects.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 659,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0399_q02",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is preparing a list of self-care instructions for a postpartum client who was diagnosed with mastitis. Which instructions would be included on the list? Select all that apply.",
+   "options": [
+    "Wear a supportive bra.",
+    "Rest during the acute phase.",
+    "Maintain a fluid intake of at least 3000 mL/day.",
+    "Take the prescribed antibiotics until the soreness subsides.",
+    "Continue to breast-feed/chest-feed if the breasts/chest are not too sore.",
+    "Avoid decompression of the breasts/chest by breast/chest-feeding or breast/chest pump."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "rationale": "Mastitis is an inflammation of the lactating breast/ chest as a result of infection. Client instructions include resting during the acute phase, maintaining a fluid intake of at least 3000 mL/day (if not contraindicated), and taking analgesics to relieve discomfort. Antibiotics may be prescribed and are taken until the complete prescribed course is finished. They are not stopped when the soreness subsides. Additional supportive measures include the use of moist heat or ice packs and wearing a supportive bra. Continued decompression of the breast/chest by breast/chest-feeding or breast/chest pump is important to empty the breast/chest and prevent the formation of an abscess.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 399,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0751_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with peptic ulcer disease has been taking omeprazole for 4 weeks. The ambulatory care nurse evaluates that the client is receiving the optimal intended effect of the medication if the client reports the absence of which symptom?",
+   "options": [
+    "Diarrhea",
+    "Heartburn",
+    "Flatulence",
+    "Constipation"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Omeprazole is a proton pump inhibitor classified as an antiulcer agent. The intended effect of the medication is relief of pain from gastric irritation, often called heartburn by clients. Omeprazole is not used to treat the conditions identified in options 1, 3, and 4.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0296_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is evaluating the developmental level of a 2-year-old. Which does the nurse expect to observe in this child?",
+   "options": [
+    "Uses a fork to eat",
+    "Uses a cup to drink",
+    "Pours own milk into a cup",
+    "Uses a knife for cutting food"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "By age 2 years, the child can use a cup and spoon correctly but with some spilling. By age 3 to 4 years, the child begins to use a fork. By the end of the preschool period, the child should be able to pour milk into a cup and begin to use a knife for cutting.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0738_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse provides instructions to a client about measures to treat irritable bowel syndrome (IBS). Which statement by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to limit my intake of dietary fiber.”",
+    "“I need to drink plenty, at least 8 to 10 cups daily.”",
+    "“I need to eat regular meals and chew my food well.”",
+    "“I will take the prescribed medications because they will regulate my bowel patterns.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "IBS is a functional gastrointestinal disorder that causes chronic or recurrent diarrhea, constipation, and/or abdominal pain and bloating. Dietary fiber and bulk help produce bulky, soft stools and establish regular bowel elimination habits. Therefore, the client would consume a highfiber diet. Eating regular meals, drinking 8 to 10 cups of liquid a day, and chewing food slowly help promote normal bowel function. Medication therapy depends on the main symptoms of IBS. Bulk-forming laxatives or antidiarrheal agents or other agents may be prescribed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0083_q02",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is brought to the emergency department by emergency medical services (EMS) after being hit by a car. The name of the client is unknown, and the client has sustained a severe head injury and multiple fractures and is unconscious. An emergency craniotomy is required. Regarding informed consent for the surgical procedure, which is the best action?",
+   "options": [
+    "Obtain a court order for the surgical procedure.",
+    "Ask the EMS team to sign the informed consent.",
+    "Transport the victim to the operating room for surgery.",
+    "Call the police to identify the client and locate the family."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In general, there are two situations in which informed consent of an adult client is not needed. One is when an emergency is present and delaying treatment for the purpose of obtaining informed consent would result in injury or death to the client. The second is when the client waives the right to give informed consent. Option 1 will delay emergency treatment, and option 2 is inappropriate. Although option 4 may be pursued, it is not the best action because it delays necessary emergency treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 83,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "saunders_p0501_q10",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "A child has been diagnosed with acute otitis media of the right ear. Which interventions would the nurse include in the plan of care? Select all that apply.",
+   "options": [
+    "Provide a soft diet.",
+    "Position the child on the left side.",
+    "Administer an antihistamine twice daily.",
+    "Irrigate the right ear with normal saline every 8 hours.",
+    "Administer ibuprofen for fever every 4 hours as prescribed and as needed.",
+    "Instruct the parents about the need to administer the prescribed antibiotics for the full course of therapy."
+   ],
+   "correct_indices": [
+    0,
+    4,
+    5
+   ],
+   "rationale": "Acute otitis media is an inflammatory disorder caused by an infection of the middle ear. The child often has fever, pain, loss of appetite, and possible ear drainage. The child also is irritable and lethargic and may roll the head or pull on or rub the affected ear. Otoscopic examination may reveal a red, opaque, bulging, and immobile tympanic membrane. Hearing loss may be noted, particularly in chronic otitis media. The child’s fever would be treated with ibuprofen. The child is positioned on the affected side to facilitate drainage. A soft diet is recommended during the acute stage to avoid pain that can occur with chewing. Antibiotics are prescribed to treat the bacterial infection and need to be administered for the full prescribed course. The ear would not be irrigated with normal saline because it can exacerbate the inflammation further. Antihistamines are not usually recommended as a part of therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0231_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "A preoperative client expresses anxiety to the nurse about upcoming surgery. Which response by the nurse is most likely to stimulate further discussion between the client and the nurse?",
+   "options": [
+    "“If it’s any help, everyone is nervous before surgery.”",
+    "“I will be happy to explain the entire surgical procedure to you.”",
+    "“Can you share with me what you’ve been told about your surgery?”",
+    "“Let me tell you about the care you’ll receive after surgery and the amount of pain you can anticipate.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Explanations would begin with the information that the client knows. By providing the client with individualized explanations of care and procedures, the nurse can assist the client in handling anxiety and fear for a smooth preoperative experience. Clients who are calm and emotionally prepared for surgery withstand anesthesia better and experience fewer postoperative complications. Option 1 does not focus on the client’s anxiety. Explaining the entire surgical procedure may increase the client’s anxiety. Option 4 avoids the client’s anxiety and is focused on postoperative care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p1102_q12",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The emergency department nurse is caring for an adult client who is a victim of family violence. Which priority information would be included in the discharge instructions?",
+   "options": [
+    "Information regarding shelters",
+    "Instructions regarding calling the police",
+    "Instructions regarding self-defense classes",
+    "Explanation of the importance of leaving the violent situation"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Tertiary prevention of family violence includes assisting the victim after the abuse has already occurred. The nurse would provide the client with information regarding where to obtain help, including a specific plan for removing the self from the abuser and information regarding escape, hotlines, and the locations of shelters. An abused person is usually reluctant to call the police. Teaching the victim to fight back is not the appropriate action for the victim when dealing with a violent person. Explaining the importance of leaving the violent situation is important, but a specific plan is necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0069_q09",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse caring for a refugee considers which health care need a priority for this client?",
+   "options": [
+    "Access to housing",
+    "Access to clean water",
+    "Access to transportation",
+    "Access to mental health care services"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Mental health problems are the primary concern for this population as a result of difficult events. While all other options are important for all clients, they do not address the specific needs of this population.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.16"
+  }
+ ]
+}

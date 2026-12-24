@@ -1,0 +1,32 @@
+{
+  "from": "",
+  "notes": [
+    { "when": "any", "text": "I’m proud of you for showing up today. That’s the hard part, and you did it." },
+    { "when": "any", "text": "Drink some water and stretch your shoulders. The questions will wait." },
+    { "when": "any", "text": "You take care of everyone. Let these few minutes be yours." },
+    { "when": "any", "text": "One more quiz behind you, one day closer to those letters after your name." },
+    { "when": "any", "text": "You don’t have to know it all today. You only had to begin, and you did." },
+    { "when": "any", "text": "Tell me one thing you learned today. I’d love to hear it." },
+    { "when": "any", "text": "The way you keep going, quietly, is my favorite thing to watch." },
+    { "when": "any", "text": "Done for today? Good. Put your feet up. You earned it." },
+    { "when": "any", "text": "Whatever the number says, the effort was real." },
+    { "when": "any", "text": "Chiya is on me tonight." },
+    { "when": "tough", "text": "That one was hard. It doesn’t say anything about the nurse you’ll be." },
+    { "when": "tough", "text": "Bad quiz, good student. Close it, breathe, and come find me." },
+    { "when": "tough", "text": "You just found out what to study next. That’s worth more than an easy score." },
+    { "when": "tough", "text": "It’s okay to be tired of this. Rest tonight. Tomorrow is a fresh page." },
+    { "when": "great", "text": "Look at that score! I hope you’re smiling." },
+    { "when": "great", "text": "You made that look easy. I know how much work is behind it." },
+    { "when": "great", "text": "Remember this feeling on exam day. This is what you can do." },
+    { "when": "streak", "text": "You keep coming back. That’s how it gets done." },
+    { "when": "streak", "text": "All these days, one after another. You built that." },
+    { "when": "streak", "text": "This streak deserves momo. You pick the place." },
+    { "when": "back", "text": "You’re back! Nothing is lost. Start with five easy ones." },
+    { "when": "back", "text": "Life got busy, and that’s allowed. I’m glad you’re here now." },
+    { "when": "exam", "text": "You’ve done the work. Sleep well, eat something, and trust yourself. I’m with you." },
+    { "when": "exam", "text": "One question at a time, just like at home. I’m proud of you either way." },
+    { "when": "sunday", "text": "Another week done. Leave the rest of today for something that isn’t studying." },
+    { "when": "sunday", "text": "Look back at Monday and see how far you got. I noticed." },
+    { "when": "sunday", "text": "New week tomorrow. Tonight, just be you." }
+  ]
+}

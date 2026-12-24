@@ -1,0 +1,487 @@
+{
+ "id": "exam_145",
+ "title": "Study PDF Practice Set 23",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0265_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Heparin-induced thrombocytopenia",
+   "stem": "A client receiving unfractionated heparin develops a falling platelet count. The nurse suspects heparin-induced thrombocytopenia. What is the priority nursing action?",
+   "options": [
+    "Administer vitamin K to reverse the anticoagulant effect.",
+    "Stop all heparin products immediately and anticipate a non-heparin anticoagulant.",
+    "Apply ice packs to the injection sites to reduce local clot formation.",
+    "Continue the heparin infusion and recheck platelets in twelve hours."
+   ],
+   "rationale": "HIT requires immediate cessation of all heparin products because continued exposure increases the risk of paradoxical thrombosis, stroke, or pulmonary embolism. A different anticoagulant should be started as prescribed. Vitamin K does not reverse heparin, continuing heparin is dangerous, and ice packs do not address the systemic immune reaction.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 267
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:57"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0687_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Newborn elimination",
+   "stem": "A newborn has not voided during the first day after birth. What concern should the nurse report?",
+   "options": [
+    "Normal physiologic weight loss",
+    "A need for additional sleep positioning",
+    "Possible structural anomaly or dehydration",
+    "Expected desquamation"
+   ],
+   "rationale": "Not voiding within 24 hours is concerning for a structural anomaly or dehydration and should be reported for evaluation. Weight loss and skin peeling do not explain absent urination.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 690
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0118_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Timed urine collection",
+   "stem": "A nurse finds that some urine from a timed collection was not saved. What action is most appropriate?",
+   "options": [
+    "Document the missed urine and submit the container",
+    "Discard the collection and restart it",
+    "Continue the collection with the remaining urine",
+    "Ask the laboratory to estimate the missing amount"
+   ],
+   "rationale": "The key is correct because missing urine makes the timed collection inaccurate. Continuing or estimating would not replace the missing specimen, so the collection must be discarded and restarted.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 118
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:11"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "studypdf_guide_0936_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Nurse's role in informed consent",
+   "stem": "A client is scheduled for a nonemergency surgical procedure and has signed the consent form. What is the nurse's primary responsibility regarding informed consent?",
+   "options": [
+    "Proceed with the procedure because the consent form is already signed.",
+    "Explain the diagnosis, procedure, risks, benefits, and alternatives to the client.",
+    "Witness the client's signature and confirm the client is competent and understands the surgeon's explanation.",
+    "Obtain consent from the client's next of kin before the procedure."
+   ],
+   "rationale": "The surgeon is responsible for explaining the procedure and obtaining consent. The nurse's role is to witness the signature and verify that the client is competent and understands the information provided. The nurse does not explain the procedure, obtain consent from family unless the client cannot consent, or proceed solely because a form is signed.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 939
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "studypdf_guide_0936_q3",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Client leaving against medical advice",
+   "stem": "A competent client tells the nurse they want to leave the hospital against medical advice despite having a potentially life-threatening condition. What is the nurse's appropriate action?",
+   "options": [
+    "Allow the client to leave, ensure the provider explains the risks, and document the informed refusal discussion.",
+    "Call security to detain the client because leaving could be life-threatening.",
+    "Refuse to provide discharge instructions because the client is leaving AMA.",
+    "Prevent the client from leaving until the provider agrees to discharge them."
+   ],
+   "rationale": "A competent client has the right to leave against medical advice even if it is not in their best interests. Restraining a competent client may constitute false imprisonment. The provider must explain the risks of discontinuing treatment, and the nurse must witness and document the discussion and the client's understanding. The client should still receive discharge instructions and the option to return.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 938
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "studypdf_guide_0243_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Preventing refeeding syndrome",
+   "stem": "A nurse is starting nutrition for a malnourished client who has been eating very little. Which actions help prevent refeeding syndrome? Select all that apply.",
+   "options": [
+    "Wait to check labs until the client shows symptoms",
+    "Advance calories quickly to meet the full goal on day one",
+    "Start with hypocaloric feedings",
+    "Monitor phosphorus, potassium, and magnesium closely",
+    "Give a large glucose load to restore energy fast",
+    "Obtain baseline electrolyte levels before feeding"
+   ],
+   "rationale": "Baseline electrolytes, cautious hypocaloric starts, and close monitoring of phosphorus, potassium, and magnesium all reduce risk. Rapid calorie advancement, a large glucose load, and delayed labs all increase the danger.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 246
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:28:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3,
+    5
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0014_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "IV infiltration",
+   "stem": "A nurse finds that an IV is infusing into the tissue around the site, and the arm is swollen. What is the nurse's first action?",
+   "options": [
+    "Massage the arm to move the fluid along",
+    "Slow the drip rate and keep watching the site",
+    "Wait for the next scheduled IV check",
+    "Discontinue the IV line immediately"
+   ],
+   "rationale": "Infiltration calls for stopping the IV line immediately and starting a new one. Slowing the rate, massaging the arm, or waiting leaves fluid in the tissue.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 14
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:27:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "studypdf_guide_0901_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Dissociative identity disorder",
+   "stem": "A client with dissociative identity disorder becomes confused after switching identities during a stressful interaction. Which nursing intervention is best?",
+   "options": [
+    "Avoid discussing feelings or triggers",
+    "Ask family members to confront each identity",
+    "Force the client to remember the stressful event",
+    "Use a grounding technique and focus on the present"
+   ],
+   "rationale": "Grounding techniques counter dissociative episodes and support present awareness. Journal review can identify triggers, while forcing recall may cause distress and regression.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 901
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0287_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Vancomycin monitoring",
+   "stem": "An eighty-year-old client receiving IV vancomycin has a BUN of 60 mg/dL and creatinine of 2.1 mg/dL. What should the nurse do before giving the next dose?",
+   "options": [
+    "Notify the health care provider",
+    "Document the values and continue the schedule",
+    "Give the dose because both values are normal",
+    "Repeat the laboratory test only"
+   ],
+   "rationale": "Both laboratory values are elevated and require provider notification before administration because vancomycin is nephrotoxic and kidney-cleared. Rechecking alone delays recognition, while the values are not normal and should not be ignored.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 287
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:31"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0434_q2",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "bladder scan and urine culture",
+   "stem": "A nurse reviews postvoid residual bladder scan results and urine culture values. Which findings should be reported to the health care provider? Select all that apply.",
+   "options": [
+    "Client reports burning with voiding after cystoscopy",
+    "Urine culture of five thousand organisms per milliliter",
+    "Residual urine volume of one hundred fifty mL",
+    "Urine culture of fifteen thousand organisms per milliliter",
+    "Residual urine volume of eighty mL"
+   ],
+   "rationale": "Residual urine greater than one hundred mL should be reported because urinary retention may be present. A urine culture greater than ten thousand organisms per milliliter indicates UTI. Eighty mL and five thousand organisms per milliliter are within expected ranges.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 434
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.3",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0131_q4",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Liver biopsy pre-procedure",
+   "stem": "A nurse is preparing a client for a liver biopsy. Which actions should the nurse take before the procedure? Select all that apply.",
+   "options": [
+    "Check PT/INR and PTT",
+    "Insert a nasogastric tube",
+    "Type and crossmatch blood",
+    "Assess coagulation status",
+    "Administer a laxative"
+   ],
+   "rationale": "The source states that coagulation status is checked before the liver biopsy using PT/INR and PTT, and blood should be typed and crossmatched in case hemorrhage occurs. The other options are not indicated pre-procedure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 132
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0047_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Possible mouthwash poisoning",
+   "stem": "A parent reports that a child drank mouthwash and is now confused and vomiting. Which action should the nurse recommend first?",
+   "options": [
+    "Wait to see whether symptoms improve",
+    "Give water before calling for help",
+    "Contact poison control before assessing the child",
+    "Call emergency services and stay with the child"
+   ],
+   "rationale": "Confusion and vomiting are warning signs of possible deterioration. Emergency services provide immediate support when severe symptoms may be present. Water may increase aspiration risk, waiting may delay urgent care, and poison control referral should not delay assessment or emergency measures.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 47
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0224_q1",
+   "type": "ordered_response",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Colostomy irrigation procedure",
+   "stem": "Place the steps for colostomy irrigation in the correct order.",
+   "options": [
+    "Fill the irrigation container with 500-1000 mL of lukewarm water, flush irrigation tubing, and reclamp; hang the container on a hook or intravenous pole.",
+    "Lubricate cone-tipped irrigator, insert cone and attached catheter gently into the stoma, and hold in place.",
+    "Slowly open the roller clamp, allowing irrigation solution to flow for 5-10 minutes.",
+    "Instruct the client to sit on the toilet, place the irrigation sleeve over the stoma, extend the sleeve into the toilet, and place the irrigation container approximately 18-24 inches above the stoma.",
+    "Once the desired amount of solution is instilled, the cone is removed and feces is allowed to drain through the sleeve into the toilet."
+   ],
+   "rationale": "The procedure begins with preparing the fluid and equipment, then positioning the client and container, inserting the cone, allowing the solution to flow, and finally removing the cone so feces can drain.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 229
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    1,
+    2,
+    4
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0672_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "newborn hypoglycemia",
+   "stem": "A newborn age eighteen hours has a blood glucose of thirty-eight mg/dL and is jittery. What should the nurse do next?",
+   "options": [
+    "Notify the health care provider and prepare to administer IV glucose.",
+    "Wrap the newborn skin-to-skin and reassess in one hour.",
+    "Give an oral glucose gel and continue routine monitoring.",
+    "Feed the newborn with formula or breast milk and recheck blood glucose."
+   ],
+   "rationale": "A symptomatic newborn with blood glucose below forty-five mg/dL requires provider notification and preparation for IV glucose. Feeding alone is appropriate for an asymptomatic newborn with low blood glucose. Oral glucose gel and skin-to-skin care alone do not address symptomatic hypoglycemia as directed.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 674
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0400_q1",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "atelectasis prevention",
+   "stem": "A postoperative client is reluctant to use the incentive spirometer because it causes incisional pain. Which action by the nurse best promotes lung expansion and prevents atelectasis?",
+   "options": [
+    "Skip the incentive spirometer and rely on spontaneous deep breathing",
+    "Place the client in a supine position and limit fluid intake",
+    "Administer a PRN opioid analgesic and encourage the client to cough without splinting",
+    "Administer prescribed analgesia before spirometer use and teach the client to splint the incision while coughing"
+   ],
+   "rationale": "Adequate pain control allows the client to deep breathe, cough, and move more comfortably. Splinting the incision supports the abdominal or thoracic wall and promotes an effective cough that clears secretions. Coughing without splinting can be painful and less effective. Supine positioning reduces lung expansion, and limiting fluids is not a strategy for preventing atelectasis. Skipping the incentive spirometer removes a key intervention for expanding the lungs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 400
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.4"
+  }
+ ]
+}

@@ -1,0 +1,421 @@
+{
+ "id": "exam_065",
+ "title": "Saunders Practice Set 65",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0540_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is reviewing a treatment plan with the parents of a newborn with hypospadias. Which statement by the parents indicates their understanding of the plan?",
+   "options": [
+    "“I need to be cautious when straddling my infant on a hip.”",
+    "“Vital signs need to be taken daily to check for bladder infection.”",
+    "“Catheterization will be necessary when my infant does not void.”",
+    "“Circumcision has been delayed to save tissue for surgical repair.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hypospadias is a congenital defect involving abnormal placement of the urethral orifice of the penis. In hypospadias, the urethral orifice is located below the glans penis along the ventral surface. The infant would not be circumcised, because the dorsal foreskin tissue will be used for surgical repair of the hypospadias. Options 1, 2, and 3 are unrelated to this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0552_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "An infant with a diagnosis of hydrocephalus is scheduled for surgery. Which is the priority nursing intervention in the preoperative period?",
+   "options": [
+    "Test the urine for protein.",
+    "Reposition the infant frequently.",
+    "Provide a stimulating environment.",
+    "Assess blood pressure every 15 minutes."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Hydrocephalus occurs as a result of an imbalance of cerebrospinal fluid absorption or production that is caused by malformations, tumors, hemorrhage, infections, or trauma. It results in head enlargement and increased intracranial pressure (ICP). In infants with hydrocephalus, the head grows at an abnormal rate, and if the infant is not repositioned frequently, pressure ulcers can occur on the back and side of the head. An egg crate mattress under the head is also a nursing intervention that can help prevent skin breakdown. Proteinuria is not specific to hydrocephalus. Stimulus needs to be kept at a minimum because of the increase in ICP. It is not necessary to check the blood pressure every 15 minutes.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0517_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The parent of an 8-year-old child being treated for right lower lobe pneumonia at home calls the clinic nurse. The parent tells the nurse that the child complains of discomfort on the right side and that ibuprofen is ineffective. Which instruction would the nurse provide to the parent?",
+   "options": [
+    "Increase the dose of ibuprofen.",
+    "Increase the frequency of ibuprofen.",
+    "Encourage the child to lie on the left side.",
+    "Encourage the child to lie on the right side."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pneumonia is an inflammation of the pulmonary parenchyma or alveoli, or both, caused by a virus, mycoplasmal agents, bacteria, or aspiration of foreign substances . Splinting of the affected side by lying on that side may decrease discomfort. It would be inappropriate to advise the parent to increase the dose or frequency of the ibuprofen. Lying on the left side would not be helpful in alleviating discomfort.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0084_q06",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A hospitalized client tells the nurse that an instructional directive is being prepared and that the lawyer will be bringing the document to the hospital today for witness signatures. The client asks the nurse for assistance in obtaining a witness to the will. The nurse plans to make which most appropriate response to the client?",
+   "options": [
+    "“I will sign as a witness to your signature.”",
+    "“You will need to find a witness on your own.”",
+    "“Whoever is available at the time will sign as a witness for you.”",
+    "“I will call the nursing supervisor to seek assistance regarding your request.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Instructional directives (living wills) are required to be in writing and signed by the client. The client’s signature must be witnessed by specified individuals or notarized. Laws and guidelines regarding instructional directives vary from state to state, and it is the responsibility of the nurse to know the laws. Many states prohibit any employee, including the nurse of a facility where the client is receiving care, from being a witness. Option 2 is nontherapeutic and not a helpful response. The nurse would seek the assistance of the nursing supervisor.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.1"
+  },
+  {
+   "id": "saunders_p0375_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The nurse is monitoring a client in active labor and notes that the client is having contractions every 3 minutes that last 45 seconds. The nurse notes that the fetal heart rate between contractions is 100 beats per minute. Which nursing action is most appropriate?",
+   "options": [
+    "Notify the primary health care provider (PHCP).",
+    "Continue to monitor the fetal heart rate.",
+    "Encourage the client to continue pushing with each contraction.",
+    "Instruct the client’s coach to continue to encourage breathing techniques."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A normal fetal heart rate is 110 to 160 beats per minute, and the fetal heart rate should be within this range between contractions. Fetal bradycardia between contractions may indicate the need for immediate medical management, and the PHCP needs to be notified. Options 2, 3, and 4 are inappropriate nursing actions in this situation and delay necessary intervention.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0154_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a postoperative client who is receiving demand-dose hydromorphone via a patient-controlled analgesia (PCA) pump for pain control. The nurse enters the client’s room and finds the client drowsy and records the following vital signs: temperature 97.2° F (36.2° C) orally, pulse 52 beats per minute, blood pressure 101/58 mm Hg, respiratory rate 1 1 breaths per minute, and SpO 2 of 93% on 3 liters of oxygen via nasal cannula. Which action would the nurse take first?",
+   "options": [
+    "Document the findings.",
+    "Attempt to arouse the client.",
+    "Contact the primary health care provider (PHCP).",
+    "Check the medication administration history on the PCA pump."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The primary concern with opioid analgesics is respiratory depression and hypotension. Based on the assessment findings, the nurse would suspect opioid overdose. The nurse would first attempt to arouse the client and then reassess the vital signs. The vital signs may begin to normalize once the client is aroused, because sleep can also cause decreased heart rate, blood pressure, respiratory rate, and oxygen saturation. The nurse would also check to see how much medication has been taken via the PCA pump and would continue to monitor the client closely to determine whether further action is needed. The nurse would contact the PHCP and document the findings after all data are collected, after the client is stabilized, and if an abnormality still exists after arousing the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 154,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p1028_q13",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting allergy skin testing on a client. Which postprocedure interventions are most appropriate? Select all that apply.",
+   "options": [
+    "Record site, date, and time of the test.",
+    "Give the client a list of potential allergens if identified.",
+    "Estimate the size of the wheal and document the finding.",
+    "Tell the client to return to have the site inspected only if there is a reaction.",
+    "Have the client wait in the waiting room for at least 1 to 2 hours after injection."
+   ],
+   "correct_indices": [
+    0,
+    1
+   ],
+   "rationale": "Skin testing involves administration of an allergen to the surface of the skin or into the dermis. Site, date, and time of the test must be recorded, and the client must return at a specific date and time for a follow-up site evaluation, even if no reaction is suspected. A list of potential allergens is identified and reviewed and given to the client. For the follow-up evaluation, the size of the site has to be measured and not estimated. After injection, clients need to be monitored for only about 30 minutes to assess for any adverse effects.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0965_q16",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is evaluating the status of a client who had a craniotomy 3 days ago. Which assessment finding would indicate that the client is developing meningitis as a complication of surgery?",
+   "options": [
+    "A negative Kernig’s sign",
+    "Absence of nuchal rigidity",
+    "A positive Brudzinski’s sign",
+    "A Glasgow Coma Scale score of 15"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Signs of meningeal irritation compatible with meningitis include nuchal rigidity, a positive Brudzinski’s sign, and positive Kernig’s sign. Nuchal rigidity is characterized by a stiff neck and soreness, which is especially noticeable when the neck is flexed. Kernig’s sign is positive when the client feels pain and spasm of the hamstring muscles when the leg is fully flexed at the knee and hip. Brudzinski’s sign is positive when the client flexes the hips and knees in response to the nurse gently flexing the head and neck onto the chest. A Glasgow Coma Scale score of 15 is a perfect score and indicates that the client is awake and alert, with no neurological deficits.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0358_q09",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is providing instructions to a pregnant client with a history of cardiac disease regarding appropriate dietary measures. Which statement, if made by the client, indicates an understanding of the information provided by the nurse?",
+   "options": [
+    "“I need to increase my sodium intake during pregnancy.”",
+    "“I need to lower my blood volume by limiting my fluids.”",
+    "“I need to maintain a low-calorie diet to prevent any weight gain.”",
+    "“I need to drink adequate fluids and increase my intake of high-fiber foods.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Constipation can cause the client to use the Valsalva maneuver. The Valsalva maneuver needs to be avoided in clients with cardiac disease because it can cause blood to rush to the heart and overload the cardiac system. Constipation can be prevented by the addition of fluids and a high-fiber diet. A low-calorie diet is not recommended during pregnancy and could be harmful to the fetus. Sodium needs to be restricted as prescribed by the primary health care provider, because excess sodium would cause an overload to the circulating blood volume and contribute to cardiac complications. Diets low in fluid can cause a decrease in blood volume, which could deprive the fetus of nutrients.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1088_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is assessing a client who was admitted 24 hours ago for a fractured humerus. Which findings would alert the nurse to the potential for alcohol withdrawal delirium?",
+   "options": [
+    "Hypotension, ataxia, hunger",
+    "Stupor, lethargy, muscular rigidity",
+    "Hypotension, coarse hand tremors, lethargy",
+    "Hypertension, changes in level of consciousness, hallucinations"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Symptoms associated with alcohol withdrawal delirium typically include hypertension, tachycardia, nausea and vomiting, tremors (especially in the hand), sweating, anxiety, agitation, tactile disturbances, hallucinations such as auditory or visual disturbances, headache, and disorientation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.3"
+  },
+  {
+   "id": "saunders_p0979_q04",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Oxycodone has been prescribed for a client to treat pain. Which side and adverse effects would the nurse monitor for? Select all that apply.",
+   "options": [
+    "Diarrhea",
+    "Tremors",
+    "Drowsiness",
+    "Hypotension",
+    "Urinary frequency",
+    "Increased respiratory rate"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "Oxycodone is an opioid analgesic. Side and adverse effects include respiratory depression, drowsiness, hypotension, constipation, urinary retention, nausea, vomiting, and tremors. These effects are potentially life-threatening and therefore are important for the client to be aware of so that they can be reported immediately if noticed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1192_q04",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing the functioning of a chest tube drainage system in a client with a chest injury who has just returned from the recovery room following a thoracotomy with wedge resection. Which are the expected assessment findings? Select all that apply.",
+   "options": [
+    "Excessive bubbling in the water seal chamber",
+    "Vigorous bubbling in the suction control chamber",
+    "Drainage system maintained below the client’s chest",
+    "50 mL of drainage in the drainage collection chamber",
+    "Occlusive dressing in place over the chest tube insertion site",
+    "Fluctuation of water in the tube in the water seal chamber during inhalation and exhalation"
+   ],
+   "correct_indices": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "rationale": "The bubbling of water in the water seal chamber indicates air drainage from the client and usually is seen when intrathoracic pressure is higher than atmospheric pressure; it may occur during exhalation, coughing, or sneezing. Excessive bubbling in the water seal chamber may indicate an air leak, an unexpected finding. Fluctuation of water in the tube in the water seal chamber during inhalation and exhalation is expected. An absence of fluctuation may indicate that the chest tube is obstructed or that the lung has reexpanded and that no more air is leaking into the pleural space. Gentle (not vigorous) bubbling should be noted in the suction control chamber. A total of 50 mL of drainage is not excessive in a client returning to the nursing unit from the recovery room. Drainage that is more than 70 to 100 mL/hr is considered excessive and requires notification of the surgeon. The chest tube insertion site is covered with an occlusive (airtight) dressing to prevent air from entering the pleural space. Positioning the drainage system below the client’s chest allows gravity to drain the pleural space.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0751_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with a gastric ulcer has a prescription for sucralfate 1 gram by mouth 4 times daily. The nurse would schedule the medication for which times?",
+   "options": [
+    "With meals and at bedtime",
+    "Every 6 hours around the clock",
+    "One hour after meals and at bedtime",
+    "One hour before meals and at bedtime"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Sucralfate is a gastric protectant. The medication would be scheduled for administration 1 hour before meals and at bedtime. The medication is timed to allow it to form a protective coating over the ulcer before food intake stimulates gastric acid production and mechanical irritation. The other options are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0926_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "During the early postoperative period, a client who has undergone a cataract extraction complains of nausea and severe eye pain over the operative site. What would be the initial nursing action?",
+   "options": [
+    "Call the surgeon.",
+    "Reassure the client that this is normal.",
+    "Turn the client onto their operative side.",
+    "Administer the prescribed pain medication and antiemetic."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Severe pain or pain accompanied by nausea following a cataract extraction is an indicator of increased intraocular pressure and would be reported to the surgeon immediately. Options 2, 3, and 4 are inappropriate actions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0979_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client is taking the prescribed dose of phenytoin to control seizures. Results of a phenytoin blood level study reveal a level of 35 mcg/mL. Which finding would be expected as a result of this laboratory result?",
+   "options": [
+    "Hypotension",
+    "Tachycardia",
+    "Slurred speech",
+    "No abnormal finding"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The therapeutic phenytoin level is 10 to 20 mcg/ mL. At a level higher than 20 mcg/mL, involuntary movements of the eyeballs (nystagmus) occur. At a level higher than 30 mcg/mL, ataxia and slurred speech occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

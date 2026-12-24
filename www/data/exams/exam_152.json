@@ -1,0 +1,483 @@
+{
+ "id": "exam_152",
+ "title": "Study PDF Practice Set 30",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0672_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "neonatal abstinence syndrome",
+   "stem": "A newborn exposed to opioids in utero is irritable and has a high-pitched cry. Which category of neonatal abstinence syndrome symptoms does this represent?",
+   "options": [
+    "Central nervous system symptoms",
+    "Autonomic nervous system symptoms",
+    "Respiratory symptoms",
+    "Gastrointestinal symptoms"
+   ],
+   "rationale": "Irritability and high-pitched crying are central nervous system symptoms of abstinence syndrome. Autonomic symptoms include sweating, yawning, sneezing, tachycardia, and tachypnea. Gastrointestinal symptoms include poor feeding, vomiting, and diarrhea.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 676
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0259_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Blood transfusion",
+   "stem": "A nurse is preparing to start a blood transfusion for a client. Which action should the nurse take before beginning the transfusion?",
+   "options": [
+    "Start the transfusion with a full bladder to ensure adequate urine output.",
+    "Collect a urine specimen only after the transfusion is complete.",
+    "Encourage the client to drink extra fluids before the transfusion.",
+    "Ask the client to void or empty the urinary catheter and discard the urine."
+   ],
+   "rationale": "The correct action is to ask the client to void or empty the urinary catheter and discard urine before starting the transfusion so any specimen collected after a reaction reflects changes after the transfusion begins. Starting with a full bladder, waiting until after the transfusion, or encouraging extra fluids are not supported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 259
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.2"
+  },
+  {
+   "id": "studypdf_guide_0329_q3",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Osteopenia dietary sources",
+   "stem": "A client with osteopenia asks about dietary sources of calcium and vitamin D. Which foods should the nurse recommend? Select all that apply.",
+   "options": [
+    "White bread.",
+    "Oily fish such as salmon.",
+    "Milk and milk products.",
+    "Egg yolks.",
+    "Canned sardines."
+   ],
+   "rationale": "Milk and milk products are the best sources of calcium. Canned sardines provide both calcium and vitamin D. Egg yolks and oily fish such as salmon are good sources of vitamin D. White bread is not identified as a source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 333
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0866_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "IUD string check",
+   "stem": "A client with a levonorgestrel-releasing IUD asks how often to check the device string. Which instruction is correct?",
+   "options": [
+    "Only after sexual intercourse",
+    "Once every six months",
+    "Weekly for the first four weeks and then after each menses",
+    "Daily for the first two weeks"
+   ],
+   "rationale": "The source directs weekly string assessment for the first four weeks and then after each menses to confirm the IUD remains in place. Checking only every six months, only after intercourse, or daily for two weeks is not supported.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 867
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "3.7"
+  },
+  {
+   "id": "studypdf_guide_0790_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Levothyroxine adverse effects",
+   "stem": "A client taking levothyroxine reports a racing heart, weight loss, and trouble sleeping. What should the nurse do first?",
+   "options": [
+    "Notify the health care provider because these may indicate excess thyroid hormone",
+    "Advise the client to stop the medication immediately",
+    "Tell the client to double the next dose",
+    "Reassure the client that these are expected effects of therapy"
+   ],
+   "rationale": "Palpitations or tachycardia, weight loss, and insomnia are signs of excess thyroid hormone and may mean the dose is too high. The nurse should notify the provider. The client should not double, stop, or ignore these symptoms.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 794
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0360_q3",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Fibrocystic Breast Changes",
+   "stem": "A client with fibrocystic breast changes reports cyclic breast pain and swelling. Which measures should the nurse recommend to reduce discomfort? Select all that apply.",
+   "options": [
+    "Wear a support bra",
+    "Decrease caffeine intake",
+    "Apply cold compresses",
+    "Increase sodium intake",
+    "Take ibuprofen as needed"
+   ],
+   "rationale": "Decreasing caffeine and sodium intake, wearing a support bra, utilizing cold compresses, and taking nonsteroidal anti-inflammatory drugs such as ibuprofen may reduce cyclic pain and swelling. Increasing sodium intake is not recommended and may worsen fluid retention and discomfort.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 362
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:22"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "5.4"
+  },
+  {
+   "id": "studypdf_guide_0478_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Atrial septal defect",
+   "stem": "A four-year-old child is diagnosed with an atrial septal defect. Which assessment finding should the nurse expect?",
+   "options": [
+    "A diastolic murmur only with no systolic component.",
+    "A systolic murmur with a fixed split second heart sound.",
+    "A continuous machinery murmur at the left upper sternal border.",
+    "Absence of any heart murmur on auscultation."
+   ],
+   "rationale": "An atrial septal defect causes blood to flow from the higher pressure left atrium into the lower pressure right atrium, creating a vibration heard as a murmur. ASD has a characteristic systolic murmur with a fixed split second heart sound. A continuous machinery murmur is typical of patent ductus arteriosus, and ASD is not silent on auscultation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 479
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:19"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0127_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "sputum collection",
+   "stem": "A nurse is teaching a client how to collect a sputum specimen. Which instruction is essential to prevent contamination?",
+   "options": [
+    "Collect the specimen immediately after eating.",
+    "Rinse the mouth with water before collection.",
+    "Lie flat while coughing to obtain the sample.",
+    "Touch the inside of the sterile container lid."
+   ],
+   "rationale": "Rinsing the mouth with water reduces oral bacteria and prevents contamination by oral flora. Touching the container lid, collecting after eating, or lying flat can compromise the specimen.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 128
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0311_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Postoperative hemoglobin",
+   "stem": "A client who had knee replacement surgery has a hemoglobin level of 7 g/dL and reports shortness of breath. What should the nurse do first?",
+   "options": [
+    "Place a pillow behind the knee",
+    "Notify the health care provider",
+    "Apply a cold pack to the chest",
+    "Limit the client's ambulation"
+   ],
+   "rationale": "Low hemoglobin with shortness of breath requires prompt provider notification. A pillow behind the knee promotes flexion, a cold pack does not address the systemic concern, and limiting ambulation is not the stated immediate priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 311
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_guide_0823_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "rifampin adverse effects",
+   "stem": "A client is prescribed rifampin for active tuberculosis. Which finding should the nurse instruct the client to report immediately?",
+   "options": [
+    "Red-orange discoloration of urine.",
+    "Decreased effectiveness of oral contraceptives.",
+    "Soft contact lenses becoming stained.",
+    "Yellowing of the skin and eyes."
+   ],
+   "rationale": "Yellowing of the skin and eyes indicates hepatotoxicity, a serious adverse effect of rifampin that requires prompt reporting. Red-orange urine and stained contact lenses are expected, harmless effects. Decreased contraceptive effectiveness is an important teaching point but is not an acute sign to report immediately.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 823
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0554_q4",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Pavlik harness",
+   "stem": "Which action is appropriate when caring for an infant wearing a Pavlik harness?",
+   "options": [
+    "Remove the harness for all diaper changes",
+    "Adjust the straps at home as needed",
+    "Apply lotion under the straps",
+    "Apply diapers underneath the straps"
+   ],
+   "rationale": "Diapers should be applied underneath the straps to keep the harness clean and dry. Lotions and powders should be avoided, the harness should remain in place for diaper changes unless otherwise indicated, and parents should not alter strap placements at home.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 559
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:13"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "studypdf_guide_0811_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "dislodged brachytherapy implant handling",
+   "stem": "While caring for a client with a vaginal radiation implant, the nurse finds the implant has dislodged. Which action should the nurse take?",
+   "options": [
+    "Use long-handled forceps to pick up the implant and place it in a lead container.",
+    "Leave the implant in place and continue routine care.",
+    "Pick up the implant with gloved hands and place it in a biohazard bag.",
+    "Push the implant back into the vaginal cavity with a gloved finger."
+   ],
+   "rationale": "A dislodged implant must never be touched with the hands. The nurse should use long-handled forceps to pick it up and place it in a lead container.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 812
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:14"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "studypdf_guide_0609_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Preeclampsia warning signs",
+   "stem": "A pregnant client reports a persistent headache, seeing spots, and facial swelling. Which complication should the nurse suspect?",
+   "options": [
+    "Supine hypotensive syndrome",
+    "Iron deficiency anemia",
+    "Morning sickness",
+    "Preeclampsia"
+   ],
+   "rationale": "A combination of headache, visual disturbances, and facial swelling can indicate preeclampsia. Morning sickness does not explain these findings, iron deficiency anemia is not identified by this symptom cluster, and supine hypotension primarily involves positional dizziness and cardiovascular changes.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 612
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0110_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Suction pass duration",
+   "stem": "A nurse is suctioning a client's artificial airway. What is the maximum duration for applying suction during each pass?",
+   "options": [
+    "Fifteen seconds",
+    "Twenty seconds",
+    "Ten seconds",
+    "Five seconds"
+   ],
+   "rationale": "Suction removes oxygen along with secretions, so applying suction for no more than ten seconds during each pass helps prevent hypoxia. Longer passes increase the risk of hypoxemia.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 111
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.1",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0554_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "atopic dermatitis",
+   "stem": "A parent asks how to prevent a child with atopic dermatitis from scratching. Which measures should the nurse recommend? Select all that apply.",
+   "options": [
+    "Use rough fabrics",
+    "Apply moisturizer",
+    "Place gloves over the hands",
+    "Cut and file nails short",
+    "Wear woolen clothing"
+   ],
+   "rationale": "Cutting and filing nails short, placing gloves or cotton stockings over the hands, and applying moisturizer help prevent scratching. Woolen clothing and rough fabrics should be avoided because they can irritate the skin.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 560
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:13"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  }
+ ]
+}

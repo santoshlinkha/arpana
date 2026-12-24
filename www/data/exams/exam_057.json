@@ -1,0 +1,414 @@
+{
+ "id": "exam_057",
+ "title": "Saunders Practice Set 57",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0297_q14",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "An infant receives a diphtheria, tetanus, and acellular pertussis (DTaP) immunization at a well-baby clinic. The parent returns home and calls the clinic to report that the infant has developed swelling and redness at the site of injection. Which intervention would the nurse suggest to the parent?",
+   "options": [
+    "Monitor the infant for a fever.",
+    "Bring the infant back to the clinic.",
+    "Apply a hot pack to the injection site.",
+    "Apply a cold pack to the injection site."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "On occasion, tenderness, redness, or swelling may occur at the site of the DTaP injection. This can be relieved with cold packs for the first 24 hours, followed by warm or cold compresses if the inflammation persists. Bringing the infant back to the clinic is unnecessary. Option 1 may be an appropriate intervention but is not specific to the subject of the question, a localized reaction at the injection site. Hot packs are not applied and can be harmful by causing burning of the skin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 297,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "saunders_p0264_q08",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A primary health care provider has ordered digital removal of stool for a constipated client. How would the nurse position the client for this procedure?",
+   "options": [
+    "Prone position",
+    "Lithotomy position",
+    "Left lateral side-lying position",
+    "Right lateral side-lying position"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "For digital removal of stool, the client would be placed in the left lateral side-lying position, as this position follows the anatomical curvature of the colon. Options 1, 2, and 4 are inappropriate positions for this procedure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 264,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "saunders_p1073_q03",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted to the mental health unit with a diagnosis of depression. The nurse would develop a plan of care for the client that includes which intervention?",
+   "options": [
+    "Encouraging quiet reading and writing for the first few days",
+    "Identification of physical activities that will provide exercise",
+    "No socializing activities until the client asks to participate in milieu",
+    "A structured program of activities in which the client can participate"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A client with depression often is withdrawn while experiencing difficulty concentrating, loss of interest or pleasure, low energy, fatigue, and feelings of worthlessness and poor self-esteem. The plan of care needs to provide successful experiences in a stimulating yet structured environment. The remaining options are either too “restrictive” or offer little or no structure and stimulation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0190_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is testing the extraocular movements in a client to assess for muscle weakness in the eyes. The nurse would implement which assessment technique to assess for muscle weakness in the eye?",
+   "options": [
+    "Test the corneal reflexes.",
+    "Test the six cardinal positions of gaze.",
+    "Test visual acuity, using a Snellen eye chart.",
+    "Test sensory function by asking the client to close the eyes and then lightly touching the forehead, cheeks, and chin."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Testing the six cardinal positions of gaze (diagnostic positions test) is done to assess for muscle weakness in the eyes. The client is asked to hold the head steady and then to follow movement of an object through the positions of gaze. The client should follow the object in a parallel manner with the two eyes. A Snellen eye chart assesses visual acuity and cranial nerve II (optic). Testing sensory function by having the client close the eyes and then lightly touching areas of the face and testing the corneal reflexes assess cranial nerve V (trigeminal).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p1000_q02",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse has given instructions to a client who sustained a ligament injury who is returning home after knee arthroscopy. Which statement by the client indicates that the instructions are understood?",
+   "options": [
+    "“I can resume regular exercise tomorrow.”",
+    "“I can’t eat food for the remainder of the day.”",
+    "“I need to stay off the leg entirely for the rest of the day.”",
+    "“I need to report a fever, redness around my incisions, or persistent drainage to my health care provider.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "After arthroscopy, the client usually can walk carefully on the leg once sensation has returned. The client is instructed to avoid strenuous exercise for the length of time prescribed by the surgeon. The client may resume the usual diet. Signs and symptoms of infection need to be reported to the primary health care provider.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0687_q18",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a diagnosis of addisonian crisis is being admitted to the intensive care unit. Which findings will the interprofessional health care team focus on? Select all that apply.",
+   "options": [
+    "Hypotension",
+    "Leukocytosis",
+    "Hyperkalemia",
+    "Hypercalcemia",
+    "Hypernatremia"
+   ],
+   "correct_indices": [
+    0,
+    2
+   ],
+   "rationale": "In Addison’s disease, also known as adrenal insufficiency, destruction of the adrenal gland leads to decreased production of adrenocortical hormones, including the glucocorticoid cortisol and the mineralocorticoid aldosterone. Addisonian crisis, also known as acute adrenal insufficiency, occurs when there is extreme physical or emotional stress and lack of sufficient adrenocortical hormones to manage the stressor. Addisonian crisis is a life-threatening emergency. One of the roles of endogenous cortisol is to enhance vascular tone and vascular response to the catecholamines epinephrine and norepinephrine. Hypotension occurs when vascular tone is decreased and blood vessels cannot respond to epinephrine and norepinephrine. The role of aldosterone in the body is to support the blood pressure by holding salt and water and excreting potassium. When there is insufficient aldosterone, salt and water are lost and potassium builds up; this leads to hypotension from decreased vascular volume, hyponatremia, and hyperkalemia. The remaining options are not associated with addisonian crisis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0596_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting a session about the principles of first aid and is discussing the interv entions for a snakebite to an extremity. The nurse would inform those attending the session that the first priority intervention in the event of this occurrence is which action?",
+   "options": [
+    "Immobilize the affected extremity.",
+    "Remove jewelry and constricting clothing from the victim.",
+    "Place the extremity in a position so that it is below the level of the heart.",
+    "Move the victim to a safe area away from the snake and encourage the victim to rest."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In the event of a snakebite, the first priority is to move the victim to a safe area away from the snake and encourage the victim to rest to decrease venom circulation. Next, jewelry and constricting clothing are removed before swelling occurs. Immobilizing the extremity and maintaining the extremity below heart level would be done next; these actions limit the spread of the venom. The victim is kept warm and calm. Stimulants such as alcohol or caffeinated beverages are not given to the victim because these products may speed the absorption of the venom. The victim needs to be transported to an emergency facility as soon as possible.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0774_q15",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is instructing a hospitalized client with a diagnosis of emphysema about measures that will enhance the effectiveness of breathing during dyspneic periods. Which position would the nurse instruct the client to assume?",
+   "options": [
+    "Sitting up in bed",
+    "Side-lying in bed",
+    "Sitting in a recliner chair",
+    "Sitting up and leaning on an overbed table"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Positions that will assist the client with emphysema with breathing include sitting up and leaning on an overbed table, sitting up and resting the elbows on the knees, and standing and leaning against the wall.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0203_q05",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is reviewing a plan of care for a client with an internal radiation implant. Which intervention, if noted in the plan, indicates the need for revision of the plan?",
+   "options": [
+    "Wearing gloves when emptying the client’s bedpan",
+    "Keeping all linens in the room until the implant is removed",
+    "Wearing a lead apron when providing direct care to the client",
+    "Placing the client in a semiprivate room at the end of the hallway"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A private room with a private bath is essential if a client has an internal radiation implant. This is necessary to prevent accidental exposure of other clients to radiation. The remaining options identify accurate interventions for a client with an internal radiation implant and protect the nurse from exposure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "saunders_p0358_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A pregnant client reports to a health care clinic, complaining of loss of appetite, cough, weight loss, and fatigue. After assessment of the client, tuberculosis is suspected. A sputum culture is obtained and identifies Mycobacterium tuberculosis. Which instruction would the nurse include in the client’s teaching plan?",
+   "options": [
+    "Therapeutic abortion is required.",
+    "Isoniazid plus rifampin will be required for 9 months.",
+    "The client will have to stay at home until treatment is completed.",
+    "Medication will not be started until after delivery of the fetus."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "More than one medication may be used to prevent the growth of resistant organisms in a pregnant client with tuberculosis. Treatment must continue for a prolonged period. The preferred treatment for the pregnant client is isoniazid plus rifampin daily for 9 months. Ethambutol is added initially if medication resistance is suspected. Pyridoxine (vitamin B6) often is administered with isoniazid to prevent fetal neurotoxicity. The client does not need to stay at home during treatment, and therapeutic abortion is not required.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1074_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A manic client begins to make sexual advances toward visitors in the dayroom. When the nurse firmly states that this is inappropriate and will not be allowed, the client becomes verbally abusive and threatens physical violence to the nurse. Based on the analysis of this situation, which interv ention would the nurse implement?",
+   "options": [
+    "Place the client in seclusion for 30 minutes.",
+    "Tell the client that the behavior is inappropriate.",
+    "Escort the client to their room, with the assistance of other staff.",
+    "Tell the client that their telephone privileges are revoked for 24 hours."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client is at risk for injury to self and others and should be escorted out of the dayroom. Seclusion is premature in this situation. Telling the client that the behavior is inappropriate has already been attempted by the nurse. Denying privileges may increase the agitation that already exists in this client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0104_q10",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The charge nurse is planning the assignment for the day. Which factors would the nurse remain mindful of when delegating tasks? Select all that apply.",
+   "options": [
+    "The acuity level of the clients",
+    "Specific requests from the staff",
+    "The clustering of the rooms on the unit",
+    "The number of anticipated client discharges",
+    "Client needs and workers’ needs and abilities"
+   ],
+   "correct_indices": [
+    0,
+    4
+   ],
+   "rationale": "There are guidelines that the nurse would use when delegating tasks. These include the following: ensure client safety; be aware of individual variations in work abilities; determine which tasks can be delegated and to whom; match the task to the delegatee on the basis of the nurse practice act and appropriate position descriptions; provide directions that are clear, concise, accurate, and complete; validate the delegatee’s understanding of the directions; communicate a feeling of confidence to the delegatee and provide feedback promptly after the task is performed; and maintain continuity of care as much as possible when assigning client care. Staff requests, convenience (as in clustering of client rooms), and anticipated changes in unit census are not specific guidelines to use when delegating tasks, but may be considered when making assignments.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 104,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0774_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has conducted discharge teaching with a client diagnosed with tuberculosis who has been receiving medication for 2 weeks. The nurse determines that the client has understood the information if the client makes which statement?",
+   "options": [
+    "“I need to continue medication therapy for 1 month.”",
+    "“I can’t shop at the mall for the next 6 months.”",
+    "“I can return to work if a sputum culture comes back negative.”",
+    "“I won’t be contagious after 2 to 3 weeks of medication therapy.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The client is continued on medication therapy for up to 12 months, depending on the situation. The client generally is considered noncontagious after 2 to 3 weeks of medication therapy. The client is instructed to wear a mask if there will be exposure to crowds until the medication is effective in preventing transmission. The client is allowed to return to work when the results of three sputum cultures are negative.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0738_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse provides instructions to a client about measures to treat irritable bowel syndrome (IBS). Which statement by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to limit my intake of dietary fiber.”",
+    "“I need to drink plenty, at least 8 to 10 cups daily.”",
+    "“I need to eat regular meals and chew my food well.”",
+    "“I will take the prescribed medications because they will regulate my bowel patterns.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "IBS is a functional gastrointestinal disorder that causes chronic or recurrent diarrhea, constipation, and/or abdominal pain and bloating. Dietary fiber and bulk help produce bulky, soft stools and establish regular bowel elimination habits. Therefore, the client would consume a highfiber diet. Eating regular meals, drinking 8 to 10 cups of liquid a day, and chewing food slowly help promote normal bowel function. Medication therapy depends on the main symptoms of IBS. Bulk-forming laxatives or antidiarrheal agents or other agents may be prescribed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1192_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Packed red blood cells have been prescribed for a client with anemia who has a hemoglobin level of 6.8 g/dL (68 g/L) and a hematocrit level of 28% (0.28). The nurse takes the client’s temperature before hanging the blood transfusion and records 100.6° F (38.1° C) orally. Which action would the nurse take?",
+   "options": [
+    "Begin the transfusion as prescribed.",
+    "Administer an antihistamine and begin the transfusion.",
+    "Administer 2 tablets of acetaminophen and begin the transfusion.",
+    "Delay hanging the blood and notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "If the client has a temperature higher than 100° F (37.8° C), the unit of blood would not be hung until the primary PHCP is notified and has the opportunity to give further prescriptions. The PHCP likely will prescribe that the blood be administered regardless of the temperature, or may instruct the nurse to administer prescribed acetaminophen and wait until the temperature has decreased before administration, but the decision is not within the nurse’s scope of practice to make. The nurse needs a PHCP’s prescription to administer medications to the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.2"
+  }
+ ]
+}

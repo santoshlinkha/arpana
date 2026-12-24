@@ -1,0 +1,474 @@
+{
+ "id": "exam_133",
+ "title": "Study PDF Practice Set 11",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0932_q3",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "analyze_cues",
+   "topic": "Advance Directives",
+   "stem": "A client with a valid living will becomes unable to communicate. The spouse requests treatment that contradicts the living will. What should the nurse do?",
+   "options": [
+    "Follow the spouse's wishes because family input is most current.",
+    "Follow the client's advance directive because it takes legal precedence.",
+    "Delay treatment until the spouse and the health care team reach a consensus.",
+    "Ask the charge nurse to override the living will based on the spouse's request."
+   ],
+   "rationale": "A valid advance directive expresses the client's own wishes and takes legal precedence over the spouse's wishes when the client cannot self-advocate. The nurse should honor the directive rather than substitute family preference or delay care.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 934
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.1"
+  },
+  {
+   "id": "studypdf_guide_1011_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Postoperative nausea",
+   "stem": "A client after extensive abdominal surgery is nauseated and dry heaving. Which action should the nurse take first?",
+   "options": [
+    "Follow up with pain medication immediately",
+    "Allow the client to leave against medical advice",
+    "Wait until discharge teaching is requested",
+    "Assess the client and administer an antiemetic"
+   ],
+   "rationale": "Vomiting and dry heaving strain surgical wound edges and raise dehiscence and evisceration risk. The source directs the nurse to assess the client and give an antiemetic first. The other actions have lower priority or are not the immediate intervention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1011
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:06"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0521_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Intussusception",
+   "stem": "An infant has episodes of severe abdominal pain, draws the knees to the chest, then passes stool resembling currant jelly. Which assessment finding supports intussusception?",
+   "options": [
+    "A concave abdominal shape",
+    "Stool mixed with blood and mucus",
+    "A thin, watery stool after every feeding",
+    "Yellow stool without blood or mucus"
+   ],
+   "rationale": "Blood and mucus mixed in stool create the characteristic currant-jelly appearance of intussusception. The other stool and abdominal descriptions do not match this condition.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 523
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0353_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "status epilepticus priority",
+   "stem": "A client is experiencing status epilepticus. What is the first nursing priority?",
+   "options": [
+    "Obtain a detailed seizure history from family.",
+    "Stop the seizure activity.",
+    "Encourage the client to ambulate to the bathroom.",
+    "Administer an antiepileptic medication by mouth."
+   ],
+   "rationale": "Stopping seizure activity is the first nursing priority because status epilepticus is life-threatening. Oral medication, history taking, and ambulation are not appropriate first actions during active seizure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 354
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0736_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Post-ECT recovery",
+   "stem": "A client is confused after electroconvulsive therapy. Which nursing action is appropriate?",
+   "options": [
+    "Provide frequent reorientation.",
+    "Leave the client alone until complete orientation returns.",
+    "Restrict all vital sign and airway checks.",
+    "Assume confusion means the treatment was ineffective."
+   ],
+   "rationale": "Confusion and memory loss are common in the immediate recovery period. Frequent reorientation supports the client, while airway and vital sign monitoring remain necessary.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 738
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0526_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Dental Caries",
+   "stem": "Which client statement indicates a need for further teaching about preventing dental caries?",
+   "options": [
+    "I will eat cheese as a snack.",
+    "I will drink fruit juice instead of soda.",
+    "I will rinse my mouth with water after snacks.",
+    "I will brush my teeth after meals."
+   ],
+   "rationale": "Fruit drinks and juices contain high amounts of simple sugars and do not prevent dental caries, so substituting them for other sugary beverages is not protective. Cheese is cariostatic, and brushing and rinsing reduce risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 527
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0572_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Strabismus initial treatment",
+   "stem": "A child age four is diagnosed with strabismus. Which initial treatment may be used to strengthen the weaker eye?",
+   "options": [
+    "Wearing a patch over the stronger eye",
+    "Applying antibiotic eye drops",
+    "Inserting ear tubes",
+    "Performing immediate enucleation"
+   ],
+   "rationale": "Patching the stronger eye is a common initial treatment to strengthen the muscles of the weaker eye. Antibiotic eye drops treat infection, ear tubes address middle ear fluid, and enucleation is not an initial treatment for strabismus.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 574
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0736_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "ECT preparation",
+   "stem": "A client is scheduled for electroconvulsive therapy. Which preparation instruction should the nurse provide?",
+   "options": [
+    "Plan to drive home when the procedure ends.",
+    "Stop all prescribed medications and take none with sips.",
+    "Continue eating until immediately before the procedure.",
+    "Remain NPO for the specified hours except for permitted sips with medications."
+   ],
+   "rationale": "Source-directed preparation requires NPO status before ECT except for sips of water with medications. Eating, stopping medications, or driving are not consistent with the stated instructions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 738
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "studypdf_guide_1017_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Rhabdomyolysis",
+   "stem": "A nurse is reviewing risk factors for rhabdomyolysis. Select all that apply.",
+   "options": [
+    "Hypertension",
+    "Trauma",
+    "Heat stroke",
+    "Overexertion",
+    "Severe vasoconstriction",
+    "Dehydration"
+   ],
+   "rationale": "Rhabdomyolysis occurs when damaged muscle releases myoglobin into the blood, usually after overexertion, dehydration, severe vasoconstriction, heat stroke, or trauma. Hypertension is not listed as a cause in the source, so it is not selected.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1020
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0002_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Dysphagia feeding",
+   "stem": "A client who had a cerebrovascular accident has dysphagia and left hemianopsia. Which nursing action will best support the client's view of the meal and reduce risk?",
+   "options": [
+    "Remove all liquids from the meal tray.",
+    "Ask the client to drink through a straw.",
+    "Have the client turn the head during the meal.",
+    "Place food on the impaired side of the plate."
+   ],
+   "rationale": "Turning the head helps a client with hemianopsia see the entire plate. Placing food on the impaired side may hide it, removing liquids is not a complete swallowing strategy, and straws can increase swallowing difficulty.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 2
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:50:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0521_q2",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Iron supplementation",
+   "stem": "A toddler with iron deficiency anemia is receiving oral iron and has a diet low in iron-rich foods. Which nursing teaching is most appropriate?",
+   "options": [
+    "Avoid all milk and stop oral iron supplementation.",
+    "Add only dairy foods and limit meats.",
+    "Discontinue iron-rich foods because milk provides adequate iron.",
+    "Increase iron-rich foods and limit excessive milk intake."
+   ],
+   "rationale": "The source recommends oral iron, increased iron-rich foods, and limited milk in toddlers. Dairy does not replace the need for iron-rich foods, and stopping supplements or foods is not appropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 522
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0970_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Diverticulitis",
+   "stem": "A client with acute diverticulitis reports worsening abdominal pain. Which finding should the nurse recognize as a possible sign of perforation?",
+   "options": [
+    "Client able to tolerate clear liquids without nausea.",
+    "Bowel sounds present in all four quadrants.",
+    "Increasing abdominal pain with rigidity, guarding, and rebound tenderness.",
+    "Soft, nontender abdomen on palpation."
+   ],
+   "rationale": "Perforation can be manifested by increasing abdominal pain, rigidity, guarding, and rebound tenderness, which are peritoneal signs. A soft abdomen, normal bowel sounds, and tolerance of liquids do not indicate perforation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 970
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0741_q2",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Dependent personality disorder progress",
+   "stem": "A client with dependent personality disorder has been working with the nurse to build independence. Which client behavior indicates progress toward a therapeutic outcome?",
+   "options": [
+    "Making a decision about a daily activity and carrying it out alone.",
+    "Avoiding all group activities to reduce fear of separation.",
+    "Requesting reassurance from family before making any decision.",
+    "Asking the nurse to choose which clothes to wear each day."
+   ],
+   "rationale": "Progress for a client with dependent personality disorder is shown by independent decision-making and completion of daily activities. Asking others to choose, seeking excessive reassurance, or avoiding activities reflects continued dependence and fear of separation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 744
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0955_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Skin Alterations Triage",
+   "stem": "Four clients with different skin alterations come to the emergency department. Which client should the nurse advise that the health care provider see first?",
+   "options": [
+    "A client with petechiae and purpura suggesting blood dyscrasia.",
+    "A client with shingles lesions following a nerve dermatome.",
+    "A client with oropharyngeal candidiasis resembling curdled milk.",
+    "A client with folliculitis in moist areas with friction."
+   ],
+   "rationale": "Petechiae and purpura can be a sign of blood dyscrasia, including thrombocytopenia due to a severe drug response, which is a systemic symptom and takes priority over localized dermatological presentations.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 955
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0717_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Postpartum hemorrhage medications",
+   "stem": "A client with postpartum hemorrhage has a history of preeclampsia. Which uterotonic medication is contraindicated?",
+   "options": [
+    "Misoprostol",
+    "Carboprost",
+    "Oxytocin",
+    "Methylergonovine"
+   ],
+   "rationale": "Methylergonovine is contraindicated for clients with high blood pressure, such as preeclampsia, because its primary mechanism is vasoconstriction, which can lead to seizure or stroke. Misoprostol is a safe option for clients with hypertension.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 717
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

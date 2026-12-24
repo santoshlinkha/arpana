@@ -1,0 +1,413 @@
+{
+ "id": "exam_083",
+ "title": "Saunders Practice Set 83",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1012_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Alendronate is prescribed for a client with osteoporosis, and the nurse is providing instructions on administration of the medication. Which instruction would the nurse provide?",
+   "options": [
+    "Take the medication at bedtime.",
+    "Take the medication in the morning with breakfast.",
+    "Lie down for 30 minutes after taking the medication.",
+    "Take the medication with a full glass of water after rising in the morning."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Precautions need to be taken with the administration of alendronate to prevent gastrointestinal adverse effects (especially esophageal irritation) and to increase absorption of the medication. The medication needs to be taken with a full glass of water after rising in the morning. The client is not to eat or drink anything for 30 minutes following administration and should not lie down after taking the medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0444_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The parent of a 3-year-old child arrives at a clinic and tells the nurse that the child has been scratching the skin continuously and has developed a rash. The nurse assesses the child and suspects the presence of scabies. The nurse bases this suspicion on which finding noted on assessment of the child’s skin?",
+   "options": [
+    "Fine grayish red lines",
+    "Purple-colored lesions",
+    "Thick, honey-colored crusts",
+    "Clusters of fluid-filled vesicles"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Scabies is a parasitic skin disorder caused by an infestation of Sarcoptes scabiei (itch mite). Scabies appears as burrows or fine, grayish red, threadlike lines. They may be difficult to see if they are obscured by excoriation and inflammation. Purple-colored lesions may indicate various disorders, including systemic conditions. Thick, honey-colored crusts are characteristic of impetigo or secondary infection in eczema. Clusters of fluid-filled vesicles are seen in herpesvirus infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 444,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0706_q10",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client receiving levothyroxine sodium for hypothyroidism. Which findings indicate the presence of a side effect associated with this medication? Select all that apply.",
+   "options": [
+    "Insomnia",
+    "Weight loss",
+    "Bradycardia",
+    "Constipation",
+    "Mild heat intolerance"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "Insomnia, weight loss, and mild heat intolerance are side effects of levothyroxine sodium. Bradycardia and constipation are not side effects associated with this medication, and rather are associated with hypothyroidism, which is the disorder that this medication is prescribed to treat.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0231_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has just reassessed the condition of a postoperative client who was admitted 1 hour ago to the surgical unit. The nurse plans to monitor which parameter most carefully during the next hour?",
+   "options": [
+    "Urinary output of 20 mL/hr",
+    "Temperature of 37.6° C (99.6° F)",
+    "Blood pressure of 100/70 mm Hg",
+    "Serous drainage on the surgical dressing"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Urine output would be maintained at a minimum of 30 mL/hr for an adult. An output of less than 30 mL for 2 consecutive hours needs to be reported to the surgeon. A temperature higher than 37.7° C (100° F) or lower than 36.1° C (97° F) and a falling systolic blood pressure, lower than 90 mm Hg, are usually considered reportable immediately. The client’s preoperative or baseline blood pressure is used to make informed postoperative comparisons. Moderate or light serous drainage from the surgical site is considered normal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0154_q13",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has a hemoglobin level of 10.8 g/dL (108 mmol/L). The nurse interprets that this result is most likely caused by which condition noted in the client’s history?",
+   "options": [
+    "Dehydration",
+    "Heart failure",
+    "Iron-deficiency anemia",
+    "Chronic obstructive pulmonary disease"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The normal hemoglobin level for an adult ranges from 12 to 18 g/dL (120 to 180 g/L). Iron-deficiency anemia can result in lower hemoglobin levels. Dehydration may increase the hemoglobin level by hemoconcentration. Heart failure and chronic obstructive pulmonary disease may increase the hemoglobin level as a result of the body’s need for more oxygen-carrying capacity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 154,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0103_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The registered nurse is planning the client assignments for the day. Which is the most appropriate assignment for an assistive personnel (AP)?",
+   "options": [
+    "A client requiring a colostomy irrigation",
+    "A client receiving continuous tube feedings",
+    "A client who requires urine specimen collections",
+    "A client with difficulty swallowing food and fluids"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse must determine the most appropriate assignment based on the skills of the staff member and the needs of the client. In this case, the most appropriate assignment for the AP would be to care for the client who requires urine specimen collections. The AP is skilled in this procedure. Colostomy irrigations and tube feedings are not performed by APs because these are invasive procedures. The client with difficulty swallowing food and fluids is at risk for aspiration.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0596_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting a session about the principles of first aid and is discussing the interv entions for a snakebite to an extremity. The nurse would inform those attending the session that the first priority intervention in the event of this occurrence is which action?",
+   "options": [
+    "Immobilize the affected extremity.",
+    "Remove jewelry and constricting clothing from the victim.",
+    "Place the extremity in a position so that it is below the level of the heart.",
+    "Move the victim to a safe area away from the snake and encourage the victim to rest."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In the event of a snakebite, the first priority is to move the victim to a safe area away from the snake and encourage the victim to rest to decrease venom circulation. Next, jewelry and constricting clothing are removed before swelling occurs. Immobilizing the extremity and maintaining the extremity below heart level would be done next; these actions limit the spread of the venom. The victim is kept warm and calm. Stimulants such as alcohol or caffeinated beverages are not given to the victim because these products may speed the absorption of the venom. The victim needs to be transported to an emergency facility as soon as possible.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0835_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "A client is wearing a continuous cardiac monitor, which begins to sound its alarm. The nurse sees no electrocardiographic complexes on the screen. Which is the priority nursing action?",
+   "options": [
+    "Call a code.",
+    "Check the client’s status.",
+    "Call the primary health care provider.",
+    "Document the lack of complexes."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Sudden loss of electrocardiographic complexes indicates ventricular asystole or possibly electrode displacement. Accurate assessment of the client is necessary to determine the cause and identify the appropriate intervention. The remaining options are secondary to client assessment. Test-Taking Strategy: Note the strategic word, priority. Use the steps of the nursing process. Always assess the client directly before taking any action related to equipment. The correct option is the only one that addresses assessment. Reference: Lewis, S., Harding, M., Kwong, J., Roberts, D., Hagler, D., & Reinisch, C. (2020). Medical-surgical nursing: Assessment and management of clinical problems. (11th ed.). St. Louis: Elsevier. p. 669.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p1051_q11",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse employed in a mental health clinic is greeted by a neighbor in a local grocery store. The neighbor says to the nurse, “How is Carol doing? Carol is my best friend and is seen at your clinic every week.” Which is the most appropriate nursing response?",
+   "options": [
+    "“I cannot discuss any client situation with you.”",
+    "“If you want to know about Carol, you need to ask Carol yourself.”",
+    "“Only because you’re worried about a friend, I’ll tell you that Carol is improving.”",
+    "“Being a friend, you know that Carol is having a difficult time and deserves privacy.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The nurse is required to maintain confidentiality regarding the client and the client’s care. Confidentiality is basic to the therapeutic relationship and is a client’s right. The most appropriate response to the neighbor is the statement of that responsibility in a direct, but polite manner. A blunt statement that does not acknowledge why the nurse cannot reveal client information may be taken as disrespectful and uncaring. The remaining options identify statements that do not maintain client confidentiality.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.8"
+  },
+  {
+   "id": "saunders_p1027_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The community health nurse is conducting a research study and is identifying clients in the community at risk for latex allergy. Which client population is most at risk for developing this type of allergy?",
+   "options": [
+    "Hairdressers",
+    "The homeless",
+    "Children in day care centers",
+    "Individuals living in a group home"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Individuals most at risk for developing a latex allergy include health care workers; individuals who work in the rubber industry; or those who have had multiple surgeries, have spina bifida, wear gloves frequently (such as food handlers, hairdressers, and auto mechanics), or are allergic to kiwis, bananas, pineapples, tropical fruits, grapes, avocados, potatoes, hazelnuts, or water chestnuts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1027,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.5"
+  },
+  {
+   "id": "saunders_p0857_q11",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Prior to administering a client’s daily dose of digoxin to treat heart failure, the nurse reviews the client’s laboratory data and notes the following results: serum calcium, 9.8 mg/dL (2.45 mmol/L); serum magnesium, 1.0 mEq/L (0.4 mmol/L); serum potassium, 4.1 mEq/L (4.1 mmol/L); serum creatinine, 0.9 mg/dL (79.5 mcmol/L). Which result would alert the nurse that the client is at risk for digoxin toxicity?",
+   "options": [
+    "Serum calcium level",
+    "Serum potassium level",
+    "Serum creatinine level",
+    "Serum magnesium level"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "An increased risk of toxicity exists in clients with hypercalcemia, hypokalemia, hypomagnesemia, hypothyroidism, and impaired renal function. The calcium, creatinine, and potassium levels are all within normal limits. The normal range for magnesium is 1.8–2.6 mEq/L (0.74–1.07 mmol/L), and the results in the laboratory data are reflective of hypomagnesemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0500_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "After a tonsillectomy, a child begins to vomit bright red blood. The nurse would take which initial action?",
+   "options": [
+    "Turn the child to the side.",
+    "Administer the prescribed antiemetic.",
+    "Maintain NPO (nothing by mouth) status.",
+    "Notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "After tonsillectomy, if bleeding occurs, the nurse immediately turns the child to the side to prevent aspiration and then notifies the PHCP. NPO status would be maintained, and an antiemetic may be prescribed; however, the initial nursing action would be to turn the child to the side. If continuous bleeding is suspected, the surgeon is notified immediately.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 500,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0383_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment on a client who has just been told that a pregnancy test is positive. Which assessment finding indicates that the client is at risk for preterm labor?",
+   "options": [
+    "The client is a 35-year-old primigravida.",
+    "The client has a history of cardiac disease.",
+    "The client’s hemoglobin level is 13.5 g/dL (135 mmol/L).",
+    "The client is a 20-year-old primigravida of average weight and height."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Preterm labor occurs after the 20th week but before the 37th week of gestation. Several factors are associated with preterm labor, including a history of medical conditions, present and past obstetrical problems, social and environmental factors, and substance abuse. Other risk factors include a multifetal pregnancy, which contributes to overdistention of the uterus; anemia, which decreases oxygen supply to the uterus; and age younger than 18 years or first pregnancy at age older than 40 years.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0518_q09",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is caring for an infant with bronchiolitis, and diagnostic tests have confirmed respiratory syncytial virus (RSV). On the basis of this finding, which is the most appropriate nursing action?",
+   "options": [
+    "Initiate strict enteric precautions.",
+    "Move the infant to a private room.",
+    "Leave the infant in the present room, because RSV is not contagious.",
+    "Inform the staff that using standard precautions is all that is necessary when caring for the child."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "RSV is a highly communicable disorder and is transmitted via droplets and direct contact with respiratory secretions. The use of contact, droplet, and standard precautions during care is necessary. Good handwashing technique and protection with gloves, gown, and a mask are needed to prevent transmission. An infant with RSV would be placed in a private room to prevent transmission. Enteric precautions are unnecessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 518,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0561_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A child who has undergone spinal fusion for scoliosis complains of abdominal discomfort and begins to have episodes of vomiting. On further assessment, the nurse notes abdominal distention. On the basis of these findings, the nurse would take which action?",
+   "options": [
+    "Administer an antiemetic.",
+    "Increase the intravenous fluids.",
+    "Place the child in a left lateral position.",
+    "Notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Scoliosis is a three-dimensional spinal deformity that usually involves lateral curvature, spinal rotation resulting in rib asymmetry, and hypokyphosis of the thorax. A complication after surgical treatment of scoliosis is superior mesenteric artery syndrome. This disorder is caused by mechanical changes in the position of the child’s abdominal contents, resulting from lengthening of the child’s body. The disorder results in a syndrome of emesis and abdominal distention similar to that which occurs with intestinal obstruction or paralytic ileus. Postoperative vomiting in children with body casts or children who have undergone spinal fusion warrants attention because of the possibility of superior mesenteric artery syndrome. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 561,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  }
+ ]
+}

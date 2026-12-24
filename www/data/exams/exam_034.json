@@ -1,0 +1,419 @@
+{
+ "id": "exam_034",
+ "title": "Saunders Practice Set 34",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0857_q14",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client receiving thrombolytic therapy with a continuous infusion of alteplase suddenly becomes extremely anxious and reports itching. The nurse hears stridor and notes generalized urticaria and hypotension. Which interventions would the nurse take? Select all that apply.",
+   "options": [
+    "Stop the infusion.",
+    "Raise the head of the bed.",
+    "Administer protamine sulfate.",
+    "Administer diphenhydramine.",
+    "Call for the Rapid Response Team (RRT)."
+   ],
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "The client is experiencing an anaphylactic reaction. Therefore, the priority action is to stop the infusion and notify the RRT. The client may be treated with antihistamines. Raising the head of the bed would not be helpful, as that may exacerbate the hypotension. Protamine sulfate is the antidote for heparin, so it is not useful for a client receiving alteplase.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0642_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is creating a plan of care for the client with multiple myeloma and includes which priority intervention in the plan?",
+   "options": [
+    "Encouraging fluids",
+    "Providing frequent oral care",
+    "Coughing and deep breathing",
+    "Monitoring the red blood cell count"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hypercalcemia caused by bone destruction is a priority concern in the client with multiple myeloma. The nurse would administer fluids in adequate amounts to maintain a urine output of 1.5 to 2 L/day; this requires about 3 L of fluid intake per day. The fluid is needed not only to dilute the calcium overload but also to prevent protein from precipitating in the renal tubules. Options 2, 3, and 4 may be components of the plan of care but are not the priority in this client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0737_q09",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "The nurse has taught the client with suspected gallbladder disease about an upcoming endoscopic retrograde cholangiopancreatography (ERCP) procedure. The nurse determines that the client needs further information if the client makes which statement?",
+   "options": [
+    "“I know I must sign the consent form.”",
+    "“I hope the throat spray keeps me from gagging.”",
+    "“I’m glad I don’t have to lie still for this procedure.”",
+    "“I’m glad some intravenous medication will be given to relax me.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client does have to lie still for ERCP, which takes about 1 hour to perform. The client also has to sign a consent form. Intravenous sedation is given to relax the client, and an anesthetic spray is used to help keep the client from gagging as the endoscope is passed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p1073_q07",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted to a medical nursing unit with a diagnosis of acute blindness after being involved in a hit-and-run accident. When diagnostic testing cannot identify any organic reason why this client cannot see, a mental health consult is prescribed. The nurse plans care based on which mental health condition?",
+   "options": [
+    "Psychosis",
+    "Repression",
+    "Conversion disorder",
+    "Dissociative disorder"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A conversion disorder is the alteration or loss of a physical function that cannot be explained by any known pathophysiological mechanism. A conversion disorder is thought to be an expression of a psychological need or conflict. In this situation, the client witnessed an accident that was so psychologically painful that the client became blind. Psychosis is a state in which a person’s mental capacity to recognize reality, communicate, and relate to others is impaired, interfering with the person’s ability to deal with life’s demands. Repression is a coping mechanism in which unacceptable feelings are kept out of awareness. A dissociative disorder is a disturbance or alteration in the normally integrative functions of identity, memory, or consciousness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0597_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client arriving at the emergency department has experienced frostbite to the right hand. Which finding would the nurse note on assessment of the client’s hand?",
+   "options": [
+    "A pink edematous hand",
+    "Fiery red skin with edema in the nail beds",
+    "Black fingertips surrounded by an erythematous rash",
+    "A white color to the skin, which is insensitive to touch"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Assessment findings in frostbite include a white or blue color; the skin will be hard, cold, and insensitive to touch. As thawing occurs, flushing of the skin, the development of blisters or blebs, or tissue edema appears. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 597,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0204_q11",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse working in the emergency department (ED) is assessing a client who recently returned from Nigeria and presented complaining of a fever at home, fatigue, muscle pain, and abdominal pain. Which action would the nurse take next?",
+   "options": [
+    "Check the client’s temperature.",
+    "Isolate the client in a private room.",
+    "Check a complete set of vital signs.",
+    "Contact the primary health care provider."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The nurse would suspect the potential for Ebola virus disease (EVD) because of the client’s recent travel to Nigeria. The nurse needs to consider the symptoms that the client is reporting, and clients who meet the exposure criteria need to be isolated in a private room before other treatment measures are taken. Exposure criteria include a fever reported at home or in the ED of 38.0°C (100.4°F) or headache, fatigue, weakness, muscle pain, vomiting, diarrhea, abdominal pain, or signs of bleeding. This client is reporting a fever and is showing other signs of EVD, and therefore needs to be isolated. After isolating the client, it would be acceptable to then collect further data and notify the primary health care provider and other state and local authorities of the client’s signs and symptoms.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 204,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0463_q10",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "Which specific nursing interventions are implemented in the care of a child with leukemia who is at risk for infection? Select all that apply.",
+   "options": [
+    "Maintain the child in a semiprivate room.",
+    "Reduce exposure to environmental organisms.",
+    "Use strict aseptic technique for all procedures.",
+    "Ensure that anyone entering the child’s room wears a mask.",
+    "Apply firm pressure to a needlestick area for at least 10 minutes."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "Leukemia is a malignant increase in the number of leukocytes, usually at an immature stage, in the bone marrow. It affects the bone marrow, causing anemia from decreased erythrocytes, infection from neutropenia, and bleeding from decreased platelet production (thrombocytopenia). A common complication of treatment for leukemia is overwhelming infection secondary to neutropenia. Measures to prevent infection include the use of a private room, strict aseptic technique, restriction of visitors and health care personnel with active infection, strict handwashing, ensuring that anyone entering the child’s room wears a mask, and reducing exposure to environmental organisms by eliminating raw fruits and vegetables from the diet and fresh flowers from the child’s room and by not leaving standing water in the child’s room. Applying firm pressure to a needlestick area for at least 10 minutes is a measure to prevent bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0606_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A burn client is receiving treatments of topical mafenide acetate to the site of injury. The nurse monitors the client, knowing that which finding indicates that a systemic effect has occurred?",
+   "options": [
+    "Hyperventilation",
+    "Elevated blood pressure",
+    "Local rash at the burn site",
+    "Local pain at the burn site"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Mafenide acetate is a carbonic anhydrase inhibitor and can suppress renal excretion of acid, thereby causing acidosis. Clients receiving this treatment should be monitored for signs of an acid-base imbalance (hyperventilation). If this occurs, the medication will probably be discontinued for 1 to 2 days. Options 3 and 4 describe local rather than systemic effects. An elevated blood pressure may be expected from the pain that occurs with a burn injury.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0296_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse assesses the vital signs of a 12-month-old infant with a respiratory infection and notes that the respiratory rate is 35 breaths per minute. On the basis of this finding, which action is most appropriate?",
+   "options": [
+    "Administer oxygen.",
+    "Document the findings.",
+    "Notify the pediatrician.",
+    "Reassess the respiratory rate in 15 minutes."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The normal respiratory rate in a 12-month-old infant is 20 to 40 breaths per minute. The normal apical heart rate is 90 to 130 beats per minute, and the average blood pressure is 90/56 mm Hg. The nurse would document the findings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "saunders_p0660_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing medication instructions to a client with breast cancer who is receiving cyclophosphamide. The nurse would tell the client to take which action?",
+   "options": [
+    "Take the medication with food.",
+    "Increase fluid intake to 2000 to 3000 mL daily.",
+    "Decrease sodium intake while taking the medication.",
+    "Increase potassium intake while taking the medication."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Hemorrhagic cystitis is an adverse effect that can occur with the use of cyclophosphamide. The client needs to be instructed to drink copious amounts of fluid during the administration of this medication. Clients also need to monitor urine output for hematuria. The medication needs to be taken on an empty stomach unless gastrointestinal upset occurs. Hyperkalemia can result from the use of the medication; therefore, the client would not be told to increase potassium intake. The client would not be instructed to alter sodium intake.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0642_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is admitted to the hospital with a suspected diagnosis of Hodgkin’s disease. Which assessment finding would the nurse expect to note specifically in the client?",
+   "options": [
+    "Fatigue",
+    "Weakness",
+    "Weight gain",
+    "Enlarged lymph nodes"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hodgkin’s disease is a chronic progressive neoplastic disorder of lymphoid tissue characterized by the painless enlargement of lymph nodes with progression to extralymphatic sites, such as the spleen and liver. Weight loss is most likely to be noted. Fatigue and weakness may occur but are not related specifically to the disease.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0104_q08",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse manager is discussing with the staff the facility’s protocol in the event of a tornado. Which instructions would the nurse manager include in the discussion? Select all that apply.",
+   "options": [
+    "Open doors to client rooms.",
+    "Move beds away from windows.",
+    "Close window shades and curtains.",
+    "Place blankets over clients who are confined to bed.",
+    "Relocate ambulatory clients from the hallways back into their rooms."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "In this weather event, the appropriate nursing actions focus on protecting clients from flying debris or glass. The nurse would close doors to each client’s room and move beds away from windows, and close window shades and curtains to protect clients, visitors, and staff from shattering glass and flying debris. Blankets need to be placed over clients confined to bed. Ambulatory clients need to be moved into the hallways from their rooms, away from windows.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 104,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.2"
+  },
+  {
+   "id": "saunders_p0125_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "On review of the clients’ medical records, the nurse determines that which client is at risk for fluid volume excess?",
+   "options": [
+    "The client taking diuretics who has tenting of the skin",
+    "The client with an ileostomy from a recent abdominal surgery",
+    "The client who requires intermittent gastrointestinal suctioning",
+    "The client with kidney disease that developed as a complication of diabetes mellitus"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A fluid volume excess is also known as overhydration or fluid overload and occurs when fluid intake or fluid retention exceeds the fluid needs of the body. The causes of fluid volume excess include decreased kidney function, heart failure, use of hypotonic fluids to replace isotonic fluid losses, excessive irrigation of wounds and body cavities, and excessive ingestion of sodium. Kidney disease is a complication of diabetes mellitus and as a result of the kidney disease, the elimination of fluid is affected and the client retains fluid. The client taking diuretics, the client with an ileostomy, and the client who requires gastrointestinal suctioning are at risk for fluid volume deficit.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1088_q04",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A hospitalized client with a history of alcohol use disorder tells the nurse: “I am leaving now. I must go. I do not want any more treatment. I have things that I have to do right away.” The client has not been discharged and is scheduled for an important diagnostic test to be performed in 1 hour. After the nurse discusses the client’s concerns with the client, the client dresses and begins to walk out of the hospital room. What action would the nurse take?",
+   "options": [
+    "Call the nursing supervisor.",
+    "Call security to block all exit areas.",
+    "Restrain the client until the primary health care provider (PHCP) can be reached.",
+    "Tell the client that the client cannot return to this hospital again if the client leaves now."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Most health care facilities have documents that the client is asked to sign relating to the client’s responsibilities when the client leaves against medical advice. The client would be asked to wait to speak to the PHCP before leaving and to sign the “against medical advice” document before leaving. If the client refuses to do so, the nurse cannot hold the client against the client’s will. Therefore, in this situation, the nurse would call the nursing supervisor. The nurse can be charged with false imprisonment if clients are made to believe wrongfully that they cannot leave the hospital. Restraining the client and calling security to block exits constitutes false imprisonment. All clients have a right to health care and cannot be told otherwise.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "saunders_p0435_q02",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A pregnant client is receiving magnesium sulfate for the management of preeclampsia. The nurse determines that the client is experiencing toxicity from the medication if which findings are noted on assessment? Select all that apply.",
+   "options": [
+    "Proteinuria of 3+",
+    "Respirations of 10 breaths per minute",
+    "Presence of deep tendon reflexes",
+    "Urine output of 20 mL in an hour",
+    "Serum magnesium level of 4 mEq/L (2 mmol/L)"
+   ],
+   "correct_indices": [
+    1,
+    3
+   ],
+   "rationale": "Magnesium toxicity can occur from magnesium sulfate therapy. Signs of magnesium sulfate toxicity relate to the central nervous system depressant effects of the medication and include respiratory depression, loss of deep tendon reflexes, and a sudden decline in fetal heart rate and client’s heart rate and blood pressure. Respiratory rate below 12 breaths per minute is a sign of toxicity. Urine output needs to be at least 25 to 30 mL per hour. Proteinuria of 3+ is an expected finding in a client with preeclampsia. Presence of deep tendon reflexes is a normal and expected finding. Therapeutic serum levels of magnesium are 4 to 7.5 mEq/L (2 to 3.75 mmol/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "id": "exam_087",
+ "title": "Saunders Practice Set 87",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0336_q08",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A pregnant client is seen for a regular prenatal visit and tells the nurse about experiencing irregular contractions. The nurse determines that the client is experiencing Braxton Hicks contractions. On the basis of this finding, which nursing action is appropriate?",
+   "options": [
+    "Contact the primary health care provider.",
+    "Instruct the client to maintain bed rest for the remainder of the pregnancy.",
+    "Inform the client that these contractions are common and may occur throughout the pregnancy.",
+    "Call the maternity unit and inform them that the client will be admitted in a preterm labor condition."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Braxton Hicks contractions are irregular, painless contractions that may occur intermittently throughout pregnancy. Because Braxton Hicks contractions may occur and are normal in some pregnant individuals during pregnancy, there is no reason to notify the primary health care provider. This client is not in preterm labor; therefore, the client does not need to be placed on bed rest or be admitted to the hospital to be monitored.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0835_q10",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is having frequent premature ventricular contractions. The nurse would place priority on assessment of which information?",
+   "options": [
+    "Causative factors, such as caffeine",
+    "Sensation of fluttering or palpitations",
+    "Blood pressure and oxygen saturation",
+    "Precipitating factors, such as infection"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Premature ventricular contractions can cause hemodynamic compromise. Therefore, the priority is to monitor the blood pressure and oxygen saturation. The shortened ventricular filling time can lead to decreased cardiac output. The client may be asymptomatic or may feel palpitations. Premature ventricular contractions can be caused by cardiac disorders; states of hypoxemia; any number of physiological stressors, such as infection, illness, surgery, or trauma; and intake of caffeine, nicotine, or alcohol.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "saunders_p0891_q13",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing a client’s record and notes that the primary health care provider has documented that the client has chronic kidney disease. On review of the laboratory results, the nurse most likely would expect to note which finding?",
+   "options": [
+    "Elevated creatinine level",
+    "Decreased hemoglobin level",
+    "Decreased red blood cell count",
+    "Increased number of white blood cells in the urine"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The creatinine level is the most specific laboratory test to determine renal function. The creatinine level increases when at least 50% of renal function is lost. A decreased hemoglobin level and red blood cell count are associated with anemia or blood loss and not specifically with decreased renal function. Increased white blood cells in the urine are noted with urinary tract infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0774_q14",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is taking the history of a client with occupational lung disease (silicosis). The nurse would ask the client whether the client wears which item during periods of exposure to silica particles?",
+   "options": [
+    "Mask",
+    "Gown",
+    "Gloves",
+    "Eye protection"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Silicosis results from chronic, excessive inhalation of particles of free crystalline silica dust. The client needs to wear a mask to limit inhalation of this substance, which can cause restrictive lung disease after years of exposure. Options 2, 3, and 4 are not necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p1050_q01",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a diagnosis of depression who has attempted suicide says to the nurse, “I should have died. I’ve always been a failure. Nothing ever goes right for me.” Which therapeutic response would the nurse make?",
+   "options": [
+    "“You have everything to live for.”",
+    "“Why do you see yourself as a failure?”",
+    "“Feeling like this is all part of being depressed.”",
+    "“It sounds as if you’ve been feeling like a failure for a while.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Responding to the feelings expressed by a client is an effective therapeutic communication technique. The correct option is an example of the use of restating. The remaining options block communication because they minimize the client’s experience and do not facilitate exploration of the client’s expressed feelings. In addition, use of the word why is nontherapeutic because clients frequently interpret why questions as accusations. Why questions can cause resentment, insecurity and mistrust.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1050,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0737_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client has developed hepatitis A after eating contaminated oysters. The nurse assesses the client for which expected assessment finding?",
+   "options": [
+    "Malaise",
+    "Dark stools",
+    "Weight gain",
+    "Left upper quadrant discomfort"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hepatitis causes gastrointestinal symptoms such as anorexia, nausea, right upper quadrant discomfort, and weight loss. Fatigue and malaise are common. Stools will be light- or clay-colored if conjugated bilirubin is unable to flow out of the liver because of inflammation or obstruction of the bile ducts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0084_q07",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has made an error in documentation of the dose administered of an opioid pain medication in the client’s record. The nurse draws 1 mg from the vial and another registered nurse (RN) witnesses wasting of the remaining 1 mg. When scanning the medication, the nurse entered into the medication administration record (MAR) that 2 mg of hydromorphone was administered instead of the actual dose administered, which was 1 mg. The nurse would take which action(s) to correct the error in the MAR? Select all that apply.",
+   "options": [
+    "Complete and file an occurrence report.",
+    "Right-click on the entry and modify it to reflect the correct information.",
+    "Document the correct information and end with the nurse’s signature and title.",
+    "Obtain a cosignature from the RN who witnessed the waste of the remaining 1 mg.",
+    "Document in a nurse’s note in the client’s record detailing the corrected information."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "rationale": "Electronic health records (EHR) will have a timestamp that indicates an amendment has been entered. If the nurse makes an error in the MAR, the nurse would follow agency policies to correct the error. In the MAR, the nurse can click on the entry (usually right-click) and modify it to reflect the corrected information. Since this is an opioid medication, the nurse would obtain a cosignature from the RN who witnessed the wasting of the excess medication to validate that 1 mg, rather than 2 mg, was given. A nurse’s note needs to detail the event and the corrections made, and the nurse’s name and title will be stamped on the entry in the EHR. An occurrence report is not necessary in this situation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "1.13"
+  },
+  {
+   "id": "saunders_p0643_q11",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who has been receiving radiation therapy for bladder cancer states to the nurse, “I feel like I am urinating through my vagina.” The nurse interprets that the client may be experiencing which condition?",
+   "options": [
+    "Rupture of the bladder",
+    "The development of a vesicovaginal fistula",
+    "Extreme stress caused by the diagnosis of cancer",
+    "Altered perineal sensation as a side effect of radiation therapy"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A vesicovaginal fistula is a genital fistula that occurs between the bladder and vagina. The fistula is an abnormal opening between these two body parts; if this occurs, the client may experience drainage of urine through the vagina. The client’s complaint is not associated with options 1, 3, or 4.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0084_q09",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "A nursing instructor delivers a lecture to nursing students regarding the issue of clients’ rights and asks a nursing student to identify a situation that represents an example of invasion of client privacy. Which situation, if identified by the student, indicates an understanding of a violation of this client right?",
+   "options": [
+    "Performing a procedure without consent",
+    "Threatening to give a client a medication",
+    "Telling the client that they cannot leave the hospital",
+    "Observing care provided to the client without the client’s permission"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Invasion of privacy occurs with unreasonable intrusion into an individual’s private affairs. Performing a procedure without consent is an example of battery. Threatening to give a client a medication constitutes assault. Telling the client that the client cannot leave the hospital constitutes false imprisonment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.8"
+  },
+  {
+   "id": "saunders_p0575_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A birthing parent with human immunodeficiency virus (HIV) infection brings a 10-month-old infant to the clinic for a routine checkup. The pediatrician has documented that the infant is asymptomatic for HIV infection. After the checkup the parent tells the nurse about being so pleased that the infant will not get HIV infection. The nurse would make which most appropriate response to the parent?",
+   "options": [
+    "“I am so pleased also that everything has turned out fine.”",
+    "“Because symptoms have not developed, it is unlikely that your infant will develop HIV infection.”",
+    "“Everything looks great, but be sure to return with your infant next month for the scheduled visit.”",
+    "“Most children infected with HIV develop symptoms within the first 9 months of life, and some become symptomatic sometime before they are 3 years old.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Acquired immunodeficiency syndrome (AIDS) is caused by HIV infection and characterized by generalized dysfunction of the immune system. Most children infected with HIV develop symptoms within the first 9 months of life. The remaining infected children become symptomatic sometime before age 3 years. With their immature immune systems, children have a much shorter incubation period than adults. Options 1, 2, and 3 are incorrect. Additionally, these options offer false reassurance.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0246_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse in a long-term care facility is observing a nursing student provide foot care to a client with diabetes mellitus. Which action by the nursing student would indicate a need for further teaching?",
+   "options": [
+    "The nursing student tells the client to avoid soaking the feet.",
+    "The nursing student dries the feet thoroughly, including in between the toes.",
+    "The nursing student advises the client to consult the physician or a podiatrist regarding nail trimming.",
+    "The nursing student applies lotion to the dorsal and plantar surfaces of the feet and in between the toes."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients with diabetes mellitus are at an increased risk for impaired skin integrity related to peripheral neuropathy or vascular insufficiency. The feet are at an increased risk for the development of wounds and some clients may be unable to thoroughly inspect the feet regularly due to impaired mobility or other impairments. Meticulous foot care is necessary to prevent complications. The client’s feet would not be soaked to prevent maceration, or skin softening, as this increases the risk of infection. Regarding nail trimming, a podiatrist or a physician’s order may be necessary to trim the nails, as a client with diabetes mellitus is at increased risk for infection if the skin were to be accidentally cut. The feet need to be dried thoroughly, with special attention given to the areas between the toes, as skin breakdown or ulcers can go undetected in this area. Lotion needs to be applied to the dorsal and plantar surfaces of the foot. However, it would not be applied between the toes as this area needs to be kept dry. Therefore, option 4 is the action by the nursing student that requires a need for further teaching.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 246,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0421_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse in a neonatal intensive care unit (NICU) receives a telephone call to prepare for the admission of a newborn with Apgar scores of 1 and 4, born at 41 weeks’ gestation. In planning for admission of this newborn, what is the nurse’s highest priority?",
+   "options": [
+    "Turn on the apnea and cardiorespiratory monitors.",
+    "Connect the resuscitation bag to the oxygen outlet.",
+    "Set up the intravenous line with 5% dextrose in water.",
+    "Set the radiant warmer control temperature at 36.5° C (97.6° F)."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The highest priority on admission to the nursery for a newborn with a low Apgar score is the airway, which would involve preparing respiratory resuscitation equipment and oxygen. The remaining options are also important, although they are of lower priority. The newborn would be placed on an apnea and cardiorespiratory monitor. Setting up an intravenous line with 5% dextrose in water would provide circulatory support. The radiant warmer would provide an external heat source, which is necessary to prevent further respiratory distress.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 421,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0166_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting a dietary assessment on a client who is on a vegan diet. The nurse plans to provide dietary teaching and would focus on foods high in which vitamin that may be lacking in a vegan diet?",
+   "options": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin E"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vegans do not consume any animal products. Vitamin B12 is found in animal products and therefore would most likely be lacking in a vegan diet. Vitamins A, C, and E are found in fresh fruits and vegetables, which are consumed in a vegan diet.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 166,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0979_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is caring for a client with cancer. Morphine has been prescribed for the client. Specific to this medication, which intervention would the nurse include in the plan of care while the client is taking this medication?",
+   "options": [
+    "Monitor radial pulse.",
+    "Monitor bowel activity.",
+    "Monitor apical heart rate.",
+    "Monitor peripheral pulses."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "While the client is taking morphine, the nurse would monitor vital signs and assess for hypotension and respiratory depression. The nurse would monitor respiratory status and initiate deep breathing and coughing exercises. In addition, the nurse monitors the effectiveness of the pain medication. The nurse also would increase fluid intake, palpate the bladder for urinary retention, auscultate bowel sounds, and monitor the pattern of daily bowel activity and stool consistency, because the medication causes constipation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.8"
+  },
+  {
+   "id": "saunders_p0751_q11",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse determines that the client needs further instruction on cimetidine if which statements were made? Select all that apply.",
+   "options": [
+    "“I will take the cimetidine with my meals.”",
+    "“I’ll know the medication is working if my diarrhea stops.”",
+    "“My episodes of heartburn will decrease if the medication is effective.”",
+    "“Taking the cimetidine with an antacid will increase its effectiveness.”",
+    "“I will notify my doctor if I become depressed or anxious.”",
+    "“Some of my blood levels will need to be monitored closely since I also take warfarin for atrial fibrillation.”"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "Cimetidine, a histamine (H2)-receptor antagonist, helps alleviate the symptom of heartburn, not diarrhea. Because cimetidine crosses the blood–brain barrier, central nervous system side and adverse effects, such as mental confusion, agitation, depression, and anxiety, can occur. Food reduces the rate of absorption, so if cimetidine is taken with meals, absorption will be slowed. Antacids decrease the absorption of cimetidine and need to be taken at least 1 hour apart. If cimetidine is concomitantly administered with warfarin therapy, warfarin doses may need to be reduced, so prothrombin and international normalized ratio results must be followed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "6.6"
+  }
+ ]
+}

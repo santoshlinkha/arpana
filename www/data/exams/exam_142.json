@@ -1,0 +1,492 @@
+{
+ "id": "exam_142",
+ "title": "Study PDF Practice Set 20",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0259_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "COPD and polycythemia",
+   "stem": "A nurse is caring for a client with severe chronic obstructive pulmonary disease. Which laboratory result does the nurse anticipate?",
+   "options": [
+    "An elevated red blood cell count called polycythemia.",
+    "Neutropenia from chronic lung disease.",
+    "Thrombocytopenia related to COPD.",
+    "Anemia caused by decreased red blood cell production."
+   ],
+   "rationale": "The correct answer is an elevated red blood cell count called polycythemia because chronic hypoxemia in severe COPD stimulates increased RBC production. Anemia, neutropenia, and thrombocytopenia are not expected in COPD according to the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 263
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "studypdf_guide_0515_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pyloric stenosis presentation",
+   "stem": "An infant has vomiting after feedings that travels several feet, remains nonbilious, and is hungry immediately afterward. What condition is most consistent with these findings?",
+   "options": [
+    "Hirschsprung disease",
+    "Physiologic anorexia",
+    "Pyloric stenosis",
+    "Cystic fibrosis"
+   ],
+   "rationale": "The key is correct because postprandial projectile vomiting followed by persistent hunger is a classic feature of pyloric stenosis. Physiologic anorexia, Hirschsprung disease, and cystic fibrosis do not match this presentation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 517
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:51:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0478_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Kawasaki disease",
+   "stem": "A child is receiving IV gamma globulin for Kawasaki disease. Which symptoms should the nurse monitor for as signs of fluid overload and heart failure? Select all that apply.",
+   "options": [
+    "Tachycardia.",
+    "Decreased urinary output.",
+    "Additional heart sounds.",
+    "Difficulty breathing.",
+    "Increased appetite."
+   ],
+   "rationale": "IV gamma globulin creates high plasma oncotic pressure, and signs of fluid overload and pulmonary edema can develop if given in large quantities. The child should be monitored for decreased urinary output, additional heart sounds, tachycardia, and difficulty breathing. Increased appetite is not listed as a sign of fluid overload or heart failure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 484
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:19"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0158_q1",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Heart failure home management",
+   "stem": "A nurse is teaching a client with chronic heart failure about preventing fluid retention. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Avoid nonsteroidal anti-inflammatory drugs",
+    "Take diuretic medication in the morning",
+    "Skip weights when symptoms are absent",
+    "Limit foods high in sodium",
+    "Record daily weight at a consistent time",
+    "Take the diuretic in the evening"
+   ],
+   "rationale": "NSAIDs promote sodium and fluid retention, so they should be avoided. Consistent daily weights help identify fluid retention, sodium restriction limits excess intake, and morning diuretics reduce nighttime urination. Evening dosing causes nocturia, and weights must continue when symptoms are absent.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 158
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0008_q4",
+   "type": "ordered_response",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Postmortem care sequence",
+   "stem": "Place the following postmortem actions in the order presented for initial care.",
+   "options": [
+    "Gently close the client's eyes",
+    "Wash the body and change the linens",
+    "Maintain the precautions that were in place at death",
+    "Remove tubes and dressings according to policy"
+   ],
+   "rationale": "The initial sequence is to maintain precautions, close the eyes, remove tubes and dressings according to policy, and then straighten and wash the body and change linens. These are listed in that order in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 12
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "test_plan_topic": "5.6",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0191_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "thyroidectomy symptom priority",
+   "stem": "After thyroidectomy, which assessment finding is most specific for impending airway obstruction?",
+   "options": [
+    "Irregular heart rate",
+    "Low oxygen saturation",
+    "Stridor",
+    "Elevated blood pressure"
+   ],
+   "rationale": "Noisy breathing such as stridor is more specific for airway obstruction in a thyroidectomy client than low oxygen saturation, which is common after many surgeries. Elevated blood pressure and irregular heart rate are less serious than stridor.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 191
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:41:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_guide_0857_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "IV potassium infusion discomfort",
+   "stem": "A client reports burning discomfort shortly after beginning an IV potassium infusion. What is the nurse's priority action?",
+   "options": [
+    "Administer potassium intramuscularly",
+    "Increase the infusion rate",
+    "Stop the infusion only if potassium is normal",
+    "Slow the infusion rate"
+   ],
+   "rationale": "For burning shortly after infusion initiation, slowing the rate is the priority because potassium irritates the vein and the rate change can relieve discomfort. Increasing the rate worsens irritation, and intramuscular administration is never appropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 863
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "studypdf_guide_0347_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Autonomic dysreflexia causes",
+   "stem": "A client with a spinal cord injury develops autonomic dysreflexia. Which condition is the most common trigger?",
+   "options": [
+    "Bladder distention",
+    "Mild dehydration",
+    "Acute hunger",
+    "Muscle cramping"
+   ],
+   "rationale": "Bladder irritation from distention is the most common autonomic dysreflexia trigger. The other options are not identified as common causes in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 347
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0415_q2",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Stress incontinence",
+   "stem": "A nurse is developing a care plan for a client newly diagnosed with stress incontinence. Which intervention is the highest priority?",
+   "options": [
+    "Teach pelvic floor exercises",
+    "Instruct the client to eliminate caffeine and alcohol",
+    "Implement bladder training to prevent skin breakdown and urinary tract infections",
+    "Fit the client for a pessary"
+   ],
+   "rationale": "The highest priority for a newly diagnosed client with stress incontinence is preventing skin breakdown and urinary tract infections through bladder training. Pelvic floor exercises are essential but are not the priority, bladder irritants should be eliminated but are not the priority, and pessaries are considered when conservative measures fail.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 417
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "studypdf_guide_0325_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Gout prevention",
+   "stem": "Which dietary choice is best for a client trying to prevent future gout attacks?",
+   "options": [
+    "Choose low-fat dairy and limit alcohol",
+    "Drink beer to improve uric acid control",
+    "Increase organ meat intake",
+    "Avoid all protein and increase dietary fat"
+   ],
+   "rationale": "Low-fat dairy provides protein with an associated lower gout risk, and limiting alcohol lowers attack risk. Organ meats, beer, and avoiding all protein are not supported as protective choices.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 328
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "3.7"
+  },
+  {
+   "id": "studypdf_guide_0800_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Metoclopramide adverse effects",
+   "stem": "A client receiving metoclopramide develops uncontrollable lip-smacking motions. What should the nurse do?",
+   "options": [
+    "Encourage the client to continue the medication.",
+    "Question administration of the medication.",
+    "Teach that the motion is always painless.",
+    "Recommend using the medication with every meal."
+   ],
+   "rationale": "Lip-smacking can indicate tardive dyskinesia, a movement disorder associated with metoclopramide. The nurse should question further administration in a client experiencing movement alterations. Continuing the medication may worsen the situation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 802
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0248_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Tumor lysis syndrome findings",
+   "stem": "A nurse reviews laboratory results for a client with tumor lysis syndrome. Which findings should the nurse identify as potential consequences of this condition? Select all that apply.",
+   "options": [
+    "Tetany",
+    "Unilateral leg redness",
+    "Hyperkalemia",
+    "Acute kidney injury",
+    "Lethal dysrhythmias"
+   ],
+   "rationale": "Tumor lysis syndrome can cause hyperkalemia, acute kidney injury from uric acid crystals, hypocalcemia with tetany, and hyperphosphatemia-related kidney injury or dysrhythmias. Unilateral leg redness is associated with thrombosis risk in polycythemia vera, not tumor lysis syndrome.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 250
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0707_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Neonatal abstinence syndrome interventions",
+   "stem": "A nurse is caring for a newborn with neonatal abstinence syndrome. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Swaddle the newborn snugly with arms flexed.",
+    "Place the newborn in a quiet, dim-lit area.",
+    "Encourage frequent handling and play to stimulate the newborn.",
+    "Use hand mittens and barrier skin protection on knees, elbows, and heels.",
+    "Place the newborn on the right side after feeding."
+   ],
+   "rationale": "Reducing stimulation, swaddling snugly with arms flexed, right-side positioning after feeding, and protecting skin are all appropriate for a hypersensitive newborn withdrawing from opioids. Frequent handling and play increase stimulation and should be avoided.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 709
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0259_q2",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "analyze_cues",
+   "topic": "Iron deficiency anemia",
+   "stem": "A nurse is teaching a client with iron-deficiency anemia about dietary choices. Which statement by the client indicates understanding of the teaching?",
+   "options": [
+    "I will drink coffee with my meals to improve iron absorption.",
+    "I will eat citrus fruits with my iron-rich meals to help absorption.",
+    "I will drink tea with my iron-rich foods to enhance absorption.",
+    "I will avoid vitamin C foods because they block iron absorption."
+   ],
+   "rationale": "The correct statement shows the client understands that vitamin C foods such as citrus fruits enhance iron absorption when eaten with iron-rich foods. Coffee and tea interfere with absorption, and vitamin C does not block iron absorption.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 262
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0561_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Compartment syndrome warning signs",
+   "stem": "A child with a cast reports pain that is worsening despite elevation, analgesic use, and ice. Which finding further supports compartment syndrome?",
+   "options": [
+    "Expected itching under the cast",
+    "Some swelling only",
+    "A cast that feels loose",
+    "Tingling and numbness"
+   ],
+   "rationale": "Worsening pain and tingling are early compartment syndrome signs associated with muscle and nerve ischemia. Itching and swelling alone are expected cast findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 562
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  }
+ ]
+}

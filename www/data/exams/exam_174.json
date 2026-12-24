@@ -1,0 +1,353 @@
+{
+ "id": "exam_174",
+ "title": "Study PDF Practice Set 52",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0022_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Tiotropium administration",
+   "stem": "A client receives a tiotropium capsule-inhaler prescription for COPD. What should the nurse emphasize before the first dose?",
+   "options": [
+    "Skip the inhaler button because the powder disperses automatically",
+    "Swallow the capsule like an oral medication",
+    "Use a short-acting bronchodilator by swallowing it",
+    "Place the capsule in the HandiHaler and press the button"
+   ],
+   "rationale": "The capsule must remain in the HandiHaler, and pressing the device button punctures it so the powder can disperse during inhalation. The capsule should not be swallowed. Skipping the button or replacing tiotropium with an oral short-acting bronchodilator does not provide the described administration.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 26
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0796_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Metformin hypoglycemia risk",
+   "stem": "A nurse teaches a client about metformin for type 2 diabetes. Which statement best describes the hypoglycemia risk with this medication?",
+   "options": [
+    "Hypoglycemia occurs only when the client skips meals.",
+    "Hypoglycemia is common and requires carrying glucose tablets at all times.",
+    "The risk is highest during the peak effect two to five hours after dosing.",
+    "The risk of hypoglycemia is minimal because it does not stimulate insulin secretion."
+   ],
+   "rationale": "Metformin does not stimulate insulin secretion by the pancreas, so the risk of hypoglycemia is minimal. Skipping meals may lower blood glucose but metformin would not cause further hypoglycemia. It is not a short-acting insulin with a two- to five-hour peak.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 797
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "studypdf_guide_0449_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "modified Allen's test interpretation",
+   "stem": "A nurse performs a modified Allen's test before an arterial blood gas draw. After releasing pressure on the ulnar artery, the client's palm remains white. What is the correct interpretation?",
+   "options": [
+    "The radial artery is occluded and should not be used.",
+    "The ulnar artery is patent and the radial site is safe.",
+    "The ulnar artery is not patent and an alternate site is needed.",
+    "The test should be repeated immediately on the same hand."
+   ],
+   "rationale": "A palm that does not turn pink within 15 seconds indicates a negative Allen's test and inadequate ulnar collateral circulation, so an alternate site such as the brachial or femoral artery must be used. A pink palm would indicate a positive test and a safe radial site.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 454
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0096_q3",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "clean catch urine collection female",
+   "stem": "A nurse is instructing a female client on clean catch urine specimen collection. Which actions should the client perform? Select all that apply.",
+   "options": [
+    "Collect thirty to sixty milliliters of urine",
+    "Cleanse the vulva from front to back",
+    "Replace the sterile cap without contaminating it",
+    "Use a new towelette with each wipe",
+    "Collect the first part of the urinary stream",
+    "Hold the labia apart with the dominant hand"
+   ],
+   "rationale": "The client should cleanse the vulva front to back using a new towelette with each wipe to prevent contamination. The client should collect thirty to sixty milliliters of urine after initiating the stream to flush microorganisms. The sterile cap should be replaced without contaminating it. The first part of the stream should be passed before collection, not collected. The labia should be spread with the nondominant hand so the dominant hand can hold the cup.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 97
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.3",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0730_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Persecutory delusions",
+   "stem": "A client with persecutory delusions tells the nurse, \"Someone is trying to poison my food.\" Which response is most therapeutic?",
+   "options": [
+    "Tell me exactly who you think is poisoning your food.",
+    "I understand that it is frightening to believe someone is trying to poison you.",
+    "Your medication will stop these thoughts if you take it regularly.",
+    "That is not true; no one is trying to poison you."
+   ],
+   "rationale": "Focusing on the client's feelings shows empathy and supports the nurse-client relationship. Arguing, exploring the delusion's meaning, or giving logical explanations can increase fixation on the delusion and damage trust.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 730
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "studypdf_guide_0047_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Romberg test findings",
+   "stem": "During a Romberg test, a client loses balance after closing the eyes. What does this finding indicate?",
+   "options": [
+    "Improved proprioception",
+    "Normal balance",
+    "Cerebellar ataxia",
+    "Sensory ataxia"
+   ],
+   "rationale": "Loss of balance during the eyes-closed portion is a positive Romberg sign. It indicates sensory rather than cerebellar ataxia. Improved proprioception and normal balance would not produce loss of balance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 51
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "studypdf_guide_0014_q3",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Communicating with a client who has Alzheimer disease",
+   "stem": "A client with Alzheimer disease has trouble finding words during conversation. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Turn off the television to reduce distractions",
+    "Face the client and use simple statements",
+    "Speak loudly so the client can understand",
+    "Stand behind the client while speaking",
+    "Ask simple, direct questions",
+    "Ask a series of open-ended questions"
+   ],
+   "rationale": "Facing the client, using simple statements and questions, and reducing background noise all support communication. Open-ended questions may confuse, loud speech does not improve understanding, and standing behind the client blocks the view of the speaker's face.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 16
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:27:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "studypdf_guide_0889_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Transgender Client Communication",
+   "stem": "A nurse is admitting a transgender client. Which action best establishes trust and determines the client's gender identity?",
+   "options": [
+    "Assign a room based on the client's physical appearance",
+    "Ask open-ended questions that allow the client to explain their identity in their own words",
+    "Ask family members how the client identifies",
+    "Review the client's legal documents to confirm gender"
+   ],
+   "rationale": "Asking open-ended questions allows the client to explain their gender identity in their own words and helps establish trust. Reviewing legal documents, assigning rooms based on appearance, or asking family members may violate the client's identity and damage trust.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 889
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:14"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "studypdf_guide_0500_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Shaken Baby Syndrome",
+   "stem": "A nurse assesses a four-month-old infant brought to the clinic. Which finding is most consistent with shaken baby syndrome?",
+   "options": [
+    "Warm, dry skin and normal alertness",
+    "Inconsolable crying and lethargy",
+    "Clear history of a fall from the couch",
+    "Large bruises on the back and legs"
+   ],
+   "rationale": "Inconsolable crying and lethargy are vague, nonspecific clinical findings associated with shaken baby syndrome. Large bruises are not typical, caregivers usually do not report trauma, and normal alertness does not fit the presentation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 500
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "studypdf_guide_0177_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Aortic Stenosis",
+   "stem": "A nurse assesses a client with aortic stenosis who is sixty-five years old. Which assessment finding is expected?",
+   "options": [
+    "Increased ejection fraction with exertion",
+    "Absent murmur on cardiac auscultation",
+    "Widened pulse pressure and bounding peripheral pulses",
+    "Narrowed pulse pressure and weak, thready peripheral pulses"
+   ],
+   "rationale": "Aortic stenosis decreases the fraction of blood ejected from the left ventricle, causing a narrowed pulse pressure and weak, thready peripheral pulses. Widened pulse pressure and bounding pulses are not expected, ejection fraction decreases rather than increases, and a loud ejection systolic murmur is typically present.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 177
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0400_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "COPD oxygen caution",
+   "stem": "A client with COPD has an elevated carbon dioxide level and is becoming lethargic and confused. The nurse prepares to initiate BIPAP. Which action should the nurse avoid while awaiting the BIPAP machine?",
+   "options": [
+    "Placing the client in Fowler's position",
+    "Notifying the health care provider",
+    "Monitoring respiratory rate and depth",
+    "Increasing the oxygen flow rate"
+   ],
+   "rationale": "In a client with COPD and elevated CO2, increasing the oxygen level could cause further CO2 retention and worsen respiratory failure, so this action should be avoided. Fowler's position promotes oxygenation and is appropriate. Monitoring respiratory status is essential, and notifying the provider supports timely care. BIPAP is the priority intervention for expelling CO2 and providing positive pressure ventilation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 402
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.4"
+  }
+ ]
+}

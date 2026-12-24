@@ -1,0 +1,540 @@
+{
+ "id": "exam_114",
+ "title": "Web Practice Set 14",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_60fd4edd11fbfe",
+   "type": "single_choice",
+   "stem": "A solution of Dextrose 50% (D50) provides 3.4 kcal/gram of dextrose. How many calories are in 500 ml of D50?",
+   "options": [
+    "850 kcal",
+    "250 kcal",
+    "1700 kcal",
+    "500 kcal"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "D50 means 50g dextrose per 100ml. So 500ml contains $5 \\times 50 = 250\\text{g} dextrose. Calories = 250\\text{g} \\times 3.4\\text{ kcal/g} = 850\\text{ kcal}$. Note: Hydrous dextrose is 3.4 kcal/g.",
+   "topic": "HOSA Nutrition: Calculation - Calories",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:47",
+    "original_correct_text": "850 kcal",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "web_samkarya_427c4763433497",
+   "type": "single_choice",
+   "stem": "A burn patient requires 2.0 g/kg of protein. If they weigh 165 lbs, approximately how many grams of protein should they consume daily?",
+   "options": [
+    "75 g",
+    "150 g",
+    "110 g",
+    "330 g"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "First convert lbs to kg: $165 / 2.2 = 75 \\text{ kg}. Then multiply by requirement: 75 \\text{ kg} \\times 2.0 \\text{ g/kg} = 150 \\text{ g}$.",
+   "topic": "HOSA Nutrition: Calculation - Protein",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:48",
+    "original_correct_text": "150 g",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_cc8cd2045dbdd1",
+   "type": "single_choice",
+   "stem": "A 28-year-old pregnant woman visits the clinic for her first prenatal checkup. Her pre-pregnancy BMI was calculated to be 22.5. Based on the Institute of Medicine (IOM) guidelines, what is the recommended range for her total weight gain during pregnancy?",
+   "options": [
+    "11-20 lbs (5-9 kg)",
+    "28-40 lbs (12.5-18 kg)",
+    "15-25 lbs (7-11.5 kg)",
+    "25-35 lbs (11.5-16 kg)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A BMI of 22.5 falls within the Normal weight category (18.5-24.9). The IOM recommendation for normal-weight women is to gain 25-35 lbs.",
+   "topic": "HOSA Nutrition: Maternal Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:1",
+    "original_correct_text": "25-35 lbs (11.5-16 kg)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_243818d418f81b",
+   "type": "single_choice",
+   "stem": "Which micronutrient is critical for women of childbearing age to consume prior to conception to prevent neural tube defects such as spina bifida?",
+   "options": [
+    "Vitamin D",
+    "Iron",
+    "Calcium",
+    "Folate (Vitamin B9)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Folate (or folic acid) is essential for DNA synthesis and neural tube closure, which occurs in the first few weeks of pregnancy, often before a woman knows she is pregnant.",
+   "topic": "HOSA Nutrition: Maternal Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:2",
+    "original_correct_text": "Folate (Vitamin B9)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_cb6548564eb28b",
+   "type": "single_choice",
+   "stem": "During the second and third trimesters of pregnancy, the maternal energy requirement increases to support fetal growth. Approximately how many additional calories per day are recommended during the second trimester?",
+   "options": [
+    "600 kcal",
+    "340 kcal",
+    "450 kcal",
+    "0 kcal"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Standard guidelines recommend an additional ~340 kcal/day in the second trimester and ~450 kcal/day in the third trimester. The first trimester requires no additional calories.",
+   "topic": "HOSA Nutrition: Maternal Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:3",
+    "original_correct_text": "340 kcal",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_8be348049f74eb",
+   "type": "single_choice",
+   "stem": "A pregnant patient reports craving and eating non-food substances such as clay, cornstarch, and ice. This behavior is most indicative of which condition?",
+   "options": [
+    "Hyperemesis gravidarum",
+    "Gestational diabetes",
+    "Pica",
+    "Anorexia nervosa"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Pica is the craving for non-food substances and is often associated with iron deficiency anemia during pregnancy.",
+   "topic": "HOSA Nutrition: Maternal Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:4",
+    "original_correct_text": "Pica",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_06783c37007c71",
+   "type": "single_choice",
+   "stem": "Which hormone is primarily responsible for the production of breast milk in the alveolar cells?",
+   "options": [
+    "Prolactin",
+    "Oxytocin",
+    "Estrogen",
+    "Progesterone"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Prolactin stimulates milk production. Oxytocin is responsible for the 'let-down' reflex (milk ejection).",
+   "topic": "HOSA Nutrition: Maternal Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:5",
+    "original_correct_text": "Prolactin",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_3b33fe4f3dbce8",
+   "type": "single_choice",
+   "stem": "A 32-year-old pregnant woman is diagnosed with gestational diabetes. Which dietary modification is most appropriate to help manage her blood glucose levels?",
+   "options": [
+    "Increasing saturated fat intake to replace carbohydrates",
+    "Eliminating all carbohydrates from the diet",
+    "Consuming complex carbohydrates distributed evenly throughout the day",
+    "Skipping breakfast to lower morning blood sugar spikes"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Gestational diabetes is managed by controlling carbohydrate intake (focusing on complex carbs with low glycemic index) and distributing them across meals to prevent glucose spikes. Total elimination of carbs is unsafe (ketosis risk).",
+   "topic": "HOSA Nutrition: Maternal Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:6",
+    "original_correct_text": "Consuming complex carbohydrates distributed evenly throughout the day",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_da1991dfe24466",
+   "type": "single_choice",
+   "stem": "The American Academy of Pediatrics (AAP) recommends exclusively breastfeeding for the first 6 months. During this period, which supplement is routinely recommended for breastfed infants to prevent rickets?",
+   "options": [
+    "Vitamin C",
+    "Vitamin D",
+    "Fluoride",
+    "Iron"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Breast milk is low in Vitamin D. The AAP recommends a supplement of 400 IU of Vitamin D daily for exclusively breastfed infants.",
+   "topic": "HOSA Nutrition: Infant Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:7",
+    "original_correct_text": "Vitamin D",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_34b95a1c1cf099",
+   "type": "single_choice",
+   "stem": "A mother asks when she should introduce solid foods to her infant. Which of the following developmental signs indicates the infant is ready for complementary foods?",
+   "options": [
+    "The infant sleeps through the night without waking",
+    "The infant can roll over from back to front",
+    "The infant has tripled their birth weight",
+    "The extrusion (tongue-thrust) reflex has diminished and the infant can sit with support"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Physiological readiness for solids (typically 4-6 months) is marked by the disappearance of the extrusion reflex (which pushes food out) and the ability to hold the head up and sit with support.",
+   "topic": "HOSA Nutrition: Infant Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:8",
+    "original_correct_text": "The extrusion (tongue-thrust) reflex has diminished and the infant can sit with support",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_c42a29ce2eb3c2",
+   "type": "single_choice",
+   "stem": "Why is cow's milk NOT recommended for infants under 1 year of age?",
+   "options": [
+    "It contains too much Vitamin C, leading to toxicity",
+    "It has a high renal solute load and can cause intestinal bleeding",
+    "It lacks the protein casein needed for muscle development",
+    "It contains insufficient calcium for bone growth"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Cow's milk contains high protein and mineral levels (high renal solute load) that stress immature kidneys and can cause GI bleeding/iron deficiency. It is also low in iron and Vitamin C.",
+   "topic": "HOSA Nutrition: Infant Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:9",
+    "original_correct_text": "It has a high renal solute load and can cause intestinal bleeding",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_58541420159e16",
+   "type": "single_choice",
+   "stem": "A 9-month-old infant is being fed a variety of table foods. Which food should be strictly avoided due to the risk of botulism?",
+   "options": [
+    "Strawberries",
+    "Honey",
+    "Peanut butter",
+    "Eggs"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Honey may contain *Clostridium botulinum* spores, which can colonize an infant's immature gut and cause botulism.",
+   "topic": "HOSA Nutrition: Infant Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:10",
+    "original_correct_text": "Honey",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_a73e60010de0b9",
+   "type": "single_choice",
+   "stem": "An infant is diagnosed with 'Failure to Thrive' (FTT). Which of the following is an organic cause of FTT?",
+   "options": [
+    "Maternal depression or neglect",
+    "Cystic fibrosis causing malabsorption",
+    "Lack of nutritional knowledge by caregivers",
+    "Improper formula preparation (over-dilution)"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Organic FTT is caused by an underlying medical condition (like Cystic Fibrosis or CHD). The other options are non-organic (environmental/psychosocial) causes.",
+   "topic": "HOSA Nutrition: Infant Nutrition",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:11",
+    "original_correct_text": "Cystic fibrosis causing malabsorption",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_953b7699b0102d",
+   "type": "single_choice",
+   "stem": "Which mineral deficiency is the most common nutritional deficiency in young children, often related to excessive milk consumption (>24 oz/day)?",
+   "options": [
+    "Zinc",
+    "Iron",
+    "Magnesium",
+    "Calcium"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Excessive milk intake ('milk anemia') displaces iron-rich foods and milk itself is low in iron, leading to Iron Deficiency Anemia.",
+   "topic": "HOSA Nutrition: Childhood Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:12",
+    "original_correct_text": "Iron",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_bf1641d304775f",
+   "type": "single_choice",
+   "stem": "When assessing a child's growth, a BMI falling between the 85^{th} and 95^{th} percentile on the CDC growth charts indicates:",
+   "options": [
+    "Healthy Weight",
+    "Obese",
+    "Underweight",
+    "Overweight"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "CDC definitions: BMI \\ge 95^{th} percentile is Obese; 85^{th} to <95^{th} is Overweight.",
+   "topic": "HOSA Nutrition: Childhood Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:13",
+    "original_correct_text": "Overweight",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.5"
+  }
+ ]
+}

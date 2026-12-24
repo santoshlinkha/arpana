@@ -1,0 +1,483 @@
+{
+ "id": "exam_171",
+ "title": "Study PDF Practice Set 49",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0741_q3",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Dementia wandering prevention",
+   "stem": "A nurse is planning safety measures for a client with dementia who is at risk for wandering. Which interventions should the nurse include? Select all that apply.",
+   "options": [
+    "Place locks above or below eye level on exterior doors.",
+    "Add a motion sensor or alarm at exit doors.",
+    "Encourage the client to walk alone outside daily.",
+    "Disguise a door with a curtain or wall hanging.",
+    "Place a large stop sign on door exits."
+   ],
+   "rationale": "Securing the environment is the most effective strategy to prevent wandering. Locks above or below eye level, motion sensors or alarms, stop signs, and disguised doors are appropriate environmental modifications. Encouraging independent outdoor walking increases the risk of elopement and injury.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 744
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0100_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Urine specimen collection from indwelling catheter",
+   "stem": "A newly licensed nurse collects a urine specimen for culture from the indwelling catheter drainage bag. What is the charge nurse's best action?",
+   "options": [
+    "Refrigerate the specimen and send it within one hour",
+    "Send the specimen to the laboratory immediately",
+    "Document the result as a clean-catch specimen",
+    "Measure and discard the specimen, then teach correct collection technique"
+   ],
+   "rationale": "Urine obtained from the collection bag is not a viable specimen because stagnant urine can be colonized by bacteria and antimicrobial agents in some bags can alter results. The collected urine should be measured and discarded, and the nurse should be taught to collect aseptically from the sampling port on the tubing. Sending, documenting, or refrigerating the improperly collected specimen would produce unreliable results.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 101
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "studypdf_guide_0465_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Cervical spine injury",
+   "stem": "An adult client arrives after a fall with a suspected cervical spine injury. Which action should the nurse prioritize?",
+   "options": [
+    "Obtain a detailed neurologic history before stabilizing the client",
+    "Apply a soft foam collar and reassess vital signs",
+    "Place a rigid cervical collar and immobilize the spine while maintaining the airway",
+    "Logroll the client without using a firm surface"
+   ],
+   "rationale": "The initial priority is to maintain a patent airway while immobilizing the spine. The other options delay stabilization or use a collar that does not adequately prevent movement.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 465
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0230_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Lactase deficiency",
+   "stem": "A client reports bloating and diarrhea after milk products. Which explanation is most accurate?",
+   "options": [
+    "A lactase deficiency is preventing lactose digestion",
+    "Lactose is always safe for every milk product",
+    "Milk symptoms indicate an intestinal infection",
+    "The symptoms prove an immune allergy to milk"
+   ],
+   "rationale": "The symptoms reflect impaired lactose digestion from lactase deficiency. Lactase deficiency is not an immune milk allergy, and the source does not identify lactose as universally safe or infection as the cause.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 231
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0873_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "inhaler sequencing",
+   "stem": "A client is prescribed both a short-acting beta agonist inhaler and an inhaled corticosteroid inhaler to be used at the same time. In what order should the nurse instruct the client to use them?",
+   "options": [
+    "Use only the inhaled corticosteroid.",
+    "Short-acting beta agonist first, then inhaled corticosteroid.",
+    "Inhaled corticosteroid first, then short-acting beta agonist.",
+    "Use only the short-acting beta agonist."
+   ],
+   "rationale": "The short-acting beta agonist should be used first to open the airways, which allows better delivery of the inhaled corticosteroid when it is administered second. Using only one medication does not follow the prescribed regimen.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 874
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0976_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Bowel obstruction",
+   "stem": "A client reports nausea, vomiting, abdominal distension, and decreased stool production. What should the nurse recognize as the priority concern?",
+   "options": [
+    "Expected postoperative incision pain",
+    "Mild phantom limb discomfort",
+    "Constipation from opioid use",
+    "Bowel obstruction"
+   ],
+   "rationale": "That combination of symptoms may signal bowel obstruction, which can become life-threatening. Constipation is a possibility after surgery, but the reported pattern is more concerning. Incision pain and phantom limb pain do not explain abdominal distension and vomiting.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 976
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0796_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Insulin administration",
+   "stem": "A nurse reviews insulin administration routes for a client with diabetes. Which insulin may be administered via IV push?",
+   "options": [
+    "Insulin glargine",
+    "Regular insulin",
+    "Insulin NPH",
+    "Insulin lispro"
+   ],
+   "rationale": "Regular insulin is the only insulin that can be administered via IV push, typically in an acute care facility under close observation. Glargine should never be mixed with other insulin and is not given IV push. NPH is given subcutaneously and should never be administered via IV push. Rapid-acting lispro is not identified as the only insulin for IV push.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 796
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0105_q4",
+   "type": "ordered_response",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Abdominal assessment sequence",
+   "stem": "Put the abdominal assessment techniques in the order the nurse should perform them.",
+   "options": [
+    "Percuss the abdomen",
+    "Auscultate the abdomen",
+    "Palpate the abdomen",
+    "Inspect the abdomen"
+   ],
+   "rationale": "The abdomen is inspected first, auscultated next, percussed after that, and palpated last because palpation can cause pain, rigidity, and changes in breathing.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 106
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:27:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0215_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Wound Evisceration",
+   "stem": "After covering an eviscerated wound with sterile normal saline dressings, how should the nurse position the client?",
+   "options": [
+    "Low Fowler's position with knees bent.",
+    "High Fowler's position with legs straight.",
+    "Supine position with head flat.",
+    "Prone position with a pillow under the abdomen."
+   ],
+   "rationale": "Low Fowler's position with knees bent lessens abdominal tension on the suture line and can prevent further evisceration. Other positions do not reduce tension on the abdominal incision effectively.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 215
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0932_q4",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Advance Directives",
+   "stem": "A nurse is assisting a client with completing an advance directive form. Which actions are appropriate? Select all that apply.",
+   "options": [
+    "Allow the client's primary nurse to serve as one of the two witnesses.",
+    "Tell the client the advance directive will prevent CPR if needed.",
+    "Give copies to everyone listed as health care proxies.",
+    "Place a copy in the client's medical record.",
+    "Have two witnesses sign who are not involved in the client's care.",
+    "Require notarization before the form is considered valid."
+   ],
+   "rationale": "The source states that copies belong in the medical record and with named health care proxies, and that two witnesses are required who are not involved in the client's care or named as proxies. Notarization is not required, a care-involved nurse cannot witness, and an advance directive does not stop CPR; a portable DNR order is needed for that purpose.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 934
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "1.1"
+  },
+  {
+   "id": "studypdf_guide_0760_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Allopurinol Rash",
+   "stem": "An adult client taking allopurinol reports a new mild rash. What is the nurse's priority direction?",
+   "options": [
+    "Wait for the rash to resolve before contacting anyone",
+    "Take the medication with more food",
+    "Stop the medication and notify the health care provider",
+    "Apply sunscreen and continue the medication"
+   ],
+   "rationale": "Even a mild allopurinol rash can progress to fatal hypersensitivity reactions, so the medication should stop and the provider should be notified. Sunscreen, food, or waiting does not address the medication-related risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 763
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0380_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pneumonia",
+   "stem": "A nurse assesses a client with possible pneumonia. Which assessment finding is an early sign of pneumonia?",
+   "options": [
+    "Absence of crackles on auscultation",
+    "Hyperresonance on percussion of the chest",
+    "Bronchial breath sounds heard in peripheral lung fields",
+    "Decreased tactile fremitus over the affected area"
+   ],
+   "rationale": "Bronchial breath sounds are normally heard over the trachea, not peripheral lung fields. Hearing them in peripheral areas can be an early sign of pneumonia because sound conducts through consolidated lung tissue. Decreased fremitus, hyperresonance, and absent crackles do not match the described pneumonia findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 383
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0778_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Nitroglycerin dosing and emergency response",
+   "stem": "A client took a sublingual nitroglycerin tablet for chest pain, but pain persists five minutes later. What should the client do?",
+   "options": [
+    "Take a patch instead",
+    "Take all remaining tablets at once",
+    "Wait fifteen minutes before any action",
+    "Call emergency medical services"
+   ],
+   "rationale": "Emergency services should be called if pain does not improve or worsens five minutes after the first tablet. Taking tablets together or replacing them with a patch is not the recommended response.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 778
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0123_q1",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Wound Irrigation",
+   "stem": "A nurse is irrigating a contaminated open wound. Which action prevents recontamination of the wound?",
+   "options": [
+    "Hold the irrigation device directly against the wound bed.",
+    "Use a 10-mL syringe for better pressure control.",
+    "Clean from the least contaminated area to the most contaminated area.",
+    "Clean from the most contaminated area to the least contaminated area."
+   ],
+   "rationale": "Cleaning from the least to the most contaminated area prevents microorganisms from being carried back into cleaner parts of the wound. A 10-mL syringe requires frequent refilling and a 27-gauge needle creates excessive pressure, while holding the device against the wound is not the recommended distance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 123
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0736_q1",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Borderline personality disorder care",
+   "stem": "A client with borderline personality disorder fears that staff will leave. Which findings or care strategies should the nurse recognize? Select all that apply.",
+   "options": [
+    "Using flattery to prevent someone from leaving",
+    "Assigning different staff members to provide care",
+    "Using self-harm or suicidal behavior to maintain attention",
+    "Keeping all conversations private with only one preferred nurse",
+    "Fear of rejection or abandonment"
+   ],
+   "rationale": "Rejection and abandonment fear can lead to positive or negative manipulation. Self-harm or suicidal behavior may be used to keep attention. Different staff assignments reduce dependence on one person. Keeping all care with one nurse is the opposite of the planned approach.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 737
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "4.10",
+   "weak": true,
+   "cat_eligible": false
+  }
+ ]
+}

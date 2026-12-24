@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "post_count": 2368,
+  "channels": [
+    {
+      "channel": "Management of Care",
+      "path": "/data/feed/feed_01.json",
+      "count": 132
+    },
+    {
+      "channel": "Safety and Infection Prevention and Control",
+      "path": "/data/feed/feed_02.json",
+      "count": 74
+    },
+    {
+      "channel": "Health Promotion and Maintenance",
+      "path": "/data/feed/feed_03.json",
+      "count": 375
+    },
+    {
+      "channel": "Psychosocial Integrity",
+      "path": "/data/feed/feed_04.json",
+      "count": 152
+    },
+    {
+      "channel": "Basic Care and Comfort",
+      "path": "/data/feed/feed_05.json",
+      "count": 103
+    },
+    {
+      "channel": "Pharmacological and Parenteral Therapies",
+      "path": "/data/feed/feed_06.json",
+      "count": 409
+    },
+    {
+      "channel": "Reduction of Risk Potential",
+      "path": "/data/feed/feed_07.json",
+      "count": 253
+    },
+    {
+      "channel": "Physiological Adaptation",
+      "path": "/data/feed/feed_08.json",
+      "count": 870
+    }
+  ]
+}

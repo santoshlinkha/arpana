@@ -1,0 +1,485 @@
+{
+ "id": "exam_158",
+ "title": "Study PDF Practice Set 36",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0429_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "ileal conduit stoma care",
+   "stem": "A nurse is teaching a client about ileal conduit stoma care. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Apply the pouching system as tightly as possible",
+    "Use a pouching system approximately 0.1 in larger than the stoma",
+    "Report a pink to brick-red moist stoma immediately",
+    "Use a larger drainage bag at night",
+    "Expect the stoma to be dusky or blue"
+   ],
+   "rationale": "An appropriately sized pouching system prevents decreased perfusion and skin irritation. A larger drainage bag at night prevents urine backflow and reduces infection risk. A dusky or blue stoma is not expected and indicates impaired perfusion. Tight application can cause injury. A pink to brick-red moist stoma is normal and does not require immediate reporting.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 432
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0566_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Increased ICP",
+   "stem": "A nurse monitors a 1-year-old child with a ventriculoperitoneal shunt for signs of increased intracranial pressure. Which finding is part of Cushing's triad?",
+   "options": [
+    "Bradycardia",
+    "Hypertension only",
+    "Tachycardia",
+    "Tachypnea"
+   ],
+   "rationale": "The source states that a pulse of 78/min is considered bradycardia, which is part of Cushing's triad along with slowed respiration and widened pulse pressure. The other options are not part of the triad as described.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 567
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0425_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Acute pyelonephritis",
+   "stem": "A client with fever, flank pain, chills, and vomiting is suspected of having acute pyelonephritis. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Strain all urine",
+    "Obtain urine cultures",
+    "Obtain blood cultures",
+    "Delay antibiotics until the organism is identified",
+    "Give antibiotics promptly after cultures are obtained when feasible",
+    "Check baseline renal function instead of obtaining cultures"
+   ],
+   "rationale": "Blood and urine cultures should be obtained before antibiotics when possible so the organism and effective antibiotic can be identified. Antibiotics should then be given promptly to limit sepsis risk. Straining urine and checking baseline renal function do not address the immediate priority of cultures and antibiotic therapy.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 428
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0236_q3",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "hepatitis B transmission",
+   "stem": "A nurse is teaching a client about hepatitis B prevention. Which statement by the client indicates understanding?",
+   "options": [
+    "Using condoms during intercourse reduces transmission risk.",
+    "I cannot get hepatitis B from sharing a toothbrush.",
+    "Hepatitis B is commonly transmitted through feces.",
+    "Hepatitis B spreads through kissing and sneezing."
+   ],
+   "rationale": "Hepatitis B is transmitted through blood, semen, and vaginal secretions, so condom use reduces risk. It is not commonly transmitted through feces, and sharing a toothbrush can allow saliva to enter the bloodstream. Kissing and sneezing are not known routes.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 239
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0320_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Acute compartment syndrome",
+   "stem": "A client with a new cast on the forearm reports severe pain that is not relieved by analgesics. Which finding should the nurse recognize as a high-priority symptom of acute compartment syndrome?",
+   "options": [
+    "Severe pain unresponsive to analgesics",
+    "Itching under the cast",
+    "Mild to moderate edema",
+    "Warmth secondary to edema"
+   ],
+   "rationale": "Severe pain unresponsive to analgesics is a high-priority symptom of acute compartment syndrome and requires immediate escalation. Mild edema, itching, and warmth can be expected responses to a casted extremity and are not the priority finding.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 320
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:45"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0615_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Travel during pregnancy",
+   "stem": "A client at thirty-two weeks gestation asks the nurse about domestic air travel. Which statement by the nurse is accurate?",
+   "options": [
+    "Air travel is prohibited at any point during pregnancy.",
+    "Compression stockings increase the risk of thrombus formation during travel.",
+    "Healthy clients may usually fly domestically before thirty-six weeks gestation.",
+    "The client must obtain a court order before traveling long distances."
+   ],
+   "rationale": "Domestic air travel is usually allowed for healthy clients at less than thirty-six weeks gestation. The other options contradict prenatal travel guidance or invent restrictions not found in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 615
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0340_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Guillain-Barre respiratory failure signs",
+   "stem": "A client with Guillain-Barre syndrome is being monitored for impending respiratory failure. Which early signs should the nurse recognize? Select all that apply.",
+   "options": [
+    "Hypertension",
+    "Shallow respirations",
+    "Inability to lift the head or eye brows",
+    "Inability to cough",
+    "Dyspnea and hypoxia",
+    "Bradycardia"
+   ],
+   "rationale": "Early signs indicating impending respiratory failure in GBS include inability to cough, shallow respirations, dyspnea and hypoxia, and inability to lift the head or eye brows. Bradycardia and hypertension are not listed as early signs in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 345
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:35"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_book_0281_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Adolescent separation anxiety",
+   "stem": "An adolescent hospitalized in a peer group becomes upset because friends are continuing their usual activities without them. What concern should the nurse identify?",
+   "options": [
+    "A need for fewer explanations",
+    "A lack of interest in social relationships",
+    "Separation anxiety from peer exclusion",
+    "An inability to express physical pain"
+   ],
+   "rationale": "The source identifies separation from friends as an adolescent source of anxiety. The other options are unsupported and do not address the peer separation described.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 281
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_book_0281_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Toddler communication",
+   "stem": "A toddler understands a word as having only a literal meaning. Which communication approach should the nurse use before a procedure?",
+   "options": [
+    "Use detailed abstract explanations",
+    "Ask the child to interpret figurative phrases",
+    "Avoid repeating any instructions",
+    "Use short, concrete terms"
+   ],
+   "rationale": "Toddlers accept verbal communication literally, so short and concrete wording is appropriate. Abstract language, no repetition, and figurative interpretation create avoidable confusion.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 282
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_guide_0724_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "therapeutic relationship in anorexia nervosa",
+   "stem": "A client with anorexia nervosa is receiving one-on-one supervision during tube feeding. Which nursing statement best promotes a therapeutic and trusting relationship?",
+   "options": [
+    "You must finish this feeding or we will restrain you.",
+    "I am honest and accepting of you, and I understand this is difficult.",
+    "Keep a diary of your feelings instead of talking to me.",
+    "How could you refuse food when you are so ill?"
+   ],
+   "rationale": "Being honest and accepting of the client promotes a therapeutic and trusting relationship during one-on-one contact. Threatening restraint is coercive and damages trust. Asking how the client could refuse food is judgmental and nontherapeutic. Suggesting a diary instead of talking does not encourage expression of feelings and fears to the nurse.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 724
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "studypdf_guide_0657_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "necrotizing enterocolitis",
+   "stem": "A nurse is caring for an infant with necrotizing enterocolitis. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Use nasogastric suction",
+    "Measure abdominal girth daily",
+    "Administer IV antibiotics",
+    "Keep the infant NPO",
+    "Provide oral feedings as tolerated"
+   ],
+   "rationale": "Daily abdominal girth measurements detect worsening gas-related swelling. Keeping the infant NPO, using nasogastric suction, and administering IV antibiotics are part of NEC management. Oral feedings are not appropriate while the infant is NPO.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 661
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:22"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0908_q2",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Panic Attack",
+   "stem": "A client in the emergency department is experiencing symptoms of a panic attack. What is the priority nursing action?",
+   "options": [
+    "Stay with the client to ensure safety and offer support",
+    "Teach the client slow, deep breathing techniques",
+    "Administer a prescribed benzodiazepine immediately",
+    "Place the client in a room with as few stimuli as possible"
+   ],
+   "rationale": "The priority action is to stay with the client to ensure safety and offer support because the client should not be left alone during a panic attack. Administering medication requires a prescription and is not the first priority. Placing the client in a low-stimulation room and teaching breathing techniques are additional actions but not the priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 910
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "studypdf_guide_0243_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Refeeding syndrome labs",
+   "stem": "A malnourished client receiving new feedings has rapidly falling phosphorus, potassium, and magnesium levels. Which syndrome does this pattern suggest?",
+   "options": [
+    "Refeeding syndrome",
+    "Peritonitis",
+    "Borborygmi from gastroenteritis",
+    "Hepatic encephalopathy"
+   ],
+   "rationale": "A rapid decline in phosphorus, potassium, and magnesium after feeding starts is the key sign of refeeding syndrome. The other options do not match this lab pattern.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 246
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:28:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0278_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Tuberculosis infection control",
+   "stem": "A client has a positive purified protein derivative test but no symptoms, chest x-ray abnormalities, or positive sputum results. Which action is most appropriate regarding isolation?",
+   "options": [
+    "Place the client in droplet precautions",
+    "Do not initiate airborne precautions until active TB is confirmed",
+    "Place the client in airborne precautions immediately",
+    "Place the client in a protective environment"
+   ],
+   "rationale": "A positive PPD indicates exposure and immune response but does not confirm active TB disease. Airborne precautions are premature before confirming active disease through symptoms, chest x-ray, or sputum testing. Only clients with active TB require isolation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 278
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0800_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Desmopressin effectiveness",
+   "stem": "A client with diabetes insipidus is receiving desmopressin. Which finding best indicates that the medication is effective?",
+   "options": [
+    "Urine output decreases and urine specific gravity increases.",
+    "The client develops hypernatremia and persistent polydipsia.",
+    "The client reports a stronger excessive-thirst sensation.",
+    "Urine output increases and urine becomes more dilute."
+   ],
+   "rationale": "Desmopressin supplies ADH activity, helping the kidneys retain water and concentrate urine. This is shown by decreased output and increased specific gravity. Increased dilute urine and worsened hypernatremia or thirst indicate inadequate control.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 800
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.5"
+  }
+ ]
+}

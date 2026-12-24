@@ -1,0 +1,481 @@
+{
+ "id": "exam_144",
+ "title": "Study PDF Practice Set 22",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0387_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Bronchitis lung sounds",
+   "stem": "A client with bronchitis has continuous, low-pitched sounds that resemble snoring. Which breath sound should the nurse document?",
+   "options": [
+    "Coarse crackles",
+    "Stridor",
+    "Pleural friction rub",
+    "Rhonchi"
+   ],
+   "rationale": "Rhonchi are continuous, low-pitched sounds caused by thick secretions or obstructed upper airflow and are commonly heard with bronchitis. Stridor is high-pitched and inspiratory, pleural friction rub is rough and grating, and coarse crackles arise with lower respiratory tract fluid or mucus.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 387
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:39"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0515_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Hirschsprung newborn obstruction",
+   "stem": "A newborn has abdominal distension, vomiting green bile, and has not passed meconium within the expected newborn period. What should the nurse suspect?",
+   "options": [
+    "Pyloric stenosis",
+    "Physiologic anorexia",
+    "Marfan syndrome",
+    "Hirschsprung disease"
+   ],
+   "rationale": "The key is correct because failure to pass meconium, distension, and bile vomiting indicate distal intestinal obstruction from absent bowel nerve cells. The other conditions do not typically present with this newborn obstruction pattern.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 519
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:51:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0530_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Infant botulism",
+   "stem": "A nurse teaches parents about infant botulism prevention. Select all that apply.",
+   "options": [
+    "Watch for constipation as an early sign",
+    "Introduce wild honey before six months",
+    "Avoid honey for infants under twelve months",
+    "Give iron-fortified cereal after six months",
+    "Offer raw honey to soothe a cough"
+   ],
+   "rationale": "Honey is unsafe before twelve months because spores can colonize the immature gut. Iron-fortified cereal is appropriate after six months. Constipation can be an early sign. Raw or wild honey should never be given to infants under twelve months.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 532
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "test_plan_topic": "3.4",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0335_q3",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Alzheimer home safety modifications",
+   "stem": "A nurse is teaching a caregiver about home safety modifications for a client with Alzheimer disease. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Encourage the client to drive to maintain independence",
+    "Place frequently used items within easy, visible reach",
+    "Place locks on stairwells and outside doors",
+    "Arrange furniture to allow for free movement",
+    "Label doors to the bathroom and commonly used rooms"
+   ],
+   "rationale": "Arranging furniture to allow for free movement prevents falls. Placing frequently used items within easy, visible reach supports independence. Placing locks on stairwells and outside doors decreases the risk of falls and becoming lost during wandering. Labeling doors assists with environment interpretation. Clients with Alzheimer disease should avoid driving because it is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 338
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.5"
+  },
+  {
+   "id": "studypdf_guide_0394_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "cystic fibrosis",
+   "stem": "A client with cystic fibrosis has a pulse oximetry reading of 90%. What is the priority nursing action?",
+   "options": [
+    "Provide urgent intervention for oxygenation",
+    "Perform chest physiotherapy",
+    "Increase dietary fat and calories",
+    "Encourage liberal fluid intake"
+   ],
+   "rationale": "A reading of 90% requires urgent intervention because oxygenation is the priority. Nutrition, physiotherapy, and fluids are important but secondary.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 397
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0537_q3",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "recognize_cues",
+   "topic": "Infant botulism prevention",
+   "stem": "A parent asks whether honey may be added to a food for an infant under one year old. What should the nurse say?",
+   "options": [
+    "Honey should be avoided in infancy",
+    "Honey can prevent all infant infections",
+    "Honey should be used to treat constipation",
+    "Honey is safe when mixed with warm milk"
+   ],
+   "rationale": "Infants should not be fed honey because it can expose them to bacteria associated with infant botulism. The other choices are unsupported and may increase risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 539
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0790_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Sildenafil and nitrates",
+   "stem": "A client taking sildenafil for erectile dysfunction arrives at the emergency department with chest pain. The provider plans to administer a nitrate. What is the nurse's priority action?",
+   "options": [
+    "Withhold the nitrate and ask when sildenafil was last taken",
+    "Encourage the client to walk to relieve chest pain",
+    "Give sildenafil again before the nitrate",
+    "Administer the nitrate immediately for chest pain"
+   ],
+   "rationale": "Concurrent use of sildenafil and nitrates can cause life-threatening hypotension. The nurse must determine when sildenafil was last taken before any nitrate is administered because its half-life is about four hours. Administering the nitrate immediately or repeating sildenafil is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 790
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0980_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "DIC",
+   "stem": "A client with DIC has bleeding from a venipuncture site and petechiae. What is the priority intervention?",
+   "options": [
+    "Prepare for rapid replacement of clotting factors, platelets, and blood.",
+    "Monitor intake and output every four hours.",
+    "Encourage oral fluids and ambulation.",
+    "Apply a pressure dressing to the venipuncture site."
+   ],
+   "rationale": "DIC consumes platelets and clotting factors, causing bleeding complications, so rapid replacement of fresh frozen plasma, platelets, and blood is needed to prevent death. A dressing alone does not treat the systemic coagulopathy. Fluids and monitoring are not the priority intervention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 984
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0183_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "NPH insulin hypoglycemia prevention",
+   "stem": "A client receives evening NPH insulin. Which action should the nurse reinforce?",
+   "options": [
+    "Skip the next snack",
+    "Eat a bedtime snack with protein and complex carbohydrates",
+    "Limit fluid intake overnight",
+    "Take lispro instead of NPH"
+   ],
+   "rationale": "NPH peaks over several hours, so eating a sustained-release bedtime snack can help prevent overnight hypoglycemia. Skipping food increases risk, while substitutes are not appropriate or instructed by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 190
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:18"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0215_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Balloon Tamponade Tube",
+   "stem": "A client has a balloon tamponade tube for esophageal variceal bleeding. The nurse should keep scissors at the bedside primarily for which reason?",
+   "options": [
+    "To cut the tube if airway obstruction occurs.",
+    "To cut the sutures securing the tube to the nose.",
+    "To open the medication port for flushing.",
+    "To trim the external weight attached to the tube."
+   ],
+   "rationale": "Scissors are kept at the bedside to emergently cut the tube if a balloon migrates into the oropharynx and causes airway obstruction. The scissors are not for trimming weights, cutting sutures, or opening medication ports.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 216
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0100_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Mixing regular and NPH insulin",
+   "stem": "A nurse prepares to mix NPH insulin and regular insulin in one syringe. Which action is essential to prevent medication error?",
+   "options": [
+    "Use a three-part syringe for mixing",
+    "Draw up the regular insulin first",
+    "Inject air into the regular vial only",
+    "Draw up the NPH insulin first"
+   ],
+   "rationale": "Regular insulin must be drawn up first to avoid contaminating the regular insulin vial with NPH insulin. Contamination would slow the action of later doses withdrawn from the regular vial. Drawing NPH first, injecting air into only one vial, or using a special syringe does not follow safe mixing technique.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 102
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0839_q4",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Bupropion mood monitoring",
+   "stem": "A nurse is monitoring a client taking an antidepressant. Which findings require close monitoring? Select all that apply.",
+   "options": [
+    "Worsening depression",
+    "Weight loss",
+    "A seizure",
+    "Emergence of suicidal thoughts",
+    "Sudden unusual behavior"
+   ],
+   "rationale": "Worsening depression, sudden or unusual behavior or mood changes, and suicidal thoughts require close monitoring in clients taking antidepressants. Weight loss and seizures are also recognized concerns with particular medications, but they are not the three mood findings specified for close antidepressant monitoring.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 839
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.1",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0202_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Acute cholecystitis",
+   "stem": "A client with suspected acute cholecystitis winces and cannot take a deep breath when the nurse presses under the right ribs. Which finding does this suggest?",
+   "options": [
+    "Rebound tenderness",
+    "Trousseau's sign",
+    "Murphy's sign",
+    "Chvostek's sign"
+   ],
+   "rationale": "Murphy's sign is pain and inability to take a deep breath on RUQ palpation, caused by the inflamed gallbladder. Chvostek and Trousseau signs point to hypocalcemia, and rebound tenderness points to peritoneal inflammation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 203
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:28:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0248_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Tumor lysis syndrome",
+   "stem": "A client who recently began cancer treatment reports tingling around the mouth and muscle cramping. Which metabolic complication should the nurse suspect?",
+   "options": [
+    "Hyperphosphatemia",
+    "Hyperkalemia",
+    "Hypocalcemia",
+    "Hyperuricemia"
+   ],
+   "rationale": "Hypocalcemia can cause tetany, while tetany may produce tingling and muscle cramping. Hyperkalemia is associated with lethal dysrhythmias, hyperuricemia with kidney injury, and hyperphosphatemia with kidney injury and dysrhythmias.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 250
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0315_q2",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "total hip replacement precautions",
+   "stem": "A client is three days postoperative after total hip replacement. Which action by the client indicates a need for further teaching about hip precautions?",
+   "options": [
+    "Sitting in a high firm chair with armrests",
+    "Using a reacher to put on socks",
+    "Bending forward to tie shoes while sitting",
+    "Using a toilet riser with arms"
+   ],
+   "rationale": "Bending forward when getting into a chair or dressing creates excessive hip flexion greater than ninety degrees and must be avoided. High firm chairs with armrests, reachers, and toilet risers are all recommended strategies to maintain hip precautions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 316
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:44:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.3"
+  }
+ ]
+}

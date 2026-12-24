@@ -1,0 +1,483 @@
+{
+ "id": "exam_129",
+ "title": "Study PDF Practice Set 7",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0164_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Holter monitor",
+   "stem": "A nurse is instructing a client who will wear a Holter monitor. Which statement by the client indicates understanding of the instructions?",
+   "options": [
+    "I will limit my activities to rest only while wearing the monitor.",
+    "I will keep a diary of my activities and any symptoms I experience.",
+    "I will bathe or shower as needed during the test period.",
+    "I will return the unit to the health care provider's office immediately after putting it on."
+   ],
+   "rationale": "The client should keep a diary of activities and symptoms so these may later be correlated with any recorded rhythm disturbances. The client should not bathe or shower during the test period, should engage in normal activities rather than limiting activity, and returns the unit at the end of the prescribed period rather than immediately.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 164
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0657_q1",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "cleft palate feeding",
+   "stem": "A nurse is teaching a caregiver how to bottle-feed an infant with a cleft palate. Which action should the nurse emphasize to decrease aspiration risk?",
+   "options": [
+    "Allow the infant to suck vigorously without bottle support",
+    "Point the nipple directly toward the cleft",
+    "Feed the infant while lying flat on the back",
+    "Hold the infant in an upright position during feeding"
+   ],
+   "rationale": "Holding the infant upright helps formula pass into the stomach and lowers aspiration risk. Lying flat, pointing the nipple at the cleft, or relying on vigorous sucking can increase the risk of aspiration and feeding difficulty.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 659
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:22"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0778_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Acute anginal pain",
+   "stem": "A client reports chest pain from angina. What is the priority medication action?",
+   "options": [
+    "Apply a transdermal nitroglycerin patch",
+    "Advise the client to rest without medication",
+    "Give rapid-acting sublingual nitroglycerin",
+    "Administer an erectile dysfunction medication"
+   ],
+   "rationale": "Rapid-acting sublingual nitroglycerin restores cardiac perfusion during acute angina. A transdermal patch has a delayed onset and is used for prevention. Rest or erectile dysfunction medication does not provide the priority treatment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 778
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0941_q2",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Impaired nurse response",
+   "stem": "A nurse appears impaired and may not be able to provide safe care. What should the charge nurse do first?",
+   "options": [
+    "Ignore the behavior if no error has occurred",
+    "Notify the nurse supervisor and arrange replacement",
+    "Leave the nurse to decide whether care is safe",
+    "Ask the impaired nurse to continue documented assignments"
+   ],
+   "rationale": "The source directs notifying the charge nurse or nurse supervisor so the impaired nurse can be replaced and sent home safely. The distractors delay protective action.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 945
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "2.6"
+  },
+  {
+   "id": "studypdf_book_0281_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Adolescent supportive interventions",
+   "stem": "Which nursing interventions support a hospitalized adolescent’s independence and sense of belonging? Select all that apply.",
+   "options": [
+    "Prank about concerns related to appearance",
+    "Support contact with the peer group",
+    "Encourage carrying out normal grooming activities",
+    "Respond with judgmental attitudes",
+    "Withhold favorite foods",
+    "Provide privacy"
+   ],
+   "rationale": "Normal grooming, peer contact, and privacy support adolescent independence and belonging. The source directs avoiding judgmental attitudes and does not support withholding favorite foods or pranks.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 281
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    5
+   ],
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_guide_0724_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "involuntary admission",
+   "stem": "A client with a severe psychiatric disorder refuses voluntary admission. Which finding meets a legal criterion for involuntary admission?",
+   "options": [
+    "The client has a history of missed outpatient appointments.",
+    "The client appears to be an imminent danger to self or others.",
+    "The client has not achieved acceptable weight gain.",
+    "The client prefers a residential treatment facility."
+   ],
+   "rationale": "Involuntary admission requires legal criteria such as the individual appearing to be an imminent danger to self or others, or having a grave disability from mental illness. Missed appointments do not establish imminent danger or grave disability. Preference for a residential facility is not a legal criterion. Failure to achieve weight gain relates to anorexia treatment planning, not involuntary admission criteria.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 725
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.14"
+  },
+  {
+   "id": "studypdf_guide_0404_q1",
+   "type": "ordered_response",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Acute respiratory distress actions",
+   "stem": "A client develops acute respiratory distress. Place the nurse's actions in the priority order specified by the source.",
+   "options": [
+    "Assess lung sounds",
+    "Place the client in high Fowler's position",
+    "Notify the primary HCP",
+    "Perform oropharyngeal suctioning",
+    "Administer oxygen by nonrebreather mask"
+   ],
+   "rationale": "High Fowler's positioning comes first, followed by clearing the airway, then oxygen delivery, reassessment, and HCP notification. This sequence preserves ventilation after aspiration risk is reduced and before later reporting.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 405
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3,
+    4,
+    0,
+    2
+   ],
+   "test_plan_topic": "8.5",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0368_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Bisphosphonate Safety",
+   "stem": "A client taking risedronate (Actonel) tells the nurse she takes it with breakfast. Which finding indicates the client needs further teaching about bisphosphonate administration?",
+   "options": [
+    "The client waits at least 30 minutes before taking other drugs.",
+    "The client remains upright for at least 30 minutes after taking the drug.",
+    "The client takes the medication with food in the morning.",
+    "The client drinks a full glass of water with the medication."
+   ],
+   "rationale": "The source states bisphosphonates must be consumed in the morning on an empty stomach, so taking the medication with food indicates a need for further teaching. Remaining upright, drinking a full glass of water, and waiting before other drugs are consistent with the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 368
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:59"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0866_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Neonatal opioid effects",
+   "stem": "A newborn whose parent received meperidine during labor should be monitored for which adverse effect?",
+   "options": [
+    "Hyperglycemia",
+    "Respiratory depression",
+    "Increased feeding",
+    "Jaundice"
+   ],
+   "rationale": "Opioids cross the placenta and can cause neonatal respiratory depression after birth. Hyperglycemia, jaundice, and increased feeding are not identified effects in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 866
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0096_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "NG tube placement verification",
+   "stem": "A nurse has inserted a nasogastric tube for gastric decompression. Before administering any medication or feeding through the tube, what is the definitive method to verify placement?",
+   "options": [
+    "Ask the client if they feel the tube in their stomach",
+    "Aspirate gastric contents and test pH",
+    "Obtain an abdominal x-ray",
+    "Auscultate air inserted through the tube"
+   ],
+   "rationale": "An abdominal x-ray is the definitive method to verify NG tube placement before anything is administered. Auscultation is acceptable initially but is not evidence-based and not definitive. Aspirating gastric contents and testing pH may give an indication but is not the definitive confirmation. Client sensation is not a reliable verification method.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 98
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0110_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Tracheostomy inner cannula replacement",
+   "stem": "A nurse is replacing a disposable inner cannula during tracheostomy care. Which action is essential while removing the old cannula?",
+   "options": [
+    "Stabilize the back plate with the nondominant hand",
+    "Remove the cannula against its curvature",
+    "Touch the inner surface of the new cannula",
+    "Stabilize the back plate with the dominant hand"
+   ],
+   "rationale": "Stabilizing the back plate with the nondominant hand secures the tube while the dominant hand unlocks and removes the old cannula. Touching the inner surface of the new cannula breaks asepsis, and removing against the curvature can cause trauma.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 110
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0491_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "topic": "sleep needs",
+   "stem": "A nurse is teaching parents about sleep needs for school-age children. Which statement indicates understanding of the teaching?",
+   "options": [
+    "Sleep needs are the same for all school-age children.",
+    "A five-year-old child needs approximately nine hours of sleep daily.",
+    "A twelve-year-old child needs approximately eleven hours of sleep daily.",
+    "A five-year-old child needs approximately eleven hours of sleep daily."
+   ],
+   "rationale": "The source states children in this age group need approximately eleven hours of sleep daily at age five and nine hours at age twelve, so the first option matches the fact. The other options reverse the ages or incorrectly state that sleep needs are identical across the age group.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 491
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.7",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0959_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Myasthenia gravis",
+   "stem": "A client with myasthenia gravis now has difficulty swallowing. Which medication should the nurse prioritize?",
+   "options": [
+    "Metformin",
+    "Pyridostigmine",
+    "Aspirin",
+    "An opioid analgesic"
+   ],
+   "rationale": "Pyridostigmine increases muscle strength by reducing acetylcholine breakdown, making it the priority when swallowing weakness increases aspiration risk. Aspirin does not address swallowing weakness, metformin is not used for this symptom, and pain relief is less urgent.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 959
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "studypdf_guide_0215_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Colonoscopy",
+   "stem": "Following a colonoscopy, which finding indicates a possible bowel perforation?",
+   "options": [
+    "Boardlike rigid abdomen.",
+    "Watery stool from preparation.",
+    "Passing gas rectally.",
+    "Mild abdominal cramping."
+   ],
+   "rationale": "A boardlike rigid abdomen is a sign of perforation, which is a serious complication. Mild cramping and passing gas are expected after the procedure, and watery stool is an expected result of bowel preparation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 217
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0394_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "nasopharyngeal airway",
+   "stem": "A client had an unwitnessed seizure and may have facial trauma. The provider prescribes a nasopharyngeal airway. What should the nurse do first?",
+   "options": [
+    "Insert the NPA and auscultate lung sounds",
+    "Insert the NPA after measuring from nose to earlobe",
+    "Apply a cervical collar before insertion",
+    "Clarify the prescription because head trauma is suspected"
+   ],
+   "rationale": "Suspected head trauma contraindicates NPA insertion until fracture is excluded, so the nurse must clarify the prescription. Inserting first risks malposition into brain structures, and auscultation occurs only after safe placement.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 395
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.8"
+  }
+ ]
+}

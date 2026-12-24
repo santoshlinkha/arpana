@@ -1,0 +1,480 @@
+{
+ "id": "exam_137",
+ "title": "Study PDF Practice Set 15",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0299_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "toxic epidermal necrolysis",
+   "stem": "A client with toxic epidermal necrolysis has widespread epidermal shedding. Which intervention is the priority to reduce the major cause of death associated with this condition?",
+   "options": [
+    "Massage the skin to promote circulation",
+    "Apply corticosteroid cream to denuded areas",
+    "Implement strict sterile technique and reverse isolation",
+    "Encourage ambulation three times daily"
+   ],
+   "rationale": "Strict sterile technique and reverse isolation decrease infection risk, which is critical because sepsis is the major cause of death in toxic epidermal necrolysis. Corticosteroid creams are not indicated for this condition, ambulation is not the priority infection measure, and massage is inappropriate due to cutaneous tenderness and epidermal shedding.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 299
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_book_0346_q1",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Hyperemesis gravidarum findings",
+   "stem": "A client in the first trimester reports prolonged vomiting and poor intake. Which findings should the nurse recognize as concerning for hyperemesis gravidarum? Select all that apply.",
+   "options": [
+    "Persistent vomiting",
+    "A snowstorm ultrasound pattern",
+    "HELLP syndrome",
+    "Elevated HCG",
+    "Weight loss",
+    "Signs of dehydration"
+   ],
+   "rationale": "Persistent vomiting, weight loss, and dehydration are described assessment findings. Elevated HCG, a snowstorm pattern, and HELLP relate to different maternity conditions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 346
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:49"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    4,
+    5
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_book_0024_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Hypoglycemia priority",
+   "stem": "The nurse receives a client assignment for the day. Which client should the nurse assess first?",
+   "options": [
+    "The client who is two days postoperative and reports incisional pain.",
+    "The client who has a blood glucose level of fifty mg/dL and reports blurred vision.",
+    "The client who needs subcutaneous insulin before breakfast.",
+    "The client who has a nasogastric tube attached to intermittent suction."
+   ],
+   "rationale": "A blood glucose level of fifty mg/dL with blurred vision indicates hypoglycemia and requires immediate assessment and treatment. The other clients have needs that can wait until this urgent client is stabilized.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 24
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0889_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Bulimia Nervosa",
+   "stem": "A nurse is assessing a client with bulimia nervosa. Which compensatory behavior is characteristic of this disorder?",
+   "options": [
+    "Self-induced vomiting one to two hours after binging",
+    "Restricting all food intake for several days",
+    "Using insulin to lower blood glucose after meals",
+    "Taking appetite suppressants before eating"
+   ],
+   "rationale": "Self-induced vomiting one to two hours after binging is a compensatory behavior used to prevent weight gain in bulimia nervosa. Restricting all food intake is more characteristic of anorexia nervosa. Using insulin and taking appetite suppressants are not listed compensatory behaviors for bulimia nervosa.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 889
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:14"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0521_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Iron deficiency risk",
+   "stem": "A three-month-old infant born preterm is exclusively breastfed. Which finding best explains why this infant is at increased risk for iron deficiency anemia?",
+   "options": [
+    "Exclusively breastfed infants receive too much dietary iron.",
+    "The infant is likely to produce excess hemoglobin.",
+    "Preterm birth limits time to accumulate iron before delivery.",
+    "Infants born preterm store more iron than term infants."
+   ],
+   "rationale": "Preterm birth provides less time for the fetus to accumulate maternal iron, raising anemia risk. Excess hemoglobin and excess dietary iron are not supported, and preterm infants do not store more iron.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 521
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_book_0346_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Preeclampsia warning signs",
+   "stem": "A client in the second half of pregnancy reports sudden severe headache, visual spots, and nausea. Which condition should the nurse suspect?",
+   "options": [
+    "Hyperemesis gravidarum",
+    "Gestational diabetes",
+    "Preeclampsia",
+    "Normal pregnancy fatigue"
+   ],
+   "rationale": "Headache, visual disturbances, nausea, and vomiting are listed findings in preeclampsia. Hyperemesis typically involves intractable nausea and vomiting in the first trimester, and the other options do not explain this cluster.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 347
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:49"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0183_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Thyroid storm",
+   "stem": "A client with Graves disease becomes febrile, severely tachycardic, hypertensive, anxious, and confused after trauma. Which condition is the priority concern?",
+   "options": [
+    "Diabetes insipidus",
+    "SIADH",
+    "Primary hypothyroidism",
+    "Thyroid storm"
+   ],
+   "rationale": "A sudden surge of thyroid hormone after stress can trigger thyroid storm. Fever, tachycardia, hypertension, anxiety, and altered mentation are characteristic manifestations requiring rapid treatment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 187
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:18"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0828_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Methotrexate",
+   "stem": "A client who is taking methotrexate asks the nurse how long to avoid pregnancy after stopping the medication. Which response by the nurse is correct?",
+   "options": [
+    "Six months after discontinuation",
+    "One month after discontinuation",
+    "Three months after discontinuation",
+    "Two months after discontinuation"
+   ],
+   "rationale": "Methotrexate is teratogenic and can cause congenital abnormalities and fetal death, so pregnancy should be avoided during therapy and for at least three months after discontinuation. Shorter or longer periods do not match the teaching in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 828
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0833_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "phenytoin administration",
+   "stem": "A client receiving continuous enteral tube feedings is prescribed phenytoin. What is the priority nursing action regarding the feeding?",
+   "options": [
+    "Continue the feeding at the same rate during phenytoin administration.",
+    "Replace the feeding with an antacid before giving phenytoin.",
+    "Stop the feeding for one to two hours before and after administering phenytoin.",
+    "Flush the tube with normal saline only after phenytoin."
+   ],
+   "rationale": "Enteral feedings and calcium-containing products can decrease phenytoin absorption and serum level, so the nurse should stop the feeding for one to two hours before and after administration. Continuing the feed, using antacids, or flushing only after administration does not protect absorption as directed.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 834
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0434_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "severe hyperkalemia",
+   "stem": "A client with advanced kidney disease has a serum potassium of seven point one mEq/L and tall peaked T waves on the ECG. What is the priority intervention?",
+   "options": [
+    "Administer furosemide intravenously.",
+    "Administer IV fifty percent dextrose with ten units regular insulin.",
+    "Administer sodium polystyrene sulfonate by mouth.",
+    "Administer calcium gluconate."
+   ],
+   "rationale": "Tall peaked T waves indicate cardiac effects from severe hyperkalemia. Calcium gluconate is given first to stabilize the cardiac muscle before potassium is shifted intracellularly with insulin and dextrose. Furosemide and sodium polystyrene sulfonate act too slowly to be the priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 437
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0471_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "pediatric AED",
+   "stem": "A 5-year-old child requires defibrillation, and only adult AED pads are available. What is the correct pad placement?",
+   "options": [
+    "Place one pad over the sternum and the other over the left clavicle.",
+    "Use only one adult pad on the chest until pediatric pads arrive.",
+    "Place both pads on the anterior chest wall side by side.",
+    "Place one pad on the chest and the other on the back."
+   ],
+   "rationale": "Adult pads may be used for a child when they do not overlap or touch, with one pad on the chest and the other on the back to sandwich the heart. Side-by-side anterior placement risks overlap, and using only one pad is not effective defibrillation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 471
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0609_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Supine hypotensive syndrome",
+   "stem": "A pregnant client becomes dizzy, pale, and cold while lying flat. Which action should the nurse take first?",
+   "options": [
+    "Reposition the client onto the right or left side",
+    "Encourage the client to drink fluids while flat",
+    "Keep the client supine and monitor",
+    "Offer a bulk-forming fiber supplement"
+   ],
+   "rationale": "Side repositioning immediately relieves compression of the vena cava and the resulting maternal hypotension. Fiber and fluid measures address different concerns, and keeping the client supine would maintain the compression.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 614
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0022_q2",
+   "type": "ordered_response",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pediatric rectal suppository administration",
+   "stem": "Place the steps for pediatric rectal suppository administration in the correct order.",
+   "options": [
+    "Angle the suppository along the rectal wall",
+    "Insert the suppository past the internal sphincter",
+    "Lubricate the suppository tip with water-soluble jelly",
+    "Apply clean gloves and position the child appropriately",
+    "Observe for the suppository if a bowel movement occurs",
+    "Hold the buttocks together until defecation is not imminent"
+   ],
+   "rationale": "The correct sequence begins with preparation and positioning, then lubrication, insertion, mucosal placement, retention, and observation after a bowel movement. Skipping preparation or reversing later steps could compromise placement or retention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 26
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3,
+    2,
+    1,
+    0,
+    5,
+    4
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "6.6",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0811_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "warfarin administration and INR",
+   "stem": "A client with a mechanical heart valve is scheduled to receive warfarin. The current INR is three point eight. What should the nurse do first?",
+   "options": [
+    "Skip the dose and restart warfarin tomorrow without notifying the provider.",
+    "Administer the warfarin dose as scheduled.",
+    "Hold the warfarin dose and contact the health care provider.",
+    "Give vitamin K orally and then administer warfarin."
+   ],
+   "rationale": "An INR greater than three point five is above the therapeutic range of two point five to three point five for a mechanical heart valve. The nurse should hold the dose and contact the health care provider rather than administering warfarin or giving vitamin K.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 811
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:14"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0209_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Hemorrhoids",
+   "stem": "A client is postoperative day 1 after a hemorrhoidectomy. Which intervention should the nurse implement to relieve pain?",
+   "options": [
+    "Prepare a warm sitz bath beginning 1-2 days postoperatively",
+    "Administer an opioid only and avoid all other analgesics",
+    "Encourage the client to bear down during the first bowel movement",
+    "Apply an ice pack to the anal area immediately"
+   ],
+   "rationale": "Warm sitz baths are used beginning 1-2 days postoperatively to relieve pain after hemorrhoidectomy. Ice packs are not the specified intervention, bearing down increases pressure and pain, and opioids alone are not required because NSAIDs or acetaminophen may also be used.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 209
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:40:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "5.4"
+  }
+ ]
+}

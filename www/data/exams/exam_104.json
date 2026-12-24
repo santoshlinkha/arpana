@@ -1,0 +1,517 @@
+{
+ "id": "exam_104",
+ "title": "Web Practice Set 4",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_openrn_686d5c17a48e46",
+   "type": "single_choice",
+   "stem": "This class of antimicrobials is most commonly used to treat parasitic infections like tapeworm:",
+   "options": [
+    "Antiprotozoals",
+    "Antivirals",
+    "Antimalarials",
+    "Antihelmintics"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Source answer key: Antihelmintics. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 4: Antimicrobial Classifications Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/3-21-learning-activities/#h5p-8",
+    "title": "Open RN Nursing Pharmacology 2e — 3.21 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-8:6",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_259f9d7f55c393",
+   "type": "single_choice",
+   "stem": "This class of medication is commonly used to treat giardia.",
+   "options": [
+    "Antiprotozoals",
+    "Antifungals",
+    "Antihelmintic",
+    "Antiviral"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: Antiprotozoals. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 4: Antimicrobial Classifications Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/3-21-learning-activities/#h5p-8",
+    "title": "Open RN Nursing Pharmacology 2e — 3.21 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-8:9",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_437552905e702b",
+   "type": "single_choice",
+   "stem": "Candida albicans (yeast) is commonly treated with which class of antimicrobial medication:",
+   "options": [
+    "Antiprotozoal",
+    "Antiviral",
+    "Antitubercular",
+    "Antifungal"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Source answer key: Antifungal. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 4: Antimicrobial Classifications Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/3-21-learning-activities/#h5p-8",
+    "title": "Open RN Nursing Pharmacology 2e — 3.21 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-8:10",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_5ed5c5a34a5ea4",
+   "type": "single_choice",
+   "stem": "Stimulation of the alpha 1 receptor causes which of the following responses:",
+   "options": [
+    "Vasoconstriction",
+    "Increased mucus production",
+    "Bronchodilation",
+    "Vasodilation"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: Vasoconstriction. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module SNS receptor quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/4-16-learning-activities/#h5p-13",
+    "title": "Open RN Nursing Pharmacology 2e — 4.17 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-13:1",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_3b2bb029c1cc9f",
+   "type": "single_choice",
+   "stem": "Pseudoephedrine is an example of an:",
+   "options": [
+    "Alpha 2 receptor agonist",
+    "Beta 2 receptor agonist",
+    "Alpha 1 receptor agonist",
+    "Beta 1 receptor agonist"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Source answer key: Alpha 1 receptor agonist. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module SNS receptor quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/4-16-learning-activities/#h5p-13",
+    "title": "Open RN Nursing Pharmacology 2e — 4.17 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-13:2",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_7a34840a4356af",
+   "type": "single_choice",
+   "stem": "True or false: Alpha 2 receptor agonists, like Clonidine, are commonly used as stimulants.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: False. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module SNS receptor quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/4-16-learning-activities/#h5p-13",
+    "title": "Open RN Nursing Pharmacology 2e — 4.17 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-13:3",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_be809f0c98a898",
+   "type": "single_choice",
+   "stem": "Tamulosin is an example of a _________________________antagonist and is primarly used to relax smooth muscle in the bladder.",
+   "options": [
+    "Beta 2",
+    "Alpha 2",
+    "Beta 1",
+    "Alpha 1"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Source answer key: Alpha 1. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module SNS receptor quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/4-16-learning-activities/#h5p-13",
+    "title": "Open RN Nursing Pharmacology 2e — 4.17 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-13:6",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_bb7792256d485b",
+   "type": "single_choice",
+   "stem": "Dobutamine is an example of a ______________________________ and is used to increase cardiac output in individuals experiencing shock.",
+   "options": [
+    "Beta 2 receptor agonist",
+    "Beta 2 receptor antagonist",
+    "Beta 1 receptor antagonist",
+    "Beta 1 receptor agonist"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Source answer key: Beta 1 receptor agonist. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module SNS receptor quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/4-16-learning-activities/#h5p-13",
+    "title": "Open RN Nursing Pharmacology 2e — 4.17 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-13:9",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_62c602d7603091",
+   "type": "single_choice",
+   "stem": "Which of the following types of medications are commonly used for the treatment of asthma or COPD?",
+   "options": [
+    "Alpha 1 receptor agonists",
+    "Beta 1 receptor agonists",
+    "Alpha 2 receptor agonists",
+    "Beta 2 receptor agonists"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Source answer key: Beta 2 receptor agonists. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module SNS receptor quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/4-16-learning-activities/#h5p-13",
+    "title": "Open RN Nursing Pharmacology 2e — 4.17 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-13:10",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_d95cdba0ed0abd",
+   "type": "single_choice",
+   "stem": "These types of respiratory medication may cause paradoxical effects, especially in children",
+   "options": [
+    "Antihistamines",
+    "Xanthine Derivatives",
+    "Antitussives",
+    "Anticholinergics"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: Antihistamines. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Respiratory Medication Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/5-15-learning-activities/#h5p-16",
+    "title": "Open RN Nursing Pharmacology 2e — 5.15 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-16:2",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_31a57f2909037a",
+   "type": "single_choice",
+   "stem": "Pseudoephedrine is a type of _______________ which acts directly on the adrenergic receptors and indirectly releases norepinephrine from its storage sites.",
+   "options": [
+    "Beta 2 Agonist",
+    "Decongestant",
+    "Antihistamine",
+    "Corticosteriod"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: Decongestant. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Respiratory Medication Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/5-15-learning-activities/#h5p-16",
+    "title": "Open RN Nursing Pharmacology 2e — 5.15 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-16:3",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_520ec6bb1b9eb3",
+   "type": "single_choice",
+   "stem": "______________are medications which suppresses a cough by depressing the cough center in the medulla oblongata or the cough receptors in the throat, trachea, or lungs, effectively elevating the threshold for coughing",
+   "options": [
+    "Expectorants",
+    "Antitussives",
+    "Anticholinergics",
+    "Antihistamines"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: Antitussives. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Respiratory Medication Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/5-15-learning-activities/#h5p-16",
+    "title": "Open RN Nursing Pharmacology 2e — 5.15 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-16:4",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_5ce080d923447c",
+   "type": "single_choice",
+   "stem": "Theophylline is prescribed for a patient for long-term asthma management. The nurse provides education that when using this medication, which of the following beverage choice should be avoided.",
+   "options": [
+    "Water",
+    "Milk",
+    "Juice",
+    "Coffee"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Source answer key: Coffee. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Respiratory Medication Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/5-15-learning-activities/#h5p-16",
+    "title": "Open RN Nursing Pharmacology 2e — 5.15 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-16:10",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_76e5434f9e2227",
+   "type": "single_choice",
+   "stem": "Normal sinus rhythm is controlled by the:",
+   "options": [
+    "Bundle of HIS",
+    "SA node",
+    "Purkinje Fibers",
+    "AV node"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: SA node. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Cardiovascular Basics Quiz",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/6-14-learning-activities/#h5p-21",
+    "title": "Open RN Nursing Pharmacology 2e — 6.14 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-21:1",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.3",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_bc89cca0253dd6",
+   "type": "single_choice",
+   "stem": "True or false: Cardiac Output (CO) is equal to Stoke Volume (SV) + Heart Rate (HR)",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: False. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Cardiovascular Basics Quiz",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/6-14-learning-activities/#h5p-21",
+    "title": "Open RN Nursing Pharmacology 2e — 6.14 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-21:3",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.3",
+   "weak": true
+  }
+ ]
+}

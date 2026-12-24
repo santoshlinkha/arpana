@@ -1,0 +1,416 @@
+{
+ "id": "exam_041",
+ "title": "Saunders Practice Set 41",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0320_q02",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nursing instructor teaches a group of students about fetal circulation and then asks a student to describe fetal circulation, specifically the ductus venosus. Which statement by the student indicates an understanding of the ductus venosus?",
+   "options": [
+    "“It connects the pulmonary artery to the aorta.”",
+    "“It is an opening between the right and left atria.”",
+    "“It connects the umbilical vein to the inferior vena cava.”",
+    "“It connects the umbilical artery to the inferior vena cava.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The ductus venosus connects the umbilical vein to the inferior vena cava. The foramen ovale is a temporary opening between the right and left atria. The ductus arteriosus joins the aorta and the pulmonary artery.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0084_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Management of Care",
+   "stem": "An older client is brought to the emergency department for treatment of a fractured arm. On physical assessment, the nurse notes old and new ecchymotic areas on the client’s chest and legs and asks the client how the bruises were sustained. The client, although reluctant, tells the nurse in confidence that a family member frequently hits the client if supper is not prepared on time when the family member arrives home from work. The nurse plans to make which most appropriate response?",
+   "options": [
+    "“Oh, really? I will discuss this situation with your family member.”",
+    "“Let’s talk about the ways you can manage your time to prevent this from happening.”",
+    "“Do you have any friends who can help you out until you resolve these important issues with your family member?”",
+    "“As a nurse, I am legally bound to report abuse. I will stay with you while you give the report and help find a safe place for you to stay.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse must report situations related to child or elder abuse, gunshot wounds and other criminal acts, and certain infectious diseases. Confidential issues are not to be discussed with nonmedical personnel or the client’s family or friends without the client’s permission. Clients need to be assured that information is kept confidential unless it places the nurse under a legal obligation. Options 1, 2, and 3 do not address the legal implications of the situation and do not ensure a safe environment for the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0751_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with a peptic ulcer is diagnosed with a Helicobacter pylori infection. The nurse is teaching the client about the medications prescribed, including clarithromycin, esomeprazole, and amoxicillin. Which statement by the client indicates the best understanding of the medication regimen?",
+   "options": [
+    "“My ulcer will heal because these medications will kill the bacteria.”",
+    "“These medications are taken only when I have pain from my ulcer.”",
+    "“The medications will kill the bacteria and stop the acid production.”",
+    "“These medications will coat the ulcer and decrease the acid production in my stomach.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Triple therapy for H. pylori infection usually includes two antibacterial medications and a proton pump inhibitor. Clarithromycin and amoxicillin are antibacterials. Esomeprazole is a proton pump inhibitor. These medications will kill the bacteria and decrease acid production.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0124_q06",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with Crohn’s disease who has a calcium level of 8 mg/dL (2 mmol/L). Which patterns would the nurse watch for on the electrocardiogram? Select all that apply.",
+   "options": [
+    "Peaked T wave",
+    "Widened T wave",
+    "Prominent U wave",
+    "Prolonged QT interval",
+    "Prolonged ST segment"
+   ],
+   "correct_indices": [
+    3,
+    4
+   ],
+   "rationale": "A client with Crohn’s disease is at risk for hypocalcemia. The normal serum calcium level is 9 to 10.5 mg/dL (2.25 to 2.75 mmol/L). A serum calcium level lower than 9 mg/dL (2.25 mmol/L) indicates hypocalcemia. Electrocardiographic changes that occur in a client with hypocalcemia include a prolonged QT interval and prolonged ST segment. Peaked T waves occur with myocardial infarction. A shortened ST segment and a widened T wave occur with hypercalcemia. ST depression and prominent U waves occur with hypokalemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0660_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with metastatic breast cancer is receiving tamoxifen. The nurse specifically monitors which laboratory value while the client is taking this medication?",
+   "options": [
+    "Glucose level",
+    "Calcium level",
+    "Potassium level",
+    "Prothrombin time"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Tamoxifen may increase calcium, cholesterol, and triglyceride levels. Before the initiation of therapy, a complete blood count, platelet count, and serum calcium level should be assessed. These blood levels, along with cholesterol and triglyceride levels, need to be monitored periodically during therapy. The nurse would assess for hypercalcemia while the client is taking this medication. Signs of hypercalcemia include increased urine volume, excessive thirst, nausea, vomiting, constipation, hypotonicity of muscles, and deep bone and flank pain.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0531_q02",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse reviews the laboratory results for a child with a suspected diagnosis of rheumatic fever , knowing that which laboratory study would assist in confirming the diagnosis?",
+   "options": [
+    "Immunoglobulin",
+    "Red blood cell count",
+    "White blood cell count",
+    "Anti–streptolysin O titer"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Rheumatic fever is an inflammatory autoimmune disease that affects the connective tissues of the heart, joints , skin (subcutaneous tissues), blood vessels, and central nervous system. A diagnosis of rheumatic fever is confirmed by the presence of two major manifestations or one major and two minor manifestations from the Jones criteria. In addition, evidence of a recent streptococcal infection is confirmed by a positive anti–streptolysin O titer, Streptozyme assay, or anti- DNase B assay. Options 1, 2, and 3 would not help confirm the diagnosis of rheumatic fever.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0705_q03",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Glimepiride is prescribed for a client with diabetes mellitus. The nurse instructs the client that which food items are most acceptable to consume while taking this medication? Select all that apply.",
+   "options": [
+    "Alcohol",
+    "Red meats",
+    "Whole-grain cereals",
+    "Low-calorie desserts",
+    "Carbonated beverages"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "When alcohol is combined with glimepiride, a disulfiram-like reaction may occur. This syndrome includes flushing, palpitations, and nausea. Alcohol can also potentiate the hypoglycemic effects of the medication. Clients need to be instructed to avoid alcohol consumption while taking this medication. Low-calorie desserts should also be avoided. Even though the calorie content may be low, carbohydrate content is most likely high and can affect the blood glucose. The items in options 2, 3, and 5 are acceptable to consume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 705,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0400_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a postpartum client, who delivered 1 hour ago and received epidural anesthesia for delivery, for the presence of a vulvar hematoma. Which assessment finding would best indicate the presence of a hematoma?",
+   "options": [
+    "Changes in vital signs",
+    "Signs of heavy bruising",
+    "Complaints of intense pain",
+    "Complaints of a tearing sensation"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Because the client has had epidural anesthesia and is anesthetized, the client cannot feel pain, pressure, or a tearing sensation. Changes in vital signs indicate hypovolemia in an anesthetized postpartum client with vulvar hematoma. Option 2 (heavy bruising) may be seen, but vital sign changes indicate hematoma caused by blood collection in the perineal tissues.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0706_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is teaching the client about prescribed prednisone. Which statement, if made by the client, indicates that further teaching is necessary?",
+   "options": [
+    "“I can take aspirin or my antihistamine if I need it.”",
+    "“I need to take the medication every day at the same time.”",
+    "“I need to avoid coffee, tea, cola, and chocolate in my diet.”",
+    "“If I gain 5 pounds or more a week, I will call my doctor.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Aspirin and other over-the-counter medications would not be taken unless the client consults with the PHCP. The client needs to take the medication at the same time every day and would be instructed not to stop the medication. A slight weight gain as a result of an improved appetite is expected; however, after the dosage is stabilized, a weight gain of 5 pounds (2.25 kg) or more weekly needs to be reported to the PHCP. Caffeine-containing foods and fluids need to be avoided because they may contribute to steroid-ulcer development.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0400_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "A postpartum client is diagnosed with cystitis. The nurse would plan for which priority action in the care of the client?",
+   "options": [
+    "Providing sitz baths",
+    "Encouraging fluid intake",
+    "Placing ice on the perineum",
+    "Monitoring hemoglobin and hematocrit levels"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Cystitis is an infection of the bladder. The client need to consume 3000 mL of fluids per day if not contraindicated. Sitz baths and ice would be appropriate interventions for perineal discomfort. Hemoglobin and hematocrit levels would be monitored with hemorrhage.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0738_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse provides instructions to a client about measures to treat irritable bowel syndrome (IBS). Which statement by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to limit my intake of dietary fiber.”",
+    "“I need to drink plenty, at least 8 to 10 cups daily.”",
+    "“I need to eat regular meals and chew my food well.”",
+    "“I will take the prescribed medications because they will regulate my bowel patterns.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "IBS is a functional gastrointestinal disorder that causes chronic or recurrent diarrhea, constipation, and/or abdominal pain and bloating. Dietary fiber and bulk help produce bulky, soft stools and establish regular bowel elimination habits. Therefore, the client would consume a highfiber diet. Eating regular meals, drinking 8 to 10 cups of liquid a day, and chewing food slowly help promote normal bowel function. Medication therapy depends on the main symptoms of IBS. Bulk-forming laxatives or antidiarrheal agents or other agents may be prescribed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0737_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The primary health care provider has determined that a client has contracted hepatitis A based on flulike symptoms and jaundice. Which statement made by the client supports this medical diagnosis?",
+   "options": [
+    "“I have had unprotected sex with multiple partners.”",
+    "“I ate shellfish about 2 weeks ago at a local restaurant.”",
+    "“I was an intravenous drug abuser in the past and shared needles.”",
+    "“I had a blood transfusion 30 years ago after major abdominal surgery.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Hepatitis A is transmitted by the fecal-oral route via contaminated water or food (improperly cooked shellfish), or infected food handlers. Hepatitis B, C, and D are transmitted most commonly via infected blood or body fluids, such as in the cases of intravenous drug abuse, history of blood transfusion, or unprotected sex with multiple partners.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1051_q09",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "When a client is admitted to an inpatient mental health unit with the diagnosis of anorexia nervosa, a cognitive behavioral approach is used as part of the treatment plan. The nurse plans care based on which purpose of this approach?",
+   "options": [
+    "Providing a supportive environment",
+    "Examining intrapsychic confiicts and past issues",
+    "Emphasizing social interaction with clients who withdraw",
+    "Helping the client to examine dysfunctional thoughts and beliefs"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cognitive behavioral therapy is used to help the client identify and examine dysfunctional thoughts and to identify and examine values and beliefs that maintain these thoughts. The remaining options, while therapeutic in certain situations, are not the focus of cognitive behavioral therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0392_q11",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse has provided discharge instructions to a client who delivered a healthy newborn by cesarean delivery. Which statement made by the client indicates a need for further instruction?",
+   "options": [
+    "“I will begin abdominal exercises immediately.”",
+    "“I will notify my obstetrician if I develop a fever.”",
+    "“I will turn on my side and push up with my arms to get out of bed.”",
+    "“I will lift nothing heavier than my newborn baby for at least 2 weeks.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A cesarean delivery requires an incision made through the abdominal wall and into the uterus. Abdominal exercises would not start immediately after abdominal surgery; the client needs to wait at least 3 to 4 weeks postoperatively to allow for healing of the incision. Options 2, 3, and 4 are appropriate instructions for the client after a cesarean delivery.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 392,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0686_q04",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse teaches a client with diabetes mellitus about differentiating between hypoglycemia and ketoacidosis. The client demonstrates an understanding of the teaching by stating that a form of glucose needs to be taken if which symptoms develop? Select all that apply.",
+   "options": [
+    "Polyuria",
+    "Shakiness",
+    "Palpitations",
+    "Blurred vision",
+    "Light-headedness",
+    "Fruity breath odor"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Shakiness, palpitations, and light-headedness are signs/symptoms of hypoglycemia and would indicate the need for food or glucose. Polyuria, blurred vision, and a fruity breath odor are manifestations of hyperglycemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  }
+ ]
+}

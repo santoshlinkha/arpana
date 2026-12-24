@@ -1,0 +1,485 @@
+{
+ "id": "exam_166",
+ "title": "Study PDF Practice Set 44",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0901_q2",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Care of acute mania",
+   "stem": "A nurse is planning care for a client experiencing acute mania. Which interventions should the nurse include? Select all that apply.",
+   "options": [
+    "Provide a quiet environment",
+    "Provide high-protein, high-calorie meals that are easy to eat",
+    "Arrange a structured schedule",
+    "Encourage participation in a large group",
+    "Offer one-on-one interactions",
+    "Increase lighting and environmental stimulation"
+   ],
+   "rationale": "A quiet environment, structured schedule, one-on-one interaction, and easy-to-eat high-protein, high-calorie meals address stimulation, focus, and nutritional needs. Large groups increase stimulation, while increased lighting and stimulation are not appropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 904
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0491_q1",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "nocturnal enuresis",
+   "stem": "A parent asks how to manage a child's nocturnal enuresis. Which action should the nurse recommend as a first-line nonpharmacologic strategy?",
+   "options": [
+    "Limit the child's intake of caffeine and sugar.",
+    "Use disposable training pants every night.",
+    "Scold the child after a wet night.",
+    "Give oral desmopressin before bedtime."
+   ],
+   "rationale": "The source states nonpharmacologic techniques should be attempted first and lists limiting caffeine and sugar as a parent education strategy. Desmopressin is pharmacological, disposable training pants discourage motivation, and scolding is specifically discouraged.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 491
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "studypdf_guide_0500_q3",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Failure to Thrive Risk Factors",
+   "stem": "A nurse reviews risk factors for failure to thrive. Select all that apply.",
+   "options": [
+    "Lower levels of parental education",
+    "Older grandparent caregiver",
+    "Young parent age",
+    "Unplanned or unwanted pregnancy",
+    "Single-parent home",
+    "Social isolation"
+   ],
+   "rationale": "Young parent age, unplanned or unwanted pregnancy, lower parental education, single-parent home, and social isolation are listed risk factors. Older grandparent caregiver is not listed as a risk factor in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 503
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "test_plan_topic": "7.4"
+  },
+  {
+   "id": "studypdf_guide_0305_q1",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "fall prevention",
+   "stem": "A nurse is planning fall prevention for an older adult client. Which action should the nurse avoid?",
+   "options": [
+    "Placing the client on bed rest solely to prevent falls.",
+    "Keeping the room well-lit and free of clutter.",
+    "Ensuring the call light is within reach.",
+    "Keeping the bed in a low and locked position."
+   ],
+   "rationale": "Placing a client on bed rest solely to prevent falls should be avoided because immobilization increases fracture risk from disuse osteoporosis. The other actions are recommended fall-prevention measures.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 307
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:39"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0135_q2",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "TB skin test interpretation",
+   "stem": "A client has a positive TST reading. Which statements are accurate? Select all that apply.",
+   "options": [
+    "The client has been exposed and infected with TB bacteria",
+    "Further testing is needed to determine latent or active disease",
+    "A positive TST confirms active TB disease",
+    "The test uses a blood specimen",
+    "Induration indicates a positive test",
+    "Redness alone indicates a positive test"
+   ],
+   "rationale": "Induration, not redness, indicates a positive TST and means exposure and infection. Further testing is required to distinguish latent infection from active disease. Redness alone is not sufficient, and a positive TST does not confirm active disease. The TST is a skin test, not a blood specimen.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 137
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0932_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Delegation",
+   "stem": "A charge nurse is assigning tasks to assistive personnel. Which statement by the charge nurse best demonstrates clear delegation communication?",
+   "options": [
+    "\"Keep a close eye on the client's pain level throughout the morning.\"",
+    "\"Help the client with activities as needed and tell me if you have concerns.\"",
+    "\"Check on the client frequently and let me know if something seems wrong.\"",
+    "\"Take the client's vital signs every four hours and report any reading outside the parameters I gave you before the end of your shift.\""
+   ],
+   "rationale": "This option gives a specific task, a defined time frame, clear parameters, and a defined reporting expectation, which matches the need for specific communication and direction in delegation. The other options are too vague, lack specific follow-up instructions, or leave too much interpretation to the assistive personnel.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 932
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "studypdf_guide_0270_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Sickle cell pain management",
+   "stem": "A client with sickle cell crisis appears calm but reports excruciating pain. Which nursing action is most appropriate?",
+   "options": [
+    "Wait for visible signs of distress before giving analgesia",
+    "Administer meperidine as the first-line opioid",
+    "Accept the self-report and prepare continuous PCA",
+    "Use only NSAIDs for pain relief"
+   ],
+   "rationale": "The client's self-report is valid, and continuous PCA is recommended rather than PRN dosing. Calm behavior can reflect distraction rather than mild pain. NSAIDs are often ineffective, and meperidine is contraindicated.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 270
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.8"
+  },
+  {
+   "id": "studypdf_guide_0994_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Post-carotid endarterectomy monitoring",
+   "stem": "A client is recovering after carotid endarterectomy. Which nursing assessment should receive close attention?",
+   "options": [
+    "Skin drainage from a diabetic ulcer",
+    "Urinary frequency",
+    "Blood pressure",
+    "Peristalsis only"
+   ],
+   "rationale": "The key is right because hypertension after carotid endarterectomy may strain the repair and cause hematoma formation, hemorrhage, or airway obstruction. Urinary frequency and stasis ulcer drainage are not the primary post-operative threat, and bowel function is not the immediate priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 998
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:54"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "studypdf_guide_0664_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Cold stress",
+   "stem": "A preterm newborn has a low temperature and is increasingly lethargic. Which concern should the nurse prioritize?",
+   "options": [
+    "Cold stress",
+    "A structural skin disorder",
+    "Excessive weight gain",
+    "A normal sleep cycle"
+   ],
+   "rationale": "The low temperature and lethargy are consistent with cold stress, which increases metabolic, oxygen, and glucose demands. Sleep alone does not explain temperature or metabolic findings, and the other options have no source-based link.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 664
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0123_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Oral Airway Sizing",
+   "stem": "A nurse is preparing to insert an oropharyngeal airway for an adult client. Which finding indicates that the airway is sized correctly?",
+   "options": [
+    "The tip extends past the base of the tongue.",
+    "The airway is the same length as the client's thumb.",
+    "The flange is next to the client's cheek and the curve reaches the jaw angle.",
+    "The flange rests against the client's teeth."
+   ],
+   "rationale": "The flange should sit beside the cheek and the curve should reach the jaw angle when the airway is sized correctly. The other options do not match the correct measurement method and could result in airway obstruction or trauma.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 123
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "studypdf_guide_0828_q4",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Carbidopa-levodopa teaching",
+   "stem": "A nurse is teaching a client who is starting carbidopa-levodopa about fall precautions. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Stop the medication suddenly if dyskinesia occurs",
+    "Change positions slowly",
+    "Remove rugs from the walking area",
+    "Eat a high-protein meal with each dose",
+    "Take the medication only when tremor is severe"
+   ],
+   "rationale": "Changing positions slowly and removing rugs reduce fall risk from orthostatic hypotension. High-protein meals interfere with absorption, the medication should not be taken only as needed for tremor, and stopping suddenly can lead to akinetic crisis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 831
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0202_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "topic": "Acute pancreatitis positioning",
+   "stem": "A client with acute pancreatitis reports severe epigastric pain that radiates to the back. Which position will most likely relieve the pain?",
+   "options": [
+    "Sitting upright with the trunk straight",
+    "Leaning forward with the knees drawn up toward the abdomen",
+    "Lying flat on the stomach with a pillow under the head",
+    "Lying flat on the back with the legs straight"
+   ],
+   "rationale": "Pain improves when the client leans forward and worsens when lying flat, so flexing the trunk with the knees drawn up reduces abdominal tension. The other positions either worsen the pain or do not address it.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 205
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:28:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.4"
+  },
+  {
+   "id": "studypdf_guide_0438_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Continuous bladder irrigation obstruction",
+   "stem": "A client after TURP has CBI input equal to the Foley output. What should the nurse recognize?",
+   "options": [
+    "The catheter may be obstructed.",
+    "The urine should be bright red.",
+    "Urinary output exceeds irrigation input.",
+    "The catheter is draining normally."
+   ],
+   "rationale": "CBI input equal to or greater than Foley output indicates obstruction. The Foley should drain more than the CBI input because its output includes both irrigation fluid and urine.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 438
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:35"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0594_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Oligohydramnios Risks",
+   "stem": "A client with oligohydramnios is admitted for birth. Which action should the nurse anticipate?",
+   "options": [
+    "Plan for intermittent fetal monitoring only",
+    "Have additional neonatal personnel attend the birth",
+    "Schedule an immediate cesarean birth for all clients",
+    "Restrict maternal fluid intake to reduce amniotic fluid"
+   ],
+   "rationale": "Oligohydramnios can cause pulmonary hypoplasia due to lack of normal alveolar distension. Therefore, additional neonatal personnel should attend the birth in anticipation of possible resuscitation. It does not automatically require cesarean birth or fluid restriction.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 596
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_book_0209_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Ratio and proportion",
+   "stem": "A nurse is solving a medication ratio and proportion problem for a client. Which calculation principle should the nurse apply?",
+   "options": [
+    "Multiply the middle numbers and the end numbers",
+    "Add the means and the extremes",
+    "Subtract the extremes from the means",
+    "Divide the desired dose by both ratios"
+   ],
+   "rationale": "The source directs the nurse to multiply the means, or middle numbers, and the extremes, or end numbers. Adding, subtracting, or dividing are not its stated calculation methods.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 209
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.4"
+  }
+ ]
+}

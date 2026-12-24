@@ -1,0 +1,490 @@
+{
+ "id": "exam_128",
+ "title": "Study PDF Practice Set 6",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0878_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Somatic Symptom Disorder",
+   "stem": "A client with somatic symptom disorder repeatedly describes abdominal pain to the nurse. Which action by the nurse is most appropriate?",
+   "options": [
+    "Encourage the client to keep a detailed pain diary",
+    "Explain that no physical cause has been found for the pain",
+    "Ask the client to rate the pain on a scale of zero to ten",
+    "Redirect the conversation to an unrelated neutral topic"
+   ],
+   "rationale": "Redirecting somatic complaints to unrelated neutral topics helps minimize indirect benefits from being sick. A pain diary increases focus on symptoms, pain rating reinforces symptom discussion, and explaining the lack of physical cause disputes symptom validity and may increase stress.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 878
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "studypdf_guide_0329_q4",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Above-the-knee amputation contracture prevention",
+   "stem": "Which positioning intervention helps prevent hip flexion contracture in a client with an above-the-knee amputation?",
+   "options": [
+    "Place the client prone with the hip in extension for thirty minutes three or four times a day.",
+    "Apply a compression bandage as tightly as possible.",
+    "Elevate the residual limb continuously after the first day.",
+    "Keep the hip flexed while sitting in a wheelchair."
+   ],
+   "rationale": "Prone positioning with hip extension for thirty minutes three or four times daily helps prevent hip flexion contracture. Elevation after 24 hours and hip flexion positioning increase contracture risk, and overly tight wrapping can impair circulation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 329
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "studypdf_guide_0283_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "C. difficile fluid and electrolyte priorities",
+   "stem": "A client with Clostridium difficile has watery diarrhea and signs of hypovolemia. Which findings should the nurse expect and report? Select all that apply.",
+   "options": [
+    "Hypokalemia",
+    "Elevated BUN",
+    "Hyponatremia",
+    "Hyperkalemia",
+    "Decreased BUN"
+   ],
+   "rationale": "Clients with hypovolemia from GI losses will often have hyponatremia, hypokalemia, and elevated BUN. Hyperkalemia and decreased BUN are not supported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 284
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:02"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0380_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pulmonary embolism",
+   "stem": "A client arrives with mild anxiety and a dry cough. The nurse suspects pulmonary embolism. Why is early recognition especially important in this situation?",
+   "options": [
+    "Anticoagulation is unsafe unless symptoms are severe",
+    "Mild nonspecific symptoms are often misdiagnosed and can progress to shock or cardiac arrest",
+    "Mild symptoms always resolve without treatment",
+    "Pulmonary embolism only causes severe symptoms such as sudden death"
+   ],
+   "rationale": "Many clients initially have mild, nonspecific symptoms that are often misdiagnosed and inadequately managed, greatly increasing the likelihood of progression to shock and/or cardiac arrest. Therefore, even mild presentations require careful evaluation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 381
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0672_q2",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "SIDS prevention",
+   "stem": "The nurse is teaching parents about reducing the risk of sudden infant death syndrome. Which actions should the nurse include? Select all that apply.",
+   "options": [
+    "Offer a pacifier at naptime and bedtime after breastfeeding is well established.",
+    "Schedule up-to-date vaccinations.",
+    "Support smoking cessation by the parents.",
+    "Encourage breastfeeding.",
+    "Place the infant prone to sleep to prevent choking."
+   ],
+   "rationale": "Breastfeeding, vaccinations, smoking cessation, and pacifier use after breastfeeding is established are protective factors. Prone sleep positioning is not recommended and increases SIDS risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 677
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0353_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "cerebellar assessment",
+   "stem": "A nurse is assessing the cerebellar function of a client. Which action should the nurse include when assessing balance?",
+   "options": [
+    "Palpate the client's abdomen for tenderness.",
+    "Check the client's grip strength bilaterally.",
+    "Ask the client to name the current date and location.",
+    "Observe the client's normal gait and then heel-to-toe walking."
+   ],
+   "rationale": "Balance is assessed by observing normal gait first and then gait on heel-to-toe, toes, and heels. The other options assess orientation, muscle strength, or abdominal status, not cerebellar balance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 353
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0230_q1",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pre-paracentesis preparation",
+   "stem": "Which nursing actions prepare a client for paracentesis? Select all that apply.",
+   "options": [
+    "Position the client in high Fowler position",
+    "Verify that the client received information needed for consent",
+    "Witness informed consent",
+    "Administer a laxative before the procedure",
+    "Ask the client to void",
+    "Assess abdominal girth, weight, and vital signs"
+   ],
+   "rationale": "Consent verification, witnessing consent, voiding, baseline assessment, and an upright position are all supported preparations. A laxative is not listed and is not needed for this procedure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 230
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "studypdf_guide_0500_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Adolescent Hospitalization",
+   "stem": "A nurse plans care for a sixteen-year-old client hospitalized for surgery. Which action best supports the adolescent's developmental need for control and independence?",
+   "options": [
+    "Ask the client to help plan the daily routine",
+    "Require parents to be present for every procedure",
+    "Limit peer visits to reduce stress",
+    "Set a strict daily schedule for all care activities"
+   ],
+   "rationale": "Strict scheduling by the nurse reduces the adolescent's perception of control and independence. Involving the client in planning the daily routine supports autonomy. Forced parental presence can increase anxiety, and limiting peer visits removes social support.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 501
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_guide_0778_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Thrombin inhibitor administration",
+   "stem": "A client with atrial fibrillation is prescribed dabigatran. Which instruction by the nurse is appropriate?",
+   "options": [
+    "Open the capsule and mix it with food",
+    "Store the capsules in a moisture-exposed pill organizer",
+    "Crush the capsule to make swallowing easier",
+    "Keep the capsules in the original container and swallow them whole"
+   ],
+   "rationale": "Dabigatran capsules should remain in their original container and should not be crushed or opened. Crushing increases absorption and bleeding risk, while moisture can contaminate the capsules.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 782
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0640_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "preeclampsia seizure precautions",
+   "stem": "The nurse is caring for a client with preeclampsia. Which seizure precaution actions should the nurse implement? Select all that apply.",
+   "options": [
+    "Turn off all lights and leave the room",
+    "Encourage frequent visitors",
+    "Keep supplemental oxygen at the bedside",
+    "Pad the side rails",
+    "Keep suction equipment at the bedside",
+    "Keep the bed in the lowest position"
+   ],
+   "rationale": "Side rails should be padded and the bed kept in the lowest position to prevent trauma during a seizure. Functioning suction equipment and supplemental oxygen should be available at the bedside. Frequent visitors increase stimulation, and leaving the client alone is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 647
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0828_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Cephalosporin allergy",
+   "stem": "A client reports a penicillin allergy and is prescribed a cephalosporin. Which finding most strongly indicates that the cephalosporin is contraindicated?",
+   "options": [
+    "A family history of penicillin allergy",
+    "A history of anaphylactic reaction to penicillin",
+    "Stomach upset after taking amoxicillin",
+    "A mild rash after taking amoxicillin"
+   ],
+   "rationale": "Cephalosporins are contraindicated for a client with a history of anaphylactic reactions to penicillin because of possible cross-sensitivity. A mild rash or stomach upset may not preclude use, and a family history is not the client's own reaction.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 829
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_1017_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Glucose control during nutritional support",
+   "stem": "A client receiving total parenteral nutrition has several laboratory results. Which finding should the nurse report to the health care provider as the highest priority?",
+   "options": [
+    "Platelet count of 148,000/mm3.",
+    "Hemoglobin A1C of 9%.",
+    "Serum glucose of 68 mg/dL.",
+    "CD4+ cell count of 500/mm3."
+   ],
+   "rationale": "ASPEN recommends a target glucose range of 140-180 mg/dL during nutritional support, and hypoglycemia is serum glucose below 70 mg/dL. A glucose of 68 mg/dL can lead to life-threatening complications such as seizures and nervous system dysfunction, making it the highest-priority finding to report. The other values are either within expected limits or not the most urgent.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1019
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.9"
+  },
+  {
+   "id": "studypdf_guide_0127_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "blood administration",
+   "stem": "A nurse is preparing to administer a blood transfusion. Which fluids or actions are appropriate? Select all that apply.",
+   "options": [
+    "Flush the catheter with normal saline before connecting blood tubing.",
+    "Use a dedicated IV line for the transfusion.",
+    "Infuse dextrose solution with the blood.",
+    "Infuse normal saline with the blood.",
+    "Mix medications in the blood line to save time."
+   ],
+   "rationale": "Normal saline is the only compatible fluid, a dedicated IV line should be used, and the catheter should be flushed with normal saline before connecting blood tubing. Dextrose solutions may lyse red blood cells, and adding medications is incompatible.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 130
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "test_plan_topic": "6.2"
+  },
+  {
+   "id": "studypdf_guide_0741_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Schizophrenia social skills intervention",
+   "stem": "A client with schizophrenia becomes anxious around others and seeks to be alone. Which nursing intervention best facilitates interpersonal functioning?",
+   "options": [
+    "Tell the client to avoid other people until anxiety completely resolves.",
+    "Administer an as-needed sedative before every social interaction.",
+    "Provide one-on-one interaction to practice basic social skills in a non-threatening way.",
+    "Insist the client attend all group therapy sessions daily."
+   ],
+   "rationale": "One-on-one interaction allows the client to practice basic social skills in a non-threatening way. Once comfortable, the client can be encouraged to join activities requiring some interaction. Forcing groups, isolating the client, or routine sedation does not build social skills safely.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 741
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0305_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "osteoporosis",
+   "stem": "A nurse is teaching a client who is seventy years old and has osteoporosis. Which statement is the primary treatment goal for this client?",
+   "options": [
+    "Increase bone mineral density to normal levels.",
+    "Eliminate all bone resorption completely.",
+    "Restore bone structure to that of a younger adult.",
+    "Prevent bone fracture, especially hip fracture."
+   ],
+   "rationale": "The correct option states the primary goal is to prevent bone fracture, especially hip fracture. Increasing density to normal levels, eliminating all resorption, or restoring younger bone structure are not stated as the primary goal.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 305
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:39"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.4"
+  }
+ ]
+}

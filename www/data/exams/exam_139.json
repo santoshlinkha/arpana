@@ -1,0 +1,488 @@
+{
+ "id": "exam_139",
+ "title": "Study PDF Practice Set 17",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0329_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Above-the-knee amputation positioning",
+   "stem": "A client had an above-the-knee amputation yesterday. Which action should the nurse take to prevent hip flexion contracture?",
+   "options": [
+    "Keep the residual limb flat and avoid elevation after 24 hours.",
+    "Place the client in a side-lying position with the hip flexed.",
+    "Apply an elastic compression wrap as tightly as possible.",
+    "Elevate the residual limb on pillows continuously."
+   ],
+   "rationale": "Elevating the residual limb after 24 hours can promote hip flexion contracture, so the limb should be kept flat. Wrapping too tightly can impair circulation, and hip flexion positioning encourages contracture.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 329
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0123_q2",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Norepinephrine Extravasation",
+   "stem": "A client receiving norepinephrine through a peripheral IV reports pain at the insertion site. The nurse observes blanching, swelling, and redness. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Stop the infusion immediately and disconnect the IV tubing.",
+    "Notify the health care provider and obtain a prescription for phentolamine.",
+    "Apply a warm compress to the site to improve absorption.",
+    "Elevate the extremity above the heart.",
+    "Aspirate the drug with a syringe while removing the IV catheter.",
+    "Flush the IV site with normal saline to maintain patency."
+   ],
+   "rationale": "Extravasation of a vesicant requires stopping the infusion, aspirating the medication while removing the catheter, elevating the extremity, and notifying the provider for the antidote. Flushing the site, applying heat, or continuing to use the site can worsen tissue injury.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 124
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.7",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0135_q1",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Crutch gait",
+   "stem": "Which sequence demonstrates the 4-point crutch gait?",
+   "options": [
+    "Both crutches, then both feet",
+    "Right crutch, left foot, left crutch, right foot",
+    "Left foot, right foot, both crutches",
+    "Right crutch, right foot, left crutch, left foot"
+   ],
+   "rationale": "The 4-point gait advances the right crutch, then the left foot, followed by the left crutch and right foot. This pattern keeps three points of support on the ground and uses weight bearing on both legs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 135
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "5.1"
+  },
+  {
+   "id": "studypdf_guide_0585_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "cystic fibrosis nutrition",
+   "stem": "A client with cystic fibrosis has thickened secretions obstructing pancreatic enzyme release. Which vitamins are most likely to be malabsorbed?",
+   "options": [
+    "D and K only",
+    "B and C",
+    "A, E, D, and K",
+    "A and C only"
+   ],
+   "rationale": "The source states that obstruction of pancreatic enzymes causes malabsorption of fat-soluble vitamins A, E, D, and K. Options listing B and C or incomplete combinations do not match the identified fat-soluble vitamins.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 585
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0926_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "error-prone abbreviations",
+   "stem": "Which medication abbreviation should the nurse avoid because it can be confused with another frequency?",
+   "options": [
+    "QID",
+    "pc",
+    "ac",
+    "qod"
+   ],
+   "rationale": "qod may be mistaken for qd, whereas ac, pc, and QID are specifically identified as acceptable abbreviations.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 926
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:49"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0408_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Suctioning technique",
+   "stem": "A nurse is preparing to suction a client with an artificial airway. When should suction be applied?",
+   "options": [
+    "While removing the catheter",
+    "Only after the catheter is fully inserted",
+    "While inserting the catheter",
+    "Continuously during insertion and removal"
+   ],
+   "rationale": "The source states suction is applied when removing, not inserting, the catheter to minimize oxygen removal and mucosal trauma. Applying suction during insertion or continuously can harm the mucosa and remove more oxygen.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 412
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0908_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Schizophrenia Thought Processes",
+   "stem": "A client with schizophrenia states, \"When they say the early bird gets the worm, it means birds that wake up early actually find worms.\" Which thought process disturbance does this statement demonstrate?",
+   "options": [
+    "Concrete thinking",
+    "Echolalia",
+    "Neologisms",
+    "Word salad"
+   ],
+   "rationale": "The client interprets a figurative phrase literally, which demonstrates concrete thinking. Neologisms are made-up words meaningful only to the client. Echolalia is repetition of words spoken by someone else. Word salad is a mix of words and phrases with no meaning.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 908
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0299_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "scoliosis bracing",
+   "stem": "A client with scoliosis is prescribed a thoracolumbosacral orthosis brace. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Expect the brace to cure the existing spinal deformity",
+    "Apply lotion under the brace to prevent dryness",
+    "Use powder under the brace to absorb sweat",
+    "Wear a cotton t-shirt under the brace",
+    "Remove the brace for prescribed spinal muscle exercises"
+   ],
+   "rationale": "A cotton t-shirt under the brace decreases skin irritation and absorbs sweat, and most bracing courses allow removal for exercises to build spinal muscle strength. Lotion or powder can cause irritation due to heat buildup beneath the brace, and braces do not cure existing spinal deformities.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 304
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3,
+    4
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_book_0010_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "author credentials",
+   "stem": "A nursing student reviews the author credentials of an NCLEX preparation resource. Which statement about Linda Anne Silvestri is correct?",
+   "options": [
+    "She is a nursing instructor at the University of Nevada, Las Vegas.",
+    "She earned her bachelor’s in Nursing and Sociology from Salve Regina University.",
+    "She is the Program Director for the undergraduate BSN program at UNLV.",
+    "She is a board-certified Family Nurse Practitioner."
+   ],
+   "rationale": "Linda Anne Silvestri is currently a nursing instructor at the University of Nevada, Las Vegas. Angela E. Silvestri is the board-certified Family Nurse Practitioner and BSN program director, and Angela earned the bachelor’s in Nursing and Sociology from Salve Regina University.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 10
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:42"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.13",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0976_q0",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Bacterial meningitis",
+   "stem": "An infant is suspected of having bacterial meningitis. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Initiate droplet precautions.",
+    "Begin antibiotics immediately.",
+    "Allow visitors to remain unmasked at bedside.",
+    "Wait for definitive culture results before isolating.",
+    "Reassure the family that all infants breathe this way.",
+    "Delay antibiotics while checking for dehydration."
+   ],
+   "rationale": "Droplet precautions and immediate antibiotics are required for suspected bacterial meningitis. Waiting for cultures, reassuring the family, or delaying treatment could allow spread or worsening disease. Dehydration signs and breathing observations do not replace meningitis precautions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 976
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0959_q3",
+   "type": "ordered_response",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Ventricular bigeminy",
+   "stem": "A client has ventricular bigeminy during an MI. Place the nurse's priority actions in the correct order.",
+   "options": [
+    "Assess vital signs.",
+    "Notify the health care provider.",
+    "Administer the scheduled amiodarone.",
+    "Assess potassium and magnesium levels and the apical-radial pulse."
+   ],
+   "rationale": "The source gives this sequence after recognizing bigeminy: first assess vital signs, then check potassium and magnesium with the apical-radial pulse, give scheduled amiodarone, and notify the health care provider.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 962
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    2,
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.3",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0823_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "epinephrine auto-injector use",
+   "stem": "A client with a known peanut allergy begins to develop swelling of the lips and difficulty breathing after eating. The nurse instructs the client to use the epinephrine auto-injector. Which action is correct?",
+   "options": [
+    "Inject into the deltoid muscle after cleansing the skin with alcohol.",
+    "Wait to inject until the client reaches the emergency department.",
+    "Inject into the outer thigh at a 90-degree angle and hold for ten seconds.",
+    "Inject into the abdomen and massage the site for one minute."
+   ],
+   "rationale": "The correct option follows the source: inject at a 90-degree angle into the outer thigh and hold for ten seconds to deliver the full dose. Skin preparation is not necessary, and delaying administration increases the risk of death. The deltoid and abdomen are not the recommended sites.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 824
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0628_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Postpartum uterine atony",
+   "stem": "A client who gave birth one hour ago has a soft, boggy uterus located to the right of the umbilicus. The client reports a strong urge to void. What is the initial nursing action?",
+   "options": [
+    "Notify the health care provider",
+    "Administer methylergonovine intramuscularly",
+    "Assist the client to empty her bladder",
+    "Begin fundal massage immediately"
+   ],
+   "rationale": "A uterus displaced to the side usually indicates a full bladder, which prevents the uterus from contracting firmly. The nurse should first help the client empty the bladder and then reassess the fundus. Fundal massage is the initial action only when the uterus is soft with a midline fundus. Methylergonovine and provider notification are not the first steps in this situation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 628
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:49:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0806_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Orlistat and multivitamin timing",
+   "stem": "A client prescribed orlistat for weight loss asks when to take a multivitamin. What instruction should the nurse provide?",
+   "options": [
+    "Skip the multivitamin while taking orlistat.",
+    "Take the multivitamin more than two hours after orlistat.",
+    "Take the multivitamin one hour before orlistat.",
+    "Take the multivitamin at the same time as orlistat."
+   ],
+   "rationale": "Orlistat blocks fat absorption and interferes with fat-soluble vitamin uptake. To be most effective, multivitamins should be taken more than two hours after taking orlistat so absorption is not impaired. Taking it at the same time or before reduces effectiveness, and skipping it risks vitamin deficiency.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 806
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0035_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "recognize_cues",
+   "topic": "Hand hygiene for C. difficile",
+   "stem": "A nurse is caring for a client with Clostridium difficile. Which hand hygiene method should the nurse use after providing care?",
+   "options": [
+    "No hand hygiene needed if gloves were worn",
+    "Alcohol-based hand rub",
+    "Soap and water",
+    "Antimicrobial wipes only"
+   ],
+   "rationale": "Alcohol-based sanitizers do not effectively kill C. difficile spores, so soap and water is required to remove spores and prevent transmission.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 39
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "2.9"
+  }
+ ]
+}

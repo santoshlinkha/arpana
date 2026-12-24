@@ -1,0 +1,549 @@
+{
+ "id": "exam_119",
+ "title": "Web Practice Set 19",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_58adff4034d77a",
+   "type": "single_choice",
+   "stem": "Which organ is the primary regulator of sodium and potassium balance in the body?",
+   "options": [
+    "Liver",
+    "Skin",
+    "Lungs",
+    "Kidneys"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The kidneys filter blood and adjust the excretion or reabsorption of electrolytes like sodium and potassium to maintain balance.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:38",
+    "original_correct_text": "Kidneys",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_bf8496c2ccba81",
+   "type": "single_choice",
+   "stem": "Severe vomiting can lead to which acid-base disturbance due to the loss of stomach acid?",
+   "options": [
+    "Respiratory acidosis",
+    "Metabolic acidosis",
+    "Metabolic alkalosis",
+    "Respiratory alkalosis"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Loss of gastric HCl (acid) via vomiting leaves an excess of bicarbonate in the blood, leading to metabolic alkalosis.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:39",
+    "original_correct_text": "Metabolic alkalosis",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_09abee851a4fab",
+   "type": "single_choice",
+   "stem": "A nursing home resident has poor skin turgor, dry mucous membranes, and confusion. The nurse suspects:",
+   "options": [
+    "Hyponatremia",
+    "Fluid volume excess",
+    "Hypocalcemia",
+    "Dehydration (Fluid volume deficit)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "These are classic clinical signs of dehydration, common in the elderly due to decreased thirst mechanism.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:40",
+    "original_correct_text": "Dehydration (Fluid volume deficit)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_bd998701e13310",
+   "type": "single_choice",
+   "stem": "Which of the following IV solutions is considered isotonic, meaning it has the same osmolarity as blood plasma?",
+   "options": [
+    "3% Sodium Chloride",
+    "Dextrose 50%",
+    "0.9% Sodium Chloride (Normal Saline)",
+    "0.45% Sodium Chloride"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "0.9% NaCl is isotonic to human blood plasma and is used for fluid resuscitation without shifting fluids in or out of cells.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:41",
+    "original_correct_text": "0.9% Sodium Chloride (Normal Saline)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_56f1499a223153",
+   "type": "single_choice",
+   "stem": "Sensible water loss occurs through which of the following?",
+   "options": [
+    "Urine output",
+    "Respiration",
+    "Skin evaporation (sweat)",
+    "Fecal moisture"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Sensible water loss can be measured (like urine). Insensible loss cannot be easily measured (respiration, skin evaporation).",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:42",
+    "original_correct_text": "Urine output",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_38f82273b4cafe",
+   "type": "single_choice",
+   "stem": "Which electrolyte is critical for normal cardiac muscle contraction and its imbalance can lead to fatal arrhythmias?",
+   "options": [
+    "Iodine",
+    "Iron",
+    "Potassium",
+    "Zinc"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Potassium levels must be tightly regulated (3.5-5.0 mEq/L) as deviation causes dysrhythmias and potential cardiac arrest.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:43",
+    "original_correct_text": "Potassium",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_057f6d3c22e067",
+   "type": "single_choice",
+   "stem": "Hypoalbuminemia (low blood protein) can cause edema because:",
+   "options": [
+    "It causes sodium retention",
+    "It blocks lymph drainage",
+    "It increases hydrostatic pressure",
+    "It reduces oncotic (colloidal osmotic) pressure"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Albumin acts like a 'magnet' to keep water in the blood vessels (oncotic pressure). Without it, fluid leaks into tissues.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:44",
+    "original_correct_text": "It reduces oncotic (colloidal osmotic) pressure",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_0ac266b2174218",
+   "type": "single_choice",
+   "stem": "To prevent hyperkalemia in a patient with renal failure, they should limit intake of:",
+   "options": [
+    "White rice and pasta",
+    "Butter and oils",
+    "Bananas, oranges, and tomatoes",
+    "Apples and berries"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Bananas, oranges, tomatoes, and potatoes are high-potassium foods that must be restricted in renal failure patients.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:45",
+    "original_correct_text": "Bananas, oranges, and tomatoes",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "web_samkarya_8f960a45fc1de9",
+   "type": "single_choice",
+   "stem": "Water produced as a byproduct of metabolism (e.g., during cellular respiration) is called:",
+   "options": [
+    "Intracellular fluid",
+    "Plasma",
+    "Preformed water",
+    "Metabolic water"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Metabolic water is the water created inside a living organism through metabolism, such as the oxidation of energy-containing substances.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:46",
+    "original_correct_text": "Metabolic water",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_fc91d7b564dcad",
+   "type": "single_choice",
+   "stem": "Which buffer system is the primary chemical buffer system in the blood?",
+   "options": [
+    "Phosphate buffer system",
+    "Hemoglobin buffer system",
+    "Protein buffer system",
+    "Bicarbonate-Carbonic Acid buffer system"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The Bicarbonate (HCO_3^-) - Carbonic Acid (H_2CO_3) system is the most significant buffer system in the extracellular fluid.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:47",
+    "original_correct_text": "Bicarbonate-Carbonic Acid buffer system",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_4d412d660998fd",
+   "type": "single_choice",
+   "stem": "A construction worker working in high heat experiences muscle cramps. This is likely due to the loss of:",
+   "options": [
+    "Sodium and Chloride",
+    "Calcium",
+    "Vitamin D",
+    "Iron"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Heat cramps are often caused by the loss of salt (Sodium/Chloride) and water via sweat during strenuous activity.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:48",
+    "original_correct_text": "Sodium and Chloride",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_2e5515ad57cace",
+   "type": "single_choice",
+   "stem": "Which of the following vitamins is classified as fat-soluble, meaning it requires dietary fat for absorption and is stored in the body's liver and fatty tissues?",
+   "options": [
+    "Vitamin B6",
+    "Vitamin A",
+    "Vitamin C",
+    "Vitamin B12"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vitamins are classified by solubility. Vitamins A, D, E, and K are fat-soluble and stored in the body, whereas B-complex vitamins and Vitamin C are water-soluble.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:1",
+    "original_correct_text": "Vitamin A",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_581f5d19de2e1f",
+   "type": "single_choice",
+   "stem": "A patient presents with night blindness and dry, scaly skin. A deficiency in which of the following vitamins is the most likely cause?",
+   "options": [
+    "Vitamin D",
+    "Vitamin A",
+    "Vitamin E",
+    "Vitamin K"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vitamin A is essential for the formation of rhodopsin, a pigment in the retina responsible for vision in low light. Deficiency leads to nyctalopia (night blindness) and xerophthalmia.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:2",
+    "original_correct_text": "Vitamin A",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_f97674589359dc",
+   "type": "single_choice",
+   "stem": "Which vitamin is synthesized in the skin upon exposure to ultraviolet (UV) radiation from sunlight?",
+   "options": [
+    "Vitamin K",
+    "Vitamin E",
+    "Vitamin A",
+    "Vitamin D"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Vitamin D (cholecalciferol) is synthesized in the skin when 7-dehydrocholesterol reacts with UVB light.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:3",
+    "original_correct_text": "Vitamin D",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_01e2ffa4e22f0c",
+   "type": "single_choice",
+   "stem": "A 5-year-old child presents with bowed legs and skeletal deformities. This condition, known as Rickets, is caused by a deficiency in:",
+   "options": [
+    "Iron and Vitamin C",
+    "Calcium and Vitamin D",
+    "Potassium and Vitamin K",
+    "Magnesium and Vitamin A"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Rickets is a childhood condition caused by Vitamin D, calcium, or phosphate deficiency, leading to soft and weak bones.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:4",
+    "original_correct_text": "Calcium and Vitamin D",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

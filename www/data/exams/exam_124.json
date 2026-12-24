@@ -1,0 +1,477 @@
+{
+ "id": "exam_124",
+ "title": "Study PDF Practice Set 2",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0748_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Acute mania nutrition",
+   "stem": "A client with acute mania is unable to sit down for meals due to excessive activity. What should the nurse provide?",
+   "options": [
+    "High-protein, high-calorie meals and snacks that are easy to eat",
+    "Clear liquid diet only",
+    "Low-calorie snacks to prevent weight gain",
+    "Large traditional meals three times daily"
+   ],
+   "rationale": "Clients with mania often neglect personal needs such as nutrition due to distractibility and excessive activity. The nurse should provide high-protein, high-calorie meals and snacks that are easy to eat to promote nutritional intake. Large traditional meals, clear liquid diets, and low-calorie snacks do not meet the client's needs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 749
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0537_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Varicella immunity",
+   "stem": "A client who recovered from chickenpox asks whether another varicella vaccine is needed. Which response is correct?",
+   "options": [
+    "The vaccine is not indicated after developing immunity",
+    "The vaccine is needed only if lesions recur",
+    "The vaccine is required for everyone",
+    "The vaccine is indicated after every infection"
+   ],
+   "rationale": "A vaccine is not indicated for someone who already developed immunity after recovering from varicella. The other responses do not match the source guidance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 538
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0486_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Ventricular septal defect",
+   "stem": "An infant with a ventricular septal defect develops grunting and increased respiratory exertion. What should the nurse prioritize?",
+   "options": [
+    "Prepare the infant for immediate discharge",
+    "Restrict all fluid intake",
+    "Assess further for signs of congestive heart failure",
+    "Ignore the finding if the infant remains alert"
+   ],
+   "rationale": "Increased respiratory exertion and grunting are cues requiring further CHF assessment. The other actions do not address the respiratory concern and are unsupported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 486
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0594_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Rubella Titer and MMR Vaccine",
+   "stem": "A nonimmune client receives the MMR vaccine in the postpartum period. Which statement indicates understanding of discharge teaching?",
+   "options": [
+    "I need another dose before leaving the hospital",
+    "I should avoid pregnancy for at least one to three months",
+    "I must stop breastfeeding after the vaccine",
+    "I can become pregnant again right away"
+   ],
+   "rationale": "After MMR immunization, pregnancy should be avoided for at least one to three months. The vaccine can safely be administered to breastfeeding clients, and a single postpartum dose is appropriate for a nonimmune client.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 594
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0914_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Lateral violence response",
+   "stem": "A nurse experiences lateral violence from a coworker. Which action should the nurse take first?",
+   "options": [
+    "Document the incident and report it to the immediate supervisor",
+    "Confront the coworker in front of the client care team",
+    "Ignore the behavior to avoid workplace conflict",
+    "Resign from the position immediately"
+   ],
+   "rationale": "The nurse should document the incident and report it to the immediate supervisor because workplace violence should not be tolerated or ignored. Confronting the coworker publicly may escalate the situation, ignoring the behavior allows it to continue, and resigning is not the first required action.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 914
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:32"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "1.2"
+  },
+  {
+   "id": "studypdf_guide_0400_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "fluid overload versus atelectasis",
+   "stem": "A postoperative client has coarse crackles, elevated jugular venous distension, and peripheral edema. The nurse anticipates which prescribed intervention?",
+   "options": [
+    "Non-rebreather mask at 100% oxygen",
+    "IV furosemide",
+    "Incentive spirometer every hour",
+    "Chest physiotherapy"
+   ],
+   "rationale": "Coarse crackles with jugular venous distension and peripheral edema indicate volume overload, for which IV furosemide is appropriate. The incentive spirometer is used for atelectasis, not volume overload. A non-rebreather mask delivering 100% oxygen is not indicated when oxygenation is adequate, such as a pulse oximetry reading of 96%. Chest physiotherapy is not the indicated intervention for volume overload based on the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 401
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0594_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Placenta Previa Bleeding",
+   "stem": "A client with placenta previa reports painless vaginal bleeding. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Perform a digital cervical examination",
+    "Encourage ambulation to promote circulation",
+    "Monitor bleeding with pad counts",
+    "Obtain a type and screen",
+    "Establish large-bore IV access"
+   ],
+   "rationale": "Placenta previa can cause excessive blood loss, so large-bore IV access, type and screen, and frequent bleeding monitoring with pad counts are appropriate. A digital cervical examination is contraindicated because it may provoke hemorrhage, and ambulation is not a priority intervention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 600
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3,
+    4
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0114_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "orthostatic hypotension",
+   "stem": "A nurse identifies orthostatic hypotension in a client. Which action should the nurse avoid?",
+   "options": [
+    "Assist with safe transfers",
+    "Keep the client in a supine position",
+    "Monitor blood pressure frequently",
+    "Assist the client to a standing position"
+   ],
+   "rationale": "Assisting the client to stand may cause a syncopal event and a fall. Keeping the client supine, monitoring blood pressure, and assisting with safe transfers are safer actions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 114
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "studypdf_guide_0941_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Nursing practice reporting",
+   "stem": "A nurse learns that a colleague documented an intervention that was never performed. What should happen?",
+   "options": [
+    "The colleague's actions should remain private",
+    "The falsified record must be reported",
+    "The nurse should rewrite it as an acceptable charting error",
+    "The nurse should delete the original entry"
+   ],
+   "rationale": "Documenting an intervention that was not performed is falsification of client records and is reportable. Altering or hiding the record does not address the violation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 942
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.14"
+  },
+  {
+   "id": "studypdf_guide_0707_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Uterine atony signs",
+   "stem": "A nurse assesses the uterus of a client two hours after vaginal birth and finds it soft, boggy, and poorly contracted. What is the most likely cause of early postpartum hemorrhage indicated by this finding?",
+   "options": [
+    "Genital tract laceration.",
+    "Retained placental fragments.",
+    "Uterine atony.",
+    "Coagulation disorder."
+   ],
+   "rationale": "A soft, boggy, poorly contracted uterus is the description of uterine atony, the most common cause of early postpartum hemorrhage. Retained fragments are more associated with delayed PPH, and laceration or coagulation problems are not described by uterine tone alone.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 715
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_book_0066_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Foster care coordination",
+   "stem": "A child entering foster care has complex health needs and limited access to resources. Which action should the nurse recommend first?",
+   "options": [
+    "Remove community organizations from planning.",
+    "Discontinue regular health visits.",
+    "Provide care only at an unfamiliar clinic.",
+    "Include a social worker in the care plan."
+   ],
+   "rationale": "Social workers help foster children access community resources, particularly when health needs are complex. The other choices reduce access or continuity rather than coordinate care.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 66
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "1.6"
+  },
+  {
+   "id": "studypdf_guide_0230_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Hiatal hernia management",
+   "stem": "Which instructions should a nurse include in a hiatal hernia teaching plan? Select all that apply.",
+   "options": [
+    "Elevate the head of the bed",
+    "Eat large meals near bedtime",
+    "Avoid lifting or straining",
+    "Eat small, frequent meals",
+    "Drink large amounts of fluid during meals",
+    "Perform heavy weight lifting"
+   ],
+   "rationale": "Head elevation, avoiding strain, and smaller meals reduce upward movement and gastric distension. Heavy lifting, large meals near bedtime, and high fluid intake during meals promote symptoms.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 233
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0687_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Neonatal abstinence syndrome",
+   "stem": "A newborn with opioid withdrawal is jittery and highly sensitive to handling. Which nursing action is appropriate?",
+   "options": [
+    "Hold the newborn upright while frequently stimulating the mouth",
+    "Place the newborn in a side-lying position while swaddled",
+    "Delay feeding until the newborn becomes completely inactive",
+    "Place the newborn in a noisy, brightly lit area"
+   ],
+   "rationale": "Side-lying positioning while swaddled minimizes stimulation and can promote nutritive sucking in a hypersensitive newborn. Noise, light, and frequent stimulation worsen the withdrawal environment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 688
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0248_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Polycythemia vera thrombosis",
+   "stem": "A client with polycythemia vera reports swelling and tenderness in only one leg. What should the nurse do first?",
+   "options": [
+    "Reassure the client that headaches are the priority.",
+    "Encourage the client to soak the leg in warm water.",
+    "Notify the health care provider promptly.",
+    "Suggest reducing fluid intake."
+   ],
+   "rationale": "Possible thrombus findings require immediate intervention to avoid stroke or pulmonary embolism. Warm soaking, fluid restriction, or reassurance would delay assessment and appropriate action.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 251
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_guide_0741_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Catatonic schizophrenia priority care",
+   "stem": "A client with catatonic schizophrenia remains in a fixed position for long periods and refuses food and fluids. What is the priority nursing action?",
+   "options": [
+    "Teach the client about the side effects of psychotropic medications.",
+    "Encourage the client to join a group activity immediately.",
+    "Anticipate needs and ensure adequate hydration and nourishment.",
+    "Provide brief, frequent social contacts throughout the shift."
+   ],
+   "rationale": "Clients with catatonic schizophrenia are at high risk for dehydration and malnutrition because they cannot meet basic needs. The priority is to anticipate needs and ensure hydration and nourishment. Social contacts and medication teaching are important but are not the priority when basic physiological needs are at risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 742
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "4.10"
+  }
+ ]
+}

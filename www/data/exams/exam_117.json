@@ -1,0 +1,549 @@
+{
+ "id": "exam_117",
+ "title": "Web Practice Set 17",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_2fbbb9e6e7d1e2",
+   "type": "single_choice",
+   "stem": "Long-chain fatty acids are reassembled into triglycerides within intestinal cells and packaged into which lipoprotein for transport via the lymphatic system?",
+   "options": [
+    "LDL",
+    "Chylomicrons",
+    "HDL",
+    "VLDL"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Chylomicrons are lipoproteins formed in the enterocytes that transport dietary lipids from the intestines to other locations in the body via the lymphatic system.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:8",
+    "original_correct_text": "Chylomicrons",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_3d71f2d5bfc755",
+   "type": "single_choice",
+   "stem": "What is the end product of glycolysis under anaerobic conditions in humans?",
+   "options": [
+    "Pyruvate",
+    "Acetyl CoA",
+    "Citrate",
+    "Lactate"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Under anaerobic conditions, pyruvate from glycolysis is converted to lactate (lactic acid) to regenerate NAD+ for glycolysis to continue.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:9",
+    "original_correct_text": "Lactate",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_f1727ef18a37c3",
+   "type": "single_choice",
+   "stem": "Gluconeogenesis is a metabolic pathway that results in the generation of glucose from non-carbohydrate carbon substrates. Which of the following substrates is utilized in this process?",
+   "options": [
+    "Ketone bodies",
+    "Glycerol",
+    "Acetyl CoA",
+    "Fatty acids"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The glycerol backbone of triglycerides can be converted to glucose. Fatty acids (in option D) generally cannot be converted to glucose in humans.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:10",
+    "original_correct_text": "Glycerol",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_50b7dff7a39ec2",
+   "type": "single_choice",
+   "stem": "A patient typically experiences heartburn (GERD) due to the dysfunction of which sphincter?",
+   "options": [
+    "Lower esophageal sphincter",
+    "Pyloric sphincter",
+    "Ileocecal sphincter",
+    "Anal sphincter"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "GERD is caused by the relaxation or incompetence of the lower esophageal sphincter (LES), allowing stomach acid to reflux into the esophagus.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:11",
+    "original_correct_text": "Lower esophageal sphincter",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_35b96e8f9cbbc0",
+   "type": "single_choice",
+   "stem": "Beta-oxidation is the metabolic process that breaks down fatty acids to generate which molecule, entering the citric acid cycle?",
+   "options": [
+    "Acetyl-CoA",
+    "Glucose",
+    "Oxaloacetate",
+    "Pyruvate"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Beta-oxidation cleaves fatty acid chains into two-carbon units of Acetyl-CoA, which then enter the Krebs (Citric Acid) cycle.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:12",
+    "original_correct_text": "Acetyl-CoA",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_c455f8b7821143",
+   "type": "single_choice",
+   "stem": "Intrinsic factor is a glycoprotein required for the absorption of Vitamin B12. Where is it secreted?",
+   "options": [
+    "Pancreas",
+    "Stomach",
+    "Liver",
+    "Small intestine"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Intrinsic factor is secreted by the parietal cells of the stomach lining.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:13",
+    "original_correct_text": "Stomach",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_6b29e7c6c71477",
+   "type": "single_choice",
+   "stem": "Which digestive condition is characterized by the inability to digest the sugar found in milk due to an enzyme deficiency?",
+   "options": [
+    "Cystic fibrosis",
+    "Lactose intolerance",
+    "Celiac disease",
+    "Crohn's disease"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Lactose intolerance is caused by a deficiency in the enzyme lactase, preventing the breakdown of lactose into glucose and galactose.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:14",
+    "original_correct_text": "Lactose intolerance",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_8169759c05b3f8",
+   "type": "single_choice",
+   "stem": "Which of the following describes catabolism?",
+   "options": [
+    "The storage of energy as fat",
+    "The breakdown of complex molecules into simpler ones, releasing energy",
+    "The synthesis of complex molecules from simpler ones",
+    "The absorption of nutrients into the bloodstream"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Catabolism refers to metabolic pathways that break down molecules into smaller units to release energy.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:15",
+    "original_correct_text": "The breakdown of complex molecules into simpler ones, releasing energy",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_e3d6556a6489cc",
+   "type": "single_choice",
+   "stem": "If a patient has had their gallbladder removed (cholecystectomy), which dietary advice is most appropriate?",
+   "options": [
+    "Drink less water with meals",
+    "Increase protein intake significantly",
+    "Limit intake of large amounts of fat at one meal",
+    "Avoid all carbohydrates"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Without a gallbladder to store and concentrate bile, the liver drips bile continuously into the intestine, which may be insufficient to handle large loads of fat at once.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:16",
+    "original_correct_text": "Limit intake of large amounts of fat at one meal",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "web_samkarya_8c064bb77d86af",
+   "type": "single_choice",
+   "stem": "Where does the majority of water absorption occur in the digestive tract?",
+   "options": [
+    "Jejunum",
+    "Large intestine",
+    "Duodenum",
+    "Stomach"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "While the small intestine absorbs a significant volume of water, the large intestine (colon) is responsible for reabsorbing the final quantity of water to compact feces.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:17",
+    "original_correct_text": "Large intestine",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_2d87cf1252bae4",
+   "type": "single_choice",
+   "stem": "Pepsinogen is activated into pepsin by the action of:",
+   "options": [
+    "Trypsin",
+    "Bile salts",
+    "Hydrochloric acid (HCl)",
+    "Enterokinase"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "HCl in the stomach lowers the pH, which converts the inactive zymogen pepsinogen into the active protease pepsin.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:18",
+    "original_correct_text": "Hydrochloric acid (HCl)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_331b7c4aaf758e",
+   "type": "single_choice",
+   "stem": "Which metabolic state occurs when the body's glycogen stores are depleted and it begins to burn fat for energy, producing ketone bodies?",
+   "options": [
+    "Glycolysis",
+    "Lipogenesis",
+    "Ketosis",
+    "Anabolism"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Ketosis is a metabolic state characterized by elevated levels of ketone bodies in the blood or urine, occurring when the body uses fat as its primary energy source.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:19",
+    "original_correct_text": "Ketosis",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_88d47db1c55d22",
+   "type": "single_choice",
+   "stem": "Villi and microvilli in the small intestine serve to:",
+   "options": [
+    "Secrete digestive enzymes only",
+    "Move food through peristalsis",
+    "Increase the surface area for absorption",
+    "Protect the stomach lining"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The primary function of villi and microvilli is to drastically increase the mucosal surface area to maximize nutrient absorption.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:20",
+    "original_correct_text": "Increase the surface area for absorption",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_c9655da6aa47aa",
+   "type": "single_choice",
+   "stem": "A patient presents with steatorrhea (fatty, foul-smelling stools). This sign is most commonly associated with malabsorption of:",
+   "options": [
+    "Proteins",
+    "Carbohydrates",
+    "Lipids",
+    "Minerals"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Steatorrhea indicates the presence of excess fat in feces, pointing to a failure in lipid digestion or absorption.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:21",
+    "original_correct_text": "Lipids",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_78fa51ec9f9a87",
+   "type": "single_choice",
+   "stem": "Which organ is the primary site for the metabolism of drugs and toxins absorbed from the gut?",
+   "options": [
+    "Kidneys",
+    "Pancreas",
+    "Spleen",
+    "Liver"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The liver processes blood returning from the digestive tract (first-pass metabolism), detoxifying chemicals and metabolizing drugs.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:22",
+    "original_correct_text": "Liver",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.5"
+  }
+ ]
+}

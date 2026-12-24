@@ -1,0 +1,414 @@
+{
+ "id": "exam_025",
+ "title": "Saunders Practice Set 25",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0391_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is planning care for a postpartum client who had a vaginal delivery 2 hours ago. The client required an episiotomy and has several hemorrhoids. What is the priority nursing consideration for this client?",
+   "options": [
+    "Client pain level",
+    "Inadequate urinary output",
+    "Client perception of body changes",
+    "Potential for imbalanced body fluid volume"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing consideration for a client who delivered 2 hours ago and who has an episiotomy and hemorrhoids is client pain level. Most clients have some degree of discomfort during the immediate postpartum period. There are no data in the question that indicate inadequate urinary output, the presence of client perception of body changes, and potential for imbalanced body fluid volume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1192_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client experiencing acute lower gastrointestinal bleeding. In developing the plan of care, which priority problem would the nurse assign to this client?",
+   "options": [
+    "Low fluid volume because of acute blood loss",
+    "Risk for aspiration because of acute bleeding in the GI tract",
+    "Risk for infection because of the acute disease process and medications",
+    "Weight loss because of a lack of nutrients and increased metabolism"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority problem for the client with acute gastrointestinal bleeding among these options is low fluid volume 10. A client develops an anaphylactic reaction after receiving morphine. The nurse would plan to institute which actions? Select all that apply. 1. Administer oxygen. 2. Quickly assess the client’s respiratory status. 3. Document the event, interventions, and client’s response. 4. Keep the client supine regardless of the blood pressure readings. 5. Leave the client briefly to contact a primary health care provider (PHCP). 6. Start an intravenous (IV) infusion of D 5W and administer a 500-mL bolus. 11. A client in shock develops a central venous pressure (CVP) of 2 mm Hg and mean arterial pressure (MAP) of 60 mm Hg. Which prescribed intervention would the nurse implement first? 1. Increase the rate of O2 flow. 2. Obtain arterial blood gas results. 3. Insert an indwelling urinary catheter. 4. Increase the rate of intravenous (IV) fluids. 12. A client at risk for shock secondary to pneumonia develops restlessness and is agitated and confused. Urinary output has decreased, and the blood pressure is 92/68 mm Hg. The nurse suspects which stage of shock based on this data? 1. Stage 1 2. Stage 2 3. Stage 3 4. Stage 4 13. The nurse is caring for a client hospitalized for heart failure exacerbation and suspects the client may be entering a state of shock. The nurse plans for which intervention as the priority for this client? 1. Administration of dopamine 2. Administration of whole blood 3. Administration of intravenous fluids 4. Administration of packed red blood cells 14. Which clinical findings are consistent with sepsis diagnostic criteria? Select all that apply. 1. Urine output 50 mL/hr 2. Hypoactive bowel sounds 3. Temperature of 102° F (38.9° C) 4. Heart rate of 96 beats per minute 5. Mean arterial pressure 65 mm Hg 6. Systolic blood pressure 1 10 mm Hg because of acute blood less. This state can result in decreased cardiac output and hypovolemic shock. Although nutrition is a problem and weight loss can result, low fluid volume is more of a priority. The client is at risk for aspiration and infection, but these are not actual problems at this point in time.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0337_q10",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is collecting data during an admission assessment of a client who is pregnant with twins. The client has a healthy 5-year-old child who was delivered at 38 weeks and tells the nurse that there is no history of any type of abortion or fetal demise. Using GTPAL, what would the nurse document in the client’s chart?",
+   "options": [
+    "G = 3, T = 2, P = 0, A = 0, L = 1",
+    "G = 2, T = 1, P = 0, A = 0, L = 1",
+    "G = 1, T = 1, P = 1, A = 0, L = 1",
+    "G = 2, T = 0, P = 0, A = 0, L = 1"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Pregnancy outcomes can be described with the acronym GTPAL. G is gravidity, the number of pregnancies; T is term births, the number born at term (longer than 37 weeks); P is preterm births, the number born before 37 weeks of gestation; A is abortions or miscarriages, the number of abortions or miscarriages (included in gravida if before 20 weeks of gestation; included in parity [number of births] if past 20 weeks of gestation); and L is the number of current living children. A person who is pregnant with twins and has a child has a gravida of 2. Because the child was delivered at 38 weeks, the number of term births is 1, and the number of preterm births is 0. The number of abortions is 0, and the number of living children is 1.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 337,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0737_q06",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client has just had a hemorrhoidectomy. Which nursing interventions are appropriate for this client? Select all that apply.",
+   "options": [
+    "Administer stool softeners as prescribed.",
+    "Instruct the client to limit fluid intake to avoid urinary retention.",
+    "Encourage a high-fiber diet to promote bowel movements without straining.",
+    "Apply cold packs to the anal-rectal area over the dressing until the packing is removed.",
+    "Help the client to a Fowler’s position to place pressure on the rectal area and decrease bleeding."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Nursing interventions after a hemorrhoidectomy are aimed at management of pain and avoidance of bleeding and incision rupture. Stool softeners and a high-fiber diet will help the client avoid straining, thereby reducing the chances of rupturing the incision. An ice pack will increase comfort and decrease bleeding. Options 2 and 5 are incorrect interventions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "saunders_p0124_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse reviews a client’s record and determines that the client is at risk for developing a potassium deficit if which situation is documented?",
+   "options": [
+    "Sustained tissue damage",
+    "Requires nasogastric suction",
+    "Has a history of Addison’s disease",
+    "Uric acid level of 9.4 mg/dL (557 mcmol/L)"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The normal serum potassium level is 3.5 to 5. 0 mEq/L (3.5 to 5.0 mmol/L). A potassium deficit is know n as hypokalemia. Potassium-rich gastrointestinal fluids are lost through gastrointestinal suction, placing the client at risk for hypokalemia. The client with tissue damage or Addison’ s disease and the client with hyperuricemia are at risk for hyperkalemia. The normal uric acid level ranges from 2.7 to 8.5 mg/ dL (160 to 501 mcmol/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0275_q07",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse educator is preparing to conduct a teaching session about school-age children regarding the theories of growth and development and plans to discuss Kohlberg’s theory of moral development. What information would the nurse include in the session? Select all that apply.",
+   "options": [
+    "Individuals move through all six stages in a sequential fashion.",
+    "Moral development progresses in relationship to cognitive development.",
+    "A person’s ability to make moral judgments develops over a period of time.",
+    "The theory provides a framework for understanding how individuals determine a moral code to guide their behavior.",
+    "In stage 1 (punishment-obedience orientation), children are expected to reason as mature members of society.",
+    "In stage 2 (instrumental-relativist orientation), the child conforms to rules to obtain rewards or have favors returned."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "rationale": "Kohlberg’s theory states that individuals move through stages of development in a sequential fashion but that not everyone reaches stages 5 and 6 in their development of personal morality. The theory provides a framework for understanding how individuals determine a moral code to guide their behavior. It states that moral development progresses in relationship to cognitive development and that a person’s ability to make moral judgments develops over a period of time. In stage 1, ages 2 to 3 years (punishmentobedience orientation), children cannot reason as mature members of society. In stage 2, ages 4 to 7 years (instrumentalrelativist orientation), the child conforms to rules to obtain rewards or have favors returned.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p1101_q02",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is reviewing the assessment data of a client admitted to the mental health unit. The nurse notes that the admission nurse documented that the client is experiencing anxiety as a result of a situational crisis. The nurse plans care for the client, determining that this type of crisis could be caused by which event?",
+   "options": [
+    "Witnessing a murder",
+    "The death of a loved one",
+    "A fire that destroyed the client’s home",
+    "A recent rape episode experienced by the client"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A situational crisis arises from external rather than internal sources. External situations that could precipitate a crisis include loss or change of a job, the death of a loved one, abortion, change in financial status, divorce, addition of new family members, pregnancy, and severe illness. Options 1, 3, and 4 identify adventitious crises. An adventitious crisis refers to a crisis or disaster, is not a part of everyday life, and is unplanned and accidental. Adventitious crises may result from a natural disaster (e.g., floods, fires, tornadoes, earthquakes), a national disaster (e.g., war, riots, airplane crashes), or a crime of violence (e.g., rape, assault, murder in the workplace or school, bombings, or spousal or child abuse).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1101,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p1001_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client being treated for fat embolus after multiple fractures. Which data would the nurse evaluate as the most favorable indication of resolution of the fat embolus?",
+   "options": [
+    "Clear mentation",
+    "Minimal dyspnea",
+    "Oxygen saturation of 85%",
+    "Arterial oxygen level of 78 mm Hg"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "An altered mental state is an early indication of fat emboli; therefore, clear mentation is a good indicator that a fat embolus is resolving. Eupnea, not minimal dyspnea, is a normal sign. Arterial oxygen levels need to be 80 to 100 mm Hg. Oxygen saturation needs to be higher than 95%.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0232_q09",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring the status of a postoperative client in the immediate postoperative period. The nurse would become most concerned with which sign that could indicate an evolving complication?",
+   "options": [
+    "Increasing restlessness",
+    "A pulse of 86 beats per minute",
+    "Blood pressure of 110/70 mm Hg",
+    "Hypoactive bowel sounds in all four quadrants"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Increasing restlessness is a sign that requires continuous and close monitoring because it could indicate a potential complication such as hemorrhage, shock, or pulmonary embolism. A blood pressure of 110/70 mm Hg with a pulse of 86 beats per minute is within normal limits. Hypoactive bowel sounds heard in all four quadrants are a normal occurrence in the immediate postoperative period.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0275_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse notes that a 6-year-old child does not recognize that objects exist when the objects are outside of the visual field. Based on this observation, which action would the nurse take?",
+   "options": [
+    "Report the observation to the pediatrician.",
+    "Move the objects in the child’s direct field of vision.",
+    "Teach the child how to visually scan the environment.",
+    "Provide additional lighting for the child during play activities."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "According to Jean Piaget’s theory of cognitive development, it is normal for the infant or toddler not to recognize that objects continue to be in existence if out of the visual field; however, this is abnormal for the 6-year-old. If a 6-year-old child does not recognize that objects still exist even when outside the visual field, the child is not progressing normally through the developmental stages. The nurse would report this finding to the pediatrician so that both medical and psychosocial follow-up can be initiated. Options 2, 3, and 4 delay necessary follow-up and treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0203_q06",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "Contact precautions are initiated for a client with a health care–associated (nosocomial) infection caused by methicillin-resistant Staphylococcus aureus (MRSA). The nurse prepares to provide colostomy care and would obtain which protective items to perform this procedure?",
+   "options": [
+    "Gloves and gown",
+    "Gloves and goggles",
+    "Gloves, gown, and shoe protectors",
+    "Gloves, gown, goggles, and a mask or face shield"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Splashes of body secretions can occur when providing colostomy care. Goggles and a mask or face shield are worn to protect the face and mucous membranes of the eyes during interventions that may produce splashes of blood, body fluids, secretions, or excretions. In addition, contact precautions require the use of gloves, and a gown needs to be worn if direct client contact is anticipated. Shoe protectors are not necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0774_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has experienced pulmonary embolism. The nurse would assess for which symptom, which is most commonly reported?",
+   "options": [
+    "Hot, flushed feeling",
+    "Sudden chills and fever",
+    "Chest pain that occurs suddenly",
+    "Dyspnea when deep breaths are taken"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The most common initial symptom in pulmonary embolism is chest pain that is sudden in onset. The next most commonly reported symptom is dyspnea, which is accompanied by an increased respiratory rate. Other typical symptoms of pulmonary embolism include apprehension and restlessness, tachycardia, cough, and cyanosis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0562_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "Parents bring their 2-week-old infant to a clinic for treatment after a diagnosis of clubfoot made at birth. Which statement by the parents indicates a need for further teaching regarding this disorder?",
+   "options": [
+    "“Treatment needs to be started as soon as possible.”",
+    "“I realize my infant will require follow-up care until fully grown.”",
+    "“I need to bring my infant back to the clinic in 1 month for a new cast.”",
+    "“I need to come to the clinic every week with my infant for the casting.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Clubfoot is a complex deformity of the ankle and foot that includes forefoot adduction, midfoot supination, hindfoot varus, and ankle equinus; the defect may be unilateral or bilateral. Treatment for clubfoot is started as soon as possible after birth. Serial manipulation and casting are performed at least weekly. If sufficient correction is not achieved in 3 to 6 months, surgery usually is indicated. Because clubfoot can recur, all children with clubfoot require long-term interval follow-up until they reach skeletal maturity to ensure an optimal outcome.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 562,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0706_q09",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with hyperthyroidism has been given methimazole. Which nursing considerations are associated with this medication? Select all that apply.",
+   "options": [
+    "Administer methimazole with food.",
+    "Place the client on a low-calorie, low-protein diet.",
+    "Assess the client for unexplained bruising or bleeding.",
+    "Instruct the client to report side and adverse effects such as sore throat, fever, or headaches.",
+    "Use special radioactive precautions when handling the client’s urine for the first 24 hours following initial administration."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Common side effects of methimazole include nausea, vomiting, and diarrhea. To address these side effects, this medication needs to be taken with food. Because of the increase in metabolism that occurs in hyperthyroidism, the client needs to consume a high-calorie diet. Antithyroid medications can cause agranulocytosis with leukopenia and thrombocytopenia. Sore throat, fever, headache, or bleeding may indicate agranulocytosis, and the primary health care provider needs to be notified immediately. Methimazole is not radioactive and would not be stopped abruptly, due to the risk of thyroid storm.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0904_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Bethanechol chloride is prescribed for a client with urinary retention. The nurse would contact the prescriber if which disorder, a contraindication to the medication, was documented in the client’s record?",
+   "options": [
+    "Gastric atony",
+    "Urinary strictures",
+    "Neurogenic atony",
+    "Gastroesophageal reflux"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Bethanechol chloride can be hazardous to clients with urinary tract obstruction or weakness of the bladder wall. The medication has the ability to contract the bladder and thereby increase pressure within the urinary tract. Elevation of pressure within the urinary tract could damage or rupture the bladder in clients with these conditions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

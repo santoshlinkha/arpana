@@ -1,0 +1,545 @@
+{
+ "id": "exam_106",
+ "title": "Web Practice Set 6",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_openrn_84b1adf5c4fc05",
+   "type": "single_choice",
+   "stem": "Gout is typically characterized by all of the following symptoms except:",
+   "options": [
+    "Pallor",
+    "Heat",
+    "Swelling",
+    "Redness"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: Pallor. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Analgesic & MS Disease Process Quiz",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/10-11-learning-activities/#h5p-33",
+    "title": "Open RN Nursing Pharmacology 2e — 10.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-33:4",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.6",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_a3269dedfcc36d",
+   "type": "single_choice",
+   "stem": "True or false: Muscle spasms are exacerbated by dehydration and electrolyte abnormalities",
+   "options": [
+    "False",
+    "True"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: True. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Analgesic & MS Disease Process Quiz",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/10-11-learning-activities/#h5p-33",
+    "title": "Open RN Nursing Pharmacology 2e — 10.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-33:5",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.2",
+   "weak": true
+  },
+  {
+   "id": "web_samkarya_4f909ad18acdd7",
+   "type": "single_choice",
+   "stem": "Which monosaccharide is the primary energy source for the human body and is the sole constituent of starch and glycogen?",
+   "options": [
+    "Galactose",
+    "Glucose",
+    "Ribose",
+    "Fructose"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Glucose is the most abundant monosaccharide in nature and the primary energy source for body cells. Both starch (plant storage) and glycogen (animal storage) are polymers composed entirely of glucose units.",
+   "topic": "HOSA Nutrition: Macronutrients: Carbohydrates",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:1",
+    "original_correct_text": "Glucose",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_c93ae192ab55b0",
+   "type": "single_choice",
+   "stem": "What is the physiological fuel value (energy density) of dietary lipids (fats)?",
+   "options": [
+    "7 kcal/g",
+    "4 kcal/g",
+    "12 kcal/g",
+    "9 kcal/g"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Dietary fats provide approximately 9 kcal/g, which is more than double the energy density of carbohydrates and proteins (both 4 kcal/g).",
+   "topic": "HOSA Nutrition: Macronutrients: Energy Values",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:2",
+    "original_correct_text": "9 kcal/g",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_6ea9385665f99a",
+   "type": "single_choice",
+   "stem": "Which enzyme initiates the chemical digestion of proteins in the stomach?",
+   "options": [
+    "Pepsin",
+    "Trypsin",
+    "Lipase",
+    "Salivary amylase"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Pepsin is the active proteolytic enzyme in the stomach. It is secreted as pepsinogen and activated by hydrochloric acid (HCl) to begin breaking peptide bonds.",
+   "topic": "HOSA Nutrition: Macronutrients: Proteins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:3",
+    "original_correct_text": "Pepsin",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_9a1b94008f7ffa",
+   "type": "single_choice",
+   "stem": "Which type of lipoprotein is responsible for transporting dietary lipids from the small intestine via the lymph system to the blood?",
+   "options": [
+    "LDL (Low-Density Lipoprotein)",
+    "Chylomicron",
+    "VLDL (Very Low-Density Lipoprotein)",
+    "HDL (High-Density Lipoprotein)"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Chylomicrons are formed in the intestinal cells (enterocytes) to transport dietary triglycerides and cholesterol to the rest of the body via the lymphatic system.",
+   "topic": "HOSA Nutrition: Macronutrients: Fats",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:4",
+    "original_correct_text": "Chylomicron",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_6c59a6fcd131a1",
+   "type": "single_choice",
+   "stem": "Glycogen is the storage form of carbohydrates in animals and is primarily stored in which two tissues?",
+   "options": [
+    "Liver and muscles",
+    "Pancreas and muscles",
+    "Liver and adipose tissue",
+    "Muscles and kidneys"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The liver stores glycogen to regulate blood glucose levels, while skeletal muscles store glycogen to fuel their own contraction.",
+   "topic": "HOSA Nutrition: Macronutrients: Carbohydrates",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:5",
+    "original_correct_text": "Liver and muscles",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_49dcf0e8a1bdb1",
+   "type": "single_choice",
+   "stem": "How many essential amino acids must be obtained from the diet because the human body cannot synthesize them in sufficient quantities?",
+   "options": [
+    "4",
+    "11",
+    "20",
+    "9"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "There are 20 standard amino acids, 9 of which are classified as essential (indispensable) and must be consumed through the diet.",
+   "topic": "HOSA Nutrition: Macronutrients: Proteins",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:6",
+    "original_correct_text": "9",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_8e3504d8476f9a",
+   "type": "single_choice",
+   "stem": "The process of hydrogenation converts liquid vegetable oils into solid fats by changing the structure of fatty acids from:",
+   "options": [
+    "Cis to Trans",
+    "Saturated to Unsaturated",
+    "Short-chain to Long-chain",
+    "Trans to Cis"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hydrogenation adds hydrogen to unsaturated fatty acids, often converting the natural *cis* configuration to the *trans* configuration, creating trans fats.",
+   "topic": "HOSA Nutrition: Macronutrients: Fats",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:7",
+    "original_correct_text": "Cis to Trans",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_0ebc0f47428571",
+   "type": "single_choice",
+   "stem": "Where does the majority of nutrient absorption take place in the human digestive system?",
+   "options": [
+    "Colon (Large Intestine)",
+    "Cecum (Large Intestine)",
+    "Duodenum and Jejunum (Small Intestine)",
+    "Stomach"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The small intestine, specifically the duodenum and jejunum, is the primary site for the absorption of carbohydrates, proteins, fats, vitamins, and minerals.",
+   "topic": "HOSA Nutrition: Macronutrients: Digestion",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:8",
+    "original_correct_text": "Duodenum and Jejunum (Small Intestine)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_575c755df3f800",
+   "type": "single_choice",
+   "stem": "Which of the following is a disaccharide composed of glucose and fructose?",
+   "options": [
+    "Sucrose",
+    "Galactose",
+    "Lactose",
+    "Maltose"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Sucrose (table sugar) is a disaccharide formed by the chemical bonding of one glucose molecule and one fructose molecule.",
+   "topic": "HOSA Nutrition: Macronutrients: Carbohydrates",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:9",
+    "original_correct_text": "Sucrose",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_8899670918b597",
+   "type": "single_choice",
+   "stem": "What chemical element is found in proteins but not in carbohydrates or fats?",
+   "options": [
+    "Hydrogen",
+    "Nitrogen",
+    "Oxygen",
+    "Carbon"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Proteins are distinguished from carbohydrates and fats by the presence of nitrogen in their amine (-\\text{NH}_2) groups.",
+   "topic": "HOSA Nutrition: Macronutrients: Proteins",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:10",
+    "original_correct_text": "Nitrogen",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_f015c4f9344e37",
+   "type": "single_choice",
+   "stem": "Which secretion from the gallbladder is essential for the emulsification of dietary fats?",
+   "options": [
+    "Lipase",
+    "Bile",
+    "Insulin",
+    "Gastrin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Bile, produced by the liver and stored in the gallbladder, acts as an emulsifier to break large fat globules into smaller droplets (micelles), aiding digestion.",
+   "topic": "HOSA Nutrition: Macronutrients: Fats",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:11",
+    "original_correct_text": "Bile",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_ea32972c4524d7",
+   "type": "single_choice",
+   "stem": "A patient typically experiences bloating and gas after consuming milk products. This is likely due to a deficiency in which brush border enzyme?",
+   "options": [
+    "Amylase",
+    "Sucrase",
+    "Maltase",
+    "Lactase"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Lactose intolerance is caused by a deficiency in lactase, the enzyme required to digest lactose (milk sugar). Undigested lactose ferments in the colon, causing gas and bloating.",
+   "topic": "HOSA Nutrition: Macronutrients: Digestion Application",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:12",
+    "original_correct_text": "Lactase",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_2c60dfb6110e9f",
+   "type": "single_choice",
+   "stem": "During starvation or extreme low-carbohydrate intake, the body breaks down muscle protein to synthesize glucose for the brain. What is this process called?",
+   "options": [
+    "Glycolysis",
+    "Protein synthesis",
+    "Glycogenesis",
+    "Gluconeogenesis"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Gluconeogenesis is the metabolic pathway that results in the generation of glucose from non-carbohydrate carbon substrates, such as glucogenic amino acids from muscle protein.",
+   "topic": "HOSA Nutrition: Macronutrients: Proteins Application",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:13",
+    "original_correct_text": "Gluconeogenesis",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  }
+ ]
+}

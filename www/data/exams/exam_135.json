@@ -1,0 +1,481 @@
+{
+ "id": "exam_135",
+ "title": "Study PDF Practice Set 13",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0796_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Insulin glargine mixing",
+   "stem": "A nurse prepares to administer insulin glargine and regular insulin to a client. Which action is safe regarding these medications?",
+   "options": [
+    "Mix glargine and regular in the same syringe for one injection",
+    "Give glargine via IV push for rapid effect",
+    "Skip glargine because it increases hypoglycemia risk when combined with regular",
+    "Administer glargine and regular as separate injections"
+   ],
+   "rationale": "Insulin glargine should not be mixed in a single syringe with any other insulin because the mixture may alter the pharmacodynamics of the drug. They may be given concurrently as separate injections due to different onset, peak, and duration. Glargine is not given IV push and does not increase hypoglycemia risk when combined with regular.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 796
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0486_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Heel-stick preparation",
+   "stem": "What should the nurse apply before an infant heel stick to improve blood flow?",
+   "options": [
+    "A tight bandage",
+    "A warm pack",
+    "An ice pack",
+    "A cold pack"
+   ],
+   "rationale": "A warm pack helps facilitate blood flow before a heel stick. Cold causes vasoconstriction and may make blood collection more difficult.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 490
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0845_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "TCA to MAOI switch",
+   "stem": "A nurse is reviewing the plan of care for a client who is switching from imipramine to phenelzine. Which actions should the nurse include? Select all that apply.",
+   "options": [
+    "Administer both medications together to prevent relapse.",
+    "Monitor for signs of hypertensive crisis.",
+    "Allow a drug-free period of at least 2 weeks between the medications.",
+    "Start the monoamine oxidase inhibitor immediately after stopping the tricyclic antidepressant.",
+    "Taper the discontinuation of the tricyclic antidepressant."
+   ],
+   "rationale": "A drug-free period of at least 2 weeks should elapse between the tapered discontinuation of the TCA and the initiation of the MAOI to allow the first medication to leave the system. Without a washout period, the client could experience hypertensive crisis, so monitoring for signs such as blurred vision, dizziness, severe headache, and shortness of breath is important. Starting the MAOI immediately or administering both together risks hypertensive crisis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 849
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0833_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "phenytoin toxicity",
+   "stem": "A client receiving phenytoin develops signs of toxicity. Which findings should the nurse expect? Select all that apply.",
+   "options": [
+    "Decreased mentation",
+    "Ataxia",
+    "Hypertension",
+    "Nystagmus",
+    "Slurred speech"
+   ],
+   "rationale": "Phenytoin toxicity typically presents with neurological manifestations including ataxia, nystagmus, slurred speech, and decreased mentation. Hypertension is not listed as a typical sign of phenytoin toxicity in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 833
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0878_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Anorexia Nervosa",
+   "stem": "A client admitted with anorexia nervosa is eating lunch. Which nursing action is most important to prevent purging?",
+   "options": [
+    "Allow the client to eat alone to promote independence",
+    "Remain with the client during and one hour following meals",
+    "Weigh the client immediately after the meal",
+    "Encourage the client to plan the next day's menu"
+   ],
+   "rationale": "Remaining with the client during and one hour after meals ensures intake and prevents purging behaviors. Eating alone allows purging, immediate weighing is not the stated post-meal intervention, and menu planning is encouraged only as the client nears target weight.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 879
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0999_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "bronchiolitis",
+   "stem": "A nurse is assigning care to four pediatric clients. Which client should the nurse assess first?",
+   "options": [
+    "A child with a scheduled hydrostatic enema for intussusception",
+    "A client with a shunt malfunction needing routine head circumference measurement",
+    "An infant with bronchiolitis who is irritable",
+    "A client with new-onset agitation and dementia"
+   ],
+   "rationale": "Irritability in an infant with bronchiolitis may indicate hypoxia and respiratory distress, making this the priority. A scheduled hydrostatic enema is important but not more urgent than respiratory distress. Routine head circumference measurement is not a priority over a client with respiratory distress. New-onset agitation requires assessment but is not the priority over a client with respiratory distress.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 999
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0783_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "sucralfate timing",
+   "stem": "A client is prescribed sucralfate for a gastric ulcer. When should the nurse administer this medication?",
+   "options": [
+    "After meals",
+    "With other medications",
+    "Before meals",
+    "At bedtime only"
+   ],
+   "rationale": "Sucralfate should be administered before meals to coat the mucosa and prevent irritation of the ulcer during meals. Giving it after meals or with other medications does not provide the same protective coating and may reduce drug efficacy.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 787
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:23"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0951_q3",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Asthma exacerbation after nebulizer",
+   "stem": "A clinic nurse receives phone calls about four clients. Which call should the nurse return first?",
+   "options": [
+    "A client with asthma who reports shortness of breath fifteen minutes after albuterol nebulizer treatment.",
+    "A client who needs an IV antibiotic infusion started according to institution policy.",
+    "A client with a chest tube and a small amount of subcutaneous emphysema at the insertion site.",
+    "A client with COPD exacerbation on BiPAP and oxygen saturation eighty-nine percent."
+   ],
+   "rationale": "Shortness of breath fifteen minutes after albuterol nebulizer treatment indicates possible severe bronchoconstriction and requires the earliest assessment. A small amount of subcutaneous emphysema around a chest tube often reabsorbs spontaneously and is less urgent. Oxygen saturation eighty-nine percent is within the acceptable eighty-eight to ninety-two percent range for COPD. Starting an IV antibiotic is important but not the most urgent need among these callers.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 953
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0796_q3",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Radioactive iodine home precautions",
+   "stem": "A nurse provides home safety teaching to a client after radioactive iodine therapy. Which precautions should the client follow? Select all that apply.",
+   "options": [
+    "Use a separate toilet and flush two or three times after each use",
+    "Share foods that could transfer saliva with family members",
+    "Isolate personal laundry and wash it separately",
+    "Use disposable cups, plates, and utensils",
+    "Sleep in a separate bed from others",
+    "Sleep in the same bed as a spouse to provide comfort"
+   ],
+   "rationale": "After RAI, excreted bodily fluids are radioactive. Clients should use a separate toilet and flush two or three times after each use, use disposable dishes, isolate personal laundry, and sleep in a separate bed. They should not share foods that could transfer saliva or sleep in the same bed as others.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 799
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "studypdf_guide_0914_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Case manager role",
+   "stem": "A nurse is serving as a case manager for a client who will be discharged home. Which action is within the case manager's role?",
+   "options": [
+    "Arranging home health services after discharge",
+    "Performing a wound dressing change",
+    "Administering the client's scheduled medications",
+    "Taking the client's vital signs"
+   ],
+   "rationale": "Arranging home health services after discharge is within the case manager's role because case managers coordinate care, make referrals, and arrange placement or home health. Administering medications, performing dressing changes, and taking vital signs are direct client care tasks typically performed by the primary nurse, not the case manager.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 914
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:32"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.4"
+  },
+  {
+   "id": "studypdf_guide_0387_q4",
+   "type": "ordered_response",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Pursed-lip breathing steps",
+   "stem": "Arrange the steps for teaching pursed-lip breathing in the correct order.",
+   "options": [
+    "Inhale for 2 seconds through the nose with the mouth closed",
+    "Exhale for 4 seconds through pursed lips. If unable to exhale for this long, exhale twice as long as inhaling",
+    "Relax the neck and shoulders"
+   ],
+   "rationale": "The source gives the technique in this order: relax the neck and shoulders, inhale for 2 seconds through the nose, then exhale through pursed lips. Pursed-lip breathing decreases shortness of breath and air trapping.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 393
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:39"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    0,
+    1
+   ],
+   "test_plan_topic": "5.4"
+  },
+  {
+   "id": "studypdf_guide_0936_q0",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Incident reporting documentation",
+   "stem": "A client falls while ambulating in the hallway. The nurse completes an incident report. Which action by the nurse is appropriate regarding documentation?",
+   "options": [
+    "Record only that the client fell without mentioning provider notification or treatment.",
+    "Place a copy of the incident report behind the progress notes in the chart.",
+    "Document that an incident report was filed in the client's medical record.",
+    "Write an objective note in the medical record describing the fall, provider notification, and follow-up care."
+   ],
+   "rationale": "The incident report itself is not part of the medical record and must not be referenced in the chart. The nurse should document the objective facts of the event, provider notification, findings, prescriptions, treatment, follow-up care, and monitoring in the medical record. Mentioning the incident report, attaching it, or omitting key facts are incorrect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 936
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "2.6"
+  },
+  {
+   "id": "studypdf_book_0024_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "analyze_cues",
+   "topic": "NGN cognitive levels",
+   "stem": "A nursing student is preparing for the NCLEX-RN examination. Which statement about the cognitive level of NCLEX questions is accurate?",
+   "options": [
+    "The exam includes remembering and understanding questions only.",
+    "The exam tests recall of normal laboratory values only.",
+    "The exam includes applying-level questions or higher.",
+    "The exam focuses on creating care plans without applying data."
+   ],
+   "rationale": "The NCLEX-RN examination does not include remembering or understanding questions; all items are written at the applying level or higher, requiring clinical judgment and analysis of client data. Options suggesting recall-only content or care plan creation without data application do not reflect the test design.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 24
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.13"
+  },
+  {
+   "id": "studypdf_guide_0047_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Prioritizing safety needs",
+   "stem": "A client is admitted with advanced age, confusion, and a medication history that may cause dizziness. Which concern should the nurse address first?",
+   "options": [
+    "Anxiety",
+    "Risk for falls",
+    "Desire for social belonging",
+    "Chronic pain"
+   ],
+   "rationale": "An immediate fall risk threatens client safety and takes priority over chronic or psychosocial concerns. Safety precautions should be initiated before anxiety, pain, or belonging needs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 50
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0209_q1",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "topic": "Irritable Bowel Syndrome",
+   "stem": "A client with irritable bowel syndrome asks which foods to restrict. Which food should the nurse identify as gas-producing and appropriate to restrict?",
+   "options": [
+    "Baked chicken",
+    "Cabbage",
+    "Canned peaches",
+    "White rice"
+   ],
+   "rationale": "Cabbage is listed as a gas-producing food that clients with IBS should restrict. White rice, baked chicken, and canned peaches are not identified in the source as gas-producing foods to restrict.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 210
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:40:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.5"
+  }
+ ]
+}

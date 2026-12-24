@@ -1,0 +1,432 @@
+{
+ "id": "exam_061",
+ "title": "Saunders Practice Set 61",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0463_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A 4-year-old child is admitted to the hospital for abdominal pain. The parents report that the child has been pale and excessively tired and is bruising easily. On physical examination, lymphadenopathy and hepatosplenomegaly are noted. Diagnostic studies are being performed because acute lymphocytic leukemia is suspected. The nurse determines that which laboratory result confirms the diagnosis?",
+   "options": [
+    "Lumbar puncture showing no blast cells",
+    "Bone marrow biopsy showing blast cells",
+    "Platelet count of 350,000 mm3 (350 × 109/L)",
+    "White blood cell count of 4500 mm3 (4.5 × 109/L)"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Leukemia is a malignant increase in the number of leukocytes, usually at an immature stage, in the bone marrow. The confirmatory test for leukemia is microscopic examination of bone marrow obtained by bone marrow aspirate and biopsy, which is considered positive if blast cells are present. An altered platelet count occurs as a result of the disease but also may occur as a result of chemotherapy and does not confirm the diagnosis. The white blood cell count may be normal, high, or low in leukemia. A lumbar puncture may be done to look for blast cells in the spinal fluid, which would indicate central nervous system disease.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0068_q02",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Which is most appropriate when communicating with a transgender person?",
+   "options": [
+    "Using identified pronouns",
+    "Using their first name to address them",
+    "Using pronouns associated with birth sex",
+    "Anticipating the client’s needs and making suggestions"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The nurse needs to address the client with the name and pronouns that the client identifies with, and the first name may not necessarily be what they use. For the transgender person, it is likely that they would expect to be addressed using pronouns associated with the sex they identify with now, which typically is not their birth sex. Anticipating the client’s needs and making suggestions may be seen as judgmental, so the nurse needs to refrain from doing this.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 68,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.6"
+  },
+  {
+   "id": "saunders_p0246_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to provide wound care to a client with a stage 1 pressure injury. Which dressing would the nurse expect to be prescribed in the treatment of this wound?",
+   "options": [
+    "Hydrogel dressing",
+    "Transparent dressing",
+    "Antimicrobial dressing",
+    "Calcium alginate dressing"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A stage 1 pressure injury is characterized by intact skin with nonblanchable erythema. Dressings used to manage a stage1 pressure injury include transparent dressings, hydrocolloid dressings, or no dressing and leaving the wound open to air. The wound should resolve without epidermal loss over a period of 7 to 14 days. Hydrogel dressings are used to maintain a moist environment for wound healing. Calcium alginate is absorbent and is used in stage 4 wounds or those with deeper tissue injury. Antimicrobial dressings are used for pressure injuries that are infected.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 246,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0231_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "A preoperative client expresses anxiety to the nurse about upcoming surgery. Which response by the nurse is most likely to stimulate further discussion between the client and the nurse?",
+   "options": [
+    "“If it’s any help, everyone is nervous before surgery.”",
+    "“I will be happy to explain the entire surgical procedure to you.”",
+    "“Can you share with me what you’ve been told about your surgery?”",
+    "“Let me tell you about the care you’ll receive after surgery and the amount of pain you can anticipate.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Explanations would begin with the information that the client knows. By providing the client with individualized explanations of care and procedures, the nurse can assist the client in handling anxiety and fear for a smooth preoperative experience. Clients who are calm and emotionally prepared for surgery withstand anesthesia better and experience fewer postoperative complications. Option 1 does not focus on the client’s anxiety. Explaining the entire surgical procedure may increase the client’s anxiety. Option 4 avoids the client’s anxiety and is focused on postoperative care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0965_q15",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is instituting seizure precautions for a client who is being admitted from the emergency department. Which measures would the nurse include in planning for the client’s safety? Select all that apply.",
+   "options": [
+    "Padding the side rails of the bed.",
+    "Placing an airway at the bedside.",
+    "Placing the bed in the high position.",
+    "Putting a padded tongue blade at the head of the bed.",
+    "Placing oxygen and suction equipment at the bedside.",
+    "Flushing the intravenous catheter to ensure that the site is patent."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "rationale": "Seizure precautions may vary from agency to agency, but they generally have some common features. Usually, an airway, oxygen, and suctioning equipment are kept available at the bedside. The side rails of the bed are padded, and the bed is kept in the lowest position. The client has an intravenous access in place to have a readily accessible route if antiseizure medications must be administered, and as part of the routine assessment the nurse would be checking patency of the catheter. The use of padded tongue blades is highly controversial, and they would not be kept at the bedside. Forcing a tongue blade into the mouth during a seizure more likely will harm the client who bites down during seizure activity. Risks include blocking the airway from improper placement, chipping the client’s teeth, and subsequent risk of aspirating tooth fragments. If the client has an aura before the seizure, it may give the nurse enough time to place an oral airway before seizure activity begins.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0541_q09",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse collects a urine specimen preoperatively from a child with epispadias who is scheduled for surgical repair. When analyzing the results of the urinalysis, which would the nurse most likely expect to note?",
+   "options": [
+    "Hematuria",
+    "Proteinuria",
+    "Bacteriuria",
+    "Glucosuria"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Epispadias is a congenital defect involving abnormal placement of the urethral orifice of the penis. The urethral opening is located anywhere on the dorsum of the penis. This anatomical characteristic facilitates entry of bacteria into the urine. Options 1, 2, and 4 are not characteristically noted in this condition.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 541,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0400_q10",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is creating a plan of care for a postpartum client with a small vulvar hematoma. The nurse would include which specific action during the first 12 hours after delivery?",
+   "options": [
+    "Encourage ambulation hourly.",
+    "Assess vital signs every 4 hours.",
+    "Measure fundal height every 4 hours.",
+    "Prepare an ice pack for application to the area."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A hematoma is a localized collection of blood in the tissues of the reproductive tissues after delivery. Vulvar hematoma is the most common. Application of ice reduces swelling caused by hematoma formation in the vulvar area. Options 1, 2, and 3 are not interventions that are specific to the plan of care for a client with a small vulvar hematoma. Ambulation hourly increases the risk for bleeding. Client assessment every 4 hours is too infrequent.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0561_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A child who has undergone spinal fusion for scoliosis complains of abdominal discomfort and begins to have episodes of vomiting. On further assessment, the nurse notes abdominal distention. On the basis of these findings, the nurse would take which action?",
+   "options": [
+    "Administer an antiemetic.",
+    "Increase the intravenous fluids.",
+    "Place the child in a left lateral position.",
+    "Notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Scoliosis is a three-dimensional spinal deformity that usually involves lateral curvature, spinal rotation resulting in rib asymmetry, and hypokyphosis of the thorax. A complication after surgical treatment of scoliosis is superior mesenteric artery syndrome. This disorder is caused by mechanical changes in the position of the child’s abdominal contents, resulting from lengthening of the child’s body. The disorder results in a syndrome of emesis and abdominal distention similar to that which occurs with intestinal obstruction or paralytic ileus. Postoperative vomiting in children with body casts or children who have undergone spinal fusion warrants attention because of the possibility of superior mesenteric artery syndrome. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 561,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p1050_q04",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse would plan which goals for the termination stage of group development? Select all that apply.",
+   "options": [
+    "The group evaluates the experience.",
+    "The real work of the group is accomplished.",
+    "Group interaction involves superficial conversation.",
+    "Group members become acquainted with one another.",
+    "Some structuring of group norms, roles, and responsibilities takes place.",
+    "The group explores members’ feelings about the group and the impending separation."
+   ],
+   "correct_indices": [
+    0,
+    5
+   ],
+   "rationale": "The stages of group development include the initial stage, the working stage, and the termination stage. During the initial stage, the group members become acquainted with one another, and some structuring of group norms, roles, and responsibilities takes place. During the initial stage, group interaction involves superficial conversation. During the working stage, the real work of the group is accomplished. During the termination stage, the group evaluates the experience and explores members’ feelings about the group and the impending separation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1050,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "1.7"
+  },
+  {
+   "id": "saunders_p0738_q16",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Management of Care",
+   "stem": "The nurse is providing discharge teaching for a client with newly diagnosed Crohn’s disease about dietary measures to implement during exacerbation episodes. Which statement made by the client indicates a need for further instruction?",
+   "options": [
+    "“I need to increase the fiber in my diet.”",
+    "“I will need to avoid caffeinated beverages.”",
+    "“I’m going to learn some stress-reduction techniques.”",
+    "“I can have exacerbations and remissions with Crohn’s disease.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Crohn’s disease is an inflammatory disease that can occur anywhere in the gastrointestinal tract but most often affects the terminal ileum and leads to thickening and scarring, a narrowed lumen, fistulas, ulcerations, and abscesses. It is characterized by exacerbations and remissions. If stress increases the symptoms of the disease, the client is taught stress-management techniques and may require additional counseling. The client is taught to avoid gastrointestinal stimulants containing caffeine and to follow a high-calorie and high-protein diet. A low-fiber diet may be prescribed, especially during periods of exacerbation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0926_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client arrives in the emergency department with a penetrating eye injury from wood chips that occurred while cutting wood. The nurse assesses the eye and notes a piece of wood protruding from the eye. What is the initial nursing action?",
+   "options": [
+    "Apply an eye patch.",
+    "Perform visual acuity tests.",
+    "Irrigate the eye with sterile saline.",
+    "Remove the piece of wood using a sterile eye clamp."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "If the eye injury is the result of a penetrating object, the object may be noted protruding from the eye. This object must never be removed except by the ophthalmologist, because it may be holding ocular structures in place. Application of an eye patch or irrigation of the eye may disrupt the foreign body and cause further tearing of the cornea.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0167_q10",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse prepares to provide instructions to a client with a low potassium level about the foods that are high in potassium and plans to tell the client to consume which foods? Select all that apply.",
+   "options": [
+    "Peas",
+    "Raisins",
+    "Potatoes",
+    "Cantaloupe",
+    "Cauliflower",
+    "Strawberries"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "rationale": "The normal potassium level is 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L). Common food sources of potassium include avocado, bananas, cantaloupe, carrots, fish, mushrooms, oranges, potatoes, pork, beef, veal, raisins, spinach, strawberries, and tomatoes. Peas and cauliflower are high in magnesium.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 167,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0857_q08",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client for adverse effects of medications. Which findings are characteristic of adverse effects of hydrochlorothiazide? Select all that apply.",
+   "options": [
+    "Sulfa allergy",
+    "Osteoporosis",
+    "Hypokalemia",
+    "Hypouricemia",
+    "Hyperglycemia",
+    "Hypercalcemia"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "rationale": "Thiazide diuretics such as hydrochlorothiazide are sulfa-based medications, and a client with a sulfa allergy is at risk for an allergic reaction. Also, clients are at risk for hypokalemia, hyperglycemia, hypercalcemia, hyperlipidemia, and hyperuricemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1027_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting a teaching session with a client on their diagnosis of pemphigus. Which statement by the client indicates that the client understands the diagnosis?",
+   "options": [
+    "“My skin will have tiny red vesicles.”",
+    "“The presence of the skin vesicles is caused by a virus.”",
+    "“I have an autoimmune disease that causes blistering in the skin.”",
+    "“Red, raised papules and large plaques covered by silvery scales will be present on my skin.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Pemphigus is an autoimmune disease that causes blistering in the epidermis. The client has large flaccid blisters (bullae). Because the blisters are in the epidermis, they have a thin covering of skin and break easily, leaving large denuded areas of skin. On initial examination, clients may have crusting areas instead of intact blisters. Option 1 describes eczema, option 2 describes herpes zoster, and option 4 describes psoriasis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1027,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0320_q06",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nursing instructor asks a nursing student to explain the characteristics of the amniotic fluid. The student responds correctly by explaining which as characteristics of amniotic fluid? Select all that apply.",
+   "options": [
+    "Allows for fetal movement",
+    "Surrounds, cushions, and protects the fetus",
+    "Maintains the body temperature of the fetus",
+    "Can be used to measure fetal kidney function",
+    "Prevents large particles such as bacteria from passing to the fetus",
+    "Provides an exchange of nutrients and waste products between the birthing parent and the fetus"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "The amniotic fluid surrounds, cushions, and protects the fetus. It allows the fetus to move freely and maintains the body temperature of the fetus. In addition, the amniotic fluid contains urine from the fetus and can be used to assess fetal kidney function. The placenta prevents large particles such as bacteria from passing to the fetus and provides an exchange of nutrients and waste products between the birthing parent and the fetus.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

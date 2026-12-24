@@ -1,0 +1,418 @@
+{
+ "id": "exam_039",
+ "title": "Saunders Practice Set 39",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0773_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client after a bronchoscopy and biopsy. Which finding, if noted in the client, would the nurse immediately report to the primary health care provider?",
+   "options": [
+    "Dry cough",
+    "Hematuria",
+    "Bronchospasm",
+    "Blood-streaked sputum"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "If a biopsy was performed during a bronchoscopy, blood-streaked sputum is expected for several hours. Frank blood indicates hemorrhage. A dry cough may be expected. The client needs to be assessed for signs of complications, which would include cyanosis, dyspnea, stridor, bronchospasm, hemoptysis, hypotension, tachycardia, and dysrhythmias. Hematuria is unrelated to this procedure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 773,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0707_q17",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with diabetes mellitus visits a health care clinic. The client’s diabetes mellitus previously had been well controlled with glyburide daily, but recently the fasting blood glucose level has been 180 to 200 mg/dL (10 to 11.1 mmol/L). Which medication, if added to the client’s regimen, may have contributed to the hyperglycemia?",
+   "options": [
+    "Atenolol",
+    "Prednisone",
+    "Phenelzine",
+    "Allopurinol"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Prednisone may decrease the effect of oral hypoglycemics, insulin, diuretics, and potassium supplements. Option 1, a beta blocker, and option 3, a monoamine oxidase inhibitor, have their own intrinsic hypoglycemic activity. Option 4 decreases urinary excretion of sulfonylurea agents, causing increased levels of the oral agents, which can lead to hypoglycemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 707,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1027_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is assisting in planning care for a client with a diagnosis of immunodeficiency and would incorporate which action as a priority in the plan?",
+   "options": [
+    "Protecting the client from infection",
+    "Providing emotional support to decrease fear",
+    "Encouraging discussion about lifestyle changes",
+    "Identifying factors that decreased the immune function"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The client with immunodeficiency has inadequate or absence of immune bodies and is at risk for infection. The priority nursing intervention would be to protect the client from infection. Options 2, 3, and 4 may be components of care but are not the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1027,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0153_q07",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Several laboratory tests are prescribed for a client, and the nurse reviews the results of the tests. Which laboratory test results would the nurse report? Select all that apply.",
+   "options": [
+    "Platelets 35,000 mm3 (35 × 109/L)",
+    "Sodium 150 mEq/L (150 mmol/L)",
+    "Potassium 5.0 mEq/L (5.0 mmol/L)",
+    "Segmented neutrophils 40% (0.40)",
+    "Serum creatinine, 1 mg/dL (88.3 mcmol/L)",
+    "White blood cells, 3000 mm3 (3.0 × 109/L)"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "rationale": "The normal values include the following: platelets 150,000 to 400,000 mm3 (150 to 400 × 109/L); sodium 135 to 145 mEq/L (135 to 145 mmol/L); potassium 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L); segmented neutrophils 62% to 68% (0.62 to 0.68); serum creatinine male: 0.6 to 1.2 mg/ dL (53 to 106 mcmol/L); female: 0.5 to 1.1 mg/dL (44 to 97 mcmol/L); and white blood cells 5000 to 10,000 mm3 (5.0 to 10.0 × 109/L). The platelet level noted is low; the sodium level noted is high; the potassium level noted is normal; the segmented neutrophil level noted is low; the serum creatinine level noted is normal; and the white blood cell level is low.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0463_q08",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A 6-year-old child with leukemia is hospitalized and is receiving combination chemotherapy. Laboratory results indicate that the child is neutropenic, and protective isolation procedures are initiated. The grandparent of the child visits and brings a fresh bouquet of flowers picked from the garden and asks the nurse for a vase for the flowers. Which response would the nurse provide to the grandparent?",
+   "options": [
+    "“I have a vase in the utility room, and I will get it for you.”",
+    "“I will get the vase and wash it well before you put the flowers in it.”",
+    "“The flowers from your garden are beautiful, but cannot be placed in the child’s room at this time.”",
+    "“When you bring the flowers into the room, place them on the bedside stand as far away from the child as possible.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Leukemia is a malignant increase in the number of leukocytes, usually at an immature stage, in the bone marrow. It affects the bone marrow, causing anemia from decreased erythrocytes, infection from neutropenia, and bleeding from decreased platelet production (thrombocytopenia). For a hospitalized neutropenic child, flowers or plants would not be kept in the room, because standing water and damp soil harbor Aspergillus and Pseudomonas aeruginosa, to which the child is susceptible. In addition, fresh fruits and vegetables harbor molds and need to be avoided until the white blood cell count increases.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0246_q01",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client being measured for crutches asks the nurse why the crutches cannot rest up underneath the arm for extra support. The nurse responds, knowing that which would most likely result from this improper crutch measurement?",
+   "options": [
+    "A fall and further injury",
+    "Injury to the brachial plexus nerves",
+    "Skin breakdown in the area of the axilla",
+    "Impaired range of motion while the client ambulates"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Crutches are measured so that the tops are 2 to 3 finger widths from the axillae. This ensures that the client’s axillae are not resting on the crutch or bearing the weight of the crutch, which could result in injury to the nerves of the brachial plexus. Although the conditions in options 1, 3, and 4 can occur, they are not the most likely result from resting the axilla directly on the crutches.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 246,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.1"
+  },
+  {
+   "id": "saunders_p1001_q18",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is caring for a client with a diagnosis of gout. Which laboratory value would the nurse expect to note in the client?",
+   "options": [
+    "Calcium level of 9.0 mg/dL (2.25 mmol/L)",
+    "Uric acid level of 9.0 mg/dL (540 mcmol/L)",
+    "Potassium level of 4.1 mEq/L (4.1 mmol/L)",
+    "Phosphorus level of 3.1 mg/dL (1.0 mmol/L)"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In addition to the presence of clinical manifestations, gout is diagnosed by the presence of persistent hyperuricemia. A normal value ranges from 2.7 to 8.5 mg/ dL (160–501 mcmol/L). Options 1, 3, and 4 indicate normal laboratory values. In addition, the presence of uric acid in an aspirated sample of synovial fluid confirms the diagnosis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1051_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client admitted voluntarily for treatment of an anxiety problem demands to be released from the hospital. Which action would the nurse take initially?",
+   "options": [
+    "Contact the client’s primary health care provider.",
+    "Call the client’s family to arrange for transportation.",
+    "Attempt to persuade the client to stay “for only a few more days.”",
+    "Tell the client that leaving would likely result in an involuntary commitment."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In general, clients seek voluntary admission. Voluntary clients have the right to demand and obtain release, unless they pose an immediate danger to themselves or others, in which case the admission could become involuntary, depending on the circumstances and regulations in that area and facility. The nurse needs to be familiar with the state and facility policies and procedures. The initial nursing action is to contact the PHCP, who has the authority to discuss discharge with the client. While arranging for safe transportation is appropriate, it is premature in this situation and would be done only with the client’s permission. While it is appropriate to discuss why the client feels the need to leave and the possible outcomes of leaving against medical advice, attempting to get the client to agree to staying “for only a few more days” has little value and is unlikely to be successful. Many states require that the client submit a written release notice to the facility psychiatrist, who reevaluates the client’s condition for possible conversion to involuntary status if necessary, according to criteria established by law. While this is a possibility, it would not be used as a threat with the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "saunders_p0518_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The emergency department nurse is caring for a child diagnosed with epiglottitis. In assessing the child, the nurse would monitor for which indication that the child may be experiencing airway obstruction?",
+   "options": [
+    "The child exhibits nasal flaring and bradycardia.",
+    "The child is leaning forward, with the chin thrust out.",
+    "The child has a low-grade fever and complains of a sore throat.",
+    "The child is leaning backward, supporting self with the hands and arms."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Epiglottitis is a bacterial form of croup. A primary concern is that it can progress to acute respiratory distress. Clinical manifestations suggestive of airway obstruction include tripod positioning (leaning forward while supported by arms, chin thrust out, mouth open), nasal flaring, the use of accessory muscles for breathing, and the presence of stridor. Option 4 is an incorrect position. Options 1 and 3 are incorrect because epiglottitis causes tachycardia and a high fever.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 518,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0687_q12",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse is admitting a client who is diagnosed with syndrome of inappropriate antidiuretic hormone secretion (SIADH) and has serum sodium of 118 mEq/L (118 mmol/L). Which primary health care provider prescriptions would the nurse anticipate receiving? Select all that apply.",
+   "options": [
+    "Initiate an infusion of 3% NaCl.",
+    "Administer intravenous furosemide.",
+    "Restrict fluids to 800 mL over 24 hours.",
+    "Elevate the head of the bed to high-Fowler’s.",
+    "Administer a vasopressin antagonist as prescribed."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "rationale": "Clients with SIADH experience excess secretion of antidiuretic hormone (ADH), which leads to excess intravascular volume, a declining serum osmolarity, and dilutional hyponatremia. Management is directed at correcting the hyponatremia and preventing cerebral edema. Hypertonic saline is prescribed when the hyponatremia is severe, less than 120 mEq/L (120 mmol/L). An intravenous (IV) infusion of 3% saline is hypertonic. Hypertonic saline must be infused slowly as prescribed, and an infusion pump must be used. Fluid restriction is a useful strategy aimed at correcting dilutional hyponatremia. Vasopressin is an ADH; vasopressin antagonists are used to treat SIADH. Furosemide may be used to treat extravascular volume and dilutional hyponatremia in SIADH, but it is only safe to use if the serum sodium is at least 125 mEq/L (125 mmol/L). When furosemide is used, potassium supplementation should also occur and serum potassium levels should be monitored. To promote venous return, the head of the bed should not be raised more than 10 degrees for the client with SIADH. Maximizing venous return helps avoid stimulating stretch receptors in the heart that signal to the pituitary that more ADH is needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1013_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is administering an intravenous dose of methocarbamol to a client with a musculoskeletal injury. For which adverse effect would the nurse monitor?",
+   "options": [
+    "Tachycardia",
+    "Rapid pulse",
+    "Bradycardia",
+    "Hypertension"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Intravenous administration of methocarbamol can cause hypotension and bradycardia. The nurse needs to monitor for these adverse effects. Options 1, 2, and 4 are not effects with administration of this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1013,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0358_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A pregnant client reports to a health care clinic, complaining of loss of appetite, cough, weight loss, and fatigue. After assessment of the client, tuberculosis is suspected. A sputum culture is obtained and identifies Mycobacterium tuberculosis. Which instruction would the nurse include in the client’s teaching plan?",
+   "options": [
+    "Therapeutic abortion is required.",
+    "Isoniazid plus rifampin will be required for 9 months.",
+    "The client will have to stay at home until treatment is completed.",
+    "Medication will not be started until after delivery of the fetus."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "More than one medication may be used to prevent the growth of resistant organisms in a pregnant client with tuberculosis. Treatment must continue for a prolonged period. The preferred treatment for the pregnant client is isoniazid plus rifampin daily for 9 months. Ethambutol is added initially if medication resistance is suspected. Pyridoxine (vitamin B6) often is administered with isoniazid to prevent fetal neurotoxicity. The client does not need to stay at home during treatment, and therapeutic abortion is not required.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0584_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A pediatrician’s prescription reads “ampicillin sodium 125 mg IV every 6 hours.” The medication label reads “when reconstituted with 7.4 mL of bacteriostatic water, the final concentration is 1 g/7.4 mL.” The nurse prepares to draw up how many milliliters to administer 1 dose?",
+   "options": [
+    "1.1 mL",
+    "0.54 mL",
+    "7.425 mL",
+    "0.925 mL"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Convert 1 g to milligrams. In the metric system, to convert a larger unit to a smaller unit, multiply by 1000 or move the decimal point 3 places to the right: 1 g = 1000 mg Formula: Desired Available × Volume = 125 mg 1000 mg × 7 4 mL = 0 925 mL per dose",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 584,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "saunders_p0383_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse has created a plan of care for a client experiencing dystocia and includes several nursing actions in the plan of care. What is the priority nursing action?",
+   "options": [
+    "Providing comfort measures",
+    "Monitoring the fetal heart rate",
+    "Changing the client’s position frequently",
+    "Keeping the significant other informed of the progress of the labor"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Dystocia is difficult labor that is prolonged or more painful than expected. The priority is to monitor the fetal heart rate. Although providing comfort measures, changing the client’s position frequently, and keeping the significant other informed of the progress of the labor are components of the plan of care, the fetal status would be the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0642_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The home health care nurse is caring for a client with cancer who is complaining of acute pain. The most appropriate determination of the client’s pain needs to include which assessment?",
+   "options": [
+    "The client’s pain rating",
+    "Nonverbal cues from the client",
+    "The nurse’s impression of the client’s pain",
+    "Pain relief after appropriate nursing intervention"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The client’s self-report is a critical component of pain assessment. The nurse needs to ask the client to describe the pain and listen carefully to the words the client uses to describe the pain. Nonverbal cues from the client are important but are not the most appropriate pain assessment measure. The nurse’s impression of the client’s pain is inappropriate in determining the client’s level of pain. Assessing pain relief is an important measure, but this option is not related to the subject of the question.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  }
+ ]
+}

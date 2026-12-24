@@ -1,0 +1,2904 @@
+{
+  "format": "nclex-question-verification-set",
+  "version": 1,
+  "title": "RN practice exam • Form 01",
+  "created_date": "2026-12-18",
+  "language": "en-US",
+  "scope": "Personal study. Original, unofficial practice questions. Fixed form with simulated pretest items. No NCSBN endorsement, clinical sign-off, statistical calibration or pass prediction.",
+  "question_count": 85,
+  "question_fields": [
+    "question",
+    "question_type",
+    "options",
+    "keys"
+  ],
+  "key_format": "Zero-based integer indices into options. Keys refer to the displayed order.",
+  "blueprint": {
+    "title": "2026 NCLEX-RN Test Plan",
+    "url": "https://www.nclex.com/files/2026_rn_test-plan.pdf",
+    "basis": "Content distribution and administration sections, Appendix A sample items and Appendix B item writing tips. Cases counted separately. Sample style informed the writing. Difficulty is uncalibrated.",
+    "standalone_scored": 52,
+    "case_study_scored": 18,
+    "pretest_unscored": 15,
+    "clinical_judgment_standalone_scored": 7,
+    "content_distribution": [
+      {
+        "category": "Management of Care",
+        "items": 9,
+        "percent": 17.31,
+        "target_range_percent": [
+          15,
+          21
+        ]
+      },
+      {
+        "category": "Safety and Infection Prevention and Control",
+        "items": 7,
+        "percent": 13.46,
+        "target_range_percent": [
+          10,
+          16
+        ]
+      },
+      {
+        "category": "Health Promotion and Maintenance",
+        "items": 5,
+        "percent": 9.62,
+        "target_range_percent": [
+          6,
+          12
+        ]
+      },
+      {
+        "category": "Psychosocial Integrity",
+        "items": 5,
+        "percent": 9.62,
+        "target_range_percent": [
+          6,
+          12
+        ]
+      },
+      {
+        "category": "Basic Care and Comfort",
+        "items": 5,
+        "percent": 9.62,
+        "target_range_percent": [
+          6,
+          12
+        ]
+      },
+      {
+        "category": "Pharmacological and Parenteral Therapies",
+        "items": 8,
+        "percent": 15.38,
+        "target_range_percent": [
+          13,
+          19
+        ]
+      },
+      {
+        "category": "Reduction of Risk Potential",
+        "items": 6,
+        "percent": 11.54,
+        "target_range_percent": [
+          9,
+          15
+        ]
+      },
+      {
+        "category": "Physiological Adaptation",
+        "items": 7,
+        "percent": 13.46,
+        "target_range_percent": [
+          11,
+          17
+        ]
+      }
+    ]
+  },
+  "delivery": {
+    "instructions": "Use file order. Show one question at a time. Keep keys, rationales, sources, role, category and scoring metadata hidden until review. Do not reveal later case exhibits.",
+    "compatibility": "Basic renderer uses question, question_type, options and keys. A case question already includes all available exhibits. Enhanced renderers show exhibits plus prompt instead. Preserve option indices when rendering grouped selections.",
+    "matrix_single_response": "Render one column choice per option row. The basic select-all representation keys rows in the first column.",
+    "bow_tie": "Use groups in order and enforce each selection count. The basic representation uses the same five indices.",
+    "practice_scoring": "Award one point for each exact set match on scored questions, zero otherwise. Report out of 70. Exclude pretest from score but include in feedback. This simplified rule does not reproduce official partial credit or CAT."
+  },
+  "review_notice": "Clinical content checked against selected references. Each source ID maps to the reference list. Hypothetical cases and protocol details are educational examples. Numerical items use the supplied quantities.",
+  "case_studies": [
+    {
+      "id": "C1",
+      "question_ids": [
+        "RN26-013",
+        "RN26-014",
+        "RN26-015",
+        "RN26-016",
+        "RN26-017",
+        "RN26-018"
+      ]
+    },
+    {
+      "id": "C2",
+      "question_ids": [
+        "RN26-041",
+        "RN26-042",
+        "RN26-043",
+        "RN26-044",
+        "RN26-045",
+        "RN26-046"
+      ]
+    },
+    {
+      "id": "C3",
+      "question_ids": [
+        "RN26-071",
+        "RN26-072",
+        "RN26-073",
+        "RN26-074",
+        "RN26-075",
+        "RN26-076"
+      ]
+    }
+  ],
+  "attributions": [
+    {
+      "title": "Original practice material for personal study",
+      "question_count": 85
+    }
+  ],
+  "references": {
+    "allergy": {
+      "title": "CDC • Preventing and Managing Adverse Reactions",
+      "url": "https://www.cdc.gov/vaccines/hcp/imz-best-practices/preventing-managing-adverse-reactions.html"
+    },
+    "asth2": {
+      "title": "Managing an acute asthma exacerbation in children | Canadian Paediatric Society",
+      "url": "https://cps.ca/en/documents//position//managing-an-acute-asthma-exacerbation/"
+    },
+    "blood": {
+      "title": "Management of suspected reactions | Australian Red Cross Lifeblood",
+      "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+    },
+    "bp": {
+      "title": "ACOG Committee Opinion No. 767: Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30575639/"
+    },
+    "breast": {
+      "title": "How Much and How Often to Breastfeed | Infant and Toddler Nutrition | CDC",
+      "url": "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html"
+    },
+    "burn": {
+      "title": "Burn First Aid",
+      "url": "https://www.ameriburn.org/patients/burn-first-aid"
+    },
+    "calc": {
+      "title": "Table 5.4a, [Common Household Conversions].",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK596732/table/ch5math.T.common_household_conversions/"
+    },
+    "cath": {
+      "title": "Prevention of Catheter-Associated Urinary Tract Infections: Summary of Recommendations | Infection Control | CDC",
+      "url": "https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html"
+    },
+    "cdiff": {
+      "title": "Clinical Guidance for C. diff Infection Prevention in Acute Care Facilities | C. diff | CDC",
+      "url": "https://www.cdc.gov/c-diff/hcp/clinical-guidance/"
+    },
+    "check": {
+      "title": "Tool: Check-Back (or Repeat-Back) | Agency for Healthcare Research and Quality",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html"
+    },
+    "comp": {
+      "title": "Acute Compartment Syndrome and Fasciotomy - StatPearls - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK556153/"
+    },
+    "consent": {
+      "title": "AMA Code of Medical Ethics • Informed consent",
+      "url": "https://code-medical-ethics.ama-assn.org/sites/default/files/2022-08/2.1.1.pdf#page=1"
+    },
+    "const": {
+      "title": "Eating, Diet, & Nutrition for Constipation - NIDDK",
+      "url": "https://www.niddk.nih.gov/health%20information/digestive%20diseases/constipation/eating-diet-nutrition."
+    },
+    "cpr": {
+      "title": "Adult* Basic Life Support Algorithm for Health Care Professionals",
+      "url": "https://www.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-BLS-Adult-Healthcare-250701.pdf#page=1"
+    },
+    "dehyd": {
+      "title": "Drinks to Prevent Dehydration When Your Child is Vomiting - HealthyChildren.org",
+      "url": "https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Drinks-to-Prevent-Dehydration-in-a-Vomiting-Child.aspx"
+    },
+    "deleg": {
+      "title": "National Guidelines for Nursing Delegation",
+      "url": "https://www.ncsbn.org/public-files/NCSBN_Delegation_Guidelines.pdf#page=6"
+    },
+    "dev": {
+      "title": "Milestones by 2 Years | Learn the Signs. Act Early. | CDC",
+      "url": "https://www.cdc.gov/act-early/milestones/2-years.html"
+    },
+    "dig": {
+      "title": "DailyMed - DIGOXIN tablet",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dba3b3f7-3ff2-4996-8653-b0e54a398bf9"
+    },
+    "diii": {
+      "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report | Diabetes Care | American Diabetes Association",
+      "url": "https://diabetesjournals.org/care/article/47/8/1257/156893/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
+    },
+    "direct": {
+      "title": "Advance Care Planning: Advance Directives for Health Care | National Institute on Aging",
+      "url": "https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care"
+    },
+    "dka": {
+      "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/"
+    },
+    "dka2": {
+      "title": "Cleveland Clinic Journal of Medicine • Updated adult hyperglycemic crisis guidance",
+      "url": "https://www.ccjm.org/content/ccjom/92/3/152.full-text.pdf#page=4"
+    },
+    "dkak": {
+      "title": "Hyperglycaemic crises in adults • Potassium replacement",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343900/"
+    },
+    "epi": {
+      "title": "Special circumstances Guidelines | Resuscitation Council UK",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines"
+    },
+    "fall": {
+      "title": "CDC STEADI: Best Practices for Developing an Inpatient Program to Prevent Older Adult Falls after Discharge",
+      "url": "https://www.cdc.gov/steadi/pdf/steadi-inpatient-guide-508.pdf#page=12"
+    },
+    "fit": {
+      "title": "Adult Activity: An Overview | Physical Activity Basics | CDC",
+      "url": "https://www.cdc.gov/physical-activity-basics/guidelines/adults.html"
+    },
+    "fluid": {
+      "title": "Managing Heart Failure Symptoms | American Heart Association",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/warning-signs-of-heart-failure/managing-heart-failure-symptoms/"
+    },
+    "folate": {
+      "title": "About Folic Acid | Folic Acid | CDC",
+      "url": "https://www.cdc.gov/folic-acid/about/index.html"
+    },
+    "food": {
+      "title": "Cook to a Safe Minimum Internal Temperature | FoodSafety.gov",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+    },
+    "head": {
+      "title": "Postpartum preeclampsia - Symptoms and causes - Mayo Clinic",
+      "url": "https://www.mayoclinic.org/diseases-conditions/postpartum-preeclampsia/symptoms-causes/syc-20376646"
+    },
+    "heparin": {
+      "title": "DailyMed - HEPARIN SODIUM IN DEXTROSE- heparin sodium and dextrose injection",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=92a6f533-1a3d-4734-b413-d245592454e3"
+    },
+    "hip": {
+      "title": "Does HIPAA allow a health care provider to communicate with a patient’s family, friends, or other persons who are involved in the patient’s care? | HHS.gov",
+      "url": "https://www.hhs.gov/hipaa/for-professionals/faq/does-hipaa-allow-a-health-care-provider-to-communicate-with-a-patients-family-friends-or-other-persons-who-are-involved-in-the-patient-care.html"
+    },
+    "htn": {
+      "title": "Postpartum Severe Hypertension: Clinical Management Guide",
+      "url": "https://saferbirth.org/wp-content/uploads/2026_postpartum_severe_hypertension_clinical_management_guide.pdf#page=5"
+    },
+    "hum": {
+      "title": "DailyMed - LANTUS- insulin glargin injection, solution LANTUS- insulin glargine injection, solution",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b861fdd9-e134-436e-8c0c-a60dd0006dd3"
+    },
+    "hyper": {
+      "title": "Heat-related Illnesses | Heat | CDC",
+      "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html"
+    },
+    "inject": {
+      "title": "Safe Injection Practices and Your Health | Injection Safety | CDC",
+      "url": "https://www.cdc.gov/injection-safety/about/index.html"
+    },
+    "ins": {
+      "title": "Insulin glargine U-100 • Injection site guidance",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=d5e07a0c-7e14-4756-9152-9fea485d654a&type=pdf#page=26"
+    },
+    "interp": {
+      "title": "May an LEP person use a family member or friend as his or her interpreter? | HHS.gov",
+      "url": "https://www.hhs.gov/civil-rights/for-individuals/faqs/may-an-lep-person-use-a-family-member-as-an-interpreter/index.html"
+    },
+    "iron": {
+      "title": "Taking iron supplements: MedlinePlus Medical Encyclopedia",
+      "url": "https://medlineplus.gov/ency/article/007478.htm"
+    },
+    "lith": {
+      "title": "DailyMed - LITHIUM CARBONATE capsule",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5593458-5965-48ad-9086-96f8651938dc"
+    },
+    "low": {
+      "title": "Treatment of Low Blood Sugar (Hypoglycemia) | Diabetes | CDC",
+      "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html"
+    },
+    "mag": {
+      "title": "DailyMed - MAGNESIUM SULFATE IN DEXTROSE- magnesium sulfate injection",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a"
+    },
+    "meas": {
+      "title": "Interim Infection Prevention and Control Recommendations for Measles in Healthcare Settings | Infection Control | CDC",
+      "url": "https://www.cdc.gov/infection-control/hcp/measles/index.html"
+    },
+    "med": {
+      "title": "Introduction | Agency for Healthcare Research and Quality",
+      "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/intro.html"
+    },
+    "mental": {
+      "title": "Table 2.3a, Therapeutic Communication Techniques - Nursing Fundamentals - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK610828/table/ptii.tab1/"
+    },
+    "morb": {
+      "title": "Postpartum preeclampsia/eclampsia: Defining its place and management among the hypertensive disorders of pregnancy - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/35177218/"
+    },
+    "mouth": {
+      "title": "Eating Hints: Before, during and after Cancer Treatment",
+      "url": "https://www.cancer.gov/publications/patient-education/eatinghints.pdf?nsh_cam=Nourish_Web_PerformanceMax#page=29"
+    },
+    "nal": {
+      "title": "5 Things to Know About Naloxone | Overdose Prevention | CDC",
+      "url": "https://www.cdc.gov/overdose-prevention/reversing-overdose/about-naloxone.html"
+    },
+    "needle": {
+      "title": "Best Practices for Occupational Exposure to Blood | Dental Infection Prevention and Control | CDC",
+      "url": "https://www.cdc.gov/dental-infection-control/hcp/dental-ipc-faqs/occupational-exposure.html"
+    },
+    "numeric": {
+      "title": "Chapter 5 Math Calculations - Nursing Skills - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK596732/"
+    },
+    "opioid": {
+      "title": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation | American Heart Association CPR & First Aid",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation/"
+    },
+    "panic": {
+      "title": "Table 9.7f, Communication Tips for Clients With Severe Anxiety - Nursing: Mental Health and Community Concepts - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK617006/table/ch9.tab6/?report=objectonly"
+    },
+    "pe": {
+      "title": "About Venous Thromboembolism (Blood Clots) | Venous Thromboembolism (Blood Clots) | CDC",
+      "url": "https://www.cdc.gov/blood-clots/about/"
+    },
+    "pen": {
+      "title": "Considerations for Blood Glucose Monitoring and Insulin Administration | Injection Safety | CDC",
+      "url": "https://www.cdc.gov/injection-safety/hcp/infection-control/index.html"
+    },
+    "pox": {
+      "title": "Appendix B: Additional Information about Respirators | Infection Control | CDC",
+      "url": "https://www.cdc.gov/infection-control/hcp/measles/appendix-b.html"
+    },
+    "pressure": {
+      "title": "Preventing Heel Pressure Injuries (2025)",
+      "url": "https://www.internationalguideline.com/heels"
+    },
+    "psych": {
+      "title": "[Box, Helping Clients Who Are Experiencing Delusions]",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK615348/box/ch7.box181/"
+    },
+    "safe": {
+      "title": "Providing Care for Babies to Sleep Safely | SUID and SIDS | CDC",
+      "url": "https://www.cdc.gov/sudden-infant-death/sleep-safely/"
+    },
+    "safe2": {
+      "title": "Clinical Safety: Hand Hygiene for Healthcare Workers | Clean Hands | CDC",
+      "url": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/"
+    },
+    "sbar": {
+      "title": "Tool: SBAR | Agency for Healthcare Research and Quality",
+      "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html"
+    },
+    "seat2": {
+      "title": "Car Seat Recommendations for Children",
+      "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/carseat-recommendations-for-children-by-age-size.pdf?kbid=62750#page=1"
+    },
+    "seiz": {
+      "title": "First Aid for Seizures | Epilepsy | CDC",
+      "url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html"
+    },
+    "shock": {
+      "title": "Management of Anaphylaxis at COVID-19 Vaccination Sites | CDC",
+      "url": "https://www.cdc.gov/vaccines/covid-19/clinical-considerations/managing-anaphylaxis.html"
+    },
+    "stroke": {
+      "title": "Signs and Symptoms of Stroke | Stroke | CDC",
+      "url": "https://www.cdc.gov/stroke/signs-symptoms/"
+    },
+    "suicide": {
+      "title": "NIMH TOOLKIT: ADULT OUTPATIENT",
+      "url": "https://www.nimh.nih.gov/sites/default/files/documents/research/research-conducted-at-nimh/asq-toolkit-materials/adult-outpatient/bssa_worksheet_outpatient_adult_asq_nimh_toolkit.pdf#page=1"
+    },
+    "swallow": {
+      "title": "ASA Rehab HCP_Assessment",
+      "url": "https://www.stroke.org/-/media/stroke-files/stroke-resource-center/recovery/provider-focused/adult-stroke-rehabilitation-and-recovery-guidelines-key-recommendations-for-assessment-ucm_496012.pdf?hash=48153348D71CF3D2541D6AA9A320425155B0D8B9&la=en#page=2"
+    },
+    "tb2": {
+      "title": "About Inactive Tuberculosis | Tuberculosis (TB) | CDC",
+      "url": "https://www.cdc.gov/tb/about/inactive-tuberculosis.html"
+    },
+    "teach": {
+      "title": "Budesonide Oral Inhalation: MedlinePlus Drug Information",
+      "url": "https://www.medlineplus.gov/druginfo/meds/a699056.html"
+    },
+    "teaching": {
+      "title": "The SHARE Approach: Using the Teach-Back Technique",
+      "url": "https://www.ahrq.gov/sites/default/files/wysiwyg/sdm/share-approach/share-teachback-guide.pdf#page=2"
+    },
+    "tra": {
+      "title": "Acute haemolytic reactions | Australian Red Cross Lifeblood",
+      "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/acute-haemolytic-reactions"
+    },
+    "trauma": {
+      "title": "Trauma-Informed Care in Behavioral Health Services",
+      "url": "https://library.samhsa.gov/sites/default/files/sma15-4420.pdf#page=5"
+    },
+    "wound": {
+      "title": "Clinical Guidance for Wound Management to Prevent Tetanus | Tetanus | CDC",
+      "url": "https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html"
+    }
+  },
+  "questions": [
+    {
+      "id": "RN26-001",
+      "question": "A visitor falls to the floor and begins a generalized convulsive seizure. A colleague calls for help. Which actions should the nurse take during the movements? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Clear hard objects from the area",
+        "Restrain the wrists to reduce muscle injury",
+        "Place a padded spoon between the teeth",
+        "Protect the head with a folded jacket",
+        "Note when the movements began"
+      ],
+      "keys": [
+        0,
+        3,
+        4
+      ],
+      "prompt": "A visitor falls to the floor and begins a generalized convulsive seizure. A colleague calls for help. Which actions should the nurse take during the movements? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Physiological Adaptation",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Protect against impact and time the seizure. Restraints and objects in the mouth can cause injuries.",
+      "source_ids": [
+        "seiz"
+      ]
+    },
+    {
+      "id": "RN26-002",
+      "question": "Eight minutes into a red cell transfusion a client develops shaking chills and flank pain. A colleague is activating the emergency response. Which action should the bedside nurse take first?",
+      "question_type": "single_choice",
+      "options": [
+        "Reduce the rate and recheck temperature in ten minutes",
+        "Flush blood remaining in the tubing into the client",
+        "Collect a urine specimen before changing the infusion",
+        "Stop the transfusion immediately"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "Eight minutes into a red cell transfusion a client develops shaking chills and flank pain. A colleague is activating the emergency response. Which action should the bedside nurse take first?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "These symptoms raise concern for a serious reaction. Stop further exposure, assess circulation and breathing, and maintain IV access without flushing residual blood into the client.",
+      "source_ids": [
+        "blood",
+        "tra"
+      ]
+    },
+    {
+      "id": "RN26-003",
+      "question": "A client is to receive 500 mL over 4 hours by gravity. The tubing delivers 15 drops/mL. What is the rate rounded to the nearest whole drop per minute?",
+      "question_type": "single_choice",
+      "options": [
+        "125 drops/min",
+        "21 drops/min",
+        "31 drops/min",
+        "42 drops/min"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A client is to receive 500 mL over 4 hours by gravity. The tubing delivers 15 drops/mL. What is the rate rounded to the nearest whole drop per minute?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Multiply 500 by 15 and divide by 240 minutes. The result is 31.25 drops/min, rounded to 31.",
+      "source_ids": [
+        "numeric",
+        "calc"
+      ]
+    },
+    {
+      "id": "RN26-004",
+      "question": "The RN asks a trained assistant to measure routine vital signs. Which instruction best supports safe delegation?",
+      "question_type": "single_choice",
+      "options": [
+        "“Record the readings and change the monitoring interval if necessary.”",
+        "“Measure room 4's vital signs now, report dizziness immediately and bring the results back in ten minutes.”",
+        "“Check room 4 when convenient and decide whether the treatment worked.”",
+        "“Take the readings and discuss medication adjustments with the family.”"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "The RN asks a trained assistant to measure routine vital signs. Which instruction best supports safe delegation?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "A delegated task needs a clear client, time, reporting expectations and appropriate scope. Interpreting response and changing the plan remain nursing judgments.",
+      "source_ids": [
+        "deleg"
+      ]
+    },
+    {
+      "id": "RN26-005",
+      "question": "After reduction of a tibial fracture, the client has new severe pain on passive toe movement despite analgesia. The calf feels tense and pedal pulses are palpable. What is the priority?",
+      "question_type": "single_choice",
+      "options": [
+        "Repeat the examination at the next scheduled shift assessment",
+        "Request immediate evaluation for compartment syndrome",
+        "Apply a tighter wrap to reduce swelling",
+        "Wait for loss of the pedal pulse before escalating"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "After reduction of a tibial fracture, the client has new severe pain on passive toe movement despite analgesia. The calf feels tense and pedal pulses are palpable. What is the priority?",
+      "item_format": "single_best_answer",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Stretch pain and tension suggest rising compartment pressure. Distal pulses can remain palpable despite compromised tissue perfusion.",
+      "source_ids": [
+        "comp"
+      ],
+      "clinical_judgment": "Take action"
+    },
+    {
+      "id": "RN26-006",
+      "question": "A client requests an interpreter for a discussion of surgical risks. An adult relative volunteers to translate. A qualified video interpreter is available. Which actions should the nurse take? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Connect the qualified interpreter",
+        "Ask the relative to summarize risks before the interpreter joins",
+        "Confirm understanding by asking the client to explain the plan through the interpreter",
+        "Use the interpreter to decide whether the client should consent",
+        "Address questions directly to the client"
+      ],
+      "keys": [
+        0,
+        2,
+        4
+      ],
+      "prompt": "A client requests an interpreter for a discussion of surgical risks. An adult relative volunteers to translate. A qualified video interpreter is available. Which actions should the nurse take? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Management of Care",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "A qualified interpreter facilitates accurate communication. The client participates directly and makes the decision. Teach-back can reveal misunderstandings.",
+      "source_ids": [
+        "interp",
+        "teaching"
+      ]
+    },
+    {
+      "id": "RN26-007",
+      "question": "A grieving client says, “Mornings are hardest,” becomes tearful and falls silent. Which action best supports continued expression?",
+      "question_type": "single_choice",
+      "options": [
+        "Remain present, allow silence and invite the client to continue when ready",
+        "Change the subject to plans for discharge",
+        "Ask several questions in quick succession to prevent withdrawal",
+        "Fill the pause with the nurse's own experience of loss"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "A grieving client says, “Mornings are hardest,” becomes tearful and falls silent. Which action best supports continued expression?",
+      "item_format": "single_best_answer",
+      "client_needs": "Psychosocial Integrity",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Attentive silence allows time to process emotion. Directing the conversation elsewhere can interrupt disclosure.",
+      "source_ids": [
+        "mental"
+      ]
+    },
+    {
+      "id": "RN26-008",
+      "question": "A client with a trauma history becomes tense before a nonurgent dressing change and asks to stop. What is the most appropriate response?",
+      "question_type": "single_choice",
+      "options": [
+        "“We can pause. What would help you feel ready before we continue?”",
+        "“Tell me what happened to you before I stop.”",
+        "“Your consent at admission covers today's dressing change.”",
+        "“I will finish quickly so you do not have to think about it.”"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "A client with a trauma history becomes tense before a nonurgent dressing change and asks to stop. What is the most appropriate response?",
+      "item_format": "single_best_answer",
+      "client_needs": "Psychosocial Integrity",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Pausing restores choice and control without requiring disclosure. Prior consent does not make an elective procedure compulsory.",
+      "source_ids": [
+        "trauma"
+      ]
+    },
+    {
+      "id": "RN26-009",
+      "question": "An alert adult explicitly asks that no test results be shared with a sibling. The sibling calls with the correct date of birth and asks about today's results. What is the best response?",
+      "question_type": "single_choice",
+      "options": [
+        "“I can tell you whether the results are normal.”",
+        "“I can take a message, but I cannot share results with you.”",
+        "“I can review the results once you give me the home address.”",
+        "“I can discuss results already visible in the client portal.”"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "An alert adult explicitly asks that no test results be shared with a sibling. The sibling calls with the correct date of birth and asks about today's results. What is the best response?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "The client has objected to disclosure. Verifying identity or giving only a summary does not override that decision.",
+      "source_ids": [
+        "hip"
+      ]
+    },
+    {
+      "id": "RN26-010",
+      "question": "During an urgent call, the RN has already described new confusion, the recent operation and a falling blood pressure. Which statement completes the recommendation portion of SBAR?",
+      "question_type": "single_choice",
+      "options": [
+        "“The incision was dry at the last assessment.”",
+        "“I suspect blood loss is contributing to the confusion.”",
+        "“The systolic pressure has dropped by 32 mm Hg.”",
+        "“Please come to the bedside now to evaluate for bleeding.”"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "During an urgent call, the RN has already described new confusion, the recent operation and a falling blood pressure. Which statement completes the recommendation portion of SBAR?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "The recommendation names the action requested and its urgency. The suspected cause is the assessment.",
+      "source_ids": [
+        "sbar"
+      ]
+    },
+    {
+      "id": "RN26-011",
+      "question": "A client is preparing turkey burgers and beef burgers at home. Which pair of minimum internal temperatures should the nurse recommend using a food thermometer?",
+      "question_type": "single_choice",
+      "options": [
+        "Turkey 160°F and ground beef 145°F",
+        "Turkey 155°F and ground beef 155°F",
+        "Turkey 165°F and ground beef 160°F",
+        "Turkey 145°F and ground beef 160°F"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A client is preparing turkey burgers and beef burgers at home. Which pair of minimum internal temperatures should the nurse recommend using a food thermometer?",
+      "item_format": "single_best_answer",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Home guidance distinguishes ground poultry from other ground meats. The lower whole-cut beef temperature does not apply to burgers.",
+      "source_ids": [
+        "food"
+      ]
+    },
+    {
+      "id": "RN26-012",
+      "question": "A client receiving chemotherapy reports painful oral ulcers but no swallowing difficulty. Which lunch is most likely to be tolerated?",
+      "question_type": "single_choice",
+      "options": [
+        "Soft scrambled eggs and cooled mashed potatoes",
+        "Spicy rice and a citrus drink",
+        "Tomato soup and crisp toast",
+        "Pineapple slices and salted crackers"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "A client receiving chemotherapy reports painful oral ulcers but no swallowing difficulty. Which lunch is most likely to be tolerated?",
+      "item_format": "single_best_answer",
+      "client_needs": "Basic Care and Comfort",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Moist, soft, nonacidic foods reduce irritation. Acid, coarse surfaces, spices and excess salt can aggravate ulcers.",
+      "source_ids": [
+        "mouth"
+      ]
+    },
+    {
+      "id": "RN26-013",
+      "question": "08:00 — A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99).\n\nWhich findings specifically support an acute hyperglycemic illness with dehydration or compensatory breathing? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Temperature of 37.0°C",
+        "Room-air saturation of 98%",
+        "Deep, rapid breathing",
+        "Markedly elevated glucose",
+        "Dry oral mucosa"
+      ],
+      "keys": [
+        2,
+        3,
+        4
+      ],
+      "prompt": "Which findings specifically support an acute hyperglycemic illness with dehydration or compensatory breathing? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Physiological Adaptation",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Hyperglycemia can cause urinary fluid loss. Deep respirations may compensate for acidosis. The temperature and oxygenation do not establish this pattern.",
+      "source_ids": [
+        "dka"
+      ],
+      "case_id": "C1",
+      "case_step": 1,
+      "exhibits": [
+        {
+          "time": "08:00",
+          "note": "A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99)."
+        }
+      ],
+      "clinical_judgment": "Recognize cues"
+    },
+    {
+      "id": "RN26-014",
+      "question": "08:00 — A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99).\n08:12 — Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease.\n\nFor each result, indicate whether it provides direct evidence of a ketotic or acidotic component of the illness. Select the rows classified as “Direct evidence”. Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Glucose 386 mg/dL",
+        "Beta-hydroxybutyrate 5.1 mmol/L",
+        "Potassium 3.1 mmol/L",
+        "Bicarbonate 13 mmol/L",
+        "Venous pH 7.22"
+      ],
+      "keys": [
+        1,
+        3,
+        4
+      ],
+      "prompt": "For each result, indicate whether it provides direct evidence of a ketotic or acidotic component of the illness.",
+      "item_format": "matrix_single_response",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Elevated beta-hydroxybutyrate establishes ketonemia. Low pH and bicarbonate show acidosis. Glucose and potassium affect care but do not directly measure ketosis or acidosis.",
+      "source_ids": [
+        "dka"
+      ],
+      "case_id": "C1",
+      "case_step": 2,
+      "exhibits": [
+        {
+          "time": "08:00",
+          "note": "A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99)."
+        },
+        {
+          "time": "08:12",
+          "note": "Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease."
+        }
+      ],
+      "clinical_judgment": "Analyze cues",
+      "matrix": {
+        "row_source": "options",
+        "columns": [
+          "Direct evidence",
+          "Other finding"
+        ],
+        "correct_column_by_row": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "RN26-015",
+      "question": "08:00 — A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99).\n08:12 — Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease.\n\nWhich primary problem best explains the combined history, respiratory pattern and laboratory profile?",
+      "question_type": "single_choice",
+      "options": [
+        "Vomiting-induced metabolic alkalosis alone",
+        "Diabetic ketoacidosis",
+        "Primary respiratory alkalosis",
+        "Isolated hyperosmolar hyperglycemic state without ketoacidosis"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "Which primary problem best explains the combined history, respiratory pattern and laboratory profile?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Diabetes, marked ketonemia and metabolic acidosis form the diagnostic pattern. The rapid breathing is compensatory. An isolated hyperosmolar state would not explain this degree of ketoacidosis.",
+      "source_ids": [
+        "dka"
+      ],
+      "case_id": "C1",
+      "case_step": 3,
+      "exhibits": [
+        {
+          "time": "08:00",
+          "note": "A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99)."
+        },
+        {
+          "time": "08:12",
+          "note": "Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease."
+        }
+      ],
+      "clinical_judgment": "Prioritize hypotheses"
+    },
+    {
+      "id": "RN26-016",
+      "question": "08:00 — A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99).\n08:12 — Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease.\n08:20 — The clinician activates the adult hyperglycemic crisis protocol. Isotonic crystalloid is running. Insulin has not started. The initial potassium result is confirmed.\n\nWhich actions belong in the immediate plan while potassium remains 3.1 mmol/L? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Give prescribed potassium replacement with appropriate monitoring",
+        "Continue prescribed isotonic fluid replacement",
+        "Give routine bicarbonate solely because pH is 7.22",
+        "Start the full insulin infusion immediately and defer potassium",
+        "Recheck potassium before beginning insulin"
+      ],
+      "keys": [
+        0,
+        1,
+        4
+      ],
+      "prompt": "Which actions belong in the immediate plan while potassium remains 3.1 mmol/L? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Insulin shifts potassium into cells and can precipitate dangerous hypokalemia. Adult consensus guidance delays insulin until potassium is above 3.5 mmol/L. Routine bicarbonate is unwarranted at this pH.",
+      "source_ids": [
+        "dka",
+        "dka2",
+        "dkak"
+      ],
+      "case_id": "C1",
+      "case_step": 4,
+      "exhibits": [
+        {
+          "time": "08:00",
+          "note": "A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99)."
+        },
+        {
+          "time": "08:12",
+          "note": "Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease."
+        },
+        {
+          "time": "08:20",
+          "note": "The clinician activates the adult hyperglycemic crisis protocol. Isotonic crystalloid is running. Insulin has not started. The initial potassium result is confirmed."
+        }
+      ],
+      "clinical_judgment": "Generate solutions"
+    },
+    {
+      "id": "RN26-017",
+      "question": "08:00 — A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99).\n08:12 — Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease.\n08:20 — The clinician activates the adult hyperglycemic crisis protocol. Isotonic crystalloid is running. Insulin has not started. The initial potassium result is confirmed.\n10:30 — After monitored potassium replacement, potassium rose to 4.0 mmol/L and IV insulin was started. Glucose is now 232 mg/dL, potassium 4.1 mmol/L, beta-hydroxybutyrate 2.3 mmol/L and venous pH 7.28. The protocol calls for insulin rate adjustment and dextrose below 250 mg/dL while ketosis persists.\n\nWhich prescribed fluid and insulin change should the nurse implement now?",
+      "question_type": "single_choice",
+      "options": [
+        "Continue the original insulin rate without dextrose until glucose is below 100 mg/dL",
+        "Stop insulin and switch to plain water by mouth",
+        "Stop both infusions because glucose is below 250 mg/dL",
+        "Add dextrose to the IV fluid and continue insulin at the reduced protocol rate"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "Which prescribed fluid and insulin change should the nurse implement now?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Glucose has fallen before ketones and acidosis have resolved. Dextrose allows ongoing insulin to clear ketones while reducing hypoglycemia risk.",
+      "source_ids": [
+        "dka",
+        "dka2",
+        "diii"
+      ],
+      "case_id": "C1",
+      "case_step": 5,
+      "exhibits": [
+        {
+          "time": "08:00",
+          "note": "A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99)."
+        },
+        {
+          "time": "08:12",
+          "note": "Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease."
+        },
+        {
+          "time": "08:20",
+          "note": "The clinician activates the adult hyperglycemic crisis protocol. Isotonic crystalloid is running. Insulin has not started. The initial potassium result is confirmed."
+        },
+        {
+          "time": "10:30",
+          "note": "After monitored potassium replacement, potassium rose to 4.0 mmol/L and IV insulin was started. Glucose is now 232 mg/dL, potassium 4.1 mmol/L, beta-hydroxybutyrate 2.3 mmol/L and venous pH 7.28. The protocol calls for insulin rate adjustment and dextrose below 250 mg/dL while ketosis persists."
+        }
+      ],
+      "clinical_judgment": "Take action"
+    },
+    {
+      "id": "RN26-018",
+      "question": "08:00 — A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99).\n08:12 — Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease.\n08:20 — The clinician activates the adult hyperglycemic crisis protocol. Isotonic crystalloid is running. Insulin has not started. The initial potassium result is confirmed.\n10:30 — After monitored potassium replacement, potassium rose to 4.0 mmol/L and IV insulin was started. Glucose is now 232 mg/dL, potassium 4.1 mmol/L, beta-hydroxybutyrate 2.3 mmol/L and venous pH 7.28. The protocol calls for insulin rate adjustment and dextrose below 250 mg/dL while ketosis persists.\n15:30 — Glucose 172 mg/dL, potassium 4.2 mmol/L, beta-hydroxybutyrate 0.4 mmol/L, venous pH 7.34 and bicarbonate 20 mmol/L. The client is alert and tolerating fluids.\n\nWhich interpretation of the latest results is most accurate?",
+      "question_type": "single_choice",
+      "options": [
+        "Glucose under 200 mg/dL alone proves resolution regardless of ketones",
+        "Biochemical resolution criteria are met, so prepare a coordinated insulin transition",
+        "Continue emergency therapy until all urine ketones disappear",
+        "Acidosis persists until bicarbonate exceeds 29 mmol/L"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "Which interpretation of the latest results is most accurate?",
+      "item_format": "single_best_answer",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Blood ketones below 0.6 mmol/L with pH at least 7.3 or bicarbonate at least 18 meet resolution criteria. Glucose alone is insufficient. Coordinate basal insulin coverage before stopping IV insulin.",
+      "source_ids": [
+        "dka"
+      ],
+      "case_id": "C1",
+      "case_step": 6,
+      "exhibits": [
+        {
+          "time": "08:00",
+          "note": "A 24-year-old with type 1 diabetes reports vomiting, thirst and missed basal insulin since yesterday. The client is alert with dry mucosa and deep, rapid respirations. Pulse 116/min, BP 102/64 mm Hg, respirations 28/min, temperature 37.0°C, SpO₂ 98% on room air. Bedside glucose 386 mg/dL (fasting reference 70–99)."
+        },
+        {
+          "time": "08:12",
+          "note": "Venous pH 7.22 (7.31–7.41), bicarbonate 13 mmol/L (22–29), beta-hydroxybutyrate 5.1 mmol/L (below 0.6), potassium 3.1 mmol/L (3.5–5.0). Renal function is normal and the client is producing urine. No cardiac disease."
+        },
+        {
+          "time": "08:20",
+          "note": "The clinician activates the adult hyperglycemic crisis protocol. Isotonic crystalloid is running. Insulin has not started. The initial potassium result is confirmed."
+        },
+        {
+          "time": "10:30",
+          "note": "After monitored potassium replacement, potassium rose to 4.0 mmol/L and IV insulin was started. Glucose is now 232 mg/dL, potassium 4.1 mmol/L, beta-hydroxybutyrate 2.3 mmol/L and venous pH 7.28. The protocol calls for insulin rate adjustment and dextrose below 250 mg/dL while ketosis persists."
+        },
+        {
+          "time": "15:30",
+          "note": "Glucose 172 mg/dL, potassium 4.2 mmol/L, beta-hydroxybutyrate 0.4 mmol/L, venous pH 7.34 and bicarbonate 20 mmol/L. The client is alert and tolerating fluids."
+        }
+      ],
+      "clinical_judgment": "Evaluate outcomes"
+    },
+    {
+      "id": "RN26-019",
+      "question": "A client who has decision-making capacity names a cousin as health care agent. The cousin requests a treatment that the informed client declines. Whose decision directs care now?",
+      "question_type": "single_choice",
+      "options": [
+        "The decision of the clinician who proposed treatment",
+        "The cousin's decision",
+        "The client's decision",
+        "The decision of the closest blood relative"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A client who has decision-making capacity names a cousin as health care agent. The cousin requests a treatment that the informed client declines. Whose decision directs care now?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "An agent acts when the client cannot make the relevant decision under the directive. A capable client retains authority.",
+      "source_ids": [
+        "direct"
+      ]
+    },
+    {
+      "id": "RN26-020",
+      "question": "A client with a new stroke asks for breakfast. Alertness has improved, but swallowing has not been screened. What should the nurse do?",
+      "question_type": "single_choice",
+      "options": [
+        "Allow family to bring the client's usual breakfast",
+        "Give morning tablets with a full glass of water",
+        "Defer oral intake and arrange the approved swallowing screen",
+        "Offer applesauce because smooth foods are safe after stroke"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A client with a new stroke asks for breakfast. Alertness has improved, but swallowing has not been screened. What should the nurse do?",
+      "item_format": "single_best_answer",
+      "client_needs": "Basic Care and Comfort",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Alertness alone does not establish safe swallowing. Screening guides whether food, fluids and oral medicines can be given safely.",
+      "source_ids": [
+        "swallow"
+      ]
+    },
+    {
+      "id": "RN26-021",
+      "question": "A parent asks how often a healthy, exclusively breastfed newborn usually feeds after the first few days. Which pattern is expected?",
+      "question_type": "single_choice",
+      "options": [
+        "Two large daytime feeds and one overnight feed",
+        "About 8 to 12 feeds in 24 hours, sometimes clustered",
+        "Four evenly spaced feeds in 24 hours",
+        "A fixed eight-hour interval between feeds"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "A parent asks how often a healthy, exclusively breastfed newborn usually feeds after the first few days. Which pattern is expected?",
+      "item_format": "single_best_answer",
+      "client_needs": "Health Promotion and Maintenance",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Frequent feeding is expected with a newborn's small stomach. Feeding intervals can vary across the day.",
+      "source_ids": [
+        "breast"
+      ]
+    },
+    {
+      "id": "RN26-022",
+      "question": "A verified prescription is 12 mg/kg/day in three equal doses for a child weighing 18 kg. The liquid contains 24 mg/mL. How many milliliters are needed per dose?",
+      "question_type": "single_choice",
+      "options": [
+        "9 mL",
+        "6 mL",
+        "3 mL",
+        "1 mL"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A verified prescription is 12 mg/kg/day in three equal doses for a child weighing 18 kg. The liquid contains 24 mg/mL. How many milliliters are needed per dose?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "The daily amount is 216 mg. Dividing by three gives 72 mg per dose. At 24 mg/mL each dose is 3 mL.",
+      "source_ids": [
+        "numeric"
+      ]
+    },
+    {
+      "id": "RN26-023",
+      "question": "At a vaccine and diabetes clinic, two clients use the same insulin product. An opened pen carries the first client's name. What should the nurse do for the second client?",
+      "question_type": "single_choice",
+      "options": [
+        "Wipe the first pen's septum and attach a sterile needle",
+        "Share the pen if both clients have negative bloodborne infection screens",
+        "Use the first pen with a new safety needle",
+        "Obtain a separate pen assigned to the second client"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "At a vaccine and diabetes clinic, two clients use the same insulin product. An opened pen carries the first client's name. What should the nurse do for the second client?",
+      "item_format": "single_best_answer",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Blood can enter an insulin pen reservoir. Changing the needle does not make sharing safe.",
+      "source_ids": [
+        "pen"
+      ]
+    },
+    {
+      "id": "RN26-024",
+      "question": "An adult with diabetes is unresponsive, breathing adequately and has glucose of 39 mg/dL. Emergency assistance is coming. There is no IV access. Which treatment should the nurse use under the rescue protocol?",
+      "question_type": "single_choice",
+      "options": [
+        "Wait until the client can swallow before treating",
+        "Give the available prescribed glucagon by its approved route",
+        "Place hard candy beneath the tongue",
+        "Pour fruit juice into the side of the mouth"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "An adult with diabetes is unresponsive, breathing adequately and has glucose of 39 mg/dL. Emergency assistance is coming. There is no IV access. Which treatment should the nurse use under the rescue protocol?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "An unresponsive person cannot safely take oral carbohydrate. Glucagon is an appropriate rescue option when IV glucose is unavailable.",
+      "source_ids": [
+        "low"
+      ]
+    },
+    {
+      "id": "RN26-025",
+      "question": "A bedbound client's heels rest on the mattress despite a pillow under the knees. Which adjustment best offloads the heels?",
+      "question_type": "single_choice",
+      "options": [
+        "Place a firm rolled towel under each Achilles tendon",
+        "Add a second foam dressing while leaving each heel on the mattress",
+        "Move the pillow directly under both heels",
+        "Support the lower legs along the calves so both heels float clear of the surface"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "A bedbound client's heels rest on the mattress despite a pillow under the knees. Which adjustment best offloads the heels?",
+      "item_format": "single_best_answer",
+      "client_needs": "Basic Care and Comfort",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Distributing weight along the calves suspends the heels. Direct heel or tendon loading concentrates pressure.",
+      "source_ids": [
+        "pressure"
+      ]
+    },
+    {
+      "id": "RN26-026",
+      "question": "After a new diagnosis a client says, “Everyone asks about my treatment, but no one asks what I am afraid of.” Which response encourages further discussion?",
+      "question_type": "single_choice",
+      "options": [
+        "“What worries you most when you think about the next few weeks?”",
+        "“Why haven't you told your family how you feel?”",
+        "“Would you like me to review the medication schedule again?”",
+        "“Your team has treated many people with this diagnosis.”"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "After a new diagnosis a client says, “Everyone asks about my treatment, but no one asks what I am afraid of.” Which response encourages further discussion?",
+      "item_format": "single_best_answer",
+      "client_needs": "Psychosocial Integrity",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "An open invitation explores the client's concern. Reassurance, blame and changing the subject can close the discussion.",
+      "source_ids": [
+        "mental"
+      ]
+    },
+    {
+      "id": "RN26-027",
+      "question": "After removing gloves used for perineal care, a nurse prepares to access the same client's IV port. Which action is needed between the two tasks?",
+      "question_type": "single_choice",
+      "options": [
+        "Put on a second pair of gloves over the original pair",
+        "Perform hand hygiene before the clean task and use appropriate fresh gloves",
+        "Defer hand hygiene until both tasks are complete",
+        "Change gloves without hand hygiene because the client is unchanged"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "After removing gloves used for perineal care, a nurse prepares to access the same client's IV port. Which action is needed between the two tasks?",
+      "item_format": "single_best_answer",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Gloves do not replace hand hygiene. Moving from contaminated care to an aseptic task creates a new indication even for the same client.",
+      "source_ids": [
+        "safe2"
+      ]
+    },
+    {
+      "id": "RN26-028",
+      "question": "A urinary drainage system disconnects and the exposed ends fall onto the floor. An indwelling catheter remains indicated. Which action reduces infection risk?",
+      "question_type": "single_choice",
+      "options": [
+        "Reconnect the system and obtain a daily urine culture",
+        "Change only the drainage bag without addressing the catheter",
+        "Replace the catheter and collection system with sterile equipment using aseptic technique",
+        "Wipe the disconnected ends and reconnect them"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A urinary drainage system disconnects and the exposed ends fall onto the floor. An indwelling catheter remains indicated. Which action reduces infection risk?",
+      "item_format": "single_best_answer",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Disconnection breaks the closed system. CDC recommends replacing both components when aseptic integrity is lost.",
+      "source_ids": [
+        "cath"
+      ]
+    },
+    {
+      "id": "RN26-029",
+      "question": "An RN is assigning tasks to a trained nursing assistant. Unit policy allows routine mobility assistance. Which assignment is appropriate?",
+      "question_type": "single_choice",
+      "options": [
+        "Walk a stable client who has already demonstrated safe walker use",
+        "Evaluate a client's first transfer after a stroke",
+        "Decide whether a newly dizzy client can walk alone",
+        "Teach a client how to use a new walker on stairs"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "An RN is assigning tasks to a trained nursing assistant. Unit policy allows routine mobility assistance. Which assignment is appropriate?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Assisting a stable client with established walker use follows an established plan. The other tasks require assessment, evaluation or new teaching.",
+      "source_ids": [
+        "deleg"
+      ]
+    },
+    {
+      "id": "RN26-030",
+      "question": "A client had sudden inability to speak and weakness of one arm at home. Both resolved after ten minutes. Which telephone advice is appropriate now?",
+      "question_type": "single_choice",
+      "options": [
+        "Call emergency medical services immediately and note when symptoms began",
+        "Wait to see whether the symptoms recur after a meal",
+        "Drive to the clinic if weakness lasts longer than an hour",
+        "Make a routine appointment for the next available clinic day"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "A client had sudden inability to speak and weakness of one arm at home. Both resolved after ten minutes. Which telephone advice is appropriate now?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Transient deficits may signal a TIA and require emergency assessment even after recovery. Symptom timing matters.",
+      "source_ids": [
+        "stroke"
+      ]
+    },
+    {
+      "id": "RN26-031",
+      "question": "An adult at average risk of a neural tube defect plans pregnancy in six months. Which daily supplement instruction is most appropriate now?",
+      "question_type": "single_choice",
+      "options": [
+        "Take 400 micrograms once weekly until pregnancy is confirmed",
+        "Take 400 micrograms of folic acid daily starting now",
+        "Begin 400 micrograms after the first ultrasound",
+        "Begin 4 milligrams daily solely because pregnancy is planned"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "An adult at average risk of a neural tube defect plans pregnancy in six months. Which daily supplement instruction is most appropriate now?",
+      "item_format": "single_best_answer",
+      "client_needs": "Health Promotion and Maintenance",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Neural tube development occurs early. Average-risk prevention uses 400 micrograms daily before conception. Higher dosing requires a specific indication.",
+      "source_ids": [
+        "folate"
+      ]
+    },
+    {
+      "id": "RN26-032",
+      "question": "A client with heart failure logs morning weights of 72.0, 72.9 and 74.6 kg over three days on the same scale. Yesterday one pillow was enough. Tonight the client needs three. Which interpretation should guide follow-up?",
+      "question_type": "single_choice",
+      "options": [
+        "The weight increase is most consistent with improved lean body mass",
+        "The readings should be averaged for a month before reporting",
+        "The pattern suggests accumulating fluid and warrants prompt clinical contact",
+        "The pillow change suggests that fluid retention has resolved"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A client with heart failure logs morning weights of 72.0, 72.9 and 74.6 kg over three days on the same scale. Yesterday one pillow was enough. Tonight the client needs three. Which interpretation should guide follow-up?",
+      "item_format": "trend",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Rapid weight gain with increasing difficulty lying flat is concerning for congestion. A long monitoring delay could miss deterioration.",
+      "source_ids": [
+        "fluid"
+      ],
+      "clinical_judgment": "Analyze cues"
+    },
+    {
+      "id": "RN26-033",
+      "question": "A 26-month-old has outgrown the infant-only car seat but fits the rear-facing limits of a convertible seat. Which recommendation should the nurse make?",
+      "question_type": "single_choice",
+      "options": [
+        "Use the convertible seat rear-facing in the back seat",
+        "Keep the infant seat until the child exceeds both its height and weight limits",
+        "Use a forward-facing harness solely because the child has turned two",
+        "Change to a belt-positioning booster in the back seat"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "A 26-month-old has outgrown the infant-only car seat but fits the rear-facing limits of a convertible seat. Which recommendation should the nurse make?",
+      "item_format": "single_best_answer",
+      "client_needs": "Health Promotion and Maintenance",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "A child can remain rear-facing in an appropriate convertible seat until reaching its rear-facing height or weight limit.",
+      "source_ids": [
+        "seat2"
+      ]
+    },
+    {
+      "id": "RN26-034",
+      "question": "A runner collapses during a heat wave. Core temperature is 40.6°C (105.1°F), and the runner is confused. Emergency services have been activated. Which action is most important now?",
+      "question_type": "single_choice",
+      "options": [
+        "Wrap the runner in blankets until transport arrives",
+        "Wait for sweating to stop before starting cooling",
+        "Give repeated large drinks while the runner is confused",
+        "Start rapid whole-body cooling using available appropriate equipment"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "A runner collapses during a heat wave. Core temperature is 40.6°C (105.1°F), and the runner is confused. Emergency services have been activated. Which action is most important now?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Altered mental status with marked hyperthermia indicates suspected heat stroke. Immediate cooling is time critical. Confusion makes oral fluids unsafe.",
+      "source_ids": [
+        "hyper"
+      ]
+    },
+    {
+      "id": "RN26-035",
+      "question": "A 4-year-old with mild vomiting is alert and still urinating. The clinician recommends oral rehydration. Which caregiver plan is best?",
+      "question_type": "single_choice",
+      "options": [
+        "Withhold fluids until the child tolerates a full meal",
+        "Offer only undiluted soda for the next day",
+        "Give the whole calculated volume in one sitting",
+        "Offer small amounts of oral rehydration solution every few minutes and increase as tolerated"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "A 4-year-old with mild vomiting is alert and still urinating. The clinician recommends oral rehydration. Which caregiver plan is best?",
+      "item_format": "single_best_answer",
+      "client_needs": "Basic Care and Comfort",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Small frequent amounts are easier to retain. Oral rehydration solution provides water and electrolytes in appropriate proportions.",
+      "source_ids": [
+        "dehyd"
+      ]
+    },
+    {
+      "id": "RN26-036",
+      "question": "An assistant reports that a normally steady client nearly collapsed on standing and is now safely in bed. Which action should the RN take next?",
+      "question_type": "single_choice",
+      "options": [
+        "Ask the assistant to decide whether another walk is safe",
+        "Assess the client before further ambulation",
+        "Revise the mobility plan based solely on the report",
+        "Have the assistant repeat the walk using a gait belt"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "An assistant reports that a normally steady client nearly collapsed on standing and is now safely in bed. Which action should the RN take next?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "A change in condition calls for RN assessment. A gait belt alone does not address the cause of near collapse.",
+      "source_ids": [
+        "deleg"
+      ]
+    },
+    {
+      "id": "RN26-037",
+      "question": "A client wakes after naloxone for a suspected opioid overdose. Which finding during observation requires the most immediate intervention?",
+      "question_type": "single_choice",
+      "options": [
+        "The client reports nausea while speaking in full sentences",
+        "The client yawns and reports muscle aches",
+        "The client asks why emergency personnel were called",
+        "Breathing slows to four shallow breaths per minute and the client is difficult to arouse"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "A client wakes after naloxone for a suspected opioid overdose. Which finding during observation requires the most immediate intervention?",
+      "item_format": "single_best_answer",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Respiratory depression can return after naloxone wears off. A falling respiratory rate and impaired consciousness demand immediate ventilatory support and reassessment for further reversal.",
+      "source_ids": [
+        "nal",
+        "opioid"
+      ]
+    },
+    {
+      "id": "RN26-038",
+      "question": "Four clients call a postoperative clinic. Which report most strongly suggests a new deep vein thrombosis requiring prompt assessment?",
+      "question_type": "single_choice",
+      "options": [
+        "One calf has become swollen, warm and painful since yesterday",
+        "Both feet feel cool after walking barefoot on tile",
+        "An old bruise on the forearm has changed from purple to yellow",
+        "Both ankles have unchanged mild swelling present for several years"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "Four clients call a postoperative clinic. Which report most strongly suggests a new deep vein thrombosis requiring prompt assessment?",
+      "item_format": "single_best_answer",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "A new unilateral combination of swelling, warmth and pain is concerning for DVT. Symptoms require evaluation rather than a diagnosis by telephone.",
+      "source_ids": [
+        "pe"
+      ]
+    },
+    {
+      "id": "RN26-039",
+      "question": "A client awaiting an elective biopsy has signed the consent form. Before sedation, the client asks, “What would happen if I chose observation instead?” What should the nurse do?",
+      "question_type": "single_choice",
+      "options": [
+        "Give the sedative and arrange a discussion in recovery",
+        "Pause preparation and arrange a discussion with the clinician performing the biopsy",
+        "Review the signed form and proceed if the signature is witnessed",
+        "Ask the support person to confirm the earlier decision"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "A client awaiting an elective biopsy has signed the consent form. Before sedation, the client asks, “What would happen if I chose observation instead?” What should the nurse do?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "A signature does not resolve an unanswered question about alternatives. The client needs an opportunity to decide while able to participate.",
+      "source_ids": [
+        "consent"
+      ]
+    },
+    {
+      "id": "RN26-040",
+      "question": "At a 24-month visit, which report most strongly warrants prompt developmental evaluation?",
+      "question_type": "single_choice",
+      "options": [
+        "“She checks my face when she hears an unfamiliar sound.”",
+        "“She points to pictures when I ask where an animal is.”",
+        "“She sometimes holds a cup in one hand while lifting its lid with the other.”",
+        "“She used to say two-word phrases but has stopped using words.”"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "At a 24-month visit, which report most strongly warrants prompt developmental evaluation?",
+      "item_format": "single_best_answer",
+      "client_needs": "Health Promotion and Maintenance",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Losing a previously acquired language skill calls for action. The other behaviors demonstrate expected communication or coordination.",
+      "source_ids": [
+        "dev"
+      ]
+    },
+    {
+      "id": "RN26-041",
+      "question": "09:00 — A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm.\n\nWhich admission findings require immediate escalation for possible postpartum hypertensive complications? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "BP 168/112 mm Hg",
+        "Flashing spots in the visual field",
+        "Severe persistent headache",
+        "Scant lochia",
+        "Temperature 36.9°C"
+      ],
+      "keys": [
+        0,
+        1,
+        2
+      ],
+      "prompt": "Which admission findings require immediate escalation for possible postpartum hypertensive complications? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Health Promotion and Maintenance",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Severe hypertension and neurological symptoms are urgent postpartum warning signs even after a normotensive pregnancy. The lochia and temperature do not explain this emergency.",
+      "source_ids": [
+        "head",
+        "htn"
+      ],
+      "case_id": "C2",
+      "case_step": 1,
+      "exhibits": [
+        {
+          "time": "09:00",
+          "note": "A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm."
+        }
+      ],
+      "clinical_judgment": "Recognize cues"
+    },
+    {
+      "id": "RN26-042",
+      "question": "09:00 — A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm.\n09:15 — During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending.\n\nHow should the nurse interpret the repeat pressure in relation to the first?",
+      "question_type": "single_choice",
+      "options": [
+        "Both pressures must exceed their severe thresholds at each reading",
+        "Severe hypertension has resolved because diastolic pressure is below 110 mm Hg",
+        "The second result cannot be used until another four hours have passed",
+        "Severe hypertension persists because systolic pressure remains at least 160 mm Hg"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "How should the nurse interpret the repeat pressure in relation to the first?",
+      "item_format": "single_best_answer",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Either severe systolic or severe diastolic elevation is sufficient. The repeat measurement after 15 minutes confirms persistent severe systolic hypertension requiring urgent treatment.",
+      "source_ids": [
+        "htn",
+        "bp"
+      ],
+      "case_id": "C2",
+      "case_step": 2,
+      "exhibits": [
+        {
+          "time": "09:00",
+          "note": "A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm."
+        },
+        {
+          "time": "09:15",
+          "note": "During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending."
+        }
+      ],
+      "clinical_judgment": "Analyze cues"
+    },
+    {
+      "id": "RN26-043",
+      "question": "09:00 — A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm.\n09:15 — During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending.\n\nWhich diagnosis should the team prioritize while evaluating other causes of the headache?",
+      "question_type": "single_choice",
+      "options": [
+        "Uncomplicated tension headache",
+        "Normal postpartum fluid mobilization alone",
+        "Eclampsia with a documented convulsion",
+        "New-onset postpartum preeclampsia with severe features"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "Which diagnosis should the team prioritize while evaluating other causes of the headache?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Severe new hypertension and neurological symptoms after birth require evaluation for postpartum preeclampsia. Normal platelets and pending protein results do not remove the concern. No seizure is documented.",
+      "source_ids": [
+        "morb",
+        "head"
+      ],
+      "case_id": "C2",
+      "case_step": 3,
+      "exhibits": [
+        {
+          "time": "09:00",
+          "note": "A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm."
+        },
+        {
+          "time": "09:15",
+          "note": "During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending."
+        }
+      ],
+      "clinical_judgment": "Prioritize hypotheses"
+    },
+    {
+      "id": "RN26-044",
+      "question": "09:00 — A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm.\n09:15 — During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending.\n09:20 — The obstetric team has assessed the client and activated the severe hypertension pathway. IV access is patent. The clinician prescribes IV labetalol for severe BP and IV magnesium sulfate for seizure prevention. No asthma, bradycardia or heart block is present.\n\nFor each intervention, decide whether it belongs in the current plan. Select the rows classified as “Include”. Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Use prescribed magnesium for seizure prophylaxis",
+        "Use magnesium alone to control the severe blood pressure",
+        "Defer antihypertensive treatment until urine protein is reported",
+        "Administer prescribed labetalol promptly",
+        "Monitor respiratory rate, reflexes and urine output during magnesium therapy"
+      ],
+      "keys": [
+        0,
+        3,
+        4
+      ],
+      "prompt": "For each intervention, decide whether it belongs in the current plan.",
+      "item_format": "matrix_single_response",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Acute severe BP requires timely antihypertensive therapy. Magnesium addresses seizure risk and requires toxicity surveillance. Urine protein results should not delay emergency treatment.",
+      "source_ids": [
+        "bp",
+        "morb",
+        "mag"
+      ],
+      "case_id": "C2",
+      "case_step": 4,
+      "exhibits": [
+        {
+          "time": "09:00",
+          "note": "A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm."
+        },
+        {
+          "time": "09:15",
+          "note": "During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending."
+        },
+        {
+          "time": "09:20",
+          "note": "The obstetric team has assessed the client and activated the severe hypertension pathway. IV access is patent. The clinician prescribes IV labetalol for severe BP and IV magnesium sulfate for seizure prevention. No asthma, bradycardia or heart block is present."
+        }
+      ],
+      "clinical_judgment": "Generate solutions",
+      "matrix": {
+        "row_source": "options",
+        "columns": [
+          "Include",
+          "Exclude"
+        ],
+        "correct_column_by_row": [
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "RN26-045",
+      "question": "09:00 — A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm.\n09:15 — During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending.\n09:20 — The obstetric team has assessed the client and activated the severe hypertension pathway. IV access is patent. The clinician prescribes IV labetalol for severe BP and IV magnesium sulfate for seizure prevention. No asthma, bradycardia or heart block is present.\n10:40 — BP improved after antihypertensive treatment. During the magnesium infusion the client becomes difficult to arouse. Respirations fall from 18 to 8/min, SpO₂ is 89%, and patellar reflexes are now absent. A colleague is calling the emergency team.\n\nWhich immediate response is indicated while the emergency team is en route?",
+      "question_type": "single_choice",
+      "options": [
+        "Continue magnesium and obtain another BP before intervening",
+        "Reduce room stimulation and wait for a serum magnesium result",
+        "Stop magnesium administration and support airway and ventilation immediately",
+        "Increase magnesium because absent reflexes indicate impending seizure"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "Which immediate response is indicated while the emergency team is en route?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Respiratory depression with lost reflexes during magnesium infusion suggests serious toxicity. Stop exposure and support ventilation without waiting for a laboratory result. Prepare IV calcium per emergency orders.",
+      "source_ids": [
+        "mag"
+      ],
+      "case_id": "C2",
+      "case_step": 5,
+      "exhibits": [
+        {
+          "time": "09:00",
+          "note": "A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm."
+        },
+        {
+          "time": "09:15",
+          "note": "During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending."
+        },
+        {
+          "time": "09:20",
+          "note": "The obstetric team has assessed the client and activated the severe hypertension pathway. IV access is patent. The clinician prescribes IV labetalol for severe BP and IV magnesium sulfate for seizure prevention. No asthma, bradycardia or heart block is present."
+        },
+        {
+          "time": "10:40",
+          "note": "BP improved after antihypertensive treatment. During the magnesium infusion the client becomes difficult to arouse. Respirations fall from 18 to 8/min, SpO₂ is 89%, and patellar reflexes are now absent. A colleague is calling the emergency team."
+        }
+      ],
+      "clinical_judgment": "Take action"
+    },
+    {
+      "id": "RN26-046",
+      "question": "09:00 — A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm.\n09:15 — During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending.\n09:20 — The obstetric team has assessed the client and activated the severe hypertension pathway. IV access is patent. The clinician prescribes IV labetalol for severe BP and IV magnesium sulfate for seizure prevention. No asthma, bradycardia or heart block is present.\n10:40 — BP improved after antihypertensive treatment. During the magnesium infusion the client becomes difficult to arouse. Respirations fall from 18 to 8/min, SpO₂ is 89%, and patellar reflexes are now absent. A colleague is calling the emergency team.\n10:55 — After the infusion is stopped and emergency treatment is given, the client is awake. Respirations 17/min, SpO₂ 97% on room air, patellar reflexes 2+, BP 146/94 mm Hg. The headache is milder but persists.\n\nWhich findings directly support improvement in the suspected magnesium toxicity? Select the rows classified as “Direct improvement”. Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "BP still elevated at 146/94 mm Hg",
+        "Respirations now 17/min without assistance",
+        "Restoration of alertness",
+        "Return of patellar reflexes",
+        "Persistent headache"
+      ],
+      "keys": [
+        1,
+        2,
+        3
+      ],
+      "prompt": "Which findings directly support improvement in the suspected magnesium toxicity?",
+      "item_format": "matrix_single_response",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Recovery of breathing, reflexes and consciousness supports reversal of neuromuscular and central depression. Persistent headache and hypertension still require separate follow-up.",
+      "source_ids": [
+        "mag",
+        "htn"
+      ],
+      "case_id": "C2",
+      "case_step": 6,
+      "exhibits": [
+        {
+          "time": "09:00",
+          "note": "A 32-year-old is five days postpartum after an uncomplicated term birth. BP during pregnancy was normal. A severe headache persists despite acetaminophen. The client sees flashing spots. BP 168/112 mm Hg, pulse 86/min, temperature 36.9°C, respirations 18/min. Lochia is scant and the uterus is firm."
+        },
+        {
+          "time": "09:15",
+          "note": "During urgent assessment a correctly sized cuff gives BP 166/108 mm Hg. Headache and visual symptoms continue. No focal weakness. No seizure has occurred. Platelets 184,000/µL (150,000–400,000), creatinine 0.8 mg/dL (0.6–1.1). Urine protein testing is pending."
+        },
+        {
+          "time": "09:20",
+          "note": "The obstetric team has assessed the client and activated the severe hypertension pathway. IV access is patent. The clinician prescribes IV labetalol for severe BP and IV magnesium sulfate for seizure prevention. No asthma, bradycardia or heart block is present."
+        },
+        {
+          "time": "10:40",
+          "note": "BP improved after antihypertensive treatment. During the magnesium infusion the client becomes difficult to arouse. Respirations fall from 18 to 8/min, SpO₂ is 89%, and patellar reflexes are now absent. A colleague is calling the emergency team."
+        },
+        {
+          "time": "10:55",
+          "note": "After the infusion is stopped and emergency treatment is given, the client is awake. Respirations 17/min, SpO₂ 97% on room air, patellar reflexes 2+, BP 146/94 mm Hg. The headache is milder but persists."
+        }
+      ],
+      "clinical_judgment": "Evaluate outcomes",
+      "matrix": {
+        "row_source": "options",
+        "columns": [
+          "Direct improvement",
+          "Other finding"
+        ],
+        "correct_column_by_row": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": "RN26-047",
+      "question": "Two days after pelvic surgery, a client suddenly becomes short of breath with pleuritic chest pain, pulse 128/min and oxygen saturation 85% on room air. Which response is the priority?",
+      "question_type": "single_choice",
+      "options": [
+        "Have the client walk to the hallway to assess exercise tolerance",
+        "Arrange a routine outpatient leg ultrasound",
+        "Activate emergency assistance, support oxygenation and assess for pulmonary embolism",
+        "Give a scheduled oral analgesic and reevaluate in an hour"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "Two days after pelvic surgery, a client suddenly becomes short of breath with pleuritic chest pain, pulse 128/min and oxygen saturation 85% on room air. Which response is the priority?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Acute hypoxemia and pleuritic pain after surgery suggest a potentially fatal pulmonary embolism. Stabilization and emergency evaluation take priority.",
+      "source_ids": [
+        "pe"
+      ]
+    },
+    {
+      "id": "RN26-048",
+      "question": "An oral suspension contains 250 mg per 5 mL. The verified prescription is 375 mg per dose. What volume should the nurse measure?",
+      "question_type": "single_choice",
+      "options": [
+        "3.75 mL",
+        "7.5 mL",
+        "12.5 mL",
+        "5 mL"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "An oral suspension contains 250 mg per 5 mL. The verified prescription is 375 mg per dose. What volume should the nurse measure?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "The concentration is 50 mg/mL. Dividing 375 mg by 50 mg/mL gives 7.5 mL.",
+      "source_ids": [
+        "numeric"
+      ]
+    },
+    {
+      "id": "RN26-049",
+      "question": "A child with fever, cough, conjunctivitis and a spreading rash has a documented measles exposure. Which room and staff protection should the nurse arrange?",
+      "question_type": "single_choice",
+      "options": [
+        "Standard private room and gloves alone",
+        "Airborne infection isolation room and a fit-tested N95 or higher respirator",
+        "Cohort room with other children who have undiagnosed rashes",
+        "Positive-pressure room and a procedure mask"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "A child with fever, cough, conjunctivitis and a spreading rash has a documented measles exposure. Which room and staff protection should the nurse arrange?",
+      "item_format": "single_best_answer",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Suspected measles requires airborne precautions. A procedure mask alone does not provide the indicated staff protection.",
+      "source_ids": [
+        "pox",
+        "meas"
+      ]
+    },
+    {
+      "id": "RN26-050",
+      "question": "A medical evaluation has excluded an acute physical emergency. A client in a panic episode is pacing and cannot follow complex directions. What should the nurse do?",
+      "question_type": "single_choice",
+      "options": [
+        "Begin a detailed lesson on the physiology of panic",
+        "Stay nearby, reduce stimulation and give one brief direction at a time",
+        "Leave the client alone to practice a new relaxation routine",
+        "Ask the client to list all recent stressors in order"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "A medical evaluation has excluded an acute physical emergency. A client in a panic episode is pacing and cannot follow complex directions. What should the nurse do?",
+      "item_format": "single_best_answer",
+      "client_needs": "Psychosocial Integrity",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Severe anxiety limits concentration. Calm presence and simple directions are useful now. Detailed teaching can follow recovery.",
+      "source_ids": [
+        "panic"
+      ]
+    },
+    {
+      "id": "RN26-051",
+      "question": "A client on lithium has had vomiting and diarrhea for two days. Which additional findings raise concern for clinically significant lithium toxicity? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Mild thirst unchanged since starting therapy",
+        "Slurred speech",
+        "Stable fine tremor unchanged for six months",
+        "New unsteady gait",
+        "New confusion"
+      ],
+      "keys": [
+        1,
+        3,
+        4
+      ],
+      "prompt": "A client on lithium has had vomiting and diarrhea for two days. Which additional findings raise concern for clinically significant lithium toxicity? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Volume loss increases toxicity risk. New neurologic dysfunction warrants urgent assessment. Unchanged minor effects are less discriminating.",
+      "source_ids": [
+        "lith"
+      ],
+      "clinical_judgment": "Recognize cues"
+    },
+    {
+      "id": "RN26-052",
+      "question": "An adult is unresponsive and apneic after suspected opioid exposure. A definite pulse is present. A colleague has activated emergency assistance and is bringing naloxone. Complete the plan. Choose one condition, two actions and two monitoring parameters. Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Cardiac arrest without a pulse",
+        "Effective spontaneous ventilation",
+        "Opioid-associated respiratory arrest with a pulse",
+        "Administer naloxone as soon as available under protocol",
+        "Assist breathing with a bag-mask device at one breath every six seconds",
+        "Start chest compressions despite the definite pulse",
+        "Wait for reversal before ventilating",
+        "Daily weight",
+        "Spontaneous respiratory rate and depth",
+        "Bowel sound frequency",
+        "Persistence of a pulse"
+      ],
+      "keys": [
+        2,
+        3,
+        4,
+        8,
+        10
+      ],
+      "prompt": "An adult is unresponsive and apneic after suspected opioid exposure. A definite pulse is present. A colleague has activated emergency assistance and is bringing naloxone. Complete the plan. Choose one condition, two actions and two monitoring parameters. Select all that apply.",
+      "item_format": "bow_tie",
+      "client_needs": "Physiological Adaptation",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "With a pulse and absent breathing, immediate assisted ventilation supplies oxygen. Give naloxone as available and reassess the pulse. Passive oxygen cannot replace breaths. Track breathing and pulse closely because loss of the pulse changes the resuscitation pathway and respiratory depression can recur.",
+      "source_ids": [
+        "opioid",
+        "cpr",
+        "nal"
+      ],
+      "clinical_judgment": "Take action",
+      "groups": [
+        {
+          "label": "Condition",
+          "option_indices": [
+            0,
+            1,
+            2
+          ],
+          "select": 1
+        },
+        {
+          "label": "Actions",
+          "option_indices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "select": 2
+        },
+        {
+          "label": "Monitoring",
+          "option_indices": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "select": 2
+        }
+      ]
+    },
+    {
+      "id": "RN26-053",
+      "question": "An older adult with reduced night vision walks to the bathroom twice nightly. Which home changes address fall hazards? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Light the route from bed to bathroom",
+        "Move the light switch farther from the bed to encourage walking",
+        "Reroute cords away from walking areas",
+        "Remove loose rugs along the path",
+        "Place a loose towel over the slick threshold"
+      ],
+      "keys": [
+        0,
+        2,
+        3
+      ],
+      "prompt": "An older adult with reduced night vision walks to the bathroom twice nightly. Which home changes address fall hazards? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Good lighting and a clear path reduce tripping. Loose coverings and walking in the dark create hazards.",
+      "source_ids": [
+        "fall"
+      ]
+    },
+    {
+      "id": "RN26-054",
+      "question": "A client has a positive TB blood test. Evaluation shows no active disease and the clinician diagnoses inactive TB. Which statement indicates understanding?",
+      "question_type": "single_choice",
+      "options": [
+        "“I have contagious lung disease even though active disease was excluded.”",
+        "“I must avoid family contact until my blood test is negative.”",
+        "“Without symptoms, there is no future risk of active disease.”",
+        "“I cannot spread inactive TB, and treatment can reduce the chance it becomes active.”"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "A client has a positive TB blood test. Evaluation shows no active disease and the clinician diagnoses inactive TB. Which statement indicates understanding?",
+      "item_format": "single_best_answer",
+      "client_needs": "Health Promotion and Maintenance",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Inactive TB is not contagious but can progress to active disease. Preventive treatment reduces that risk.",
+      "source_ids": [
+        "tb2"
+      ]
+    },
+    {
+      "id": "RN26-055",
+      "question": "An alert adult with diabetes is shaky and diaphoretic, can swallow safely and has a glucose of 56 mg/dL (low below 70 mg/dL). The unit uses the 15–15 rule. Complete the plan. Choose one condition, two actions and two monitoring parameters. Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Symptomatic hypoglycemia",
+        "Hyperosmolar hyperglycemic state",
+        "Isolated asymptomatic hyperglycemia",
+        "Repeat 15 g if glucose is still below 70 mg/dL after 15 minutes and swallowing remains safe",
+        "Use cheese alone for rapid correction",
+        "Give 15 g of rapid oral carbohydrate now",
+        "Give a correction dose of insulin now",
+        "Urine specific gravity as the main response indicator",
+        "Alertness and ability to swallow",
+        "Capillary glucose in 15 minutes",
+        "Hemoglobin A1c in 15 minutes"
+      ],
+      "keys": [
+        0,
+        3,
+        5,
+        8,
+        9
+      ],
+      "prompt": "An alert adult with diabetes is shaky and diaphoretic, can swallow safely and has a glucose of 56 mg/dL (low below 70 mg/dL). The unit uses the 15–15 rule. Complete the plan. Choose one condition, two actions and two monitoring parameters. Select all that apply.",
+      "item_format": "bow_tie",
+      "client_needs": "Physiological Adaptation",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Rapid carbohydrate treats the low promptly. Fat delays absorption. Repeat treatment if glucose remains below the protocol threshold. Check that alertness and swallowing remain adequate before repeating oral treatment.",
+      "source_ids": [
+        "low"
+      ],
+      "clinical_judgment": "Take action",
+      "groups": [
+        {
+          "label": "Condition",
+          "option_indices": [
+            0,
+            1,
+            2
+          ],
+          "select": 1
+        },
+        {
+          "label": "Actions",
+          "option_indices": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "select": 2
+        },
+        {
+          "label": "Monitoring",
+          "option_indices": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "select": 2
+        }
+      ]
+    },
+    {
+      "id": "RN26-056",
+      "question": "A healthy adult wants to meet both minimum weekly aerobic and strength recommendations. Which plan meets both goals?",
+      "question_type": "single_choice",
+      "options": [
+        "Brisk walking for 30 minutes on five days and major muscle group exercises on two days",
+        "Brisk walking for 30 minutes on five days and strength training once",
+        "Strength training on four days and a 30-minute moderate walk once",
+        "Brisk walking for 20 minutes on five days and strength training twice"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "A healthy adult wants to meet both minimum weekly aerobic and strength recommendations. Which plan meets both goals?",
+      "item_format": "single_best_answer",
+      "client_needs": "Health Promotion and Maintenance",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Five half-hour walks total 150 minutes of moderate activity. Strength work involving major muscle groups is recommended at least twice weekly.",
+      "source_ids": [
+        "fit"
+      ]
+    },
+    {
+      "id": "RN26-057",
+      "question": "The RN has shown a client how to follow a new home medication schedule. Which question best tests whether the teaching was clear?",
+      "question_type": "single_choice",
+      "options": [
+        "“Can you read the printed instructions aloud?”",
+        "“Using this list, talk me through what you'll take tomorrow morning.”",
+        "“Would another copy of this schedule help you?”",
+        "“Do you understand why the times have changed?”"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "The RN has shown a client how to follow a new home medication schedule. Which question best tests whether the teaching was clear?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Teach-back asks the learner to apply information in their own words. Reading or agreeing does not establish understanding.",
+      "source_ids": [
+        "teaching"
+      ]
+    },
+    {
+      "id": "RN26-058",
+      "question": "At discharge, a client's list includes both a brand name and its generic equivalent at the same dose and time. The client plans to take both. Which action is the priority?",
+      "question_type": "single_choice",
+      "options": [
+        "Resolve the duplication with the prescriber or pharmacist and update the list before discharge",
+        "Ask the client to finish the older supply before discussing the new one",
+        "Separate the two entries into morning and evening doses",
+        "Highlight both entries so the pharmacy can review them next month"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "At discharge, a client's list includes both a brand name and its generic equivalent at the same dose and time. The client plans to take both. Which action is the priority?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "A potential duplicate can result in double dosing. Reconciliation should produce one clear, verified regimen before the transition.",
+      "source_ids": [
+        "med"
+      ]
+    },
+    {
+      "id": "RN26-059",
+      "question": "A hospitalized client develops six watery stools after antibiotics. Testing for C. difficile is pending. Which actions are appropriate now? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Use a shared commode between clients without disinfection",
+        "Wait for toxin results before using a gown",
+        "Dedicate a blood pressure cuff to the client when possible",
+        "Initiate contact precautions",
+        "Use a dedicated commode if a private toilet is unavailable"
+      ],
+      "keys": [
+        2,
+        3,
+        4
+      ],
+      "prompt": "A hospitalized client develops six watery stools after antibiotics. Testing for C. difficile is pending. Which actions are appropriate now? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Suspected infection warrants prompt precautions. Dedicated toileting and equipment limit spore transfer before results return.",
+      "source_ids": [
+        "cdiff"
+      ]
+    },
+    {
+      "id": "RN26-060",
+      "question": "An adult splashes hot tea onto a small area of the forearm. The skin is red and intact. Which immediate care is appropriate?",
+      "question_type": "single_choice",
+      "options": [
+        "Press an ice cube directly on the skin",
+        "Apply butter before cooling the skin",
+        "Cool the area under cool running water",
+        "Scrub the area with a stiff brush"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "An adult splashes hot tea onto a small area of the forearm. The skin is red and intact. Which immediate care is appropriate?",
+      "item_format": "single_best_answer",
+      "client_needs": "Basic Care and Comfort",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Cool running water removes heat without direct ice injury. Grease can retain heat and scrubbing can damage skin.",
+      "source_ids": [
+        "burn"
+      ]
+    },
+    {
+      "id": "RN26-061",
+      "question": "A client describes intermittent thoughts of suicide. After asking about current thoughts, which questions help the nurse assess near-term safety? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "“Can you promise that nothing will happen so we can end the assessment?”",
+        "“Have you ever tried to kill yourself?”",
+        "“Wouldn't you agree that your family needs you too much?”",
+        "“Do you have access to what you would use?”",
+        "“Have you thought about how you would kill yourself?”"
+      ],
+      "keys": [
+        1,
+        3,
+        4
+      ],
+      "prompt": "A client describes intermittent thoughts of suicide. After asking about current thoughts, which questions help the nurse assess near-term safety? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Psychosocial Integrity",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Plan, access to means and previous attempts inform risk assessment. Guilt and a safety promise cannot substitute for assessment.",
+      "source_ids": [
+        "suicide"
+      ]
+    },
+    {
+      "id": "RN26-062",
+      "question": "A parent says a 2-month-old sleeps best on an inclined cushion. Which changes should the nurse recommend for routine sleep? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Use a rolled towel to maintain side positioning",
+        "Elevate the head of the mattress after feeds",
+        "Use a firm, flat crib mattress with a fitted sheet",
+        "Start each sleep with the infant on the back",
+        "Keep the crib in the parent's room on a separate sleep surface"
+      ],
+      "keys": [
+        2,
+        3,
+        4
+      ],
+      "prompt": "A parent says a 2-month-old sleeps best on an inclined cushion. Which changes should the nurse recommend for routine sleep? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Health Promotion and Maintenance",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Back positioning, a flat surface and room sharing without surface sharing support safe sleep. Positioners and inclines introduce hazards.",
+      "source_ids": [
+        "safe"
+      ]
+    },
+    {
+      "id": "RN26-063",
+      "question": "An RN finds that urine has stopped flowing into a drainage bag. The client is comfortable and the tubing is compressed beneath a leg. What should the nurse do first?",
+      "question_type": "single_choice",
+      "options": [
+        "Raise the bag onto the mattress to promote backflow",
+        "Disconnect the bag to check the catheter lumen",
+        "Free the tubing and observe for drainage with the bag below bladder level",
+        "Irrigate the catheter before repositioning the leg"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "An RN finds that urine has stopped flowing into a drainage bag. The client is comfortable and the tubing is compressed beneath a leg. What should the nurse do first?",
+      "item_format": "single_best_answer",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Correct the visible mechanical obstruction while maintaining a closed gravity drainage system.",
+      "source_ids": [
+        "cath"
+      ]
+    },
+    {
+      "id": "RN26-064",
+      "question": "An outpatient says, “I plan to kill myself when I get home today.” A colleague is available. What should the nurse do first?",
+      "question_type": "single_choice",
+      "options": [
+        "Ask the client to sign a promise to stay safe until tomorrow",
+        "Stay with the client and have the colleague initiate an emergency mental health evaluation",
+        "Arrange a routine referral after completing the intake forms",
+        "Send the client to the waiting room while calling family"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "An outpatient says, “I plan to kill myself when I get home today.” A colleague is available. What should the nurse do first?",
+      "item_format": "single_best_answer",
+      "client_needs": "Psychosocial Integrity",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Current intent requires immediate safety measures and urgent evaluation. A promise or referral does not provide continuous safety.",
+      "source_ids": [
+        "suicide"
+      ]
+    },
+    {
+      "id": "RN26-065",
+      "question": "A client taking digoxin reports nausea and new yellow halos. The pulse is 48/min and potassium is 2.9 mmol/L (reference 3.5–5.0). The next dose is due. What should the nurse do?",
+      "question_type": "single_choice",
+      "options": [
+        "Give half the dose and reassess tomorrow",
+        "Give the full dose after a potassium-rich meal",
+        "Withhold digoxin and promptly obtain clinical evaluation with rhythm assessment",
+        "Give the scheduled dose with a snack"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A client taking digoxin reports nausea and new yellow halos. The pulse is 48/min and potassium is 2.9 mmol/L (reference 3.5–5.0). The next dose is due. What should the nurse do?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Bradycardia, gastrointestinal symptoms and altered vision suggest toxicity. Low potassium increases susceptibility. Food does not make another dose safe.",
+      "source_ids": [
+        "dig"
+      ]
+    },
+    {
+      "id": "RN26-066",
+      "question": "A nurse has given part of a dose from a syringe. More medication is needed from a multidose vial kept in the clean preparation room. How should the nurse enter the vial?",
+      "question_type": "single_choice",
+      "options": [
+        "Use a new sterile syringe and a new sterile needle",
+        "Reuse the syringe and needle if the next dose is for the same client",
+        "Replace only the needle on the used syringe",
+        "Reuse the syringe after wiping its tip with alcohol"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "A nurse has given part of a dose from a syringe. More medication is needed from a multidose vial kept in the clean preparation room. How should the nurse enter the vial?",
+      "item_format": "single_best_answer",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "A used syringe can contaminate the vial even after the needle is changed. Each entry requires sterile equipment.",
+      "source_ids": [
+        "inject"
+      ]
+    },
+    {
+      "id": "RN26-067",
+      "question": "A client uses insulin glargine U-100 and rapid-acting insulin from separate vials. Which statements demonstrate correct glargine technique? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "“I will avoid injecting into areas that feel thick or lumpy.”",
+        "“I will rotate sites within the chosen injection region.”",
+        "“I will give glargine separately from my rapid-acting insulin.”",
+        "“I will mix them if both liquids look clear.”",
+        "“I will massage a firm lump and inject directly into it.”"
+      ],
+      "keys": [
+        0,
+        1,
+        2
+      ],
+      "prompt": "A client uses insulin glargine U-100 and rapid-acting insulin from separate vials. Which statements demonstrate correct glargine technique? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Rotate healthy sites to reduce tissue changes and unpredictable absorption. Glargine must not be mixed with other insulins, even if both are clear.",
+      "source_ids": [
+        "ins",
+        "hum"
+      ]
+    },
+    {
+      "id": "RN26-068",
+      "question": "A fully immunized adult with normal immunity has a clean minor paper cut. The last tetanus dose was seven years ago. What is indicated for tetanus prevention today?",
+      "question_type": "single_choice",
+      "options": [
+        "Clean the wound without a tetanus booster or immune globulin",
+        "Give a booster because five years have passed",
+        "Restart the complete tetanus primary series",
+        "Administer tetanus immune globulin alone"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "A fully immunized adult with normal immunity has a clean minor paper cut. The last tetanus dose was seven years ago. What is indicated for tetanus prevention today?",
+      "item_format": "single_best_answer",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "For a clean minor wound with a complete primary series the booster interval is ten years. A five-year threshold applies to dirty or major wounds.",
+      "source_ids": [
+        "wound"
+      ]
+    },
+    {
+      "id": "RN26-069",
+      "question": "A hollow-bore needle punctures a nurse's finger after venipuncture. Which actions should the nurse take promptly? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Wash the puncture site with soap and water",
+        "Scrub the wound with concentrated disinfectant",
+        "Seek immediate occupational exposure evaluation",
+        "Report the exposure according to policy",
+        "Wait for symptoms before requesting evaluation"
+      ],
+      "keys": [
+        0,
+        2,
+        3
+      ],
+      "prompt": "A hollow-bore needle punctures a nurse's finger after venipuncture. Which actions should the nurse take promptly? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Prompt washing, reporting and assessment allow timely prophylaxis when indicated. Caustic cleaning can injure tissue.",
+      "source_ids": [
+        "needle"
+      ]
+    },
+    {
+      "id": "RN26-070",
+      "question": "A client says a hidden camera in a ceiling tile is recording private thoughts. Which response is therapeutic?",
+      "question_type": "single_choice",
+      "options": [
+        "“That sounds frightening. I don't see a camera. What would help you feel safer here?”",
+        "“Try to ignore it and we will discuss your meal choices.”",
+        "“Show me the evidence that a ceiling tile can read thoughts.”",
+        "“I will have security remove the camera you found.”"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "A client says a hidden camera in a ceiling tile is recording private thoughts. Which response is therapeutic?",
+      "item_format": "single_best_answer",
+      "client_needs": "Psychosocial Integrity",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Acknowledge distress and offer a reality-based response without reinforcing the belief or debating it.",
+      "source_ids": [
+        "psych"
+      ]
+    },
+    {
+      "id": "RN26-071",
+      "question": "13:00 — A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake.\n\nWhich findings directly indicate possible airway, breathing or circulatory involvement? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Chest tightness",
+        "New hoarseness",
+        "Widespread hives",
+        "Small area of injection-site redness",
+        "Marked fall in blood pressure"
+      ],
+      "keys": [
+        0,
+        1,
+        4
+      ],
+      "prompt": "Which findings directly indicate possible airway, breathing or circulatory involvement? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Safety and Infection Prevention and Control",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Voice change and chest tightness suggest airway or respiratory involvement. A large pressure drop suggests circulatory compromise. Hives support an allergic process but alone describe skin involvement.",
+      "source_ids": [
+        "allergy",
+        "shock"
+      ],
+      "case_id": "C3",
+      "case_step": 1,
+      "exhibits": [
+        {
+          "time": "13:00",
+          "note": "A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake."
+        }
+      ],
+      "clinical_judgment": "Recognize cues"
+    },
+    {
+      "id": "RN26-072",
+      "question": "13:00 — A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake.\n13:01 — The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit.\n\nWhich mechanism best links the swelling, wheezing and low pressure?",
+      "question_type": "single_choice",
+      "options": [
+        "Anxiety-driven hyperventilation without airway swelling",
+        "A vagal response causing isolated slowing of the heart",
+        "Inflammation confined to the injection site",
+        "Airway edema and bronchospasm with systemic vasodilation and vascular leakage"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "Which mechanism best links the swelling, wheezing and low pressure?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Anaphylaxis can narrow airways and reduce effective circulating volume. A faint or panic episode does not explain progressive mucosal swelling with wheezing and hypotension.",
+      "source_ids": [
+        "allergy",
+        "shock",
+        "epi"
+      ],
+      "case_id": "C3",
+      "case_step": 2,
+      "exhibits": [
+        {
+          "time": "13:00",
+          "note": "A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake."
+        },
+        {
+          "time": "13:01",
+          "note": "The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit."
+        }
+      ],
+      "clinical_judgment": "Analyze cues"
+    },
+    {
+      "id": "RN26-073",
+      "question": "13:00 — A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake.\n13:01 — The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit.\n\nWhich condition requires immediate treatment on the available evidence?",
+      "question_type": "single_choice",
+      "options": [
+        "An isolated local vaccine reaction",
+        "Isolated urticaria",
+        "Anaphylaxis",
+        "Uncomplicated vasovagal syncope"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "Which condition requires immediate treatment on the available evidence?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Rapid multisystem symptoms after exposure, especially airway findings and shock, support anaphylaxis. Treatment should not wait for confirmatory testing.",
+      "source_ids": [
+        "allergy",
+        "shock",
+        "epi"
+      ],
+      "case_id": "C3",
+      "case_step": 3,
+      "exhibits": [
+        {
+          "time": "13:00",
+          "note": "A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake."
+        },
+        {
+          "time": "13:01",
+          "note": "The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit."
+        }
+      ],
+      "clinical_judgment": "Prioritize hypotheses"
+    },
+    {
+      "id": "RN26-074",
+      "question": "13:00 — A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake.\n13:01 — The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit.\n13:02 — The nurse has administered the first IM epinephrine dose in the anterolateral thigh under the emergency protocol. The client is breathing spontaneously and tolerating a supine position. Oxygen and monitoring equipment are available.\n\nWhich supportive actions belong in the plan while awaiting transport? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Rely on an oral antihistamine to reverse hypotension",
+        "Reassess blood pressure, breathing and oxygen saturation frequently",
+        "Keep the client lying down as tolerated and avoid sudden standing",
+        "Provide supplemental oxygen for hypoxemia",
+        "Walk the client to the parking area to shorten transport time"
+      ],
+      "keys": [
+        1,
+        2,
+        3
+      ],
+      "prompt": "Which supportive actions belong in the plan while awaiting transport? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Basic Care and Comfort",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Hypoxemia and shock require oxygen, close observation and safe positioning. Standing can worsen circulatory collapse. Antihistamines do not reverse airway compromise or shock.",
+      "source_ids": [
+        "allergy",
+        "shock",
+        "epi"
+      ],
+      "case_id": "C3",
+      "case_step": 4,
+      "exhibits": [
+        {
+          "time": "13:00",
+          "note": "A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake."
+        },
+        {
+          "time": "13:01",
+          "note": "The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit."
+        },
+        {
+          "time": "13:02",
+          "note": "The nurse has administered the first IM epinephrine dose in the anterolateral thigh under the emergency protocol. The client is breathing spontaneously and tolerating a supine position. Oxygen and monitoring equipment are available."
+        }
+      ],
+      "clinical_judgment": "Generate solutions"
+    },
+    {
+      "id": "RN26-075",
+      "question": "13:00 — A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake.\n13:01 — The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit.\n13:02 — The nurse has administered the first IM epinephrine dose in the anterolateral thigh under the emergency protocol. The client is breathing spontaneously and tolerating a supine position. Oxygen and monitoring equipment are available.\n13:07 — Five minutes after the first dose, wheezing and hoarseness continue. BP 84/50 mm Hg. Hives are fading. A second IM dose is available under the standing protocol for persistent airway, breathing or circulatory problems at five minutes.\n\nWhat action should the nurse take under the standing protocol now?",
+      "question_type": "single_choice",
+      "options": [
+        "Give the second IM epinephrine dose in the anterolateral thigh",
+        "Substitute an oral antihistamine for the second dose",
+        "Use an undiluted IV epinephrine bolus instead of the IM dose",
+        "Delay further epinephrine because skin findings are improving"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "What action should the nurse take under the standing protocol now?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Persistent hypotension and airway symptoms at five minutes meet the stated repeat-dose criteria. Improvement in the rash is not an adequate measure of stabilization.",
+      "source_ids": [
+        "allergy",
+        "shock",
+        "epi"
+      ],
+      "case_id": "C3",
+      "case_step": 5,
+      "exhibits": [
+        {
+          "time": "13:00",
+          "note": "A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake."
+        },
+        {
+          "time": "13:01",
+          "note": "The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit."
+        },
+        {
+          "time": "13:02",
+          "note": "The nurse has administered the first IM epinephrine dose in the anterolateral thigh under the emergency protocol. The client is breathing spontaneously and tolerating a supine position. Oxygen and monitoring equipment are available."
+        },
+        {
+          "time": "13:07",
+          "note": "Five minutes after the first dose, wheezing and hoarseness continue. BP 84/50 mm Hg. Hives are fading. A second IM dose is available under the standing protocol for persistent airway, breathing or circulatory problems at five minutes."
+        }
+      ],
+      "clinical_judgment": "Take action"
+    },
+    {
+      "id": "RN26-076",
+      "question": "13:00 — A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake.\n13:01 — The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit.\n13:02 — The nurse has administered the first IM epinephrine dose in the anterolateral thigh under the emergency protocol. The client is breathing spontaneously and tolerating a supine position. Oxygen and monitoring equipment are available.\n13:07 — Five minutes after the first dose, wheezing and hoarseness continue. BP 84/50 mm Hg. Hives are fading. A second IM dose is available under the standing protocol for persistent airway, breathing or circulatory problems at five minutes.\n13:13 — After a second IM dose and supportive care, BP is 112/70 mm Hg, pulse 94/min, SpO₂ 97% on the same oxygen setting, voice clear and wheezing absent. A few hives remain. The ambulance has arrived.\n\nWhich handoff and disposition decision best reflects the latest response?",
+      "question_type": "single_choice",
+      "options": [
+        "Advise the client to drive home and call if symptoms recur",
+        "Report both epinephrine doses and the improving vital signs, and continue monitored emergency transfer",
+        "Cancel transport because the voice and BP have improved",
+        "Keep the client at the clinic until the last hive disappears before transport"
+      ],
+      "keys": [
+        1
+      ],
+      "prompt": "Which handoff and disposition decision best reflects the latest response?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "case_study",
+      "scored": true,
+      "rationale": "Respiratory and circulatory findings have improved, but symptoms can recur. A severe reaction requiring repeated epinephrine warrants monitored transfer and further observation.",
+      "source_ids": [
+        "allergy",
+        "shock",
+        "epi"
+      ],
+      "case_id": "C3",
+      "case_step": 6,
+      "exhibits": [
+        {
+          "time": "13:00",
+          "note": "A 41-year-old at a vaccination clinic develops widespread hives, hoarseness and chest tightness six minutes after immunization. An area of redness 1 cm across surrounds the injection site. Pulse 118/min, respirations 26/min, BP 88/54 mm Hg compared with 124/78 before vaccination. The client is awake."
+        },
+        {
+          "time": "13:01",
+          "note": "The client has audible wheezing, increasing lip swelling and a weak peripheral pulse. SpO₂ is 91% on room air. There was no choking event. Staff have called emergency medical services and brought the emergency kit."
+        },
+        {
+          "time": "13:02",
+          "note": "The nurse has administered the first IM epinephrine dose in the anterolateral thigh under the emergency protocol. The client is breathing spontaneously and tolerating a supine position. Oxygen and monitoring equipment are available."
+        },
+        {
+          "time": "13:07",
+          "note": "Five minutes after the first dose, wheezing and hoarseness continue. BP 84/50 mm Hg. Hives are fading. A second IM dose is available under the standing protocol for persistent airway, breathing or circulatory problems at five minutes."
+        },
+        {
+          "time": "13:13",
+          "note": "After a second IM dose and supportive care, BP is 112/70 mm Hg, pulse 94/min, SpO₂ 97% on the same oxygen setting, voice clear and wheezing absent. A few hives remain. The ambulance has arrived."
+        }
+      ],
+      "clinical_judgment": "Evaluate outcomes"
+    },
+    {
+      "id": "RN26-077",
+      "question": "An adult with occasional constipation has no fluid restriction or signs of obstruction. Which changes should the nurse suggest? Select all that apply.",
+      "question_type": "sata",
+      "options": [
+        "Add fiber-rich foods gradually",
+        "Increase fiber abruptly to the full daily target",
+        "Replace whole grains with refined grains",
+        "Limit water between meals to reduce stool volume",
+        "Drink adequate fluid as fiber increases"
+      ],
+      "keys": [
+        0,
+        4
+      ],
+      "prompt": "An adult with occasional constipation has no fluid restriction or signs of obstruction. Which changes should the nurse suggest? Select all that apply.",
+      "item_format": "multiple_response",
+      "client_needs": "Basic Care and Comfort",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Gradual increases reduce bloating. Sufficient fluid helps fiber soften stool. Abrupt dietary changes can worsen discomfort.",
+      "source_ids": [
+        "const"
+      ]
+    },
+    {
+      "id": "RN26-078",
+      "question": "A family caregiver is learning when to call emergency services for a client with epilepsy. Which event meets an emergency criterion?",
+      "question_type": "single_choice",
+      "options": [
+        "The client requests rest after returning to the usual baseline",
+        "The client records a familiar brief aura in a symptom diary",
+        "A second generalized seizure begins before the client regains consciousness",
+        "A usual 30-second seizure ends with full recovery and no injury"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A family caregiver is learning when to call emergency services for a client with epilepsy. Which event meets an emergency criterion?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "pretest",
+      "scored": false,
+      "rationale": "Repeated seizures without recovery require emergency help. A brief typical event with full recovery may be managed under the individual plan.",
+      "source_ids": [
+        "seiz"
+      ]
+    },
+    {
+      "id": "RN26-079",
+      "question": "A client has plain inhaled budesonide for maintenance and a separate prescribed rescue inhaler. Which statement shows correct use of budesonide?",
+      "question_type": "single_choice",
+      "options": [
+        "“I will swallow the rinse water so the medicine lasts longer.”",
+        "“I will save it for sudden attacks instead of using my rescue inhaler.”",
+        "“I will stop it on the first day I have no wheezing.”",
+        "“I will use it regularly and rinse and spit after each dose.”"
+      ],
+      "keys": [
+        3
+      ],
+      "prompt": "A client has plain inhaled budesonide for maintenance and a separate prescribed rescue inhaler. Which statement shows correct use of budesonide?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Plain inhaled budesonide is a controller. Rinsing and spitting reduces local fungal infection risk. It is not a rapid rescue medicine.",
+      "source_ids": [
+        "teach"
+      ]
+    },
+    {
+      "id": "RN26-080",
+      "question": "A client takes an oral iron supplement with a calcium tablet and milk every morning. Which change best supports iron absorption?",
+      "question_type": "single_choice",
+      "options": [
+        "Take the iron with an antacid instead of milk",
+        "Move both tablets together to a yogurt snack",
+        "Take the iron with water at least two hours apart from the milk and calcium",
+        "Crush the calcium into the milk before taking both tablets"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A client takes an oral iron supplement with a calcium tablet and milk every morning. Which change best supports iron absorption?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Calcium and antacids can impair iron absorption. Separating them from the iron dose addresses the interaction.",
+      "source_ids": [
+        "iron"
+      ]
+    },
+    {
+      "id": "RN26-081",
+      "question": "On day 6 of IV unfractionated heparin, platelets have fallen from 238,000 to 88,000/µL (reference 150,000–400,000). The client has new unilateral leg swelling. What is the priority?",
+      "question_type": "single_choice",
+      "options": [
+        "Stop heparin and escalate immediately for suspected heparin-induced thrombocytopenia",
+        "Continue heparin because a low platelet count prevents thrombosis",
+        "Change to a heparin flush while waiting for the next routine count",
+        "Increase heparin for suspected clot progression without further review"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "On day 6 of IV unfractionated heparin, platelets have fallen from 238,000 to 88,000/µL (reference 150,000–400,000). The client has new unilateral leg swelling. What is the priority?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "The timing, fall exceeding half the baseline and possible new thrombosis suggest HIT. Additional heparin exposure can worsen thrombosis.",
+      "source_ids": [
+        "heparin"
+      ],
+      "clinical_judgment": "Prioritize hypotheses"
+    },
+    {
+      "id": "RN26-082",
+      "question": "An infusion of 750 mL is prescribed over 6 hours. There have been no interruptions. What hourly pump setting will deliver the prescribed volume?",
+      "question_type": "single_choice",
+      "options": [
+        "125 mL/hr",
+        "100 mL/hr",
+        "180 mL/hr",
+        "150 mL/hr"
+      ],
+      "keys": [
+        0
+      ],
+      "prompt": "An infusion of 750 mL is prescribed over 6 hours. There have been no interruptions. What hourly pump setting will deliver the prescribed volume?",
+      "item_format": "single_best_answer",
+      "client_needs": "Pharmacological and Parenteral Therapies",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Divide 750 mL by 6 hours to obtain 125 mL/hr.",
+      "source_ids": [
+        "numeric"
+      ]
+    },
+    {
+      "id": "RN26-083",
+      "question": "An adult with a documented complete tetanus primary series steps on a soil-covered nail. The last tetanus-containing vaccine was six years ago. The client is immunocompetent. Which prophylaxis should the nurse anticipate after wound cleaning?",
+      "question_type": "single_choice",
+      "options": [
+        "Tetanus immune globulin alone",
+        "Both vaccine and tetanus immune globulin",
+        "A tetanus-containing booster without tetanus immune globulin",
+        "No tetanus prophylaxis until ten years after the last dose"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "An adult with a documented complete tetanus primary series steps on a soil-covered nail. The last tetanus-containing vaccine was six years ago. The client is immunocompetent. Which prophylaxis should the nurse anticipate after wound cleaning?",
+      "item_format": "single_best_answer",
+      "client_needs": "Reduction of Risk Potential",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "A dirty puncture wound calls for a booster after at least five years with a complete series. Immune globulin is not indicated in this immunocompetent, fully primed client.",
+      "source_ids": [
+        "wound"
+      ]
+    },
+    {
+      "id": "RN26-084",
+      "question": "During an emergency the team leader asks a nurse to obtain a glucose reading. Which exchange demonstrates a complete check-back?",
+      "question_type": "single_choice",
+      "options": [
+        "The nurse nods and leaves to find a meter",
+        "The nurse tells a colleague the request was heard",
+        "The nurse repeats the request and the leader confirms it is correct",
+        "The leader repeats the request to the room without identifying a receiver"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "During an emergency the team leader asks a nurse to obtain a glucose reading. Which exchange demonstrates a complete check-back?",
+      "item_format": "single_best_answer",
+      "client_needs": "Management of Care",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Closed-loop communication requires the receiver to repeat the message and the sender to verify its accuracy.",
+      "source_ids": [
+        "check"
+      ]
+    },
+    {
+      "id": "RN26-085",
+      "question": "A child treated for acute asthma initially has loud wheezing. The wheeze is now faint, air entry is minimal, and the child is drowsy. Which interpretation is most urgent?",
+      "question_type": "single_choice",
+      "options": [
+        "The child is ready for longer intervals between observations",
+        "Drowsiness is expected as breathing becomes comfortable",
+        "Severely reduced airflow may be progressing to respiratory failure",
+        "Less audible wheeze confirms reversal of bronchospasm"
+      ],
+      "keys": [
+        2
+      ],
+      "prompt": "A child treated for acute asthma initially has loud wheezing. The wheeze is now faint, air entry is minimal, and the child is drowsy. Which interpretation is most urgent?",
+      "item_format": "single_best_answer",
+      "client_needs": "Physiological Adaptation",
+      "role": "standalone",
+      "scored": true,
+      "rationale": "Quiet breath sounds with poor air entry and reduced alertness indicate danger. Escalate for immediate respiratory support.",
+      "source_ids": [
+        "asth2"
+      ],
+      "clinical_judgment": "Prioritize hypotheses"
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+ "id": "exam_112",
+ "title": "Web Practice Set 12",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_0653d3f588c534",
+   "type": "single_choice",
+   "stem": "A client taking Warfarin (Coumadin) for atrial fibrillation asks if they should eat spinach. What is the appropriate advice?",
+   "options": [
+    "Eat as much spinach as desired; it has no interaction.",
+    "Maintain a consistent daily intake of Vitamin K-rich foods like spinach.",
+    "Completely avoid spinach and all green leafy vegetables.",
+    "Stop taking the medication if eating spinach."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Warfarin works by antagonizing Vitamin K. Sudden changes in Vitamin K intake can alter the INR. Patients should not avoid Vitamin K but must keep their intake *consistent*.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Cardiac",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:17",
+    "original_correct_text": "Maintain a consistent daily intake of Vitamin K-rich foods like spinach.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_samkarya_0492ab46b08606",
+   "type": "single_choice",
+   "stem": "A hemodialysis patient has a high serum potassium level (6.0 mEq/L). Which of the following beverage choices likely contributed to this?",
+   "options": [
+    "Cranberry juice cocktail",
+    "Lemon-lime soda",
+    "Orange juice",
+    "Apple juice"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Orange juice is very high in potassium. Apple, cranberry, and lemon-lime sodas are generally lower potassium choices suitable for renal diets.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Renal",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:18",
+    "original_correct_text": "Orange juice",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_6f388fee63b479",
+   "type": "single_choice",
+   "stem": "A patient is recovering from an acute cholecystitis (gallbladder inflammation) attack. Which macronutrient should be restricted to reduce stimulation of the gallbladder?",
+   "options": [
+    "Protein",
+    "Fat",
+    "Carbohydrates",
+    "Fiber"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Fat intake stimulates the gallbladder to release bile. In cholecystitis, a low-fat diet helps minimize pain and stimulation.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Gallbladder",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:19",
+    "original_correct_text": "Fat",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_10ba5f306edd32",
+   "type": "single_choice",
+   "stem": "A patient with Gastroesophageal Reflux Disease (GERD) complains of heartburn at night. Which recommendation is most appropriate?",
+   "options": [
+    "Drink peppermint tea before bed.",
+    "Avoid eating within 3 hours of bedtime.",
+    "Increase intake of chocolate and caffeine.",
+    "Lie down immediately after eating."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Eating close to bedtime increases the risk of reflux. Peppermint, chocolate, and lying down decrease lower esophageal sphincter (LES) pressure, worsening GERD.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - GI",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:20",
+    "original_correct_text": "Avoid eating within 3 hours of bedtime.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_a347915f8a651c",
+   "type": "single_choice",
+   "stem": "A post-operative patient has been cleared for a 'Clear Liquid Diet'. Which item is allowed?",
+   "options": [
+    "Chicken broth",
+    "Vanilla ice cream",
+    "Milk",
+    "Orange juice with pulp"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Clear liquid diets include fluids that are transparent at room temperature (broth, gelatin, tea, apple juice). Milk and ice cream are 'Full Liquid'. OJ with pulp is not clear.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Surgery",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:21",
+    "original_correct_text": "Chicken broth",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_7bce350ea9a547",
+   "type": "single_choice",
+   "stem": "A patient with Cystic Fibrosis (CF) has malabsorption due to pancreatic insufficiency. What specific nutritional supplement is routinely required?",
+   "options": [
+    "Pancreatic enzymes (PERT) with meals and snacks",
+    "Iron supplements",
+    "Vitamin C restriction",
+    "Low-sodium electrolyte powder"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "CF blocks pancreatic ducts, preventing enzymes from reaching the intestine. PERT (Pancreatic Enzyme Replacement Therapy) is necessary to digest food.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - GI",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:22",
+    "original_correct_text": "Pancreatic enzymes (PERT) with meals and snacks",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "web_samkarya_7433328742f7ff",
+   "type": "single_choice",
+   "stem": "A pregnant woman is diagnosed with iron-deficiency anemia. To maximize iron absorption from her supplement, she should take it with:",
+   "options": [
+    "Coffee or Tea",
+    "Orange Juice",
+    "Milk",
+    "Antacids"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vitamin C (ascorbic acid) enhances non-heme iron absorption. Calcium (milk), tannins (tea/coffee), and antacids inhibit absorption.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Anemia",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:23",
+    "original_correct_text": "Orange Juice",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_samkarya_af77d39f4adcf9",
+   "type": "single_choice",
+   "stem": "An infant has been diagnosed with Galactosemia. Which formula is appropriate for this infant?",
+   "options": [
+    "Standard cow's milk formula",
+    "Breast milk",
+    "Soy-based formula",
+    "Goat's milk formula"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Galactosemia is the inability to metabolize galactose (found in lactose). Breast milk and cow's milk contain lactose. Soy formula is galactose-free and safe.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Pediatrics",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:24",
+    "original_correct_text": "Soy-based formula",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_a407c2c7a4fdfa",
+   "type": "single_choice",
+   "stem": "A patient in the ICU requires enteral nutrition but has a high risk of aspiration. Which tube placement is generally preferred to reduce this risk?",
+   "options": [
+    "Gastrostomy (PEG)",
+    "Oral supplements",
+    "Nasogastric (NG)",
+    "Nasojenunal (NJ)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Feeding into the jejunum (post-pyloric) reduces the risk of reflux and aspiration compared to feeding into the stomach (NG or PEG), as it bypasses the pyloric sphincter.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Enteral Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:25",
+    "original_correct_text": "Nasojenunal (NJ)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_127c25e00b8a2c",
+   "type": "single_choice",
+   "stem": "A bariatric surgery patient (Roux-en-Y gastric bypass) complains of 'Dumping Syndrome' (dizziness, sweating, diarrhea) after eating. Which dietary error most likely caused this?",
+   "options": [
+    "Eating too slowly.",
+    "Eating high-protein foods.",
+    "Consuming concentrated sweets or simple sugars.",
+    "Drinking water between meals."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Dumping syndrome occurs when simple sugars rapidly enter the small intestine, drawing fluid in. Avoiding concentrated sweets prevents this.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Obesity",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:26",
+    "original_correct_text": "Consuming concentrated sweets or simple sugars.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_b163e79ab8b93f",
+   "type": "single_choice",
+   "stem": "A male patient with gout is advised to modify his diet to lower uric acid levels. Which food should be limited due to its high purine content?",
+   "options": [
+    "Low-fat dairy",
+    "Complex carbohydrates",
+    "Cherries",
+    "Organ meats (liver, kidneys)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Gout is caused by uric acid buildup from purine metabolism. Organ meats, alcohol, and certain seafood are high in purines.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Gout",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:27",
+    "original_correct_text": "Organ meats (liver, kidneys)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_37238205b2b7cb",
+   "type": "single_choice",
+   "stem": "A patient with severe burns covering 40% of their body is admitted. What is the primary characteristic of their nutritional requirement?",
+   "options": [
+    "Normal calorie, high fluid.",
+    "Low calorie, low protein.",
+    "Ketogenic diet.",
+    "Hypermetabolic: High calorie, high protein."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Severe burns induce a hypermetabolic state requiring significantly increased calories and protein for tissue repair and immune function.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Metabolic Stress",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:28",
+    "original_correct_text": "Hypermetabolic: High calorie, high protein.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_a2221972725651",
+   "type": "single_choice",
+   "stem": "A patient with Type 2 Diabetes is prescribed Metformin. They report gastrointestinal side effects. What advice regarding meal timing might help?",
+   "options": [
+    "Crush the medication and mix with water.",
+    "Take the medication on an empty stomach.",
+    "Take the medication only before sleep.",
+    "Take the medication with meals."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Metformin often causes GI upset (nausea, diarrhea). Taking it with meals reduces these side effects.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Diabetes",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:29",
+    "original_correct_text": "Take the medication with meals.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "web_samkarya_2d5fcc54fb6c8a",
+   "type": "single_choice",
+   "stem": "A patient on peritoneal dialysis absorbs dextrose from the dialysate. How does this affect their dietary calculation?",
+   "options": [
+    "They do not need to count these calories.",
+    "They should avoid all protein.",
+    "They need to account for extra calories absorbed from the dialysate.",
+    "They need to increase carbohydrate intake."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Peritoneal dialysis uses a glucose (dextrose) solution. The body absorbs a significant amount of this glucose, providing extra calories that must be factored into the total energy intake to prevent excess weight gain.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Renal",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:30",
+    "original_correct_text": "They need to account for extra calories absorbed from the dialysate.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_d2a47389edbd5e",
+   "type": "single_choice",
+   "stem": "A cancer patient reports 'dysgeusia' (altered taste), specifically stating that meat tastes metallic. Which intervention is most helpful?",
+   "options": [
+    "Serve food extremely hot.",
+    "Force them to eat red meat.",
+    "Switch to a liquid-only diet.",
+    "Use plastic utensils instead of metal ones and marinate meats."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Using plastic utensils reduces the metallic sensation. Marinades and cold/room-temp foods can also improve palatability.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Oncology",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:31",
+    "original_correct_text": "Use plastic utensils instead of metal ones and marinate meats.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  }
+ ]
+}

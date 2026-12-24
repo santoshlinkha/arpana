@@ -1,0 +1,417 @@
+{
+ "id": "exam_072",
+ "title": "Saunders Practice Set 72",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0836_q11",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The client has developed atrial fibrillation, with a ventricular rate of 150 beats per minute. Which associated findings would the nurse anticipate in the assessment? Select all that apply.",
+   "options": [
+    "Syncope",
+    "Dizziness",
+    "Palpitations",
+    "Hypertension",
+    "Flat neck veins"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "rationale": "The client with uncontrolled atrial fibrillation with a ventricular rate more than 100 beats per minute is at risk for low cardiac output because of loss of atrial kick. The nurse assesses the client for palpitations, chest pain or discomfort, hypotension, pulse deficit, fatigue, weakness, dizziness, syncope, shortness of breath, and distended neck veins. Hypertension and flat neck veins are not associated with the loss of cardiac output. Test-Taking Strategy: Focus on the subject, signs and/or symptoms associated with atrial fibrillation. Flat neck veins are normal or indicate hypovolemia, so this option can be eliminated. From the remaining options, think of the consequences of a falling cardiac output to direct you to the correct option. Reference: Ignatavicius, D., Workman, M., Rebar, C., & Heimgartner, N. (2021). Medical-surgical nursing: Concepts for interprofessional collaborative care. (10th ed.). St. Louis: Elsevier. pp. 652-653.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0137_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with several broken ribs. The client is most likely to experience what type of acid-base imbalance?",
+   "options": [
+    "Respiratory acidosis from inadequate ventilation",
+    "Respiratory alkalosis from anxiety and hyperventilation",
+    "Metabolic acidosis from calcium loss due to broken bones",
+    "Metabolic alkalosis from taking analgesics containing base products"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Respiratory acidosis is most often caused by hypoventilation. The client with broken ribs will have difficulty with breathing adequately and is at risk for hypoventilation and resultant respiratory acidosis. The remaining options are incorrect. Respiratory alkalosis is associated with hyperventilation. There are no data in the question that indicate calcium loss or that the client is taking analgesics containing base products.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0686_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "An external insulin pump is prescribed for a client with diabetes mellitus. When the client asks the nurse about the functioning of the pump, the nurse bases the response on which information about the pump?",
+   "options": [
+    "It is timed to release programmed doses of either short-duration or NPH insulin into the bloodstream at specific intervals.",
+    "It continuously infuses small amounts of NPH insulin into the bloodstream while regularly monitoring blood glucose levels.",
+    "It is surgically attached to the pancreas and infuses regular insulin into the pancreas. This releases insulin into the bloodstream.",
+    "It administers a small continuous dose of shortduration insulin subcutaneously. The client can self-administer an additional bolus dose from the pump before each meal."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "An insulin pump provides a small continuous dose of short-duration (rapid- or short-acting) insulin subcutaneously throughout the day and night. The client can selfadminister an additional bolus dose from the pump before each meal as needed. Short-duration insulin is used in an insulin pump. An external pump is not attached surgically to the pancreas.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0794_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has just administered the first dose of omalizumab to a client with asthma. Which statement by the client alerts the nurse of a lifethreatening effect?",
+   "options": [
+    "“I have a severe headache.”",
+    "“My feet are quite swollen.”",
+    "“I am nauseated and may vomit.”",
+    "“My lips and tongue are swollen.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Omalizumab is an antiinflammatory and monoclonal antibody used for long-term control of asthma. Anaphylactic reactions can occur with the administration of omalizumab. The nurse administering the medication would monitor for adverse reactions of the medication. Swelling of the lips and tongue are an indication of an anaphylaxis. The client statements in options 1, 2, and 3 are not indicative of an adverse reaction.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0297_q12",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Which interventions are appropriate for the care of an infant? Select all that apply.",
+   "options": [
+    "Provide swaddling.",
+    "Talk in a loud voice.",
+    "Provide the infant with a bottle of juice at nap time.",
+    "Hang mobiles with black and white contrast designs.",
+    "Caress the infant while bathing or during diaper changes.",
+    "Allow the infant to cry for at least 10 minutes before responding."
+   ],
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "Holding, caressing, and swaddling provide warmth and tactile stimulation for the infant. To provide auditory stimulation, the nurse should talk to the infant in a soft voice and should instruct the parent to do so also. Additional interventions include playing a music box, radio, or television, or having a ticking clock or metronome nearby. Hanging a bright shiny object in midline within 20 to 25 cm of the infant’s face and hanging mobiles with contrasting colors, such as black and white, provide visual stimulation. Crying is an infant’s way of communicating; therefore, the nurse would respond to the infant’s crying. The parent is taught to do so also. An infant or child should never be allowed to fall asleep with a bottle containing milk, juice, soda pop, sweetened water, or another sweet liquid because of the risk of nursing (bottlemouth) caries.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 297,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0941_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A miotic medication has been prescribed for the client with glaucoma, and the client asks the nurse about the purpose of the medication. Which response would the nurse provide to the client?",
+   "options": [
+    "“The medication will help dilate the eye to prevent pressure from occurring.”",
+    "“The medication will relax the muscles of the eyes and prevent blurred vision.”",
+    "“The medication causes the pupil to constrict and will lower the pressure in the eye.”",
+    "“The medication will help block the responses that are sent to the muscles in the eye.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Miotics cause pupillary constriction and are used to treat glaucoma. They lower the intraocular pressure, thereby increasing blood flow to the retina and decreasing retinal damage and loss of vision. Miotics cause a contraction of the ciliary muscle and a widening of the trabecular meshwork. Options 1, 2, and 4 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 941,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0153_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with a history of heart failure is due for a morning dose of furosemide. Which serum potassium level, if noted in the client’s laboratory report, would the nurse report before administering the dose of furosemide?",
+   "options": [
+    "3.2 mEq/L (3.2 mmol/L)",
+    "3.8 mEq/L (3.8 mmol/L)",
+    "4.2 mEq/L (4.2 mmol/L)",
+    "4.8 mEq/L (4.8 mmol/L)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum potassium level in the adult is 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L). The correct option is the only value that falls below the therapeutic range. Administering furosemide to a client with a low potassium level and a history of cardiac problems could precipitate ventricular dysrhythmias. The remaining options are within the normal range.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1088_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client with a diagnosis of anorexia nervosa, who is in a state of starvation, is in a two-bed room. A newly admitted client will be assigned to this client’s room. Which client would be the best choice as a roommate for the client with anorexia nervosa?",
+   "options": [
+    "A client with pneumonia",
+    "A client undergoing diagnostic tests",
+    "A client who thrives on managing others",
+    "A client who could benefit from the client’s assistance at mealtime"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The client undergoing diagnostic tests is an acceptable roommate. The client with anorexia nervosa is most likely experiencing hematological complications, such as leukopenia. Having a roommate with pneumonia would place the client with anorexia nervosa at risk for infection. The client with anorexia nervosa should not be put in a situation in which the client can focus on the nutritional needs of others or be managed by others because this may contribute to sublimation and suppression of personal hunger.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "saunders_p0737_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client has developed hepatitis A after eating contaminated oysters. The nurse assesses the client for which expected assessment finding?",
+   "options": [
+    "Malaise",
+    "Dark stools",
+    "Weight gain",
+    "Left upper quadrant discomfort"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hepatitis causes gastrointestinal symptoms such as anorexia, nausea, right upper quadrant discomfort, and weight loss. Fatigue and malaise are common. Stools will be light- or clay-colored if conjugated bilirubin is unable to flow out of the liver because of inflammation or obstruction of the bile ducts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0927_q18",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Management of Care",
+   "stem": "A client’s vision is tested with a Snellen chart. The results of the tests are documented as 20/60. What action would the nurse implement based on this finding?",
+   "options": [
+    "Provide the client with materials on legal blindness.",
+    "Instruct the client that glasses may be needed when driving.",
+    "Inform the client of where to purchase a white cane with a red tip.",
+    "Inform the client that it is best to sit near the back of the room when attending lectures."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vision that is 20/20 is normal—that is, the client is able to read from 20 feet (6 meters) what a person with normal vision can read from 20 feet (6 meters). A client with a visual acuity of 20/60 can only read at a distance of 20 feet (6 meters) what a person with normal vision can read at 60 feet (18 meters). With this vision, the client may need glasses while driving in order to read signs and to see far ahead. The client needs to be instructed to sit in the front of the room for lectures to aid in visualization. This is not considered to be legal blindness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.5"
+  },
+  {
+   "id": "saunders_p0462_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A child undergoes surgical removal of a brain tumor. During the postoperative period, the nurse notes that the child is restless, the pulse rate is elevated, and the blood pressure has decreased significantly from the baseline value. The nurse suspects that the child is in shock. Which is the most appropriate nursing action?",
+   "options": [
+    "Notify the surgeon.",
+    "Place the child in a supine position.",
+    "Place the child in Trendelenburg’s position.",
+    "Increase the flow rate of the intravenous fluids."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In the event of shock, the surgeon is notified immediately. After craniotomy, a child is never placed in the supine or Trendelenburg’s position because either position could increase intracranial pressure (ICP) and the risk of bleeding. The head of the bed needs to be elevated. Increasing intravenous fluids can cause an increase in ICP.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 462,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0435_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client in preterm labor (31 weeks) who is dilated to 4 cm has been started on magnesium sulfate, and contractions have stopped. If the client’s labor can be inhibited for the next 48 hours, the nurse anticipates a prescription for which medication?",
+   "options": [
+    "Nalbuphine",
+    "Betamethasone",
+    "Rho(D) immune globulin",
+    "Dinoprostone vaginal insert"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Betamethasone, a glucocorticoid, is given to increase the production of surfactant to stimulate fetal lung maturation. It is administered to clients in preterm labor at 28 to 32 weeks of gestation if the labor can be inhibited for 48 hours. Nalbuphine is an opioid analgesic. Rho(D) immune globulin is given to Rh-negative clients to prevent sensitization. Dinoprostone vaginal insert is a prostaglandin given to ripen and soften the cervix and to stimulate uterine contractions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0643_q14",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A gastrectomy is performed on a client with gastric cancer. In the immediate postoperative period, the nurse notes bloody drainage from the nasogastric tube. The nurse would take which most appropriate action?",
+   "options": [
+    "Measure abdominal girth.",
+    "Irrigate the nasogastric tube.",
+    "Continue to monitor the drainage.",
+    "Notify the surgeon."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Following gastrectomy, drainage from the nasogastric tube is normally bloody for 24 hours postoperatively, changes to brown-tinged, and is then yellow or clear. Because bloody drainage is expected in the immediate postoperative period, the nurse needs to continue to monitor the drainage. The nurse does not need to notify the surgeon at this time. Abdominal girth is measured to detect the development of distention. Following gastrectomy, a nasogastric tube would not be irrigated unless there are specific surgeon prescriptions to do so.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0493_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is preparing to care for a child with a diagnosis of intussusception. The nurse reviews the child’s record and expects to note which sign of this disorder documented?",
+   "options": [
+    "Watery diarrhea",
+    "Ribbon-like stools",
+    "Profuse projectile vomiting",
+    "Bright red blood and mucus in the stools"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Intussusception is a telescoping of one portion of the bowel into another. The condition results in an obstruction to the passage of intestinal contents. A child with intussusception typically has severe abdominal pain that is crampy and intermittent, causing the child to draw in the knees to the chest. Vomiting may be present, but is not projectile. Bright red blood and mucus are passed through the rectum and commonly are described as currant jelly–like stools. Watery diarrhea and ribbon-like stools are not manifestations of this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 493,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0435_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is preparing to administer exogenous surfactant to a premature infant who has respiratory distress syndrome. The nurse prepares to administer the medication by which route?",
+   "options": [
+    "Intradermal",
+    "Intratracheal",
+    "Subcutaneous",
+    "Intramuscular"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Respiratory distress syndrome is a serious lung disorder caused by immaturity and the inability to produce surfactant, resulting in hypoxia and acidosis. It is common in premature infants and may be due to lung immaturity as a result of surfactant deficiency. The mainstay of treatment is the administration of exogenous surfactant, which is administered by the intratracheal route. Options 1, 3, and 4 are not routes of administration for this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  }
+ ]
+}

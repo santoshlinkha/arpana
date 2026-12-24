@@ -1,0 +1,413 @@
+{
+ "id": "exam_052",
+ "title": "Saunders Practice Set 52",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0190_q02",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing a neurological assessment on a client and notes a positive Romberg’s test. The nurse makes this determination based on which observation?",
+   "options": [
+    "An involuntary rhythmic, rapid twitching of the eyeballs",
+    "A dorsiflexion of the great toe with fanning of the other toes",
+    "A significant sway when the client stands erect with feet together, arms at the sides, and the eyes closed",
+    "A lack of normal sense of position when the client is unable to return extended fingers to a point of reference"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In Romberg’s test, the client is asked to stand with the feet together and the arms at the sides, and to close the eyes and hold the position; normally the client can maintain posture and balance. A positive Romberg’s sign is a vestibular neurological sign that is found when a client exhibits a loss of balance when closing the eyes. This may occur with cerebellar ataxia, loss of proprioception, and loss of vestibular function. A lack of normal sense of position coupled with an inability to return extended fingers to a point of reference is a finding that indicates a problem with coordination. A positive gaze nystagmus evaluation results in an involuntary rhythmic, rapid twitching of the eyeballs. A positive Babinski’s test results in dorsiflexion of the great toe with fanning of the other toes; if this occurs in anyone older than 2 years, it indicates the presence of central nervous system disease.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0167_q07",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who is recovering from surgery has been advanced from a clear liquid diet to a full liquid diet. The client is looking forward to the diet change because they have been “bored” with the clear liquid diet. The nurse would prepare to offer which full liquid item to the client?",
+   "options": [
+    "Tea",
+    "Gelatin",
+    "Custard",
+    "Ice pop"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Full liquid food items include items such as plain ice cream, sherbet, breakfast drinks, milk, pudding and custard, soups that are strained, refined cooked cereals, and strained vegetable juices. A clear liquid diet consists of foods that are relatively transparent. The food items in the incorrect options are clear liquids.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 167,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0103_q01",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse is assigned to care for four clients. In planning client rounds, which client would the nurse assess first?",
+   "options": [
+    "A postoperative client preparing for discharge with a new medication",
+    "A client requiring daily dressing changes of a recent surgical incision",
+    "A client scheduled for a chest x-ray after insertion of a nasogastric tube",
+    "A client with asthma who requested a breathing treatment during the previous shift"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Airway is always the highest priority, and the nurse would attend to the client with asthma who requested a breathing treatment during the previous shift. This could indicate that the client was experiencing difficulty breathing. The clients described in options 1, 2, and 3 have needs that would be identified as intermediate priorities.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "saunders_p0517_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The parent of an 8-year-old child being treated for right lower lobe pneumonia at home calls the clinic nurse. The parent tells the nurse that the child complains of discomfort on the right side and that ibuprofen is ineffective. Which instruction would the nurse provide to the parent?",
+   "options": [
+    "Increase the dose of ibuprofen.",
+    "Increase the frequency of ibuprofen.",
+    "Encourage the child to lie on the left side.",
+    "Encourage the child to lie on the right side."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pneumonia is an inflammation of the pulmonary parenchyma or alveoli, or both, caused by a virus, mycoplasmal agents, bacteria, or aspiration of foreign substances . Splinting of the affected side by lying on that side may decrease discomfort. It would be inappropriate to advise the parent to increase the dose or frequency of the ibuprofen. Lying on the left side would not be helpful in alleviating discomfort.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0941_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Which medication, if prescribed for the client with glaucoma, would the nurse question?",
+   "options": [
+    "Betaxolol",
+    "Pilocarpine",
+    "Erythromycin",
+    "Atropine sulfate"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Options 1 and 2 are miotic agents used to treat glaucoma. Option 3 is an antiinfective medication used to treat bacterial conjunctivitis. Atropine sulfate is a mydriatic and cycloplegic (also anticholinergic) medication, and its use is contraindicated in clients with glaucoma. Mydriatic medications dilate the pupil and can cause an increase in intraocular pressure in the eye.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 941,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0642_q04",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "While giving care to a client with cervical cancer who has an internal cervical radiation implant, the nurse finds the implant in the bed. The nurse would take which initial action?",
+   "options": [
+    "Call the primary health care provider (PHCP).",
+    "Reinsert the implant into the vagina.",
+    "Pick up the implant with gloved hands and flush it down the toilet.",
+    "Pick up the implant with long-handled forceps and place it in a lead container."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In the event that a radiation source becomes dislodged, the nurse would first encourage the client to lie still until the radioactive source has been placed in a safe, closed container. The nurse would use long-handled forceps to place the source in the lead container that should be in the client’s room. The nurse would then call the radiation oncologist and document the event and the actions taken. It is not within the scope of nursing practice to insert a radiation implant.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "saunders_p1050_q02",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse visits a client at home. The client states, “I haven’t slept at all the last couple of nights.” Which therapeutic response would the nurse make?",
+   "options": [
+    "“Really?”",
+    "“Why haven’t you been able to sleep?”",
+    "“Sometimes I have trouble sleeping too.”",
+    "“Tell me more about your sleep over the past few nights.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The correct option uses the therapeutic communication technique of exploring. Exploring is an important technique to use in examining experiences that are important to the client. The remaining options are nontherapeutic responses and are blocks to communication. Additionally, they do not encourage the client to expand on the problem. The response “Really?” can be interpreted by the client that the nurse is doubtful of what the client has expressed. Use of the word why is nontherapeutic because it may be interpreted as accusatory and can cause insecurity and mistrust. Offering personal experiences moves the focus away from the client and onto the nurse.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1050,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0296_q07",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "A 2-year-old child is treated in the emergency department for a burn to the chest and abdomen. The child sustained the burn by grabbing a cup of hot coffee that was left on the kitchen counter. The nurse reviews safety principles with the parents before discharge. Which statement by the parents indicates an understanding of measures to provide safety in the home?",
+   "options": [
+    "“We will be sure not to leave hot liquids unattended.”",
+    "“I guess our children need to understand what the word hot means.”",
+    "“We will be sure that the children stay in their rooms when we work in the kitchen.”",
+    "“We will install a safety gate as soon as we get home so that the children cannot get into the kitchen.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Toddlers, with their increased mobility and development of motor skills, can reach hot water or hot objects placed on counters and stoves and can reach open fires or stove burners above their eye level. The nurse should encourage parents to remain in the kitchen when preparing a meal, use the back burners on the stove, and turn pot handles inward and toward the middle of the stove. Hot liquids should never be left unattended or within the child’s reach, and the toddler should always be supervised. The statements in options 2, 3, and 4 do not indicate an understanding of the principles of safety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.5"
+  },
+  {
+   "id": "saunders_p0231_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is creating a plan of care for a client scheduled for surgery. The nurse would include which activity in the nursing care plan for the client on the day of surgery?",
+   "options": [
+    "Avoid oral hygiene and rinsing with mouthwash.",
+    "Verify that the client has not eaten for the last 24 hours.",
+    "Have the client void immediately before going into surgery.",
+    "Report immediately any slight increase in blood pressure or pulse."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse would assist the client to void immediately before surgery so that the bladder will be empty. Oral hygiene is allowed, but the client would not swallow any water. The client usually has a restriction of food and fluids for 6 to 8 hours (or longer as prescribed) before surgery instead of 24 hours. A slight increase in blood pressure and pulse is common during the preoperative period and is usually the result of anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0773_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing the respiratory status of a client who has suffered a fractured rib. The nurse would expect to note which finding?",
+   "options": [
+    "Slow, deep respirations",
+    "Rapid, deep respirations",
+    "Paradoxical respirations",
+    "Pain, especially with inspiration"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Rib fractures result from a blunt injury or a fall. Typical signs and symptoms include shallow respirations, splinting or guarding the chest protectively to minimize chest movement, pain and tenderness localized at the fracture site that is exacerbated by inspiration and palpation, and possible bruising at the fracture site. Paradoxical respirations are seen with flail chest.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 773,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0320_q08",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse would plan to make which statement to a pregnant client found to have a gynecoid pelvis?",
+   "options": [
+    "“Your type of pelvis has a narrow pubic arch.”",
+    "“Your type of pelvis is the most favorable for labor and birth.”",
+    "“Your type of pelvis is a wide pelvis, but it has a short diameter.”",
+    "“You will need a cesarean section because this type of pelvis is not favorable for a vaginal delivery.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A gynecoid pelvis is a normal pelvis and is the most favorable for successful labor and birth. An android pelvis would be unfavorable for labor because of the narrow pelvic planes. An anthropoid pelvis has an outlet that is adequate, with a normal or moderately narrow pubic arch. A platypelloid pelvis (flat pelvis) has a wide transverse diameter, but the anteroposterior diameter is short, making the outlet inadequate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0297_q13",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to care for a dying client, and several family members are at the client’s bedside. Which therapeutic techniques would the nurse use when communicating with the family? Select all that apply.",
+   "options": [
+    "Discourage reminiscing.",
+    "Make the decisions for the family.",
+    "Encourage expression of feelings, concerns, and fears.",
+    "Explain everything that is happening to all family members.",
+    "Touch and hold the client’s or family member’s hand if appropriate.",
+    "Be honest and let the client and family know that they will not be abandoned by the nurse."
+   ],
+   "correct_indices": [
+    2,
+    4,
+    5
+   ],
+   "rationale": "The nurse must determine whether there is a spokesperson for the family and how much the client and family want to know. The nurse needs to allow the family and client the opportunity for informed choices and assist with the decision-making process if asked. The nurse should encourage expression of feelings, concerns, and fears and reminiscing. The nurse needs to be honest and let the client and family know that they will not be abandoned. The nurse should touch and hold the client’s or family member’s hand, if appropriate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 297,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0137_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with several broken ribs. The client is most likely to experience what type of acid-base imbalance?",
+   "options": [
+    "Respiratory acidosis from inadequate ventilation",
+    "Respiratory alkalosis from anxiety and hyperventilation",
+    "Metabolic acidosis from calcium loss due to broken bones",
+    "Metabolic alkalosis from taking analgesics containing base products"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Respiratory acidosis is most often caused by hypoventilation. The client with broken ribs will have difficulty with breathing adequately and is at risk for hypoventilation and resultant respiratory acidosis. The remaining options are incorrect. Respiratory alkalosis is associated with hyperventilation. There are no data in the question that indicate calcium loss or that the client is taking analgesics containing base products.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0085_q12",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse employed in a hospital is waiting to receive a report from the laboratory via the facsimile (fax) machine. The fax machine activates and the nurse expects the report, but instead receives a sexually oriented photograph. Which is the most appropriate initial nursing action?",
+   "options": [
+    "Call the police.",
+    "Cut up the photograph and throw it away.",
+    "Call the nursing supervisor and report the occurrence.",
+    "Call the laboratory, and ask for the name of the individual who sent the photograph."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Ensuring a safe workplace is a responsibility of an employing institution. Sexual harassment in the workplace is prohibited by state and federal laws. Sexually suggestive jokes, touching, pressuring a coworker for a date, and open displays of or transmission of sexually oriented photographs or posters are examples of conduct that could be considered sexual harassment by another worker and are abusive behavior. If the nurse believes that they are being subjected to unwelcome sexual conduct, these concerns need to be reported to the nursing supervisor immediately. Option 1 is unnecessary at this time. Options 2 and 4 are inappropriate initial actions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 85,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "1.8"
+  },
+  {
+   "id": "saunders_p0980_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has given medication instructions to a client receiving phenytoin. Which statement indicates that the client has an adequate understanding of the instructions?",
+   "options": [
+    "“Alcohol is not contraindicated while taking this medication.”",
+    "“Good oral hygiene is needed, including brushing and flossing.”",
+    "“The medication dose may be self-adjusted, depending on side effects.”",
+    "“The morning dose of the medication needs to be taken before a medication level is drawn.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Typical antiseizure medication instructions include taking the prescribed daily dosage to keep the blood level of the medication constant and having a sample drawn for serum medication level determination before taking the morning dose. The client is taught not to stop the medication abruptly, to avoid alcohol, to check with a primary health care provider before taking over-the-counter medications, to avoid activities in which alertness and coordination are required until medication effects are known, to provide good oral hygiene, and to obtain regular dental care. The client needs to also wear a MedicAlert bracelet.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 980,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  }
+ ]
+}

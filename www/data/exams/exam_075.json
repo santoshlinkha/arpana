@@ -1,0 +1,408 @@
+{
+ "id": "exam_075",
+ "title": "Saunders Practice Set 75",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1073_q03",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted to the mental health unit with a diagnosis of depression. The nurse would develop a plan of care for the client that includes which intervention?",
+   "options": [
+    "Encouraging quiet reading and writing for the first few days",
+    "Identification of physical activities that will provide exercise",
+    "No socializing activities until the client asks to participate in milieu",
+    "A structured program of activities in which the client can participate"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A client with depression often is withdrawn while experiencing difficulty concentrating, loss of interest or pleasure, low energy, fatigue, and feelings of worthlessness and poor self-esteem. The plan of care needs to provide successful experiences in a stimulating yet structured environment. The remaining options are either too “restrictive” or offer little or no structure and stimulation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p1192_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client experiencing acute lower gastrointestinal bleeding. In developing the plan of care, which priority problem would the nurse assign to this client?",
+   "options": [
+    "Low fluid volume because of acute blood loss",
+    "Risk for aspiration because of acute bleeding in the GI tract",
+    "Risk for infection because of the acute disease process and medications",
+    "Weight loss because of a lack of nutrients and increased metabolism"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority problem for the client with acute gastrointestinal bleeding among these options is low fluid volume 10. A client develops an anaphylactic reaction after receiving morphine. The nurse would plan to institute which actions? Select all that apply. 1. Administer oxygen. 2. Quickly assess the client’s respiratory status. 3. Document the event, interventions, and client’s response. 4. Keep the client supine regardless of the blood pressure readings. 5. Leave the client briefly to contact a primary health care provider (PHCP). 6. Start an intravenous (IV) infusion of D 5W and administer a 500-mL bolus. 11. A client in shock develops a central venous pressure (CVP) of 2 mm Hg and mean arterial pressure (MAP) of 60 mm Hg. Which prescribed intervention would the nurse implement first? 1. Increase the rate of O2 flow. 2. Obtain arterial blood gas results. 3. Insert an indwelling urinary catheter. 4. Increase the rate of intravenous (IV) fluids. 12. A client at risk for shock secondary to pneumonia develops restlessness and is agitated and confused. Urinary output has decreased, and the blood pressure is 92/68 mm Hg. The nurse suspects which stage of shock based on this data? 1. Stage 1 2. Stage 2 3. Stage 3 4. Stage 4 13. The nurse is caring for a client hospitalized for heart failure exacerbation and suspects the client may be entering a state of shock. The nurse plans for which intervention as the priority for this client? 1. Administration of dopamine 2. Administration of whole blood 3. Administration of intravenous fluids 4. Administration of packed red blood cells 14. Which clinical findings are consistent with sepsis diagnostic criteria? Select all that apply. 1. Urine output 50 mL/hr 2. Hypoactive bowel sounds 3. Temperature of 102° F (38.9° C) 4. Heart rate of 96 beats per minute 5. Mean arterial pressure 65 mm Hg 6. Systolic blood pressure 1 10 mm Hg because of acute blood less. This state can result in decreased cardiac output and hypovolemic shock. Although nutrition is a problem and weight loss can result, low fluid volume is more of a priority. The client is at risk for aspiration and infection, but these are not actual problems at this point in time.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0421_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is assessing a newborn after circumcision and notes that the circumcised area is red with a small amount of bloody drainage. Which nursing action is most appropriate?",
+   "options": [
+    "Apply gentle pressure.",
+    "Reinforce the dressing.",
+    "Document the findings.",
+    "Contact the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The penis is normally red during the healing process after circumcision. A yellow exudate may be noted in 24 hours, and this is part of normal healing. The nurse would expect that the area would be red with a small amount of bloody drainage. Only if the bleeding were excessive would the nurse apply gentle pressure with a sterile gauze. If bleeding cannot be controlled, the blood vessel may need to be ligated, and the nurse would notify the PHCP. Because the findings identified in the question are normal, the nurse would document the assessment findings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 421,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0774_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A client with acquired immunodeficiency syndrome (AIDS) has histoplasmosis. The nurse would assess the client for which expected finding?",
+   "options": [
+    "Dyspnea",
+    "Headache",
+    "Weight gain",
+    "Hypothermia"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Histoplasmosis is an opportunistic fungal infection that can occur in the client with AIDS. The infection begins as a respiratory infection and can progress to disseminated infection. Typical signs and symptoms include fever, dyspnea, cough, and weight loss. Enlargement of the client’s lymph nodes, liver, and spleen may occur as well.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0737_q09",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "The nurse has taught the client with suspected gallbladder disease about an upcoming endoscopic retrograde cholangiopancreatography (ERCP) procedure. The nurse determines that the client needs further information if the client makes which statement?",
+   "options": [
+    "“I know I must sign the consent form.”",
+    "“I hope the throat spray keeps me from gagging.”",
+    "“I’m glad I don’t have to lie still for this procedure.”",
+    "“I’m glad some intravenous medication will be given to relax me.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client does have to lie still for ERCP, which takes about 1 hour to perform. The client also has to sign a consent form. Intravenous sedation is given to relax the client, and an anesthetic spray is used to help keep the client from gagging as the endoscope is passed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0204_q10",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is caring for a client with meningitis and implements which transmission-based precaution for this client?",
+   "options": [
+    "Private room or cohort client",
+    "Personal respiratory protection device",
+    "Private room with negative airflow pressure",
+    "Mask worn by staff when the client needs to leave the room"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Meningitis is transmitted by droplet infection. Precautions for this disease include a private room or cohort client and use of a standard precaution mask. Private negative airflow pressure rooms and personal respiratory protection devices are required for clients with airborne disease such as tuberculosis. When appropriate, a mask must be worn by the client and not the staff when the client leaves the room.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 204,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0517_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The parent of an 8-year-old child being treated for right lower lobe pneumonia at home calls the clinic nurse. The parent tells the nurse that the child complains of discomfort on the right side and that ibuprofen is ineffective. Which instruction would the nurse provide to the parent?",
+   "options": [
+    "Increase the dose of ibuprofen.",
+    "Increase the frequency of ibuprofen.",
+    "Encourage the child to lie on the left side.",
+    "Encourage the child to lie on the right side."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pneumonia is an inflammation of the pulmonary parenchyma or alveoli, or both, caused by a virus, mycoplasmal agents, bacteria, or aspiration of foreign substances . Splinting of the affected side by lying on that side may decrease discomfort. It would be inappropriate to advise the parent to increase the dose or frequency of the ibuprofen. Lying on the left side would not be helpful in alleviating discomfort.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0124_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse reviews a client’s record and determines that the client is at risk for developing a potassium deficit if which situation is documented?",
+   "options": [
+    "Sustained tissue damage",
+    "Requires nasogastric suction",
+    "Has a history of Addison’s disease",
+    "Uric acid level of 9.4 mg/dL (557 mcmol/L)"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The normal serum potassium level is 3.5 to 5. 0 mEq/L (3.5 to 5.0 mmol/L). A potassium deficit is know n as hypokalemia. Potassium-rich gastrointestinal fluids are lost through gastrointestinal suction, placing the client at risk for hypokalemia. The client with tissue damage or Addison’ s disease and the client with hyperuricemia are at risk for hyperkalemia. The normal uric acid level ranges from 2.7 to 8.5 mg/ dL (160 to 501 mcmol/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0659_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with small cell lung cancer is being treated with etoposide. The nurse monitors the client during administration, knowing that which adverse effect is specifically associated with this medication?",
+   "options": [
+    "Alopecia",
+    "Chest pain",
+    "Pulmonary fibrosis",
+    "Orthostatic hypotension"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "An adverse effect specific to etoposide is orthostatic hypotension. Etoposide needs to be administered slowly over 30 to 60 minutes to avoid hypotension. The client’s blood pressure is monitored during the infusion. Hair loss occurs with nearly all antineoplastic medications. Chest pain and pulmonary fibrosis are unrelated to this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 659,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0793_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is preparing to administer a dose of naloxone intravenously to a client with an opioid overdose. Which supportive medical equipment would the nurse plan to have at the client’s bedside?",
+   "options": [
+    "Nasogastric tube",
+    "Paracentesis tray",
+    "Resuscitation equipment",
+    "Central line insertion tray"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse administering naloxone for suspected opioid overdose needs to have resuscitation equipment readily available to support naloxone therapy if it is needed. Other adjuncts that may be needed include oxygen, a mechanical ventilator, and vasopressors.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.8"
+  },
+  {
+   "id": "saunders_p0737_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client with a diagnosis of peptic ulcer. Which assessment finding would most likely indicate perforation of the ulcer?",
+   "options": [
+    "Bradycardia",
+    "Numbness in the legs",
+    "Nausea and vomiting",
+    "A rigid, boardlike abdomen"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Perforation of an ulcer is a surgical emergency and is characterized by sudden, sharp, intolerably severe pain beginning in the midepigastric area and spreading over the abdomen, which becomes rigid and boardlike. Nausea and vomiting may occur. Tachycardia may occur as hypovolemic shock develops. Numbness in the legs is not an associated finding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0892_q20",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The client newly diagnosed with chronic kidney disease recently has begun hemodialysis. Knowing that the client is at risk for disequilibrium syndrome, the nurse would assess the client during dialysis for which associated manifestations?",
+   "options": [
+    "Hypertension, tachycardia, and fever",
+    "Hypotension, bradycardia, and hypothermia",
+    "Restlessness, irritability, and generalized weakness",
+    "Headache, deteriorating level of consciousness, and twitching"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Disequilibrium syndrome is characterized by headache, mental confusion, decreasing level of consciousness, nausea, vomiting, twitching, and possible seizure activity. Disequilibrium syndrome is caused by rapid removal of solutes from the body during hemodialysis. At the same time, the blood–brain barrier interferes with the efficient removal of wastes from brain tissue. As a result, water goes into cerebral cells because of the osmotic gradient, causing increased intracranial pressure and onset of symptoms. The syndrome most often occurs in clients who are new to dialysis and is prevented by dialyzing for shorter times or at reduced blood flow rates. Tachycardia and fever are associated with infection. Generalized weakness is associated with low blood pressure and anemia. Restlessness and irritability are not associated with disequilibrium syndrome. The blood pressure may increase if increased intracranial pressure results. Bradycardia may or may not result and hypothermia is not associated with this syndrome.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 892,
+    "question_number": 20
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.7"
+  },
+  {
+   "id": "saunders_p0606_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The clinic nurse is performing an admission assessment on a client and notes that the client is taking azelaic acid to treat acne. The nurse determines that which client complaint may be associated with the use of this medication?",
+   "options": [
+    "Itching",
+    "Euphoria",
+    "Drowsiness",
+    "Frequent urination"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Azelaic acid is a topical medication used to treat mild to moderate acne. Adverse effects include burning, itching, stinging, redness of the skin, and hypopigmentation of the skin in clients with a dark complexion. The effects noted in the other options are not specifically associated with this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0773_q02",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client hospitalized with acute exacerbation of chronic obstructive pulmonary disease. Which findings would the nurse expect to note on assessment of this client? Select all that apply.",
+   "options": [
+    "A low arterial Pco2 level",
+    "A hyperinflated chest noted on the chest x-ray",
+    "Decreased oxygen saturation with mild exercise",
+    "A widened diaphragm noted on the chest x-ray",
+    "Pulmonary function tests that demonstrate increased vital capacity"
+   ],
+   "correct_indices": [
+    1,
+    2
+   ],
+   "rationale": "Clinical manifestations of chronic obstructive pulmonary disease (COPD) include hypoxemia, hypercapnia, dyspnea on exertion and at rest, oxygen desaturation with exercise, and the use of accessory muscles of respiration. Chest x-rays reveal a hyperinflated chest and a flattened diaphragm if the disease is advanced. Pulmonary function tests will demonstrate decreased vital capacity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 773,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0890_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client arrives at the emergency department with complaints of low abdominal pain and hematuria. The client is afebrile. The nurse next assesses the client to determine a history of which condition?",
+   "options": [
+    "Pyelonephritis",
+    "Glomerulonephritis",
+    "Recent trauma to the bladder or abdomen",
+    "Renal cancer in the client’s family"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Bladder trauma or injury needs to be considered or suspected in the client with low abdominal pain and hematuria. Glomerulonephritis and pyelonephritis would be accompanied by fever and are thus not applicable to the client described in this question. Renal cancer would not cause pain that is felt in the low abdomen; rather, the pain would be in the flank area.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

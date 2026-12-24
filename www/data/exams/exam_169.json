@@ -1,0 +1,479 @@
+{
+ "id": "exam_169",
+ "title": "Study PDF Practice Set 47",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0694_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "congenital dermal melanocytosis",
+   "stem": "A nurse assesses a newborn and notes flat, bluish-gray discoloration on the lower back and buttocks. The newborn's parents are concerned about bruising. Which action should the nurse take first?",
+   "options": [
+    "Prepare the newborn for skin biopsy",
+    "Apply a warm compress to the discolored area",
+    "Measure and document the area for future reference",
+    "Notify the provider immediately for possible abuse"
+   ],
+   "rationale": "The finding is consistent with congenital dermal melanocytosis, a benign condition common in newborns with darker skin tones. Measuring and documenting the area prevents future misidentification as bruises. The other options are unnecessary because the finding is benign and not an emergency.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 694
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0976_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Cauda equina syndrome",
+   "stem": "A client has severe lower back pain, inability to walk, saddle anesthesia, and bowel incontinence. Which condition does the nurse recognize as the priority?",
+   "options": [
+    "Acute cholecystitis",
+    "Gastroparesis",
+    "Cauda equina syndrome",
+    "Ménière disease"
+   ],
+   "rationale": "Severe back pain with neurologic deficits and late incontinence is characteristic of cauda equina syndrome and is an emergency. Cholecystitis, gastroparesis, and Ménière disease can cause symptoms, but they do not explain this saddle-sensation and incontinence pattern.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 977
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_1022_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "atypical angina",
+   "stem": "A woman tells the nurse she has jaw pain and nausea and thought it was a dental problem. What should the nurse do first?",
+   "options": [
+    "Apply a warm compress to her jaw",
+    "Obtain more information about the symptoms",
+    "Give her an antacid",
+    "Refer her to a dentist"
+   ],
+   "rationale": "Women may have atypical angina symptoms such as jaw pain and nausea, which can indicate myocardial ischemia or acute myocardial infarction. The nurse must gather more information immediately because this can be a cardiac emergency. A dental referral, antacid, or warm compress would delay needed evaluation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1027
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0828_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Carbidopa-levodopa",
+   "stem": "A client taking carbidopa-levodopa reports new facial twitching and tongue protrusion. What should the nurse do first?",
+   "options": [
+    "Reassure the client that this is an expected effect",
+    "Report the findings to the health care provider immediately",
+    "Encourage the client to eat a high-protein snack",
+    "Administer an extra dose of carbidopa-levodopa"
+   ],
+   "rationale": "Facial or eyelid twitching, tongue protrusion, or facial grimacing may indicate overdose or toxicity and should be reported immediately. These are not expected effects, more medication could worsen toxicity, and high-protein meals interfere with absorption.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 831
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0353_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "concussion discharge teaching",
+   "stem": "A client is discharged after a concussion. Which instruction should the nurse provide regarding activity?",
+   "options": [
+    "Begin weightlifting the following day.",
+    "Participate in contact sports as tolerated.",
+    "Avoid strenuous or athletic activities for 1-2 days.",
+    "Resume strenuous exercise immediately to promote recovery."
+   ],
+   "rationale": "Clients should not participate in strenuous or athletic activities for 1-2 days after a concussion and should be observed closely by family. Resuming strenuous activity too soon is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 353
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0572_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "AOM antibiotic follow-up",
+   "stem": "A child age three is treated with amoxicillin for acute otitis media. When should the child return for further assessment?",
+   "options": [
+    "Immediately after the first dose",
+    "Only if fever returns after one week",
+    "After completing the full antibiotic course",
+    "If symptoms do not improve within 48-72 hours"
+   ],
+   "rationale": "The child should return for further assessment if symptoms do not improve within 48-72 hours of starting antibiotic therapy. Waiting until the full course is complete or for fever to return after one week delays needed reassessment. Returning immediately after the first dose is not indicated.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 573
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0425_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Post-cystoscopy complications",
+   "stem": "Several hours after cystoscopy, a client reports urinary retention and notices blood clots in the urine. What should the nurse do?",
+   "options": [
+    "Document the findings as expected",
+    "Wait for symptoms to resolve",
+    "Encourage alcohol intake",
+    "Notify the health care provider immediately"
+   ],
+   "rationale": "Blood clots and inability to urinate are complications requiring immediate health care provider evaluation. Alcohol may irritate the bladder and is avoided after cystoscopy. Waiting or documenting without escalation fails to address a potentially serious complication.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 427
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0664_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Neonatal abstinence syndrome",
+   "stem": "A newborn with neonatal abstinence syndrome becomes stimulated and has trouble feeding after a feeding. Which nursing action is most appropriate?",
+   "options": [
+    "Place the newborn on the right side",
+    "Lay the newborn prone",
+    "Delay the next feeding indefinitely",
+    "Offer bright mobile stimulation"
+   ],
+   "rationale": "The right-side position after feeding promotes gastric emptying and reduces vomiting risk. Prone positioning, bright stimulation, and delayed feeding are not supported actions in this source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 668
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0717_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Postpartum hemorrhage",
+   "stem": "A client who is three days postpartum reports soaking a perineal pad in less than one hour. Which finding is most concerning?",
+   "options": [
+    "A gradual decrease in the amount of lochia",
+    "A boggy fundus that firms with massage",
+    "Passing several large clots larger than a nickel",
+    "Lochia serosa discharge"
+   ],
+   "rationale": "Passing several large clots larger than a nickel is a concerning finding that requires immediate follow-up. Lochia serosa and a gradual decrease in lochia are expected. A boggy fundus that firms with massage is an initial intervention finding, whereas the clots indicate a potential secondary hemorrhage requiring urgent action.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 717
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0368_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Syphilis in Pregnancy",
+   "stem": "A pregnant client is diagnosed with syphilis. Which treatment is available for syphilis during pregnancy according to the source?",
+   "options": [
+    "Intravenous acyclovir",
+    "Topical metronidazole gel",
+    "IM penicillin injection",
+    "Oral doxycycline"
+   ],
+   "rationale": "The source states the only treatment available in pregnancy is IM penicillin injection. Doxycycline, acyclovir, and metronidazole are not mentioned as treatments for syphilis in pregnancy in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 369
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:59"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0783_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "levofloxacin administration",
+   "stem": "A client is prescribed levofloxacin and also takes aluminum antacids. What instruction should the nurse provide?",
+   "options": [
+    "Skip the antacid for the entire course of levofloxacin.",
+    "Take the antacid two hours before or after levofloxacin.",
+    "Take the antacid with levofloxacin to improve absorption.",
+    "Take the antacid immediately after levofloxacin."
+   ],
+   "rationale": "Two hours should pass between drug ingestion and consumption of aluminum antacids because these substances can bind levofloxacin and make it ineffective. Taking the medications together or immediately after each other reduces effectiveness, and skipping the antacid is unnecessary if timing is separated.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 787
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:23"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0059_q3",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "recognize_cues",
+   "topic": "MERS precautions",
+   "stem": "The nurse is caring for a client with Middle East respiratory syndrome. Which precautions should be implemented? Select all that apply.",
+   "options": [
+    "Standard precautions",
+    "Droplet precautions only",
+    "Eye protection",
+    "Airborne precautions",
+    "Contact precautions"
+   ],
+   "rationale": "MERS requires standard, contact, and airborne precautions with eye protection. Droplet precautions alone are not sufficient.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 62
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0299_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "sunburn",
+   "stem": "A client with severe sunburn reports fever, chills, nausea, and headache. Which complication should the nurse anticipate based on increased insensible fluid loss?",
+   "options": [
+    "Hyperglycemia",
+    "Dehydration",
+    "Hypothermia",
+    "Hypervolemia"
+   ],
+   "rationale": "Severe sunburn increases insensible fluid loss and places the client at increased risk for dehydration. Systemic symptoms such as fever, chills, nausea, and headache may accompany severe sunburn. Hypervolemia, hypothermia, and hyperglycemia are not described as direct risks of sunburn fluid loss.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 299
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0215_q3",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Weight Reduction Diet",
+   "stem": "A nurse is teaching a client about beverage choices for weight reduction. Which beverages should the nurse recommend? Select all that apply.",
+   "options": [
+    "Regular soft drinks.",
+    "Whole milk.",
+    "Fresh vegetable juice.",
+    "Water.",
+    "Unsweetened tea."
+   ],
+   "rationale": "Water, unsweetened tea, and fresh vegetable juice provide nutritional value with little-to-no calories, supporting weight reduction. Regular soft drinks are sugary and contribute to excess calorie intake. Whole milk is not recommended because only nonfat or low-fat milk in limited amounts is advised.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 218
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3,
+    4
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0305_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "fat embolism syndrome",
+   "stem": "A nurse is assessing a client with a femur fracture for fat embolism syndrome. Which findings are characteristic early signs? Select all that apply.",
+   "options": [
+    "Hypertension",
+    "Tachypnea",
+    "Dyspnea",
+    "Bradycardia",
+    "Hypoxemia"
+   ],
+   "rationale": "Dyspnea, tachypnea, and hypoxemia are characteristic early respiratory signs of fat embolism syndrome. Bradycardia and hypertension are not listed as early signs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 310
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:39"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

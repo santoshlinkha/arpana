@@ -1,0 +1,411 @@
+{
+ "id": "exam_053",
+ "title": "Saunders Practice Set 53",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0444_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Permethrin is prescribed for a child with a diagnosis of scabies. The nurse would give which instruction to the parents regarding the use of this treatment?",
+   "options": [
+    "Apply the lotion to areas of the rash only.",
+    "Apply the lotion and leave it on for 6 hours.",
+    "Avoid putting clothes on the child over the lotion.",
+    "Apply the lotion to cool, dry skin at least 30 minutes after bathing."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Permethrin is massaged thoroughly and gently into all skin surfaces (not just the areas that have the rash) from the head to the soles of the feet. Care needs to be taken to avoid contact with the eyes. The lotion would not be applied until at least 30 minutes after bathing and would be applied only to cool, dry skin. The lotion would be kept on for 8 to 14 hours, and then the child would be given a bath. The child would be clothed during the 8 to 14 hours of treatment contact time.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 444,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0964_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has instructed the family of a client with a stroke (brain attack) who has homonymous hemianopsia about measures to help the client overcome the deficit. Which statement suggests that the family understands the measures to use when caring for the client?",
+   "options": [
+    "“We need to discourage wearing eyeglasses.”",
+    "“We need to place objects in the impaired field of vision.”",
+    "“We need to approach from the impaired field of vision.”",
+    "“We need to encourage head turning to scan the lost visual field.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Homonymous hemianopsia is loss of half of the visual field. The client with homonymous hemianopsia needs to have objects placed in the intact field of vision, and the nurse also would approach the client from the intact side. The nurse instructs the client to scan the environment to overcome the visual deficit and does client teaching from within the intact field of vision. The nurse encourages the use of personal eyeglasses, if they are available.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0153_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with diabetes mellitus has a glycosylated hemoglobin A1c level of 8%. On the basis of this test result, the nurse plans to teach the client about the need for which measure?",
+   "options": [
+    "Avoiding infection",
+    "Taking in adequate fluids",
+    "Preventing and recognizing hypoglycemia",
+    "Preventing and recognizing hyperglycemia"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The normal reference range for the glycosylated hemoglobin A1c is less than 5.7%. This test measures the amount of glucose that has become permanently bound to the red blood cells from circul ating glucose. Erythrocyte s live for about 120 days, giving feedback about blood glucose for the past 120 days. Elevations in the blood glucose level will cause elevations in the amount of glycosylation. Thus, the test is useful in identifying clients who have periods of hyperglycemia that are undetected in other ways. The estimated average glucose for a glycosylated hemoglobin A1c of 8% is 183 mg/dL (10.1 mmol/L). Elevations indicate continued need for teaching related to the prevention of hyperglycemic episodes.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0125_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse reviews a client’s laboratory report and notes that the client’s serum phosphorus (phosphate) level is 1.8 mg/dL (0.58 mmol/L). Which condition most likely caused this serum phosphorus level?",
+   "options": [
+    "Malnutrition",
+    "Renal insufficiency",
+    "Hypoparathyroidism",
+    "Tumor lysis syndrome"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum phosphorus (phosphate) level is 3.0 to 4.5 mg/dL (0.97 to 1.45 mmol/L). The client is experiencing hypophosphatemia. Causative factors relate to malnutrition or starvation and the use of aluminum hydroxide–based or magnesium-based antacids. Renal insufficiency, hypoparathyroidism, and tumor lysis syndrome are causative factors of hyperphosphatemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0940_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse prepares a client for ear irrigation as prescribed by the primary health care provider. Which action would the nurse take when performing the procedure?",
+   "options": [
+    "Warm the irrigating solution to 98.6° F (37.0° C).",
+    "Position the client with the affected side up following the irrigation.",
+    "Direct a slow, steady stream of irrigation solution toward the eardrum.",
+    "Assist the client to turn their head so that the ear to be irrigated is facing upward."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Before ear irrigation, the nurse would inspect the tympanic membrane to ensure that it is intact. The irrigating solution needs to be warmed to 98.6° F (37.0° C), because a solution temperature that is not close to the client’s body temperature will cause ear injury, nausea, and vertigo. The nurse would check the temperature of the solution on the inner forearm. The affected side needs to be down following the irrigation to assist in drainage of the fluid. When irrigating, a direct and slow steady stream of irrigation solution is directed toward the wall of the canal, not toward the eardrum. The client is positioned sitting, facing forward with the head in a natural position; if the ear is faced upward, the nurse would not be able to visualize the canal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 940,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p1088_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with anorexia nervosa is a member of a predischarge support group. The client verbalizes an interest in buying new clothes, but expresses that money is limited. Group members have brought some used clothes to the client to replace the client’s old clothes. The client believes that the new clothes are much too tight and has reduced personal caloric intake to 800 calories daily. How would the nurse evaluate this behavior?",
+   "options": [
+    "Normal behavior",
+    "Evidence of the client’s disturbed body image",
+    "Regression as the client is moving toward the community",
+    "Indicative of the client’s ambivalence about hospital discharge"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Disturbed body image is a concern with clients with anorexia nervosa. Although the client may struggle with ambivalence and show regressed behavior, the client’s coping pattern relates to the basic issue of disturbed body image. The nurse should address this need in the support group.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0904_q12",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing the laboratory results for a client receiving tacrolimus. Which laboratory result would indicate to the nurse that the client is experiencing an adverse effect of the medication?",
+   "options": [
+    "Potassium level of 3.8 mEq/L (3.8 mmol/L)",
+    "Platelet count of 300,000 mm3 (300 × 109/L)",
+    "Fasting blood glucose of 200 mg/dL (11.1 mmol/L)",
+    "White blood cell count of 6000 mm3 (6.0 × 109/L)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A fasting blood glucose level of 200 mg/dL (1 1. 1 mmol/L) is significantly elevated above the normal range of 70 to 99 mg/dL (3.9–5.5 mmol/L) and suggests an adverse effect. Recall that fasting blood glucose levels are sometimes based on primary health care provider preference. Other adverse effects include neurotoxicity evidenced by headache , tremor, and insomnia; gastrointestinal effects such as diarrhea, nausea, and vomiting; hypertension ; and hyperkalemia. The remaining options identify normal reference levels . The normal potassium level is 3.5 to 5.0 mEq/L (3.5 to 5. 0 mmol/L). The normal platelet count is 150,000 to 400,000 mm3 (150 to 400 × 109/L). The normal white blood cell count is 5000 to 10,000 mm3 (5 to 10 × 109/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0463_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse provides a teaching session to the nursing staff regarding osteosarcoma. Which statement by a member of the nursing staff indicates a need for further instruction?",
+   "options": [
+    "“The femur is the most common site of this sarcoma.”",
+    "“The child does not experience pain at the primary tumor site.”",
+    "“Limping, if a weight-bearing limb is affected, is a clinical manifestation.”",
+    "“The symptoms of the disease in the early stage are almost always attributed to normal growing pains.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Osteosarcoma is the most common bone cancer in children. Cancer usually is found in the metaphysis of long bones, especially in the lower extremities, with most tumors occurring in the femur. Osteosarcoma is manifested clinically by progressive, insidious, and intermittent pain at the tumor site. By the time these children receive medical attention, they may be in considerable pain from the tumor. Options 1, 3, and 4 are accurate regarding osteosarcoma.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0835_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is watching the cardiac monitor and notices that a client’s rhythm suddenly changes. There are no P waves, the QRS complexes are wide, and the ventricular rate is regular but more than 140 beats per minute. The nurse determines that the client is experiencing which dysrhythmia?",
+   "options": [
+    "Sinus tachycardia",
+    "Ventricular fibrillation",
+    "Ventricular tachycardia",
+    "Premature ventricular contractions"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Ventricular tachycardia is characterized by the absence of P waves, wide QRS complexes (longer than 0.12 seconds), and typically a rate between 140 and 180 impulses per minute. The rhythm is regular.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0104_q09",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse employed in a long-term care facility is planning assignments for the clients on a nursing unit. The nurse needs to assign four clients and has a licensed practical nurse and three assistive personnel (APs) on a nursing team. Which client would the nurse most appropriately assign to the licensed practical nurse?",
+   "options": [
+    "A client who requires a bed bath",
+    "An older client requiring frequent ambulation",
+    "A client who requires hourly measurement of vital signs",
+    "A client requiring abdominal wound irrigations and dressing changes every 3 hours"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "When delegating nursing assignments, the nurse needs to consider the skills and educational level of the nursing staff. Giving a bed bath, assisting with frequent ambulation, and taking vital signs can be assigned most appropriately to an AP. The licensed practical nurse is skilled in wound irrigations and dressing changes and most appropriately would be assigned to the client who needs this care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 104,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0357_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment on a pregnant client in the last trimester with a diagnosis of preeclampsia. The nurse reviews the assessment findings and determines that which finding is most closely associated with a complication of this diagnosis?",
+   "options": [
+    "Enlargement of the breasts",
+    "Complaints of feeling hot when the room is cool",
+    "Periods of fetal movement followed by quiet periods",
+    "Evidence of bleeding, such as in the gums, petechiae, and purpura"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Severe preeclampsia can trigger disseminated intravascular coagulation (DIC) because of the widespread damage to vascular integrity. Bleeding is an early sign of DIC and needs to be reported to the primary health care provider if noted on assessment. Options 1, 2, and 3 are normal occurrences in the last trimester of pregnancy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 357,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0751_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "An older client with peptic ulcer disease recently has been taking cimetidine. The nurse monitors the client for which most frequent central nervous system side effect of this medication?",
+   "options": [
+    "Tremors",
+    "Dizziness",
+    "Confusion",
+    "Hallucinations"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cimetidine is a histamine (H2)-receptor antagonist. Older clients are especially susceptible to central nervous system side effects of cimetidine. The most frequent of these is confusion. Less common central nervous system side effects include headache, dizziness, drowsiness, and hallucinations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1027_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client develops an anaphylactic reaction after receiving morphine. The nurse would take which actions? Select all that apply.",
+   "options": [
+    "Administer oxygen.",
+    "Quickly assess the client’s respiratory status.",
+    "Document the event, interventions, and client’s response.",
+    "Leave the client briefly to contact a primary health care provider (PHCP).",
+    "Keep the client supine regardless of the blood pressure readings.",
+    "Start an intravenous (IV) infusion of D5W and administer a 500-mL bolus."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "rationale": "An anaphylactic reaction requires immediate action, starting with quickly assessing the client’s respiratory status. Although the PHCP and the Rapid Response Team must be notified immediately, the nurse must stay with the client. Oxygen is administered and an IV of normal saline is started and infused per PHCP prescription. Documentation of the event, actions taken, and client outcomes needs to be performed. The head of the bed needs to be elevated if the client’s blood pressure is normal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1027,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0964_q10",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is instructing a client with Parkinson’s disease about preventing falls. Which client statement reflects a need for further teaching?",
+   "options": [
+    "“I can sit down to put on my pants and shoes.”",
+    "“I try to exercise every day and rest when I’m tired.”",
+    "“My son removed all loose rugs from my bedroom.”",
+    "“I don’t need to use my walker to get to the bathroom.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The client with Parkinson’s disease would be instructed regarding safety measures in the home. The client needs to use a walker as support to get to the bathroom because of bradykinesia. The client would sit down to put on pants and shoes to prevent falling. The client needs to exercise every day in the morning when energy levels are highest. The client needs to have all loose rugs in the home removed to prevent falling.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0926_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is developing a teaching plan for a client with glaucoma. Which instruction would the nurse include in the plan of care?",
+   "options": [
+    "Avoid overuse of the eyes.",
+    "Decrease the amount of salt in the diet.",
+    "Eye medications will need to be administered for life.",
+    "Decrease fluid intake to control the intraocular pressure."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The administration of eye drops is a critical component of the treatment plan for the client with glaucoma. Clients with glaucoma need to be instructed that medications will need to be taken for the rest of their lives. Options 1, 2, and 4 are inaccurate instructions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  }
+ ]
+}

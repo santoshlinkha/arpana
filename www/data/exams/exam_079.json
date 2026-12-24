@@ -1,0 +1,435 @@
+{
+ "id": "exam_079",
+ "title": "Saunders Practice Set 79",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0596_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The clinic nurse notes that the health care provider has documented a diagnosis of herpes zoster (shingles) in the client’s chart. Based on an understanding of the cause of this disorder, the nurse determines that this definitive diagnosis was made by which diagnostic test?",
+   "options": [
+    "Positive patch test",
+    "Positive culture results",
+    "Abnormal biopsy results",
+    "Wood’s light examination indicative of infection"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "With the classic presentation of herpes zoster, the clinical examination is diagnostic. However, a viral culture of the lesion provides the definitive diagnosis. Herpes zoster (shingles) is caused by a reactivation of the varicella-zoster virus, the virus that causes chicken pox. A patch test is a skin test that involves the administration of an allergen to the surface of the skin to identify specific allergies. A biopsy would provide a cytological examination of tissue. In a Wood’s light examination, the skin is viewed under ultraviolet light to identify superficial infections of the skin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0857_q14",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client receiving thrombolytic therapy with a continuous infusion of alteplase suddenly becomes extremely anxious and reports itching. The nurse hears stridor and notes generalized urticaria and hypotension. Which interventions would the nurse take? Select all that apply.",
+   "options": [
+    "Stop the infusion.",
+    "Raise the head of the bed.",
+    "Administer protamine sulfate.",
+    "Administer diphenhydramine.",
+    "Call for the Rapid Response Team (RRT)."
+   ],
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "The client is experiencing an anaphylactic reaction. Therefore, the priority action is to stop the infusion and notify the RRT. The client may be treated with antihistamines. Raising the head of the bed would not be helpful, as that may exacerbate the hypotension. Protamine sulfate is the antidote for heparin, so it is not useful for a client receiving alteplase.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0687_q13",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client is admitted to an emergency department, and a diagnosis of myxedema coma is made. Which action would the nurse prepare to carry out initially?",
+   "options": [
+    "Warm the client.",
+    "Maintain a patent airway.",
+    "Administer thyroid hormone.",
+    "Administer fluid replacement."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Myxedema coma is a rare but serious disorder that results from persistently low thyroid production. Coma can be precipitated by acute illness, rapid withdrawal of thyroid medication, anesthesia and surgery, hypothermia, and the use of sedatives and opioid analgesics. In myxedema coma, the initial nursing action is to maintain a patent airway. Oxygen needs to be administered, followed by fluid replacement, keeping the client warm, monitoring vital signs, and administering thyroid hormones by the intravenous route.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p1119_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A hospitalized client has begun taking bupropion as an antidepressant agent. The nurse determines that which is an adverse effect, indicating that the client is taking an excessive amount of medication?",
+   "options": [
+    "Constipation",
+    "Seizure activity",
+    "Increased weight",
+    "Dizziness when getting upright"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Seizure activity can occur in clients taking bupropion dosages greater than 450 mg daily. Weight gain is an occasional side effect, whereas constipation is a common side effect of this medication. This medication does not cause significant orthostatic blood pressure changes.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1119,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0336_q07",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment on a client who suspects being pregnant and is checking the client for probable signs of pregnancy. The nurse would assess for which probable signs of pregnancy? Select all that apply.",
+   "options": [
+    "Ballottement",
+    "Chadwick’s sign",
+    "Uterine enlargement",
+    "Positive pregnancy test",
+    "Fetal heart rate detected by a nonelectronic device",
+    "Outline of fetus via radiography or ultrasonography"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "The probable signs of pregnancy include uterine enlargement, Hegar’s sign (compressibility and softening of the lower uterine segment that occurs at about week 6), Goodell’s sign (softening of the cervix that occurs at the beginning of the second month), Chadwick’s sign (violet coloration of the mucous membranes of the cervix, vagina, and vulva that occurs at about week 4), ballottement (rebounding of the fetus against the examiner’s fingers on palpation), Braxton Hicks contractions, and a positive pregnancy test for the presence of human chorionic gonadotropin. Positive signs of pregnancy include fetal heart rate detected by electronic device (Doppler transducer) at 10 to 12 weeks and by nonelectronic device (fetoscope) at 20 weeks of gestation, active fetal movements palpable by the examiner, and an outline of the fetus by radiography or ultrasonography.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1051_q13",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse in the mental health unit plans to use which therapeutic communication techniques when communicating with a client? Select all that apply.",
+   "options": [
+    "Restating",
+    "Active listening",
+    "Asking the client “Why?”",
+    "Maintaining neutral responses",
+    "Providing acknowledgment and feedback",
+    "Giving advice and approval or disapproval"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "rationale": "Therapeutic communication techniques include listening, maintaining silence, maintaining neutral responses, using broad openings and open-ended questions, focusing and refocusing, restating, clarifying and validating, sharing perceptions, reflecting, providing acknowledgment and feedback, giving information, presenting reality, encouraging formulation of a plan of action, providing nonverbal encouragement, and summarizing. Asking “why” is often interpreted by the client as being accusatory and would also be avoided. Providing advice and giving approval or disapproval are barriers to communication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p1088_q04",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A hospitalized client with a history of alcohol use disorder tells the nurse: “I am leaving now. I must go. I do not want any more treatment. I have things that I have to do right away.” The client has not been discharged and is scheduled for an important diagnostic test to be performed in 1 hour. After the nurse discusses the client’s concerns with the client, the client dresses and begins to walk out of the hospital room. What action would the nurse take?",
+   "options": [
+    "Call the nursing supervisor.",
+    "Call security to block all exit areas.",
+    "Restrain the client until the primary health care provider (PHCP) can be reached.",
+    "Tell the client that the client cannot return to this hospital again if the client leaves now."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Most health care facilities have documents that the client is asked to sign relating to the client’s responsibilities when the client leaves against medical advice. The client would be asked to wait to speak to the PHCP before leaving and to sign the “against medical advice” document before leaving. If the client refuses to do so, the nurse cannot hold the client against the client’s will. Therefore, in this situation, the nurse would call the nursing supervisor. The nurse can be charged with false imprisonment if clients are made to believe wrongfully that they cannot leave the hospital. Restraining the client and calling security to block exits constitutes false imprisonment. All clients have a right to health care and cannot be told otherwise.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "saunders_p0531_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A child with rheumatic fever will be arriving at the nursing unit for admission. On admission assessment, the nurse would ask the parents which question to elicit assessment information specific to the development of rheumatic fever?",
+   "options": [
+    "“Has the child complained of back pain?”",
+    "“Has the child complained of headaches?”",
+    "“Has the child had any nausea or vomiting?”",
+    "“Did the child have a sore throat or fever within the last 2 months?”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Rheumatic fever is an inflammatory autoimmune disease that affects the connective tissues of the heart, joints, skin (subcutaneous tissues), blood vessels, and central nervous system. Rheumatic fever characteristically manifests 2 to 6 weeks after an untreated or partially treated group A betahemolytic streptococcal infection of the upper respiratory tract. Initially, the nurse determines whether the child had a sore throat or an unexplained fever within the past 2 months. Options 1, 2, and 3 are unrelated to rheumatic fever.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0687_q12",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse is admitting a client who is diagnosed with syndrome of inappropriate antidiuretic hormone secretion (SIADH) and has serum sodium of 118 mEq/L (118 mmol/L). Which primary health care provider prescriptions would the nurse anticipate receiving? Select all that apply.",
+   "options": [
+    "Initiate an infusion of 3% NaCl.",
+    "Administer intravenous furosemide.",
+    "Restrict fluids to 800 mL over 24 hours.",
+    "Elevate the head of the bed to high-Fowler’s.",
+    "Administer a vasopressin antagonist as prescribed."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "rationale": "Clients with SIADH experience excess secretion of antidiuretic hormone (ADH), which leads to excess intravascular volume, a declining serum osmolarity, and dilutional hyponatremia. Management is directed at correcting the hyponatremia and preventing cerebral edema. Hypertonic saline is prescribed when the hyponatremia is severe, less than 120 mEq/L (120 mmol/L). An intravenous (IV) infusion of 3% saline is hypertonic. Hypertonic saline must be infused slowly as prescribed, and an infusion pump must be used. Fluid restriction is a useful strategy aimed at correcting dilutional hyponatremia. Vasopressin is an ADH; vasopressin antagonists are used to treat SIADH. Furosemide may be used to treat extravascular volume and dilutional hyponatremia in SIADH, but it is only safe to use if the serum sodium is at least 125 mEq/L (125 mmol/L). When furosemide is used, potassium supplementation should also occur and serum potassium levels should be monitored. To promote venous return, the head of the bed should not be raised more than 10 degrees for the client with SIADH. Maximizing venous return helps avoid stimulating stretch receptors in the heart that signal to the pituitary that more ADH is needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0927_q17",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is preparing to test the visual acuity of a client, using a Snellen chart. Which identifies the accurate procedure for this visual acuity test?",
+   "options": [
+    "The right eye is tested, followed by the left eye, and then both eyes are tested.",
+    "Both eyes are assessed together, followed by an assessment of the right eye and then the left eye.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the largest line on the chart.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the line that can be read 200 feet (60 meters) away by an individual with unimpaired vision."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Visual acuity is assessed in one eye at a time, and then in both eyes together, with the client comfortably standing or sitting. The right eye is tested with the left eye covered; then the left eye is tested with the right eye covered. Both eyes are then tested together. Visual acuity is measured with or without corrective lenses, and the client stands at a distance of 20 feet (6 meters) from the chart.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p1074_q12",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is caring for a client just admitted to the mental health unit and diagnosed with catatonic stupor. The client is lying on the bed in a fetal position. Which is the most appropriate nursing intervention?",
+   "options": [
+    "Ask direct questions to encourage talking.",
+    "Leave the client alone so as to minimize external stimuli.",
+    "Sit beside the client in silence with simple openended questions.",
+    "Take the client into the dayroom with other clients to provide stimulation."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Clients who are withdrawn may be immobile and mute and may require consistent, repeated approaches. Communication with withdrawn clients requires much patience from the nurse. Interventions include the establishment of interpersonal contact. The nurse facilitates communication with the client by sitting in silence, asking simple openended questions rather than direct questions, and pausing to provide opportunities for the client to respond. Although overstimulation is not appropriate, there is no therapeutic value in ignoring the client. The client’s safety is not the responsibility of other clients.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0892_q18",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A week after kidney transplantation, a client develops a temperature of 101° F (38.3° C), the blood pressure is elevated, and there is tenderness over the transplanted kidney. The serum creatinine is rising, and urine output is decreased. The x-ray indicates that the transplanted kidney is enlarged. Based on these assessment findings, the nurse anticipates which treatment?",
+   "options": [
+    "Antibiotic therapy",
+    "Peritoneal dialysis",
+    "Removal of the transplanted kidney",
+    "Increased immunosuppression therapy"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Acute rejection most often occurs within 1 week after transplantation but can occur any time posttransplantation. Clinical manifestations include fever, malaise, elevated white blood cell count, acute hypertension, graft tenderness, and manifestations of deteriorating renal function. Treatment consists of increasing immunosuppressive therapy. Antibiotics are used to treat infection, but the symptoms described better suit acute rejection. Peritoneal dialysis cannot be used with a newly transplanted kidney due to the recent surgery. Removal of the transplanted kidney is indicated with hyperacute rejection, which occurs within 48 hours of the transplant surgery.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 892,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1028_q08",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Which interventions apply in the care of a client at high risk for an allergic response to a latex allergy? Select all that apply.",
+   "options": [
+    "Use nonlatex gloves.",
+    "Use medications from glass ampules.",
+    "Place the client in a private room only.",
+    "Keep a latex-safe supply cart available in the client’s area.",
+    "Avoid the use of medication vials that have rubber stoppers.",
+    "Use only a blood pressure cuff from an electronic device to measure the blood pressure."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "rationale": "Most health care facilities use latex-free products and supplies but there may be some supplies that are not available as latex-free. If a client is allergic to latex and is at high risk for an allergic response, the nurse would use nonlatex gloves and latex-safe supplies, and would keep a latex-safe supply cart available in the client’s area. Any supplies or materials that contain latex would be avoided. These include blood pressure cuffs and medication vials with rubber stoppers that require puncture with a needle. It is unnecessary to place the client in a private room.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p1000_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is evaluating a client in skeletal traction. When evaluating the pin sites, the nurse would be most concerned with which finding?",
+   "options": [
+    "Redness around the pin sites",
+    "Pain on palpation at the pin sites",
+    "Thick, yellow drainage from the pin sites",
+    "Clear, watery drainage from the pin sites"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse would monitor for signs of infection such as inflammation, purulent (thick white or yellow) drainage, and pain at the pin site. However, some degree of inflammation, pain at the pin site, and serous drainage would be expected; the nurse would correlate assessment findings with other clinical findings, such as fever, elevated white blood cell count, and changes in vital signs. Additionally, the nurse would compare any findings to baseline findings to determine if there were any changes.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0736_q02",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client admitted to the hospital with a suspected diagnosis of acute pancreatitis is being assessed by the nurse. Which assessment findings would be consistent with acute pancreatitis? Select all that apply.",
+   "options": [
+    "Diarrhea",
+    "Black, tarry stools",
+    "Hyperactive bowel sounds",
+    "Gray-blue color at the flank",
+    "Abdominal guarding and tenderness",
+    "Left upper quadrant pain with radiation to the back"
+   ],
+   "correct_indices": [
+    3,
+    4,
+    5
+   ],
+   "rationale": "Grayish-blue discoloration at the flank is known as Turner’s sign and occurs as a result of pancreatic enzyme leakage to cutaneous tissue from the peritoneal cavity. The client may demonstrate abdominal guarding and may complain of tenderness with palpation. The pain associated with acute pancreatitis is often sudden in onset and is located in the epigastric region or left upper quadrant with radiation to the back. The other options are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

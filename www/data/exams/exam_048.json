@@ -1,0 +1,417 @@
+{
+ "id": "exam_048",
+ "title": "Saunders Practice Set 48",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0391_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is planning care for a postpartum client who had a vaginal delivery 2 hours ago. The client required an episiotomy and has several hemorrhoids. What is the priority nursing consideration for this client?",
+   "options": [
+    "Client pain level",
+    "Inadequate urinary output",
+    "Client perception of body changes",
+    "Potential for imbalanced body fluid volume"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing consideration for a client who delivered 2 hours ago and who has an episiotomy and hemorrhoids is client pain level. Most clients have some degree of discomfort during the immediate postpartum period. There are no data in the question that indicate inadequate urinary output, the presence of client perception of body changes, and potential for imbalanced body fluid volume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0892_q18",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A week after kidney transplantation, a client develops a temperature of 101° F (38.3° C), the blood pressure is elevated, and there is tenderness over the transplanted kidney. The serum creatinine is rising, and urine output is decreased. The x-ray indicates that the transplanted kidney is enlarged. Based on these assessment findings, the nurse anticipates which treatment?",
+   "options": [
+    "Antibiotic therapy",
+    "Peritoneal dialysis",
+    "Removal of the transplanted kidney",
+    "Increased immunosuppression therapy"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Acute rejection most often occurs within 1 week after transplantation but can occur any time posttransplantation. Clinical manifestations include fever, malaise, elevated white blood cell count, acute hypertension, graft tenderness, and manifestations of deteriorating renal function. Treatment consists of increasing immunosuppressive therapy. Antibiotics are used to treat infection, but the symptoms described better suit acute rejection. Peritoneal dialysis cannot be used with a newly transplanted kidney due to the recent surgery. Removal of the transplanted kidney is indicated with hyperacute rejection, which occurs within 48 hours of the transplant surgery.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 892,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0083_q02",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is brought to the emergency department by emergency medical services (EMS) after being hit by a car. The name of the client is unknown, and the client has sustained a severe head injury and multiple fractures and is unconscious. An emergency craniotomy is required. Regarding informed consent for the surgical procedure, which is the best action?",
+   "options": [
+    "Obtain a court order for the surgical procedure.",
+    "Ask the EMS team to sign the informed consent.",
+    "Transport the victim to the operating room for surgery.",
+    "Call the police to identify the client and locate the family."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In general, there are two situations in which informed consent of an adult client is not needed. One is when an emergency is present and delaying treatment for the purpose of obtaining informed consent would result in injury or death to the client. The second is when the client waives the right to give informed consent. Option 1 will delay emergency treatment, and option 2 is inappropriate. Although option 4 may be pursued, it is not the best action because it delays necessary emergency treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 83,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "saunders_p1028_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The client with acquired immunodeficiency syndrome is diagnosed with cutaneous Kaposi’ s sarcoma. Based on this diagnosis, the nurse understands that this has been confirmed by which finding?",
+   "options": [
+    "Swelling in the genital area",
+    "Swelling in the lower extremities",
+    "Positive punch biopsy of the cutaneous lesions",
+    "Appearance of reddish-blue lesions noted on the skin"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Kaposi’s sarcoma lesions begin as red, dark blue, or purple macules on the lower legs that change into plaques. These large plaques ulcerate or open and drain. The lesions spread by metastasis through the upper body and then to the face and oral mucosa. They can move to the lymphatic system, lungs, and gastrointestinal tract. Late disease results in swelling and pain in the lower extremities, penis, scrotum, or face. Diagnosis is made by punch biopsy of cutaneous lesions and biopsy of pulmonary and gastrointestinal lesions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0232_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse receives a telephone call from the postanesthesia care unit, stating that a client is being transferred to the surgical unit. The nurse plans to take which action first on arrival of the client?",
+   "options": [
+    "Assess the patency of the airway.",
+    "Check tubes or drains for patency.",
+    "Check the dressing to assess for bleeding.",
+    "Assess the vital signs to compare with preoperative measurements."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The first action of the nurse is to assess the patency of the airway and respiratory function. If the airway is not patent, the nurse must take immediate measures for the survival of the client. The nurse then takes vital signs followed by checking the dressing and the tubes or drains. The other nursing actions would be performed after a patent airway has been established.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p1001_q16",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is complaining of low back pain that radiates down the left posterior thigh. The nurse would ask the client if the pain is worsened or aggravated by which factor?",
+   "options": [
+    "Bed rest",
+    "Ibuprofen",
+    "Bending or lifting",
+    "Application of heat"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Low back pain that radiates down one leg (sciatica) is consistent with herniated lumbar disc. The nurse assesses the client to see whether the pain is aggravated by events that increase intraspinal pressure, such as bending, lifting, sneezing, and coughing, or by lifting the leg straight up while supine (straight leg-raising test). Bed rest, heat (or sometimes ice), and nonsteroidal antiinflammatory drugs (NSAIDs) usually relieve back pain.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0964_q06",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assigned to care for a client with complete right-sided hemiparesis from a stroke (brain attack). Which characteristics are associated with this condition? Select all that apply.",
+   "options": [
+    "The client is aphasic.",
+    "The client has weakness on the right side of the body.",
+    "The client has complete bilateral paralysis of the arms and legs.",
+    "The client has weakness on the right side of the face and tongue.",
+    "The client has lost the ability to move the right arm but is able to walk independently.",
+    "The client has lost the ability to ambulate independently but is able to feed and bathe self without assistance."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "Hemiparesis is a weakness of one side of the body that may occur after a stroke. It involves weakness of the face and tongue, arm, and leg on one side. These clients are also aphasic, unable to discriminate words and letters. They are generally very cautious and get anxious when attempting a new task. Complete bilateral paralysis does not occur in hemiparesis. The client with right-sided hemiparesis has weakness of the right arm and leg and needs assistance with feeding, bathing, and ambulating.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0687_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The home health nurse visits a client with a diagnosis of type 1 diabetes mellitus. The client reports a history of vomiting and diarrhea and tells the nurse that no food has been consumed for the last 24 hours. Which additional statement by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to stop my insulin.”",
+    "“I need to increase my fluid intake.”",
+    "“I need to monitor my blood glucose every 3 to 4 hours.”",
+    "“I need to call my primary health care provider (PHCP) because of these symptoms.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "When a client with diabetes mellitus is unable to eat normally because of illness, the client still should take the prescribed insulin or oral medication. The client should consume additional fluids and should notify the PHCP. The client should monitor the blood glucose level every 3 to 4 hours. The client should also monitor the urine for ketones during illness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1102_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "Which behavior observed by the nurse indicates a suspicion that a depressed adolescent client may be suicidal?",
+   "options": [
+    "The adolescent runs out of the therapy group, swearing at the group leader.",
+    "The adolescent gives away a DVD and a cherished autographed picture of a performer.",
+    "The adolescent becomes angry while speaking on the telephone and slams down the receiver.",
+    "The adolescent gets angry with a roommate who borrowed the client’s clothes without asking."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A depressed suicidal client often gives away that which is of value as a way of saying goodbye and wanting to be remembered. Options 1, 3, and 4 deal with anger and acting-out behaviors that are often typical of an adolescent.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p1001_q18",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is caring for a client with a diagnosis of gout. Which laboratory value would the nurse expect to note in the client?",
+   "options": [
+    "Calcium level of 9.0 mg/dL (2.25 mmol/L)",
+    "Uric acid level of 9.0 mg/dL (540 mcmol/L)",
+    "Potassium level of 4.1 mEq/L (4.1 mmol/L)",
+    "Phosphorus level of 3.1 mg/dL (1.0 mmol/L)"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In addition to the presence of clinical manifestations, gout is diagnosed by the presence of persistent hyperuricemia. A normal value ranges from 2.7 to 8.5 mg/ dL (160–501 mcmol/L). Options 1, 3, and 4 indicate normal laboratory values. In addition, the presence of uric acid in an aspirated sample of synovial fluid confirms the diagnosis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0835_q10",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is having frequent premature ventricular contractions. The nurse would place priority on assessment of which information?",
+   "options": [
+    "Causative factors, such as caffeine",
+    "Sensation of fluttering or palpitations",
+    "Blood pressure and oxygen saturation",
+    "Precipitating factors, such as infection"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Premature ventricular contractions can cause hemodynamic compromise. Therefore, the priority is to monitor the blood pressure and oxygen saturation. The shortened ventricular filling time can lead to decreased cardiac output. The client may be asymptomatic or may feel palpitations. Premature ventricular contractions can be caused by cardiac disorders; states of hypoxemia; any number of physiological stressors, such as infection, illness, surgery, or trauma; and intake of caffeine, nicotine, or alcohol.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "saunders_p0124_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is assessing a client with a lactose intolerance disorder for a suspected diagnosis of hypocalcemia. Which clinical manifestation would the nurse expect to note in the client?",
+   "options": [
+    "Twitching",
+    "Hypoactive bowel sounds",
+    "Negative Trousseau’s sign",
+    "Hypoactive deep tendon reflexes"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A client with lactose intolerance is at risk for developing hypocalcemia, because food products that contain calcium also contain lactose. The normal serum calcium level is 9 to 10.5 mg/dL (2.25 to 2.75 mmol/L). A serum calcium level lower than 9 mg/dL (2.25 mmol/L) indicates hypocalcemia. Signs of hypocalcemia include paresthesias followed by numbness, hyperactive deep tendon reflexes, and a positive Trousseau’s or Chvostek’s sign. Additional signs of hypocalcemia include increased neuromuscular excitability, muscle cramps, twitching, tetany, seizures, irritability, and anxiety. Gastrointestinal symptoms include increased gastric motility, hyperactive bowel sounds, abdominal cramping, and diarrhea.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0686_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a diagnosis of diabetic ketoacidosis (DKA) is being treated in the emergency department. Which findings support this diagnosis? Select all that apply.",
+   "options": [
+    "Increase in pH",
+    "Comatose state",
+    "Deep, rapid breathing",
+    "Decreased urine output",
+    "Elevated blood glucose level"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Because of the profound deficiency of insulin associated with DKA, glucose cannot be used for energy and the body breaks down fat as a secondary source of energy. Ketones, which are acid by-products of fat metabolism, build up, and the client experiences a metabolic ketoacidosis. High serum glucose contributes to an osmotic diuresis and the client becomes severely dehydrated. If untreated, the client will become comatose due to severe dehydration, acidosis, and electrolyte imbalance. Kussmaul’s respirations, the deep rapid breathing associated with DKA, is a compensatory mechanism by the body. The body attempts to correct the acidotic state by blowing off carbon dioxide (CO2), which is an acid. In the absence of insulin, the client will experience severe hyperglycemia. Option 1 is incorrect, because in acidosis the pH would be low. Option 4 is incorrect because a high serum glucose will result in an osmotic diuresis and the client will experience polyuria.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0540_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is reviewing a treatment plan with the parents of a newborn with hypospadias. Which statement by the parents indicates their understanding of the plan?",
+   "options": [
+    "“I need to be cautious when straddling my infant on a hip.”",
+    "“Vital signs need to be taken daily to check for bladder infection.”",
+    "“Catheterization will be necessary when my infant does not void.”",
+    "“Circumcision has been delayed to save tissue for surgical repair.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hypospadias is a congenital defect involving abnormal placement of the urethral orifice of the penis. In hypospadias, the urethral orifice is located below the glans penis along the ventral surface. The infant would not be circumcised, because the dorsal foreskin tissue will be used for surgical repair of the hypospadias. Options 1, 2, and 3 are unrelated to this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0705_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The home care nurse visits a client recently diagnosed with diabetes mellitus who is taking Humulin NPH insulin daily. The client asks the nurse how to store the unopened vials of insulin. The nurse would tell the client to take which action?",
+   "options": [
+    "Freeze the insulin.",
+    "Refrigerate the insulin.",
+    "Store the insulin in a dark, dry place.",
+    "Keep the insulin at room temperature."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Insulin in unopened vials needs to be stored under refrigeration until needed. Vials are not to be frozen. When stored unopened under refrigeration, insulin can be used up to the expiration date on the vial. Options 1, 3, and 4 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 705,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "id": "exam_042",
+ "title": "Saunders Practice Set 42",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0473_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A pediatrician prescribes an intravenous (IV) solution of 5% dextrose and half-normal saline (0.45%) with 40 mEq of potassium chloride for a child with hypotonic dehydration. The nurse performs which priority assessment before administering this IV prescription?",
+   "options": [
+    "Obtains a weight",
+    "Takes the temperature",
+    "Takes the blood pressure",
+    "Checks the amount of urine output"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In hypotonic dehydration, electrolyte loss exceeds water loss. The priority assessment before administering potassium chloride intravenously would be to assess the status of the urine output. Potassium chloride would never be administered in the presence of oliguria or anuria. If the urine output is less than 1 to 2 mL/kg/hr, potassium chloride would not be administered. Although options 1, 2, and 3 are appropriate assessments for a child with dehydration, these assessments are not related specifically to the IV administration of potassium chloride.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0964_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is teaching a client with myasthenia gravis about the prevention of myasthenic and cholinergic crises. Which client activity suggests that teaching is most effective?",
+   "options": [
+    "Taking medications as scheduled",
+    "Eating large, well-balanced meals",
+    "Doing muscle-strengthening exercises",
+    "Doing all chores early in the day while less fatigued"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Clients with myasthenia gravis are taught to space out activities over the day to conserve energy and restore muscle strength. Taking medications correctly to maintain blood levels that are not too low or too high is important. Musclestrengthening exercises are not helpful and can fatigue the client. Overeating is a cause of exacerbation of symptoms, as is exposure to heat, crowds, erratic sleep habits, and emotional stress.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1051_q12",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The nurse calls security and has physical restraints applied to a client who was admitted voluntarily when the client becomes verbally abusive, demanding to be discharged from the hospital. Which represent s the possible legal ramifications for the nurse associated with these interventions? Select all that apply.",
+   "options": [
+    "Libel",
+    "Battery",
+    "Assault",
+    "Slander",
+    "False imprisonment"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "False imprisonment is an act with the intent to confine a person to a specific area. The nurse can be charged with false imprisonment if the nurse prohibits a client from leaving the hospital if the client has been admitted voluntarily and if no agency or legal policies exist for detaining the client. Assault and battery are related to the act of restraining the client in a situation that did not meet criteria for such an intervention. Libel and slander are not applicable here since the nurse did not write or verbally make untrue statements about the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.14"
+  },
+  {
+   "id": "saunders_p0297_q16",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A parent brings a 4-month-old infant to a well-baby clinic for immunizations. The child is up to date with the immunization schedule. The nurse should prepare to administer which immunizations to this infant?",
+   "options": [
+    "Varicella, hepatitis B vaccine (HepB)",
+    "Diphtheria, tetanus, acellular pertussis (DTaP); measles, mumps, rubella (MMR); inactivated poliovirus vaccine (IPV)",
+    "MMR, Haemophilus influenzae type b (Hib), DTaP",
+    "DTaP, Hib, IPV, pneumococcal vaccine (PCV), rotavirus vaccine (RV)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "DTaP, Hib, IPV, PCV, and RV are administered at 4 months of age. DTaP is administered at 2, 4, and 6 months of age; at 15 to 18 months of age; and at 4 to 6 years of age. Hib is administered at 2, 4, and 6 months of age and at 12 to 15 months of age. IPV is administered at 2, 4, and 6 months of age and at 4 to 6 years of age. PCV is administered at 2, 4, and 6 months of age and at 12 to 15 months of age. RV is administered at 2, 4, and 6 months of age. The first dose of MMR vaccine is administered at 12 to 15 months of age; the second dose is administered at 4 to 6 years of age (if the second dose was not given by 4 to 6 years of age, it should be given at the next visit). The first dose of HepB is administered at birth, the second dose is administered at 1 month of age, and the third dose is administered at 6 months of age. Varicella-zoster vaccine is administered at 12 to 15 months of age and again at 4 to 6 years of age.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 297,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "saunders_p0383_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is reviewing the primary health care provider’s (PHCP’s) prescriptions for a client admitted for premature rupture of the membranes. Gestational age of the fetus is determined to be 37 weeks. Which prescription would the nurse question?",
+   "options": [
+    "Monitor fetal heart rate continuously.",
+    "Monitor maternal vital signs frequently.",
+    "Perform a vaginal examination every shift.",
+    "Administer an antibiotic per prescription and per agency protocol."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Vaginal examinations should not be done routinely on a client with premature rupture of the membranes because of the risk of infection. The nurse would expect to monitor fetal heart rate, monitor maternal vital signs, and administer an antibiotic.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0084_q05",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse who works on the night shift enters the medication room and finds a coworker with a tourniquet wrapped around the upper arm. The coworker is about to insert a needle, attached to a syringe containing a clear liquid, into the antecubital area. Which is the most appropriate action by the nurse?",
+   "options": [
+    "Call security.",
+    "Call the police.",
+    "Call the nursing supervisor.",
+    "Lock the coworker in the medication room until help is obtained."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Nurse practice acts require the reporting of impaired nurses. The board of nursing has jurisdiction over the practice of nursing and may develop plans for treatment and supervision of the impaired nurse. This occurrence needs to be reported to the nursing supervisor, who will then report to the board of nursing and other authorities, such as the police, as required. The nurse may call security if a disturbance occurs, but no information in the question supports this need, so this is not the appropriate action. Option 4 is an inappropriate and unsafe action.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "2.6"
+  },
+  {
+   "id": "saunders_p0736_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client diagnosed with viral hepatitis is complaining of “no appetite” and “losing my taste for food.” What instruction would the nurse give the client to provide adequate nutrition?",
+   "options": [
+    "Select foods high in fat.",
+    "Increase intake of fluids, including juices.",
+    "Eat a good supper, when anorexia is less severe.",
+    "Eat less often, preferably only three large meals daily."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Although no special diet is required to treat viral hepatitis, it is generally recommended that clients consume a low-fat diet, as fat may be tolerated poorly because of decreased bile production. Small, frequent meals are preferable and may even prevent nausea. Frequently, appetite is better in the morning, so it is easier to eat a good breakfast. An adequate fluid intake of 2500 to 3000 mL/day that includes nutritional juices is also important.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p1102_q15",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted with a recent history of severe anxiety following a home invasion and robbery . During the initial assessment interview, which statement by the client would indicate to the nurse the possible diagnosis of post-traumatic stress disorder? Select all that apply.",
+   "options": [
+    "“I’m afraid of spiders.”",
+    "“I keep reliving the robbery.”",
+    "“I see that face everywhere I go.”",
+    "“I don’t want anything to eat now.”",
+    "“I might have died over a few dollars in my pocket.”",
+    "“I have to wash my hands over and over again many times.”"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Reliving an event, experiencing emotional numbness (facing possible death), and having flashbacks of the event (seeing the same face everywhere) are all common occurrences with post-traumatic stress disorder. The statement “I’m afraid of spiders” relates more to having a phobia. The statement “I have to wash my hands over and over again many times” describes ritual compulsive behaviors to decrease anxiety for someone with obsessive-compulsive disorder. Stating “I don’t want anything to eat now” is vague and could relate to numerous conditions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0246_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The staff nurse reviews the nursing documentation in a client’s chart and notes that the wound care nurse has documented that the client has a stage 2 pressure injury in the sacral area. Which finding would the nurse expect to note on assessment of the client’s sacral area?",
+   "options": [
+    "Intact skin",
+    "Full-thickness skin loss",
+    "Exposed bone, tendon, or muscle",
+    "Partial-thickness skin loss with exposed dermis"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In a stage 2 pressure injury, the skin is not intact. Partial-thickness skin loss with exposed dermis is present. It presents with a viable red-pink and moist wound bed. It may also present as an intact or ruptured serum-filled blister. The skin is intact in stage 1. Full-thickness skin loss occurs in stage 3. Exposed bone, tendon, or muscle is present in stage 4.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 246,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0400_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is providing instructions about measures to prevent postpartum mastitis to a client who is breast-feeding/chest-feeding the newborn. Which client statement would indicate a need for further instruction?",
+   "options": [
+    "“I need to breast-feed/chest-feed every 2 to 3 hours.”",
+    "“I need to change the breast/chest pads frequently.”",
+    "“I need to wash my hands well before breastfeeding/chest-feeding.”",
+    "“I need to wash my nipples daily with soap and water.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Mastitis is inflammation of the breast/chest as a result of infection. It generally is caused by an organism that enters through an injured area of the nipples, such as a crack or blister. Measures to prevent the development of mastitis include changing nursing pads when they are wet and avoiding continuous pressure on the breasts/chest. Soap is drying and could lead to cracking of the nipples, and the client needs to be instructed to avoid using soap on the nipples. The client is taught about the importance of handwashing and the need to breast/chest-feed every 2 to 3 hours.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0552_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "A lumbar puncture is performed on a child suspected to have bacterial meningitis, and cerebrospinal fluid (CSF) is obtained for analysis. The nurse reviews the results of the CSF analysis and determines that which results would verify the diagnosis?",
+   "options": [
+    "Clear CSF, decreased pressure, and elevated protein level",
+    "Clear CSF, elevated protein, and decreased glucose levels",
+    "Cloudy CSF, elevated protein, and decreased glucose levels",
+    "Cloudy CSF, decreased protein, and decreased glucose levels"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Meningitis is an infectious process of the central nervous system caused by bacteria and viruses; it may be acquired as a primary disease or as a result of complications of neurosurgery, trauma, infection of the sinus or ears, or systemic infections. Meningitis is diagnosed by testing CSF obtained by lumbar puncture. In the case of bacterial meningitis, findings usually include an elevated pressure; turbid or cloudy CSF; and elevated leukocyte, elevated protein, and decreased glucose levels.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0203_q01",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to initiate an intrav enous (IV) line containing potassium chloride using an IV infusion pump. While preparing to plug the pump cord into the wall, the nurse finds that no outlet is available in the wall socket. The nurse would take which action?",
+   "options": [
+    "Initiate the IV line without the use of a pump.",
+    "Contact the electrical maintenance department for assistance.",
+    "Plug in the pump cord in the available plug above the room sink.",
+    "Use an extension cord from the nurses’ lounge for the pump plug."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Electrical equipment must be maintained in good working order and needs to be grounded; otherwise, it presents an electrical hazard. An IV line that contains potassium chloride would be administered by an infusion pump. The nurse needs to use hospital resources for assistance. A regular extension cord would not be used because it poses a risk for fire. Use of electrical appliances near a sink also presents a hazard.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.7"
+  },
+  {
+   "id": "saunders_p0190_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is instructing a client on how to perform a testicular self-examination (TSE). The nurse would explain that which is the best time to perform this exam?",
+   "options": [
+    "After a shower or bath",
+    "While standing to void",
+    "After having a bowel movement",
+    "While lying in bed before arising"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The nurse needs to teach the client how to perform a TSE. The nurse would instruct the client to perform the exam on the same day each month. The nurse needs to also instruct the client that the best time to perform a TSE is after a shower or bath when the hands are warm and soapy and the scrotum is warm. Palpation is easier and the client will be better able to identify any abnormalities. The client would stand to perform the exam, but it would be difficult to perform the exam while voiding. Having a bowel movement is unrelated to performing a TSE.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.5"
+  },
+  {
+   "id": "saunders_p0904_q10",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is providing dietary instructions to a client who has been prescribed cyclosporine. Which food item would the nurse instruct the client to exclude from the diet?",
+   "options": [
+    "Red meats",
+    "Orange juice",
+    "Grapefruit juice",
+    "Green, leafy vegetables"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A compound present in grapefruit juice inhibits metabolism of cyclosporine through the cytochrome P450 system. As a result, consumption of grapefruit juice can raise cyclosporine levels by 50% to 100%, thereby greatly increasing the risk of toxicity. Red meats, orange juice, and green, leafy vegetables do not interact with the cytochrome P450 system.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0737_q08",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client suspected of having a duodenal ulcer has undergone esophagogastroduodenoscopy. The nurse would place highest priority on which item as part of the client’s care plan?",
+   "options": [
+    "Monitoring the temperature",
+    "Monitoring complaints of heartburn",
+    "Giving warm gargles for a sore throat",
+    "Assessing for the return of the gag reflex"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse places highest priority on assessing for return of the gag reflex. This assessment addresses the client’s airway. The nurse also monitors the client’s vital signs and for a sudden increase in temperature, which could indicate perforation of the gastrointestinal tract. This complication would be accompanied by other signs as well, such as pain. Monitoring for sore throat and heartburn are also important; however, the client’s airway is the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.8"
+  }
+ ]
+}

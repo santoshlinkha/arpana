@@ -1,0 +1,543 @@
+{
+ "id": "exam_115",
+ "title": "Web Practice Set 15",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_4335ef9accd62d",
+   "type": "single_choice",
+   "stem": "Adolescence is a critical period for bone density accretion. Which two nutrients are most critical to maximize peak bone mass during this stage?",
+   "options": [
+    "Protein and Thiamin",
+    "Iron and Vitamin C",
+    "Zinc and Magnesium",
+    "Calcium and Vitamin D"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Calcium is the main mineral in bone, and Vitamin D is required for its absorption. Approximately 45% of skeletal mass is added during adolescence.",
+   "topic": "HOSA Nutrition: Adolescent Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:14",
+    "original_correct_text": "Calcium and Vitamin D",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_0b269a755e1bdd",
+   "type": "single_choice",
+   "stem": "A 16-year-old female cross-country runner presents with amenorrhea, stress fractures, and restricted dietary intake. These signs describe which condition?",
+   "options": [
+    "Bulimia Nervosa",
+    "Metabolic Syndrome",
+    "Polycystic Ovary Syndrome (PCOS)",
+    "Female Athlete Triad"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The Female Athlete Triad consists of three interrelated conditions: Low Energy Availability (with or without disordered eating), Amenorrhea (menstrual dysfunction), and Osteoporosis (low bone density).",
+   "topic": "HOSA Nutrition: Adolescent Nutrition",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:15",
+    "original_correct_text": "Female Athlete Triad",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_5f27e4ee102892",
+   "type": "single_choice",
+   "stem": "During the adolescent growth spurt, iron needs increase significantly. Why are the iron requirements for adolescent females higher than for males?",
+   "options": [
+    "Females have a higher rate of muscle mass accumulation",
+    "Females generally consume fewer calories",
+    "Females lose iron due to the onset of menstruation",
+    "Females absorb iron less efficiently than males"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Menstruation causes regular blood loss, thereby increasing the daily requirement for iron to replace losses.",
+   "topic": "HOSA Nutrition: Adolescent Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:16",
+    "original_correct_text": "Females lose iron due to the onset of menstruation",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_148c97b40d951f",
+   "type": "single_choice",
+   "stem": "For a healthy adult, the Acceptable Macronutrient Distribution Range (AMDR) for fat is:",
+   "options": [
+    "10-20% of total calories",
+    "35-50% of total calories",
+    "5-10% of total calories",
+    "20-35% of total calories"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The AMDR for fat for adults is 20-35% of total daily caloric intake.",
+   "topic": "HOSA Nutrition: Adult Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:17",
+    "original_correct_text": "20-35% of total calories",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_18b02f02e121f3",
+   "type": "single_choice",
+   "stem": "Metabolic rate typically begins to decline in adulthood (roughly 2% per decade after age 30). What is the primary physiological reason for this decline?",
+   "options": [
+    "Loss of lean muscle mass (sarcopenia)",
+    "Decreased efficiency of the thyroid gland",
+    "Increase in adipose tissue insulation",
+    "Reduced absorptive capacity of the small intestine"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Lean body mass (muscle) is the most metabolically active tissue. The gradual loss of muscle mass (sarcopenia) leads to a reduction in Basal Metabolic Rate (BMR).",
+   "topic": "HOSA Nutrition: Adult Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:18",
+    "original_correct_text": "Loss of lean muscle mass (sarcopenia)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "web_samkarya_34e51837588378",
+   "type": "single_choice",
+   "stem": "Which dietary pattern is most strongly supported by evidence for preventing cardiovascular disease and managing hypertension in adults?",
+   "options": [
+    "Ketogenic Diet",
+    "Gluten-Free Diet",
+    "Paleolithic Diet",
+    "DASH (Dietary Approaches to Stop Hypertension) Diet"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The DASH diet (rich in fruits, vegetables, whole grains, low-fat dairy; low in sodium/saturated fat) is clinically proven to lower blood pressure.",
+   "topic": "HOSA Nutrition: Adult Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:19",
+    "original_correct_text": "DASH (Dietary Approaches to Stop Hypertension) Diet",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_36770b00a2d9a8",
+   "type": "single_choice",
+   "stem": "A 75-year-old male is noticing decreased muscle strength and function, making it difficult to rise from a chair. This condition, characterized by the age-related loss of skeletal muscle mass and strength, is known as:",
+   "options": [
+    "Sarcopenia",
+    "Osteoporosis",
+    "Cachexia",
+    "Osteomalacia"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Sarcopenia is defined as the age-related loss of muscle mass, strength, and function.",
+   "topic": "HOSA Nutrition: Elderly Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:20",
+    "original_correct_text": "Sarcopenia",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "web_samkarya_6007bcfce287a4",
+   "type": "single_choice",
+   "stem": "To prevent sarcopenia, recent research suggests that older adults may need higher protein intake than the standard RDA. What is the recommended range often cited for this population?",
+   "options": [
+    "2.0 - 2.5 g/kg/day",
+    "0.4 - 0.6 g/kg/day",
+    "1.0 - 1.2 g/kg/day",
+    "0.8 g/kg/day (same as young adults)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Standard RDA is 0.8 g/kg, but for the elderly, expert groups recommend 1.0-1.2 g/kg/day to maintain muscle mass and combat anabolic resistance.",
+   "topic": "HOSA Nutrition: Elderly Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:21",
+    "original_correct_text": "1.0 - 1.2 g/kg/day",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_19b9186e88482b",
+   "type": "single_choice",
+   "stem": "Why are older adults at a higher risk for Vitamin B12 deficiency despite adequate dietary intake?",
+   "options": [
+    "Atrophic gastritis reducing stomach acid and Intrinsic Factor production",
+    "Interference from Vitamin D supplements",
+    "Increased excretion of B12 by the kidneys",
+    "Excessive consumption of fiber binding the vitamin"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Atrophic gastritis affects many older adults, reducing HCl and Intrinsic Factor secretion, both of which are necessary for separating B12 from protein and absorbing it in the ileum.",
+   "topic": "HOSA Nutrition: Elderly Nutrition",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:22",
+    "original_correct_text": "Atrophic gastritis reducing stomach acid and Intrinsic Factor production",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_a86028bf00460d",
+   "type": "single_choice",
+   "stem": "Which factor most significantly contributes to the increased risk of dehydration in the elderly?",
+   "options": [
+    "Increased total body water content",
+    "High fluid intake from soups",
+    "Blunted thirst mechanism",
+    "Increased efficiency of kidneys to concentrate urine"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The thirst sensation diminishes with age. Elderly individuals often do not feel thirsty even when dehydrated.",
+   "topic": "HOSA Nutrition: Elderly Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:23",
+    "original_correct_text": "Blunted thirst mechanism",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "web_samkarya_cc275c5869e376",
+   "type": "single_choice",
+   "stem": "Vitamin D deficiency is common in the elderly due to which of the following factors?",
+   "options": [
+    "Increased conversion of Vitamin D in the skin",
+    "Reduced capacity of the skin to synthesize Vitamin D and less sun exposure",
+    "Higher absorption rates in the intestine",
+    "Increased conversion to the active form by the kidneys"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Aging skin synthesizes Vitamin D less efficiently (approx. 50% less capacity by age 70), and kidneys are less efficient at converting it to the active hormone.",
+   "topic": "HOSA Nutrition: Elderly Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:24",
+    "original_correct_text": "Reduced capacity of the skin to synthesize Vitamin D and less sun exposure",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "web_samkarya_47874f520ae807",
+   "type": "single_choice",
+   "stem": "An 80-year-old patient has dysphagia following a stroke. Which dietary modification is most appropriate to prevent aspiration?",
+   "options": [
+    "Clear liquid diet only",
+    "High-fiber raw vegetables",
+    "Thin liquids and dry toast",
+    "Thickened liquids and pureed or soft-textured foods"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Dysphagia (difficulty swallowing) requires modifying texture to ensure safety. Thickened liquids move slower, allowing more control, and soft foods reduce choking risk.",
+   "topic": "HOSA Nutrition: Elderly Nutrition",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:25",
+    "original_correct_text": "Thickened liquids and pureed or soft-textured foods",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_b74bdd69534e58",
+   "type": "single_choice",
+   "stem": "What is the primary nutritional concern for a teenage pregnancy compared to an adult pregnancy?",
+   "options": [
+    "Decreased need for calories due to smaller body size",
+    "Competition for nutrients between the growing adolescent mother and the fetus",
+    "Lower iron requirements",
+    "Excessive weight gain is never a concern"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Pregnant teens are often still growing themselves. They have higher nutrient requirements to support both their own growth spurts and fetal development, leading to nutrient competition.",
+   "topic": "HOSA Nutrition: Special Considerations",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:26",
+    "original_correct_text": "Competition for nutrients between the growing adolescent mother and the fetus",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_dd295a22ac0f7d",
+   "type": "single_choice",
+   "stem": "Which federal program provides nutritional education and vouchers for specific foods to low-income pregnant women, postpartum women, infants, and children up to age 5?",
+   "options": [
+    "WIC (Women, Infants, and Children)",
+    "Meals on Wheels",
+    "SNAP (Supplemental Nutrition Assistance Program)",
+    "NSLP (National School Lunch Program)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "WIC is specifically designed for the nutritional risk of pregnant/lactating women and young children.",
+   "topic": "HOSA Nutrition: Lifespan Overview",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:27",
+    "original_correct_text": "WIC (Women, Infants, and Children)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "1.16"
+  },
+  {
+   "id": "web_samkarya_58757f3c9b661b",
+   "type": "single_choice",
+   "stem": "During pregnancy, blood volume expands by approximately 50%. This physiological change often causes 'hemodilution', leading to which physiological condition?",
+   "options": [
+    "Preeclampsia",
+    "Hypercalcemia",
+    "Physiological Anemia of Pregnancy",
+    "Gestational Diabetes"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Because plasma volume increases more than red blood cell mass, the hemoglobin concentration drops, resulting in physiological anemia (dilutional).",
+   "topic": "HOSA Nutrition: Maternal Nutrition",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json",
+    "title": "HOSA Nutrition — Nutrition Through the Life Span",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionThroughtheLifeSpan.json:28",
+    "original_correct_text": "Physiological Anemia of Pregnancy",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

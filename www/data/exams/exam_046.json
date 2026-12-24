@@ -1,0 +1,417 @@
+{
+ "id": "exam_046",
+ "title": "Saunders Practice Set 46",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0890_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing the patency of a client’s left arm arteriovenous fistula prior to initiating hemodialysis. Which finding indicates that the fistula is patent?",
+   "options": [
+    "Palpation of a thrill over the fistula",
+    "Presence of a radial pulse in the left wrist",
+    "Visualization of enlarged blood vessels at the fistula site",
+    "Capillary refill less than 3 seconds in the nail beds of the fingers on the left hand"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The nurse assesses the patency of the fistula by palpating for the presence of a thrill or auscultating for a bruit. The presence of a thrill and bruit indicates patency of the fistula. Enlarged visible blood vessels at the fistula site are a normal observation but are not indicative of fistula patency. Although the presence of a radial pulse in the left wrist and capillary refill of less than 3 seconds in the nail beds of the fingers on the left hand indicate adequate circulation to the hand, they do not assess fistula patency.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0103_q03",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A nursing graduate is attending an agency orientation regarding the nursing model of practice implemented in the health care facility. The nurse is told that the nursing model is a team nursing approach. The nurse determines that which scenario is characteristic of the team-based model of nursing practice?",
+   "options": [
+    "Each staff member is assigned a specific task for a group of clients.",
+    "A staff member is assigned to determine the client’s needs at home and begin discharge planning.",
+    "A single registered nurse (RN) is responsible for providing care to a group of six clients with the aid of an assistive personnel (AP).",
+    "An RN leads two licensed practical nurses (LPNs) and three APs in providing care to a group of 12 clients."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In team nursing, nursing personnel are led by a registered nurse leader in providing care to a group of clients. Option 1 identifies functional nursing. Option 2 identifies a component of case management. Option 3 identifies primary nursing (relationship-based practice).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.7"
+  },
+  {
+   "id": "saunders_p0492_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse admits a child to the hospital with a diagnosis of pyloric stenosis. On assessment, which data would the nurse expect to obtain when asking the parent about the child’s symptoms?",
+   "options": [
+    "Watery diarrhea",
+    "Projectile vomiting",
+    "Increased urine output",
+    "Vomiting large amounts of bile"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In pyloric stenosis, hypertrophy of the circular muscles of the pylorus causes narrowing of the pyloric canal between the stomach and the duodenum. Clinical manifestations of pyloric stenosis include projectile vomiting, irritability, hunger and crying, constipation, and signs of dehydration, including a decrease in urine output.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0531_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse provides home care instructions to the parents of a child with heart failure regarding the procedure for administration of digoxin. Which statement made by the parent indicates the need for further instruction?",
+   "options": [
+    "“I will not mix the medication with food.”",
+    "“If more than one dose is missed, I will call the pediatrician.”",
+    "“I will take my child’s pulse before administering the medication.”",
+    "“If my child vomits after medication administration, I will repeat the dose.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Digoxin is a cardiac glycoside. The parents need to be instructed that if the child vomits after digoxin is administered, they are not to repeat the dose. Options 1, 2, and 3 are accurate instructions regarding the administration of this medication. In addition, the parents need to be instructed that if a dose is missed and the missed dose is not identified until 4 hours later, the dose would not be administered.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0203_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The community health nurse is providing a teaching session about anthrax to members of the community and asks the participants about the methods of transmission. Which answers by the participants would indicate that teaching was effective? Select all that apply.",
+   "options": [
+    "Bites from ticks or deer flies",
+    "Inhalation of bacterial spores",
+    "Through a cut or abrasion in the skin",
+    "Direct contact with an infected individual",
+    "Sexual contact with an infected individual",
+    "Ingestion of contaminated undercooked meat"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    5
+   ],
+   "rationale": "Anthrax is caused by Bacillus anthracis and can be contracted through the digestive system or abrasions in the skin, or inhaled through the lungs. It cannot be spread from person to person, and it is not contracted via bites from ticks or deer flies.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0357_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse implements a teaching plan for a pregnant client who is newly diagnosed with gestational diabetes mellitus. Which statement made by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to stay on the diabetic diet.”",
+    "“I need to perform glucose monitoring at home.”",
+    "“I need to avoid exercise because of the negative effects on insulin production.”",
+    "“I need to be aware of any infections and report signs of infection immediately to my obstetrician.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Exercise is safe for a client with gestational diabetes mellitus and is helpful in lowering the blood glucose level. Dietary modifications are the mainstay of treatment, and the client is placed on a standard diabetic diet. Many clients are taught to perform blood glucose monitoring. If the client is not performing the blood glucose monitoring at home, it is performed at the clinic or obstetrician’s office. Signs of infection need to be reported to the obstetrician.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 357,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0596_q07",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "When assessing a lesion diagnosed as basal cell carcinoma, the nurse most likely expects to note which findings? Select all that apply.",
+   "options": [
+    "An irregularly shaped lesion",
+    "A small papule with a dry, rough scale",
+    "A firm, nodular lesion topped with crust",
+    "A pearly papule with a central crater and a waxy border",
+    "Location in the bald spot atop the head that is exposed to outdoor sunlight"
+   ],
+   "correct_indices": [
+    3,
+    4
+   ],
+   "rationale": "Basal cell carcinoma appears as a pearly papule with a central crater and rolled waxy border. Exposure to ultraviolet sunlight is a major risk factor. A melanoma is an irregularly shaped pigmented papule or plaque with a red-, white-, or blue-toned color. Actinic keratosis, a premalignant lesion, appears as a small macule or papule with a dry, rough, adherent yellow or brown scale. Squamous cell carcinoma is a firm, nodular lesion topped with a crust or a central area of ulceration.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1102_q14",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client is admitted to the mental health unit after an attempted suicide by hanging. The nurse can best ensure client safety by which action?",
+   "options": [
+    "Requesting that a peer remain with the client at all times.",
+    "Removing the client’s clothing and placing the client in a hospital gown.",
+    "Assigning to the client a staff member who will remain with the client at all times.",
+    "Admitting the client to a seclusion room where all potentially dangerous articles are removed."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Hanging is a serious suicide attempt. The plan of care must reflect action that ensures the client’s safety. Constant observation status (one-to-one) with a staff member is the best choice. Placing the client in a hospital gown or requesting that a peer remain with the client would not ensure a safe environment. Seclusion would not be the initial intervention, and the least restrictive measure would be used.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p0606_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Silver sulfadiazine is prescribed for a client with a burn injury. Which laboratory finding requires the need for follow-up by the nurse?",
+   "options": [
+    "Glucose level of 99 mg/dL (5.65 mmol/L)",
+    "Platelet level of 300,000 mm3 (300 × 109/L)",
+    "Magnesium level of 1.5 mEq/L (0.75 mmol/L)",
+    "White blood cell count of 3000 mm3 (3.0 × 109/L)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Silver sulfadiazine is used for the treatment of burn injuries. Adverse effects of this medication include rash and itching, blue-green or gray skin discoloration, leukopenia, and interstitial nephritis. The nurse would monitor a complete blood count, particularly the white blood cells, frequently for the client taking this medication. If leukopenia develops, the primary health care provider is notified and the medication is usually discontinued. The white blood cell count noted in option 4 is indicative of leukopenia. The other laboratory values are not specific to this medication and are also within normal limits.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0103_q06",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse manager has implemented a change in the method of the nursing delivery system from functional to team nursing. An assistive personnel (AP) is resistant to the change and is not taking an active part in facilitating the process of change. Which is the best approach in dealing with the AP?",
+   "options": [
+    "Ignore the resistance.",
+    "Exert coercion on the AP.",
+    "Provide a positive reward system for the AP.",
+    "Confront the AP to encourage verbalization of feelings regarding the change."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Confrontation is an important strategy to meet resistance head-on. Face-to-face meetings to confront the issue at hand will allow verbalization of feelings, identification of problems and issues, and development of strategies to solve the problem. Option 1 will not address the problem. Option 2 may produce additional resistance. Option 3 may provide a temporary solution to the resistance but will not address the concern specifically.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "1.7"
+  },
+  {
+   "id": "saunders_p0374_q02",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse in the labor room is caring for a client in the active stage of the first phase of labor. The nurse is assessing the fetal patterns and notes a late deceleration on the monitor strip. What is the most appropriate nursing action?",
+   "options": [
+    "Administer oxygen via face mask.",
+    "Place the client in a supine position.",
+    "Increase the rate of the oxytocin intravenous infusion.",
+    "Document the findings and continue to monitor the fetal patterns."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Late decelerations are due to uteroplacental insufficiency and occur because of decreased blood flow and oxygen to the fetus during the uterine contractions. Hypoxemia results; oxygen at 8 to 10 L/minute via face mask is necessary. The supine position is avoided because it decreases uterine blood flow to the fetus. The client needs to be turned onto the side to displace pressure of the gravid uterus on the inferior vena cava. An intravenous oxytocin infusion is discontinued when a late deceleration is noted. The oxytocin would cause further hypoxemia because of increased uteroplacental insufficiency resulting from stimulation of contractions by this medication. Although the nurse would document the occurrence, option 4 would delay necessary treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 374,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0069_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is caring for a client in the emergency department who presents with a complaint of fatigue and shortness of breath. Which physical assessment finding, if noted by the nurse, warrants a need for follow-up?",
+   "options": [
+    "Reddened sclera of the eyes",
+    "Dry flaking noted on the scalp",
+    "A reddish-purple mark on the neck",
+    "A scaly rash noted on the elbows and knees"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client in this question must be screened for abuse. Battered persons experience bruises, particularly around the eyes, red or purple marks on the neck, sprained or broken wrists, chronic fatigue, shortness of breath, muscle tension, involuntary shaking, changes in eating and sleeping, sexual dysfunction, and fertility issues. Mental health problems can also arise, including post-traumatic stress disorder, nightmares, anxiety, uncontrollable thoughts, depression, low self-esteem, and alcohol and drug abuse. Reddened sclera, a dry rash on the elbows, and flaking of the scalp do not pose an indication of abuse.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0400_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The postpartum nurse is assessing a client who delivered a healthy infant by cesarean section for signs and symptoms of superficial venous thrombosis . Which sign would the nurse note if superficial venous thrombosis were present?",
+   "options": [
+    "Paleness of the calf area",
+    "Coolness of the calf area",
+    "Enlarged, hardened veins",
+    "Palpable dorsalis pedis pulses"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Thrombosis of superficial veins usually is accompanied by signs and symptoms of inflammation, including swelling, redness, tenderness, and warmth of the involved extremity. It also may be possible to palpate the enlarged, hard vein. Clients sometimes experience pain when they walk. Palpable dorsalis pedis pulses are a normal finding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0137_q05",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with diabetic ketoacidosis and documents that the client is experiencing Kussmaul’s respirations. Which patterns did the nurse observe? Select all that apply.",
+   "options": [
+    "Respirations that are shallow",
+    "Respirations that are increased in rate",
+    "Respirations that are abnormally slow",
+    "Respirations that are abnormally deep",
+    "Respirations that cease for several seconds"
+   ],
+   "correct_indices": [
+    1,
+    3
+   ],
+   "rationale": "Kussmaul’s respirations are abnormally deep and increased in rate. These occur as a result of the compensatory action by the lungs. In bradypnea, respirations are regular but abnormally slow. Apnea is described as respirations that cease for several seconds.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0561_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A child who has undergone spinal fusion for scoliosis complains of abdominal discomfort and begins to have episodes of vomiting. On further assessment, the nurse notes abdominal distention. On the basis of these findings, the nurse would take which action?",
+   "options": [
+    "Administer an antiemetic.",
+    "Increase the intravenous fluids.",
+    "Place the child in a left lateral position.",
+    "Notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Scoliosis is a three-dimensional spinal deformity that usually involves lateral curvature, spinal rotation resulting in rib asymmetry, and hypokyphosis of the thorax. A complication after surgical treatment of scoliosis is superior mesenteric artery syndrome. This disorder is caused by mechanical changes in the position of the child’s abdominal contents, resulting from lengthening of the child’s body. The disorder results in a syndrome of emesis and abdominal distention similar to that which occurs with intestinal obstruction or paralytic ileus. Postoperative vomiting in children with body casts or children who have undergone spinal fusion warrants attention because of the possibility of superior mesenteric artery syndrome. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 561,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  }
+ ]
+}

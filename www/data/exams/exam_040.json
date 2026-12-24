@@ -1,0 +1,415 @@
+{
+ "id": "exam_040",
+ "title": "Saunders Practice Set 40",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0246_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse in a long-term care facility is observing a nursing student provide foot care to a client with diabetes mellitus. Which action by the nursing student would indicate a need for further teaching?",
+   "options": [
+    "The nursing student tells the client to avoid soaking the feet.",
+    "The nursing student dries the feet thoroughly, including in between the toes.",
+    "The nursing student advises the client to consult the physician or a podiatrist regarding nail trimming.",
+    "The nursing student applies lotion to the dorsal and plantar surfaces of the feet and in between the toes."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients with diabetes mellitus are at an increased risk for impaired skin integrity related to peripheral neuropathy or vascular insufficiency. The feet are at an increased risk for the development of wounds and some clients may be unable to thoroughly inspect the feet regularly due to impaired mobility or other impairments. Meticulous foot care is necessary to prevent complications. The client’s feet would not be soaked to prevent maceration, or skin softening, as this increases the risk of infection. Regarding nail trimming, a podiatrist or a physician’s order may be necessary to trim the nails, as a client with diabetes mellitus is at increased risk for infection if the skin were to be accidentally cut. The feet need to be dried thoroughly, with special attention given to the areas between the toes, as skin breakdown or ulcers can go undetected in this area. Lotion needs to be applied to the dorsal and plantar surfaces of the foot. However, it would not be applied between the toes as this area needs to be kept dry. Therefore, option 4 is the action by the nursing student that requires a need for further teaching.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 246,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1102_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A depressed client on an inpatient unit says to the nurse, “My family would be better off without me.” Which is the nurse’s best response?",
+   "options": [
+    "“Have you talked to your family about this?”",
+    "“Everyone feels this way when they are depressed.”",
+    "“You will feel better once your medication begins to work.”",
+    "“You sound very upset. Are you thinking of hurting yourself?”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients who are depressed may be at risk for suicide. It is critical for the nurse to assess suicidal ideation and plan. The nurse would ask the client directly whether a plan for self-harm exists. Options 1, 2, and 3 do not deal directly with the client’s feelings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p1119_q10",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client who has been taking buspirone for 1 month returns to the clinic for a follow-up assessment. The nurse determines that the medication is effective if the absence of which manifestation has occurred?",
+   "options": [
+    "Paranoid thought process",
+    "Rapid heartbeat or anxiety",
+    "Alcohol withdrawal symptoms",
+    "Thought broadcasting or delusions"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Buspirone is not recommended for the treatment of paranoid thought disorders, drug or alcohol withdrawal, or schizophrenia. Buspirone most often is indicated for the treatment of anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1119,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p1073_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting a group therapy session. During the session, a client diagnosed with mania consistently disrupts the group’s interactions. Which intervention would the nurse initially implement?",
+   "options": [
+    "Setting limits on the client’s behavior",
+    "Asking the client to leave the group session",
+    "Asking another nurse to escort the client out of the group session",
+    "Telling the client that they will not be able to attend any future group sessions"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Manic clients may be talkative and can dominate group meetings or therapy sessions by their excessive talking. If this occurs, the nurse initially would set limits on the client’s behavior. Initially, asking the client to leave the session or asking another person to escort the client out of the session is inappropriate. This may agitate the client and escalate the client’s behavior further. Barring the client from group sessions is also an inappropriate action because it violates the client’s right to receive treatment and is a threatening action.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0336_q02",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A pregnant client in the first trimester calls the nurse at a health care clinic and reports noticing a thin, colorless vaginal drainage. The nurse would make which statement to the client?",
+   "options": [
+    "“Come to the clinic immediately.”",
+    "“The vaginal discharge may be bothersome, but is a normal occurrence.”",
+    "“Report to the emergency department at the maternity center immediately.”",
+    "“Use tampons if the discharge is bothersome, but be sure to change the tampons every 2 hours.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Leukorrhea begins during the first trimester. Many clients notice a thin, colorless, or yellow vaginal discharge throughout pregnancy. Some clients become distressed about this condition, but it does not require that the client report to the health care clinic or emergency department immediately. If vaginal discharge is profuse, the client may use panty liners, but should not wear tampons because of the risk of infection. If the client uses panty liners, the client needs to change them frequently.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0540_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for an infant with a diagnosis of bladder exstrophy. To protect the exposed bladder tissue, the nurse would plan which intervention?",
+   "options": [
+    "Cover the bladder with petroleum jelly gauze.",
+    "Cover the bladder with a nonadhering plastic wrap.",
+    "Apply sterile distilled water dressings over the bladder mucosa.",
+    "Keep the bladder tissue dry by covering it with dry sterile gauze."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In bladder exstrophy, the bladder is exposed and external to the body. In this disorder, one must take care to protect the exposed bladder tissue from drying, while allowing the drainage of urine. This is accomplished best by covering the bladder with a nonadhering plastic wrap. The use of petroleum jelly gauze needs to be avoided, because this type of dressing can dry out, adhere to the mucosa, and damage the delicate tissue when removed. Dry sterile dressings and dressings soaked in solutions (that can dry out) also damage the mucosa when removed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0891_q13",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing a client’s record and notes that the primary health care provider has documented that the client has chronic kidney disease. On review of the laboratory results, the nurse most likely would expect to note which finding?",
+   "options": [
+    "Elevated creatinine level",
+    "Decreased hemoglobin level",
+    "Decreased red blood cell count",
+    "Increased number of white blood cells in the urine"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The creatinine level is the most specific laboratory test to determine renal function. The creatinine level increases when at least 50% of renal function is lost. A decreased hemoglobin level and red blood cell count are associated with anemia or blood loss and not specifically with decreased renal function. Increased white blood cells in the urine are noted with urinary tract infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0166_q02",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is planning to teach a client with malabsorption syndrome about the necessity of following a low-fat diet. The nurse develops a list of high-fat foods to avoid and would include which food items on the list? Select all that apply.",
+   "options": [
+    "Oranges",
+    "Broccoli",
+    "Margarine",
+    "Cream cheese",
+    "Luncheon meats",
+    "Broiled haddock"
+   ],
+   "correct_indices": [
+    2,
+    3,
+    4
+   ],
+   "rationale": "Fruits and vegetables tend to be lower in fat because they do not come from animal sources. Broiled haddock is also naturally lower in fat. Margarine, cream cheese, and luncheon meats are high-fat foods.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 166,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0774_q13",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse provides discharge instructions to a client with pulmonary sarcoidosis. The nurse concludes that the client understands the information if the client indicates to report which early sign of exacerbation?",
+   "options": [
+    "Fever",
+    "Fatigue",
+    "Weight loss",
+    "Shortness of breath"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Dry cough and dyspnea are typical early manifestations of pulmonary sarcoidosis. Later manifestations include night sweats, fever, weight loss, and skin nodules.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0320_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A couple comes to the family planning clinic and asks about sterilization procedures. Which question by the nurse would determine whether this method of family planning would be most appropriate?",
+   "options": [
+    "“Have you ever had surgery?”",
+    "“Do you plan to have any other children?”",
+    "“Do either of you have diabetes mellitus?”",
+    "“Do either of you have problems with high blood pressure?”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Sterilization is a method of contraception for couples who have completed their families. It should be considered a permanent end to fertility, because reversal surgery is not always successful. The nurse would ask the couple about their plans for having children in the future. Options 1, 3, and 4 are unrelated to this procedure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.7"
+  },
+  {
+   "id": "saunders_p0263_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with Crohn’s disease has just had surgery to create an ileostomy. The nurse assesses the client in the postoperative period for which most frequent complication of this type of surgery?",
+   "options": [
+    "Folate deficiency",
+    "Malabsorption of fat",
+    "Intestinal obstruction",
+    "Fluid and electrolyte imbalance"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A frequent complication that occurs following ileostomy is fluid and electrolyte imbalance. The client requires constant monitoring of intake and output so that measures can be implemented to prevent this from occurring. Losses require replacement by intravenous infusion until the client can tolerate a diet orally. Intestinal obstruction is a less frequent complication. Fat malabsorption and folate deficiency are complications that could occur later in the postoperative period.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 263,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0125_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "On review of the clients’ medical records, the nurse determines that which client is at risk for fluid volume excess?",
+   "options": [
+    "The client taking diuretics who has tenting of the skin",
+    "The client with an ileostomy from a recent abdominal surgery",
+    "The client who requires intermittent gastrointestinal suctioning",
+    "The client with kidney disease that developed as a complication of diabetes mellitus"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A fluid volume excess is also known as overhydration or fluid overload and occurs when fluid intake or fluid retention exceeds the fluid needs of the body. The causes of fluid volume excess include decreased kidney function, heart failure, use of hypotonic fluids to replace isotonic fluid losses, excessive irrigation of wounds and body cavities, and excessive ingestion of sodium. Kidney disease is a complication of diabetes mellitus and as a result of the kidney disease, the elimination of fluid is affected and the client retains fluid. The client taking diuretics, the client with an ileostomy, and the client who requires gastrointestinal suctioning are at risk for fluid volume deficit.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0643_q15",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is teaching a client about the risk factors associated with colorectal cancer. The nurse determines that further teaching is necessary related to colorectal cancer if the client identifies which item as an associated risk factor?",
+   "options": [
+    "Age younger than 50 years",
+    "History of colorectal polyps",
+    "Family history of colorectal cancer",
+    "Chronic inflammatory bowel disease"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Colorectal cancer risk factors include age older than 50 years, a family history of the disease, colorectal polyps, and chronic inflammatory bowel disease.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0231_q04",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client with a gastric ulcer is scheduled for surgery. The client cannot sign the operative consent form because of sedation from opioid analgesics that have been administered. The nurse would take which most appropriate action in the care of this client?",
+   "options": [
+    "Obtain a court order for the surgery.",
+    "Have the charge nurse sign the informed consent immediately.",
+    "Send the client to surgery without the consent form being signed.",
+    "Obtain a telephone consent from a family member, following agency policy."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Every effort would be made to obtain permission from a responsible family member to perform surgery if the client is unable to sign the consent form. A telephone consent must be witnessed by two persons who hear the family member’s oral consent. The two witnesses then sign the consent with the name of the family member, noting that an oral consent was obtained. Consent is not informed if it is obtained from a client who is confused, unconscious, mentally incompetent, or under the influence of sedatives. In an emergency, a client may be unable to sign and family members may be unavailable. In this situation, a surgeon is permitted legally to perform surgery without consent, but the data in the question do not indicate an emergency. Options 1, 2, and 3 are inappropriate in this situation. Also, agency policies regarding informed consent would always be followed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "saunders_p1074_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse observes that a client is pacing, agitated, and presenting aggressive gestures. The client’s speech pattern is rapid, and affect is belligerent. Based on these observations, which is the nurse’s immediate priority of care?",
+   "options": [
+    "Provide safety for the client and other clients on the unit.",
+    "Provide the clients on the unit with a sense of comfort and safety.",
+    "Assist the staff in caring for the client in a controlled environment.",
+    "Offer the client a less stimulating area in which to calm down and gain control."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Safety of the client and other clients is the immediate priority. The correct option is the only one that addresses the safety needs of the client as well as those of the other clients.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.16"
+  }
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "id": "exam_136",
+ "title": "Study PDF Practice Set 14",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0287_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Herpes zoster assessment",
+   "stem": "A client has a linear, fluid-filled, unilateral rash in a dermatomal pattern with pain and itching. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Obtain laboratory evidence of kidney dysfunction",
+    "Assume the rash is caused by psoriasis",
+    "Apply a topical cortisone preparation",
+    "Ask whether the client had chickenpox",
+    "Cover the affected area"
+   ],
+   "rationale": "A chickenpox history helps assess prior varicella exposure, and covering shingles lesions reduces spread. Topical cortisone is supported for poison ivy, not this rash source. Psoriasis and kidney dysfunction are unrelated findings in this scenario.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 288
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:31"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3,
+    4
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0171_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "pulmonary edema medications",
+   "stem": "A client with acute decompensated heart failure and pulmonary edema remains hypotensive despite diuretics and vasodilators. Which medication class may be considered next?",
+   "options": [
+    "Anticoagulants",
+    "Beta blockers",
+    "Antiplatelet agents",
+    "Positive inotropes"
+   ],
+   "rationale": "Positive inotropes improve contractility and are recommended when other medications have failed or hypotension is present. Beta blockers, anticoagulants, and antiplatelet agents are not indicated as the next step for this scenario based on the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 174
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "studypdf_guide_0806_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Tumor lysis syndrome electrolyte imbalances",
+   "stem": "A client develops tumor lysis syndrome after chemotherapy. Which findings should the nurse expect? Select all that apply.",
+   "options": [
+    "Hyperphosphatemia",
+    "Hyperuricemia",
+    "Hypocalcemia",
+    "Hypoglycemia",
+    "Hyperkalemia"
+   ],
+   "rationale": "Massive cell lysis releases potassium and phosphorus, causing hyperkalemia and hyperphosphatemia. Released phosphorus binds calcium, lowering serum calcium and causing hypocalcemia. Catabolism of nucleic acids produces uric acid, resulting in severe hyperuricemia. Hypoglycemia is not a typical feature of tumor lysis syndrome.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 809
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0816_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Vancomycin toxicity",
+   "stem": "A client receiving vancomycin has a trough level above the normal range and elevated creatinine and BUN values. What should the nurse do?",
+   "options": [
+    "Instruct the client to remain for thirty minutes",
+    "Continue the infusion at the current rate",
+    "Report the findings to the health care provider",
+    "Administer IM epinephrine immediately"
+   ],
+   "rationale": "A vancomycin trough level above the normal range and/or elevated creatinine and BUN values may indicate nephrotoxicity and should be reported to the health care provider. Continuing the infusion could worsen kidney injury. IM epinephrine is for anaphylaxis, not nephrotoxicity. Remaining for thirty minutes applies to allergy immunotherapy injections.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 817
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0429_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "ileal conduit stoma assessment",
+   "stem": "A nurse assesses a client's ileal conduit stoma. Which finding requires immediate notification of the health care provider?",
+   "options": [
+    "Stoma is pink to brick-red and moist",
+    "Client reports mild pouching system odor",
+    "Small amount of clear mucus around the stoma",
+    "Stoma is dusky or blue"
+   ],
+   "rationale": "A dusky or blue stoma indicates impaired perfusion and is a medical emergency requiring immediate health care provider notification. A pink to brick-red moist stoma is healthy. Small amounts of clear mucus and mild odor are expected findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 432
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0478_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Tet spell",
+   "stem": "A ten-month-old infant with tetralogy of Fallot begins to cry and suddenly becomes cyanotic and dyspneic. Which action should the nurse take first?",
+   "options": [
+    "Administer morphine intravenously.",
+    "Provide a large feeding to reduce hunger.",
+    "Place the infant in a knee-chest position.",
+    "Apply a pacifier to soothe the infant."
+   ],
+   "rationale": "Placing the infant in a knee-chest position increases systemic vascular resistance and improves pulmonary blood flow, which relieves dyspnea and cyanosis during an acute tet spell. Morphine is considered only if dyspnea is not relieved by positioning. A pacifier is a home intervention to reduce incidence, not an acute treatment. A large feeding may increase sucking fatigue and frustration.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 478
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:19"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0755_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Phenytoin",
+   "stem": "A client taking phenytoin develops a painful purple rash. What is the priority nursing action?",
+   "options": [
+    "Continue the medication and apply topical cream to the rash.",
+    "Discontinue the medication and notify the health care provider immediately.",
+    "Administer an extra dose of phenytoin to prevent seizure breakthrough.",
+    "Tell the client the rash is an expected side effect that will resolve."
+   ],
+   "rationale": "A rash may indicate Stevens-Johnson syndrome, a life-threatening reaction requiring immediate discontinuation and provider notification. Continuing the medication risks rapid progression and organ failure. Extra doses are inappropriate. The rash is not an expected benign side effect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 757
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0471_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "PEEP",
+   "stem": "A client receiving mechanical ventilation with high PEEP develops sudden respiratory distress and decreased breath sounds on one side. Which complication is most likely?",
+   "options": [
+    "Pneumothorax",
+    "Atelectasis",
+    "Pulmonary embolism",
+    "Pleural effusion"
+   ],
+   "rationale": "High PEEP can rupture alveoli and allow air into the pleural space, causing pneumothorax. Pleural effusion is fluid accumulation, atelectasis is alveolar collapse, and pulmonary embolism is a vascular obstruction, none of which are directly described by this PEEP-related mechanism.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 472
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0914_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "SBAR components",
+   "stem": "A nurse is using SBAR to report a change in client status to the health care provider. Which part of SBAR includes a request for a prescription or action?",
+   "options": [
+    "Background",
+    "Recommendation",
+    "Assessment",
+    "Situation"
+   ],
+   "rationale": "The recommendation component of SBAR includes the request for a prescription or action from the health care provider. Situation describes what prompted the communication, background includes pertinent history and vital signs, and assessment is the nurse's evaluation of the situation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 916
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:32"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.9"
+  },
+  {
+   "id": "studypdf_guide_0008_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Abdominal wound dehiscence",
+   "stem": "A client who had abdominal surgery is about to cough. Which action should the nurse encourage to support the incision?",
+   "options": [
+    "Remove all support devices during movement",
+    "Restrict oral fluids until coughing stops",
+    "Apply an abdominal binder or hold a pillow against the wound",
+    "Massage the incision area firmly"
+   ],
+   "rationale": "An abdominal binder and splinting provide support and reduce mechanical stress during coughing. Massage is not an appropriate wound intervention, and removing support may increase strain.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 8
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "studypdf_guide_0283_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Bloodborne infection prevention",
+   "stem": "A nurse is teaching a client about preventing bloodborne disease transmission. Which client statement indicates understanding?",
+   "options": [
+    "Sharing needles is acceptable if the person is healthy.",
+    "Personal hygiene devices do not spread infections.",
+    "It is safe to share a razor with a family member if it looks clean.",
+    "I should not share my toothbrush with anyone."
+   ],
+   "rationale": "Sharing personal hygiene devices that may have been exposed to blood increases HIV transmission risk and should be avoided. The other statements encourage unsafe sharing or deny the risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 283
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:02"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_1011_q3",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Neonate fever priority",
+   "stem": "Which client should the nurse assess first?",
+   "options": [
+    "A seven-day-old infant with fever",
+    "An adult with acute abdominal pain",
+    "A school-age child with hematuria and fever",
+    "An adult with a superficial laceration"
+   ],
+   "rationale": "The seven-day-old infant has a limited immune response and high bacteremia risk. A superficial laceration is relatively minor, and the other findings can require evaluation but do not present the same immediate infant infection risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1013
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:06"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0224_q3",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "analyze_cues",
+   "topic": "Benefits of a fiber-rich diet",
+   "stem": "A nurse teaches a client about the benefits of a fiber-rich diet. Select all that apply.",
+   "options": [
+    "Increases stool bulk and softens stool.",
+    "Raises serum cholesterol levels.",
+    "Decreases the risk of colorectal cancer.",
+    "Causes rapid weight gain.",
+    "Prevents constipation."
+   ],
+   "rationale": "Fiber absorbs water, increases stool bulk, softens stool, prevents constipation, and lowers colorectal cancer risk. It does not raise serum cholesterol or cause rapid weight gain.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 226
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0183_q1",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Hypothyroidism manifestations",
+   "stem": "A client has primary hypothyroidism. Which findings should the nurse expect? Select all that apply.",
+   "options": [
+    "Bradycardia",
+    "Heat intolerance",
+    "Tachycardia",
+    "Cold intolerance",
+    "Constipation",
+    "Exophthalmos"
+   ],
+   "rationale": "Primary hypothyroidism produces a low metabolic state, including bradycardia, cold intolerance, and constipation. Tachycardia and heat intolerance fit hyperthyroidism, while exophthalmos is associated with thyroid eye changes rather than hypothyroidism.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 188
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:18"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_book_0066_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Veteran suicide risk",
+   "stem": "A veteran reports feeling hopeless and describes difficulty managing mental health symptoms. What should the nurse prioritize?",
+   "options": [
+    "Ignore substance use concerns.",
+    "Identify and treat mental health problems.",
+    "Focus only on housing paperwork.",
+    "Assume symptoms are unrelated to suicide risk."
+   ],
+   "rationale": "Identifying and treating mental health problems assists in mitigating suicide risk among veterans. The distractors ignore or delay the mental health action that is linked to harm prevention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 67
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.5"
+  }
+ ]
+}

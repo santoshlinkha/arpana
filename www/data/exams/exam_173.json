@@ -1,0 +1,471 @@
+{
+ "id": "exam_173",
+ "title": "Study PDF Practice Set 51",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0278_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Tuberculosis skin test interpretation",
+   "stem": "A client returns 72 hours after an intradermal purified protein derivative test. The nurse notes redness without a raised firm area at the injection site. How should the nurse interpret this finding?",
+   "options": [
+    "Positive tuberculosis infection",
+    "Negative tuberculosis skin test reaction",
+    "Requires immediate airborne isolation",
+    "Confirms active tuberculosis disease"
+   ],
+   "rationale": "A positive tuberculin skin test is based on induration, which is a raised firm area, not redness alone. Redness without induration is not read as a positive reaction. A positive result indicates exposure and immune response but does not confirm active disease or require isolation without further evaluation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 278
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0131_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Indwelling catheter removal",
+   "stem": "A nurse is removing an indwelling urinary catheter and meets resistance during the procedure. What is the appropriate action?",
+   "options": [
+    "Apply gentle traction to advance the catheter",
+    "Stop the procedure and consult the urologist",
+    "Administer a sedative to the client",
+    "Deflate the balloon more forcefully"
+   ],
+   "rationale": "The source instructs that if any resistance is met during catheter removal, the nurse should stop the removal procedure and consult with the urologist. Forcing removal can cause traumatic injury.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 131
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0772_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "ACE inhibitors",
+   "stem": "A client with heart failure is prescribed lisinopril. Which electrolyte imbalance should the nurse monitor for most closely?",
+   "options": [
+    "Hyperkalemia",
+    "Hypomagnesemia",
+    "Hypocalcemia",
+    "Hypernatremia"
+   ],
+   "rationale": "ACE inhibitors decrease aldosterone excretion, which reduces potassium excretion and can cause potassium to rise, especially with impaired renal function. The other options are not the primary electrolyte effect described for ACE inhibitors.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 772
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0022_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "NG tube flushing",
+   "stem": "The nurse is administering several crushable medications through an NG tube. How should the tube be flushed?",
+   "options": [
+    "Only after the final medication",
+    "Before and after each medication",
+    "Only before the first medication",
+    "No flushing is needed"
+   ],
+   "rationale": "The tube should be flushed with water before and after each drug administration. Flushing only once or not flushing does not follow the source instructions for keeping the tube clear and separating the medications.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 24
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0537_q2",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Pertussis vomiting",
+   "stem": "An infant with pertussis develops post-tussive vomiting. Which position should the nurse use to reduce aspiration risk?",
+   "options": [
+    "Right side with hips elevated",
+    "Sitting upright while unsupported",
+    "Supine with a flat bed",
+    "Left side"
+   ],
+   "rationale": "Positioning the client on the left side helps prevent aspiration after vomiting. The other positions do not provide the specified protective positioning.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 539
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "studypdf_guide_0748_q2",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Opioid withdrawal",
+   "stem": "A client who abruptly stopped using heroin is likely to exhibit which symptom of opioid withdrawal?",
+   "options": [
+    "Bradycardia",
+    "Pupillary constriction",
+    "Hypotension",
+    "Pupillary dilation"
+   ],
+   "rationale": "Opioid withdrawal symptoms include anxiety or restlessness, nausea or vomiting, pupillary dilation, and tachycardia due to increased sympathetic nervous system activity. Pupillary constriction, bradycardia, and hypotension are not consistent with opioid withdrawal.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 750
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "4.3"
+  },
+  {
+   "id": "studypdf_guide_0071_q4",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "sitting down safely",
+   "stem": "A client with right-sided weakness is preparing to sit in a chair. Which action should the nurse instruct the client to perform before sitting?",
+   "options": [
+    "Flex both legs before backing up",
+    "Use the injured hand to hold the armrest",
+    "Face the chair and sit down immediately",
+    "Back up until the unaffected leg touches the chair seat"
+   ],
+   "rationale": "Before sitting, the client should back up until the unaffected leg touches the chair seat. Sitting immediately, using the injured hand, or flexing both legs first are not the correct sequence.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 71
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "studypdf_guide_0294_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Wound evisceration",
+   "stem": "A client's abdominal wound eviscerates. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Place the client in high Fowler's position",
+    "Apply dry sterile dressings to the exposed organs",
+    "Cover the viscera with sterile dressings saturated in NS solution",
+    "Have someone notify the health care provider immediately",
+    "Instruct the client to cough to clear the lungs",
+    "Place the client in low Fowler's position no more than 20 degrees with knees slightly flexed"
+   ],
+   "rationale": "The nurse should cover the viscera with sterile dressings saturated in normal saline to prevent bacterial invasion and drying. Someone should notify the health care provider immediately and bring sterile supplies. The client should be placed in low Fowler's position no more than 20 degrees with knees slightly flexed to relieve pressure on the abdominal incision. High Fowler's position is not instructed. The client should be instructed not to cough or strain. Dry sterile dressings are not specified; dressings should be saturated in NS solution.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 296
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3,
+    5
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0042_q1",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physical Restraints",
+   "stem": "A confused client keeps trying to pull out an IV line. What should the nurse do before considering a physical restraint?",
+   "options": [
+    "Apply a wrist restraint immediately.",
+    "Restrict the client to the room with a locked door.",
+    "Request a chemical restraint prescription.",
+    "Try less restrictive methods such as concealing the IV site."
+   ],
+   "rationale": "Physical restraint is a last resort and less restrictive methods must be tried first. Concealing the IV site and tubing can help keep a confused client from pulling at the line. Immediate restraint, chemical restraint, and room restriction are not appropriate first steps.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 42
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:11"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "2.10"
+  },
+  {
+   "id": "studypdf_guide_0530_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Baby bottle tooth decay",
+   "stem": "A parent asks which snack is better for a toddler's dental health. Which recommendation should the nurse give?",
+   "options": [
+    "Milk bottle at bedtime",
+    "Sugary beverage as a pacifier",
+    "Whole fruit chopped in small pieces",
+    "Fruit juice between meals"
+   ],
+   "rationale": "Whole fruit has fiber and less concentrated sugar than juice, reducing caries risk. Juice, bedtime milk bottles, and sugary beverages promote tooth decay.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 530
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "3.7"
+  },
+  {
+   "id": "studypdf_guide_0554_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "scabies",
+   "stem": "A client reports intense itching that is worse at night after direct contact with an infested person. Which finding is most consistent with scabies?",
+   "options": [
+    "Rash limited to the scalp",
+    "Fever with joint pain",
+    "Painless blisters on the palms",
+    "Intense itching especially at night"
+   ],
+   "rationale": "Scabies causes intense itching, especially at night, due to the body's inflammatory response to the mite's eggs and feces. Painless blisters on the palms, a rash limited to the scalp, and fever with joint pain are not characteristic findings described for scabies.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 554
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:13"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0063_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Seizure safety",
+   "stem": "A client begins having a seizure. Which action should the nurse take?",
+   "options": [
+    "Place a hard object in the client's mouth",
+    "Restrain the client's movements",
+    "Leave the room to locate additional staff",
+    "Place the client in the left lateral position"
+   ],
+   "rationale": "The left lateral position is preferred to reduce aspiration risk. Objects in the mouth can cause injury, restraint can cause injury, and the nurse should remain with the client.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 69
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0002_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Interpreter communication",
+   "stem": "A nurse uses an interpreter to explain discharge steps. Which finding indicates the client understands?",
+   "options": [
+    "The client repeats the instructions in English.",
+    "The client watches the interpreter closely.",
+    "The client nods repeatedly.",
+    "The client smiles and remains silent."
+   ],
+   "rationale": "Having the client repeat back information provides direct feedback beyond a nod. Nodding or silence does not prove understanding, and watching the interpreter does not verify the client's comprehension.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 5
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:50:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "1.2"
+  },
+  {
+   "id": "studypdf_guide_0265_q0",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Protective isolation",
+   "stem": "A client with chemotherapy-induced neutropenia is admitted. Which action is most important to protect the client from organisms carried by people or objects?",
+   "options": [
+    "Place the client in a private room with HEPA filtration or positive pressure airflow.",
+    "Allow a healthcare provider with a mild cold to provide care if they wash their hands.",
+    "Encourage fresh fruit and raw vegetable snacks to improve nutrition.",
+    "Place the client in a semi-private room with a roommate who has a viral infection."
+   ],
+   "rationale": "Neutropenic clients lack resistance to organisms from people or objects and require protective isolation in a private room, often with HEPA filtration or positive pressure airflow. Raw fruits and vegetables should be avoided, and healthcare providers with colds should not care for the client.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 265
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:57"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0687_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Trisomy 18 communication",
+   "stem": "A nurse is caring for a newborn with trisomy 18 whose parents are awaiting information about interventions and prognosis. What is the nurse’s priority action?",
+   "options": [
+    "Request a collaborative meeting with health care providers and the palliative care team",
+    "Tell the parents that the newborn can be cured",
+    "Promise the parents that the newborn may go home",
+    "Notify the parents of the genetic test results directly"
+   ],
+   "rationale": "The nurse can request a collaborative meeting to help the health care providers and palliative care team explain the condition and discuss end-of-life decisions. The nurse should not deliver genetic test results, and trisomy 18 has no cure or reliable promise of discharge.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 687
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.6"
+  }
+ ]
+}

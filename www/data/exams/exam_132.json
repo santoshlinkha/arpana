@@ -1,0 +1,485 @@
+{
+ "id": "exam_132",
+ "title": "Study PDF Practice Set 10",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0372_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "status asthmaticus",
+   "stem": "A client with status asthmaticus continues to have severe airway obstruction and air trapping despite aggressive bronchodilator and corticosteroid therapy. What does this indicate?",
+   "options": [
+    "Resolved bronchospasm",
+    "Expected response to treatment",
+    "Impending respiratory failure",
+    "Mild asthma exacerbation"
+   ],
+   "rationale": "Persistent severe obstruction and hyperinflation despite aggressive therapy indicate impending respiratory failure. It is not an expected response, mild exacerbation, or resolved bronchospasm.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 377
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.7"
+  },
+  {
+   "id": "studypdf_guide_0816_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Isoniazid adverse effects",
+   "stem": "A client who is malnourished is prescribed isoniazid for tuberculosis. Which finding should the nurse recognize as a sign of peripheral neuropathy related to this medication?",
+   "options": [
+    "Decreased visual acuity and red-green color discrimination",
+    "Flushing, erythema, and pruritus",
+    "Ataxia and paresthesia",
+    "Elevated creatinine and blood urea nitrogen"
+   ],
+   "rationale": "Isoniazid interferes with vitamin B6 action, resulting in peripheral neuropathy that manifests as ataxia and paresthesia. Decreased visual acuity and red-green color discrimination are associated with ethambutol. Elevated creatinine and blood urea nitrogen indicate vancomycin nephrotoxicity. Flushing, erythema, and pruritus are signs of red man syndrome from rapid vancomycin infusion.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 816
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0191_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "myxedema coma",
+   "stem": "A client with myxedema coma has slow, shallow breathing and low oxygen saturation. What is the priority intervention?",
+   "options": [
+    "Obtain a serum thyroid panel to confirm hypothyroidism.",
+    "Start IV levothyroxine immediately.",
+    "Apply a warming blanket to treat hypothermia.",
+    "Provide respiratory support and prepare to assist with intubation."
+   ],
+   "rationale": "Respiratory failure in myxedema coma requires emergency airway support and preparation for intubation. Thyroid hormone replacement is given only after respiratory status is secured, and warming or labs are not the priority over breathing.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 192
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:41:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0110_q3",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Venipuncture site selection and complications",
+   "stem": "A nurse is preparing for venipuncture. Which statements about site selection and complications are correct? Select all that apply.",
+   "options": [
+    "Pulsating bright red blood indicates venous access.",
+    "The preferred site is the median cubital vein in the antecubital fossa.",
+    "Shooting pain down the arm may indicate nerve injury.",
+    "The ventral aspect of the wrist should be avoided due to nerve injury risk.",
+    "The tourniquet should remain applied for five minutes."
+   ],
+   "rationale": "The median cubital vein is the preferred site. The ventral wrist should be avoided because veins lie near nerves and arterial access risk is increased. Shooting pain may indicate nerve injury. Pulsating bright red blood indicates arterial access, not venous access, and the tourniquet should not be applied for longer than one minute.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 112
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0985_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "sickle cell crisis",
+   "stem": "A nurse is caring for a client with sickle cell disease. Which finding is a common indicator of sickle cell crisis?",
+   "options": [
+    "Bradypnea.",
+    "Severe, acute pain.",
+    "Hypoglycemia.",
+    "Bradycardia."
+   ],
+   "rationale": "Severe, acute pain is a common symptom of sickle cell crisis because impaired capillary blood flow causes tissue ischemia. Bradycardia, hypoglycemia, and bradypnea are not identified in the source as indicators of sickle cell crisis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 987
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0965_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "post-thyroidectomy hypocalcemia",
+   "stem": "Which assessment finding after a thyroidectomy indicates the highest priority complication?",
+   "options": [
+    "Low-grade temperature of ninety-nine degrees Fahrenheit",
+    "Incisional discomfort rated four out of ten",
+    "Mild hoarseness when speaking",
+    "Carpal spasm when a blood pressure cuff is inflated"
+   ],
+   "rationale": "Carpal spasm with blood pressure cuff inflation is Trousseau's sign and indicates hypocalcemia, which can cause tetany, laryngeal stridor, seizures, and cardiac dysrhythmias. Systemic symptoms take priority over local symptoms, so this finding requires immediate assessment. Incisional pain, mild hoarseness, and a low-grade temperature are less immediately life-threatening.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 966
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0486_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Postoperative chest tube drainage",
+   "stem": "A postoperative child weighing 4 kg has 50 mL of chest-tube drainage in 1 hour. What should the nurse do?",
+   "options": [
+    "Decrease the hourly assessment schedule",
+    "Clamp the chest tube",
+    "Report the output immediately",
+    "Document it as a normal finding"
+   ],
+   "rationale": "The source identifies 50 mL in 1 hour in this child as excessive and says immediate reporting is needed. Clamping or delaying assessment could hide worsening hemorrhage.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 488
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_guide_0236_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "inguinal hernia strangulation",
+   "stem": "A client reports symptoms after inguinal hernia repair. Which findings suggest intestinal strangulation? Select all that apply.",
+   "options": [
+    "Abdominal distension",
+    "Vomiting",
+    "Mild incisional itching",
+    "Nausea",
+    "Severe pain",
+    "Low-grade temperature"
+   ],
+   "rationale": "Abdominal distension, severe pain, nausea, and vomiting are strangulation symptoms and require emergency evaluation. Mild incisional itching and low-grade temperature are not listed as strangulation indicators.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 237
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_1011_q0",
+   "type": "ordered_response",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Priority assignment order",
+   "stem": "The nurse is beginning a shift and is assigned four clients. Arrange the clients in the order they should be checked. Options will be listed in the correct order.",
+   "options": [
+    "Client with atrial fibrillation prescribed warfarin",
+    "Client with a gastrointestinal bleed receiving a packed red blood cell transfusion",
+    "Client with chronic kidney disease scheduled for dialysis",
+    "Client with ulcerative colitis who has a temperature elevation and abdominal pain"
+   ],
+   "rationale": "The gastrointestinal bleed with transfusion risks fluid overload or acute reaction is first. The dialysis client needs preparation and baseline assessment second, the ulcerative colitis client is third, and the stable atrial fibrillation client is last.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1013
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:06"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "test_plan_topic": "1.10",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0765_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "tetracycline administration",
+   "stem": "The nurse is teaching a client about tetracycline. Which instruction promotes optimum absorption?",
+   "options": [
+    "Take immediately after meals.",
+    "Take with an antacid.",
+    "Take one hour before meals.",
+    "Take with a glass of milk."
+   ],
+   "rationale": "Tetracyclines should be taken one hour before or two hours after meals for optimum absorption. Milk, antacids, and food can bind the drug and reduce absorption.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 765
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0404_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Chest tube dislodgement",
+   "stem": "A hospitalized adult with a chest tube suddenly has the tube dislodged and the nurse hears air leaking from the insertion site. What should the nurse do immediately?",
+   "options": [
+    "Attempt to reinsert the chest tube immediately",
+    "Leave the site open and notify the HCP later",
+    "Apply a sterile occlusive three-sided dressing",
+    "Cover the site only with dry porous gauze"
+   ],
+   "rationale": "A sterile occlusive dressing taped on three sides seals the area while allowing trapped air to escape during exhalation. Dry gauze does not provide the needed seal, immediate reinsertion is not the stated first action, and delaying notification is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 404
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0970_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Visitor emergency",
+   "stem": "A nurse on a busy unit finds a visitor lying on the floor in the hallway. Several assigned clients also need attention. Which action should the nurse take first?",
+   "options": [
+    "Silence a continuously alarming IV pump.",
+    "Administer pain medication to a client with abdominal pain.",
+    "Notify the health care provider about a client’s changing condition.",
+    "Assess the visitor for responsiveness and need for life-saving measures."
+   ],
+   "rationale": "The visitor on hospital property must be assessed first because responsiveness and the need for respirations or compressions must be ruled out. Client needs such as pain medication, provider notification, and IV pump alarms can wait until this emergency is addressed.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 970
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0002_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Jehovah's Witness transfusion beliefs",
+   "stem": "A Jehovah's Witness client has blood loss. Which interventions should the nurse anticipate? Select all that apply.",
+   "options": [
+    "Administer recombinant human erythropoietin.",
+    "Administer a non-blood volume expander.",
+    "Administer whole blood.",
+    "Administer IV iron.",
+    "Give platelets and plasma.",
+    "Administer saline for volume support."
+   ],
+   "rationale": "Saline and non-blood volume expanders support circulation without blood products. Recombinant human erythropoietin and IV iron stimulate red blood cell production and are accepted by most Jehovah's Witnesses. Whole blood, platelets, and plasma are not accepted.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 6
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:50:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.2"
+  },
+  {
+   "id": "studypdf_guide_0894_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "memantine",
+   "stem": "A nurse is teaching a client about memantine for moderate to severe Alzheimer disease. Which action describes how memantine works?",
+   "options": [
+    "Increases acetylcholine availability",
+    "Blocks NMDA glutamate pathways",
+    "Serotonin reuptake inhibition",
+    "Dopamine receptor blockade"
+   ],
+   "rationale": "Memantine is an NMDA antagonist that binds to NMDA receptors and blocks NMDA glutamate pathways, protecting brain cells from excess glutamate. The other mechanisms are not described in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 894
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "studypdf_guide_1005_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "DVT ambulation",
+   "stem": "A client with deep venous thrombosis asks whether walking is safe. What should the nurse teach?",
+   "options": [
+    "Ambulation is safe only after anticoagulation has been stopped",
+    "Early ambulation can reduce edema and leg pain without increasing short-term pulmonary embolism risk",
+    "Walking should be avoided because it increases pulmonary embolism risk",
+    "Strict bed rest is required until the clot resolves"
+   ],
+   "rationale": "Early ambulation does not increase short-term pulmonary embolism risk and can reduce edema and leg pain. Bed rest is no longer required unless severe edema or leg pain is present.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1006
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  }
+ ]
+}

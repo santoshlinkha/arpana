@@ -1,0 +1,430 @@
+{
+ "id": "exam_100",
+ "title": "Saunders Practice Set 100",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0686_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is admitted to a hospital with a diagnosis of diabetic ketoacidosis (DKA). The initial blood glucose level is 950 mg/dL (52.9 mmol/L). A continuous intravenous (IV) infusion of short-acting insulin is initiated, along with IV rehydration with normal saline. The serum glucose level is now decreased to 240 mg/dL (13.3 mmol/L). The nurse would next prepare to administer which medication?",
+   "options": [
+    "An ampule of 50% dextrose",
+    "NPH insulin subcutaneously",
+    "IV fluids containing dextrose",
+    "Phenytoin for the prevention of seizures"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Emergency management of DKA focuses on correcting fluid and electrolyte imbalances and normalizing the serum glucose level. If the corrections occur too quickly, serious consequences, including hypoglycemia and cerebral edema, can occur. During management of DKA, when the blood glucose level falls to 250 to 300 mg/dL (13.9 to 16.7 mmol/L), the IV infusion rate is reduced and a dextrose solution is added to maintain a blood glucose level of about 250 mg/dL (13.9 mmol/L), or until the client recovers from ketosis. Fifty percent dextrose is used to treat hypoglycemia. NPH insulin is not used to treat DKA. Phenytoin is not a usual treatment measure for DKA.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0642_q03",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "When caring for a client with cervical cancer who has an internal radiation implant, the nurse would observe which principles? Select all that apply.",
+   "options": [
+    "Limiting the time with the client to 1 hour per shift.",
+    "Keeping pregnant persons out of the client’s room.",
+    "Placing the client in a private room with a private bath.",
+    "Wearing a lead shield when providing direct client care.",
+    "Removing the dosimeter film badge when entering the client’s room.",
+    "Allowing individuals younger than 16 years old in the room as long as they are 6 feet away from the client."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "The time that the nurse spends in the room of a client with an internal radiation implant is 30 minutes per shift. The client must be placed in a private room with a private bath. Lead shielding can be used to reduce the transmission of radiation. The dosimeter film badge must be worn when in the client’s room. Children younger than 16 years of age and pregnant individuals are not allowed in the client’s room.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "saunders_p0391_q05",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is providing postpartum instructions to a client who will be breast-feeding/chest-feeding the newborn. The nurse determines that the client has understood the instructions if the client makes which statements? Select all that apply.",
+   "options": [
+    "“I need to wear a bra that provides support.”",
+    "“Drinking alcohol can affect my milk supply.”",
+    "“I will start my estrogen birth control pills again as soon as I get home.”",
+    "“I know if my breasts/chest get engorged, I will limit my breast-feeding/chest-feeding and supplement the baby.”",
+    "“I plan on having bottled water available in the refrigerator so I can get additional fluids easily.”"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "The postpartum client needs to wear a bra that is well fitted and supportive. Common causes of decreased milk supply include formula use; inadequate rest or diet; smoking by the birthing parent or others in the home; and use of alcohol or medications. Breast-feeding/chest-feeding clients need to increase their daily fluid intake; having bottled water available indicates that the postpartum client understands the importance of increasing fluids. If engorgement occurs, the client should not limit breast-feeding/chest-feeding but should breast-feed/chestfeed frequently. Oral contraceptives containing estrogen are not recommended for breast-feeding/chest-feeding parents.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0606_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Salicylic acid is prescribed for a client with a diagnosis of psoriasis. The nurse monitors the client, knowing that which finding indicates the presence of systemic toxicity from this medication?",
+   "options": [
+    "Tinnitus",
+    "Diarrhea",
+    "Constipation",
+    "Decreased respirations"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Salicylic acid is absorbed readily through the skin, and systemic toxicity (salicylism) can result. Symptoms include tinnitus, dizziness, hyperpnea, and psychological disturbances. Constipation and diarrhea are not associated with salicylism.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0231_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is creating a plan of care for a client scheduled for surgery. The nurse would include which activity in the nursing care plan for the client on the day of surgery?",
+   "options": [
+    "Avoid oral hygiene and rinsing with mouthwash.",
+    "Verify that the client has not eaten for the last 24 hours.",
+    "Have the client void immediately before going into surgery.",
+    "Report immediately any slight increase in blood pressure or pulse."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse would assist the client to void immediately before surgery so that the bladder will be empty. Oral hygiene is allowed, but the client would not swallow any water. The client usually has a restriction of food and fluids for 6 to 8 hours (or longer as prescribed) before surgery instead of 24 hours. A slight increase in blood pressure and pulse is common during the preoperative period and is usually the result of anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p1192_q05",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is brought to the emergency department with partial-thickness burns to the face, neck, arms, and chest after trying to put out a car fire. The nurse needs to implement which nursing actions for this client? Select all that apply.",
+   "options": [
+    "Restrict fluids.",
+    "Assess for airway patency.",
+    "Administer oxygen as prescribed.",
+    "Place a cooling blanket on the client.",
+    "Elevate extremities if no fractures are present.",
+    "Prepare to give oral pain medication as pre-"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "The primary goal for a burn injury is to maintain a patent airway, administer intravenous (IV) fluids to prevent hypovolemic shock, and preserve vital organ functioning. Therefore, the priority actions are to assess for airway patency and maintain a patent airway. The nurse then prepares to administer oxygen. Oxygen is necessary to perfuse vital tissues and organs. An IV line should be obtained and fluid resuscitation started. The extremities are elevated to assist in preventing shock and decrease fluid moving to the extremities, especially in the burn-injured upper extremities. The client is kept warm, because the loss of skin integrity causes heat loss. The client is placed on NPO (nothing by mouth) status because of the altered gastrointestinal function that occurs as a result of a burn injury.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0137_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with a nasogastric tube that is attached to low suction. The nurse monitors the client for manifestations of which disorder that the client is at risk for?",
+   "options": [
+    "Metabolic acidosis",
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Respiratory alkalosis"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Metabolic alkalosis is defined as a deficit or loss of hydrogen ions or acids or an excess of base (bicarbonate) that results from the accumulation of base or from a loss of acid without a comparable loss of base in the body fluids. This occurs in conditions resulting in hypovolemia, the loss of gastric fluid, excessive bicarbonate intake, the massive transfusion of whole blood, and hyperaldosteronism. Loss of gastric fluid via nasogastric suction or vomiting causes metabolic alkalosis as a result of the loss of hydrochloric acid. The remaining options are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1087_q01",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The home health nurse visits a client at home and determines that the client is dependent on drugs. During the assessment, which action would the nurse take to plan appropriate nursing care?",
+   "options": [
+    "Ask the client why they started taking illegal drugs.",
+    "Ask the client about the amount of drug use and its effect.",
+    "Ask the client how long they thought that they could take drugs without someone finding out.",
+    "Not ask any questions for fear that the client is in denial and will throw the nurse out of the home."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Whenever the nurse carries out an assessment for a client who is dependent on drugs, it is best for the nurse to attempt to elicit information by being nonjudgmental and direct. Option 1 is incorrect because it is judgmental and off-focus, and reflects the nurse’s bias. Option 3 is incorrect because it is judgmental, insensitive, and aggressive, which is nontherapeutic. Option 4 is incorrect because it indicates passivity on the nurse’s part and uses rationalization to avoid the therapeutic nursing intervention.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1087,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.3"
+  },
+  {
+   "id": "saunders_p0232_q09",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring the status of a postoperative client in the immediate postoperative period. The nurse would become most concerned with which sign that could indicate an evolving complication?",
+   "options": [
+    "Increasing restlessness",
+    "A pulse of 86 beats per minute",
+    "Blood pressure of 110/70 mm Hg",
+    "Hypoactive bowel sounds in all four quadrants"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Increasing restlessness is a sign that requires continuous and close monitoring because it could indicate a potential complication such as hemorrhage, shock, or pulmonary embolism. A blood pressure of 110/70 mm Hg with a pulse of 86 beats per minute is within normal limits. Hypoactive bowel sounds heard in all four quadrants are a normal occurrence in the immediate postoperative period.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0246_q02",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse has given the client instructions about crutch safety. Which statements indicate that the client understands the instructions? Select all that apply.",
+   "options": [
+    "“I should not use someone else’s crutches.”",
+    "“I need to remove any scatter rugs at home.”",
+    "“I can use crutch tips even when they are wet.”",
+    "“I need to have spare crutches and tips available.”",
+    "“When I’m using the crutches, my arms need to be completely straight.”"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "The client should use only crutches measured for the client. When assessing for home safety, the nurse ensures that the client knows to remove any scatter rugs and does not walk on highly waxed floors. The tips need to be inspected for wear, and spare crutches and tips need to be available if needed. Crutch tips should remain dry. If crutch tips get wet, the client needs to dry them with a cloth or paper towel. When walking with crutches, both elbows need to be flexed not more than 30 degrees when the palms are on the handle.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 246,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "5.1"
+  },
+  {
+   "id": "saunders_p0660_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with ovarian cancer is being treated with vincristine. The nurse monitors the client, knowing that which manifestation indicates an adverse effect specific to this medication?",
+   "options": [
+    "Diarrhea",
+    "Hair loss",
+    "Chest pain",
+    "Peripheral neuropathy"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "An adverse effect specific to vincristine is peripheral neuropathy, which occurs in almost every client. Peripheral neuropathy can be manifested as numbness and tingling in the fingers and toes. Depression of the Achilles tendon reflex may be the first clinical sign indicating peripheral neuropathy. Constipation rather than diarrhea is most likely to occur with this medication, although diarrhea may occur occasionally. Hair loss occurs with nearly all antineoplastic medications. Chest pain is unrelated to this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0125_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse reviews a client’s laboratory report and notes that the client’s serum phosphorus (phosphate) level is 1.8 mg/dL (0.58 mmol/L). Which condition most likely caused this serum phosphorus level?",
+   "options": [
+    "Malnutrition",
+    "Renal insufficiency",
+    "Hypoparathyroidism",
+    "Tumor lysis syndrome"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum phosphorus (phosphate) level is 3.0 to 4.5 mg/dL (0.97 to 1.45 mmol/L). The client is experiencing hypophosphatemia. Causative factors relate to malnutrition or starvation and the use of aluminum hydroxide–based or magnesium-based antacids. Renal insufficiency, hypoparathyroidism, and tumor lysis syndrome are causative factors of hyperphosphatemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0890_q04",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse discusses plans for future treatment options with a client with symptomatic polycystic kidney disease. Which treatment(s) would be included in this discussion? Select all that apply.",
+   "options": [
+    "Hemodialysis",
+    "Peritoneal dialysis",
+    "Kidney transplant",
+    "Bilateral nephrectomy",
+    "Intense immunosuppression therapy"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Polycystic kidney disease is a genetic familial disease in which the kidneys enlarge with cysts that rupture and scar the kidney, eventually resulting in end-stage renal disease. Treatment options include hemodialysis or kidney transplant. Clients usually undergo bilateral nephrectomy to remove the large, painful, cyst-filled kidneys. Peritoneal dialysis is not a treatment option due to the cysts. The condition does not respond to immunosuppression.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0688_q25",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has been diagnosed with hyperthyroidism. The nurse monitors for which signs and symptoms indicating a complication of this disorder? Select all that apply.",
+   "options": [
+    "Fever",
+    "Nausea",
+    "Lethargy",
+    "Tremors",
+    "Confusion",
+    "Bradycardia"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "rationale": "Thyroid storm is an acute and life-threatening complication that occurs in a client with uncontrollable hyperthyroidism. Signs and symptoms of thyroid storm include elevated temperature (fever), nausea, and tremors. In addition, as the condition progresses, the client becomes confused. The client is restless and anxious and experiences tachycardia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 688,
+    "question_number": 25
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0518_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The clinic nurse reads the results of a tuberculin skin test (TST) on a 3-year-old child. The results indicate an area of induration measuring 10 mm . The nurse would interpret these results as which finding?",
+   "options": [
+    "Positive",
+    "Negative",
+    "Inconclusive",
+    "Definitive and requiring a repeat test"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Induration measuring 10 mm or more is considered to be a positive result in children younger than 4 years of age and in children with chronic illness or at high risk for exposure to tuberculosis. A reaction of 5 mm or more is considered to be a positive result for the highest risk groups, such as a child with an immunosuppressive condition or a child with human immunodeficiency virus (HIV) infection. A reaction of 15 mm or more is positive in children 4 years or older without any risk factors.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 518,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  }
+ ]
+}

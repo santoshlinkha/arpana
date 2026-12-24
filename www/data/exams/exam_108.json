@@ -1,0 +1,549 @@
+{
+ "id": "exam_108",
+ "title": "Web Practice Set 8",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_20f587ab789fbd",
+   "type": "single_choice",
+   "stem": "A patient consumes 75g of protein in a day and excretes 10g of nitrogen in their urine. Assuming a constant factor of 4g nitrogen loss for non-urinary routes is *not* used in this simplified clinical estimate (using Nitrogen Intake vs Output + 4 is common, but basic clinical check often uses Intake/6.25 - UUN - 4). Let's use the standard Nitrogen Balance formula: N_{balance} = N_{intake} - (N_{urine} + 4). Calculate the nitrogen balance.",
+   "options": [
+    "-2 g (Negative Balance)",
+    "0 g (Equilibrium)",
+    "+2 g (Positive Balance)",
+    "-6 g (Negative Balance)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Step 1: Calculate N_{intake}. Protein is \\approx 16\\% nitrogen, so divide protein by 6.25. 75\\text{g} / 6.25 = 12\\text{g Nitrogen}. Step 2: Formula 12 - (10 + 4) = 12 - 14 = -2. The patient is in negative nitrogen balance (catabolic).",
+   "topic": "HOSA Nutrition: Macronutrients: Nitrogen Balance Calculation",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:29",
+    "original_correct_text": "-2 g (Negative Balance)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_00514b1540ed8b",
+   "type": "single_choice",
+   "stem": "The Acceptable Macronutrient Distribution Range (AMDR) for carbohydrates is 45-65%. For a 2400 kcal diet, what is the *minimum* recommended grams of carbohydrate?",
+   "options": [
+    "130 g",
+    "1080 g",
+    "270 g",
+    "390 g"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Minimum % is 45%. 2400\\text{ kcal} \\times 0.45 = 1080\\text{ kcal from CHO}. Convert to grams: 1080\\text{ kcal} / 4\\text{ kcal/g} = 270\\text{ grams}.",
+   "topic": "HOSA Nutrition: Macronutrients: Calculations",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:30",
+    "original_correct_text": "270 g",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_af9a9cb65acff9",
+   "type": "single_choice",
+   "stem": "A snack bar lists the following nutrition facts: Total Fat 6g, Total Carbohydrate 24g (Dietary Fiber 4g), Protein 10g. Calculate the *percentage* of calories derived from protein. (Round to nearest whole number).",
+   "options": [
+    "25%",
+    "21%",
+    "30%",
+    "10%"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Total kcal = (6\\times9) + (24\\times4) + (10\\times4) = 54 + 96 + 40 = 190\\text{ kcal}. Protein kcal = 40. Percentage = (40 / 190) \\times 100 \\approx 21.05\\%. Answer is 21%.",
+   "topic": "HOSA Nutrition: Macronutrients: Calculations",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:31",
+    "original_correct_text": "21%",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_bd1b91b21de11b",
+   "type": "single_choice",
+   "stem": "In the metabolism of fatty acids, beta-oxidation cleaves the carbon chain into two-carbon units. These units combine with Coenzyme A to form which molecule to enter the Krebs (TCA) cycle?",
+   "options": [
+    "Lactate",
+    "Pyruvate",
+    "Acetyl CoA",
+    "Oxaloacetate"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Beta-oxidation breaks down fatty acids into 2-carbon Acetyl CoA molecules, which then enter the Citric Acid (Krebs) Cycle for ATP production.",
+   "topic": "HOSA Nutrition: Macronutrients: Metabolism Logic",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:32",
+    "original_correct_text": "Acetyl CoA",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_d085e61bab740d",
+   "type": "single_choice",
+   "stem": "Calculate the calories provided by a meal containing 12g of Saturated Fat, 14g of Monounsaturated Fat, 4g of Polyunsaturated Fat, 40g of Starch, and 20g of Protein.",
+   "options": [
+    "470 kcal",
+    "430 kcal",
+    "270 kcal",
+    "510 kcal"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Total Fat = 12+14+4 = 30\\text{g}. Total Fat kcal = 30 \\times 9 = 270. Carbohydrate (Starch) kcal = 40 \\times 4 = 160. Protein kcal = 20 \\times 4 = 80. Total = 270 + 160 + 80 = 510\\text{ kcal}.",
+   "topic": "HOSA Nutrition: Macronutrients: Calculations",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:33",
+    "original_correct_text": "510 kcal",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_c0afef1bf59859",
+   "type": "single_choice",
+   "stem": "Which of the following scenarios best represents the concept of 'Complementary Proteins' in a vegan diet?",
+   "options": [
+    "Drinking almond milk with soy protein powder.",
+    "Eating spinach and kale together.",
+    "Consuming beans and rice together.",
+    "Eating apples and oranges together."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Legumes (beans) are limiting in methionine but high in lysine. Grains (rice) are limiting in lysine but high in methionine. Eating them together provides all essential amino acids, forming a complete protein profile.",
+   "topic": "HOSA Nutrition: Macronutrients: Protein Quality",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:34",
+    "original_correct_text": "Consuming beans and rice together.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_9661df628d664b",
+   "type": "single_choice",
+   "stem": "Ketosis occurs when the body produces ketone bodies from Acetyl CoA. This metabolic state is primarily driven by:",
+   "options": [
+    "Excessive intake of proteins.",
+    "High intake of Vitamin C.",
+    "Excessive glycolysis activity.",
+    "Insufficient oxaloacetate due to low carbohydrate availability."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "For Acetyl CoA to enter the Krebs cycle, it must condense with oxaloacetate. Oxaloacetate is derived from pyruvate (carbohydrate breakdown). If carbohydrates are low, oxaloacetate is depleted (used for gluconeogenesis), causing Acetyl CoA to be shunted into ketone production.",
+   "topic": "HOSA Nutrition: Macronutrients: Metabolism Logic",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:35",
+    "original_correct_text": "Insufficient oxaloacetate due to low carbohydrate availability.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_e6e4bb09edbad8",
+   "type": "single_choice",
+   "stem": "If a patient requires 25 kcal/kg of body weight and weighs 80 kg, and they are restricted to 0.8g protein per kg, how many calories per day remain for carbohydrates and fats?",
+   "options": [
+    "256 kcal",
+    "1500 kcal",
+    "1744 kcal",
+    "2000 kcal"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Total needs = 80\\text{kg} \\times 25\\text{ kcal/kg} = 2000\\text{ kcal}. Protein allocation = 80\\text{kg} \\times 0.8\\text{g/kg} = 64\\text{g}. Protein kcal = 64 \\times 4 = 256\\text{ kcal}. Remaining kcal = 2000 - 256 = 1744\\text{ kcal}.",
+   "topic": "HOSA Nutrition: Macronutrients: Calculations",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json",
+    "title": "HOSA Nutrition — Carbohydrates, Proteins and Fats",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/carbohydratesProteinsFats.json:36",
+    "original_correct_text": "1744 kcal",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_892af805487bcf",
+   "type": "single_choice",
+   "stem": "Which of the following temperature ranges is defined as the 'Danger Zone' by the USDA, where bacteria multiply most rapidly in food?",
+   "options": [
+    "32°F to 60°F (0°C to 15°C)",
+    "140°F to 165°F (60°C to 74°C)",
+    "40°F to 140°F (4°C to 60°C)",
+    "0°F to 32°F ( -18°C to 0°C)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The USDA defines the Temperature Danger Zone as 40°F to 140°F, where bacteria grow most rapidly. (Note: Food service standards like ServSafe may use 41°F–135°F, but general nutrition texts used in HOSA often cite the USDA consumer standard).",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:1",
+    "original_correct_text": "40°F to 140°F (4°C to 60°C)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "web_samkarya_197f13d41ade96",
+   "type": "single_choice",
+   "stem": "A patient arrives at the clinic with symptoms of nausea, vomiting, and diarrhea 12–72 hours after attending a barbecue. The symptoms are most likely caused by Salmonella. Which food was the probable vector?",
+   "options": [
+    "Canned green beans",
+    "Undercooked chicken breast",
+    "Unwashed spinach",
+    "Improperly reheated rice"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Salmonella is most commonly associated with raw or undercooked poultry and eggs. Canned goods are associated with Botulism; spinach with E. coli; rice with Bacillus cereus.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:2",
+    "original_correct_text": "Undercooked chicken breast",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_bca027ac0830fb",
+   "type": "single_choice",
+   "stem": "Which internal temperature must poultry (such as chicken or turkey) reach to be considered safe for consumption?",
+   "options": [
+    "155°F",
+    "165°F",
+    "135°F",
+    "145°F"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "According to USDA and HOSA guidelines, poultry must be cooked to an internal temperature of 165°F to kill Salmonella and Campylobacter.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:3",
+    "original_correct_text": "165°F",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "web_samkarya_17c1d824eeeea2",
+   "type": "single_choice",
+   "stem": "A clinical dietitian is educating a patient with Celiac disease. Which of the following grains must the patient strictly avoid?",
+   "options": [
+    "Rice",
+    "Corn",
+    "Quinoa",
+    "Barley"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Celiac disease requires the avoidance of gluten, found in wheat, barley, and rye. Quinoa, rice, and corn are naturally gluten-free.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:4",
+    "original_correct_text": "Barley",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_3248167e539bbc",
+   "type": "single_choice",
+   "stem": "Distinguishing between a food allergy and a food intolerance is critical. Which of the following best describes the physiological mechanism of a food allergy?",
+   "options": [
+    "Bacteria in the gut ferment the food causing gas",
+    "The digestive tract becomes irritated by acidic compounds",
+    "The immune system produces IgE antibodies against a food protein",
+    "The body lacks a specific enzyme to digest the food"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A food allergy involves the immune system (specifically IgE antibodies) reacting to a protein. Intolerances (like lactose intolerance) are usually enzymatic deficiencies or digestive sensitivities.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:5",
+    "original_correct_text": "The immune system produces IgE antibodies against a food protein",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_7c2423d45391c6",
+   "type": "single_choice",
+   "stem": "Which pathogen is notoriously associated with improperly canned foods (especially home-canned vegetables) and can cause paralysis or death?",
+   "options": [
+    "Listeria monocytogenes",
+    "Clostridium botulinum",
+    "Escherichia coli",
+    "Staphylococcus aureus"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Clostridium botulinum is an anaerobic bacterium that produces a neurotoxin in low-oxygen environments like improperly canned foods. It causes botulism.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:6",
+    "original_correct_text": "Clostridium botulinum",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_caccaf82cd5339",
+   "type": "single_choice",
+   "stem": "A food handler has an open cut on their finger and does not wear a glove while preparing potato salad. Several hours later, customers report rapid onset of vomiting (within 1–6 hours). The likely pathogen is:",
+   "options": [
+    "Hepatitis A",
+    "Salmonella",
+    "Staphylococcus aureus",
+    "Toxoplasma gondii"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Staphylococcus aureus is found on human skin and in nasal passages. It produces a heat-stable toxin that causes rapid vomiting. It is a classic sign of poor personal hygiene/handling.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:7",
+    "original_correct_text": "Staphylococcus aureus",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

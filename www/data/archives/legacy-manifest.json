@@ -1,0 +1,2578 @@
+{
+  "schema_version": 1,
+  "is_dry_run": false,
+  "exam_count": 122,
+  "questions_per_exam": 15,
+  "source_mode": "mixed_sources",
+  "distinct_question_count": 1112,
+  "question_reuse_across_sets": true,
+  "review_status": "extracted_unreviewed",
+  "references": [
+    {
+      "title": "2026 NCLEX-RN Test Plan",
+      "url": "https://www.ncsbn.org/files/2026_rn_test-plan.pdf"
+    },
+    {
+      "title": "CDC Standard Precautions for All Patient Care",
+      "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html"
+    },
+    {
+      "title": "AHRQ Teach-back",
+      "url": "https://www.ahrq.gov/patient-safety/reports/engage/teachback.html"
+    },
+    {
+      "title": "NIDDK Low Blood Glucose (Hypoglycemia)",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia"
+    }
+  ],
+  "exams": [
+    {
+      "id": "exam_001",
+      "title": "Saunders Practice Set 1",
+      "file": "exam_001.json",
+      "path": "/data/exams/exam_001.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_002",
+      "title": "Saunders Practice Set 2",
+      "file": "exam_002.json",
+      "path": "/data/exams/exam_002.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_003",
+      "title": "Saunders Practice Set 3",
+      "file": "exam_003.json",
+      "path": "/data/exams/exam_003.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_004",
+      "title": "Saunders Practice Set 4",
+      "file": "exam_004.json",
+      "path": "/data/exams/exam_004.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_005",
+      "title": "Saunders Practice Set 5",
+      "file": "exam_005.json",
+      "path": "/data/exams/exam_005.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_006",
+      "title": "Saunders Practice Set 6",
+      "file": "exam_006.json",
+      "path": "/data/exams/exam_006.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_007",
+      "title": "Saunders Practice Set 7",
+      "file": "exam_007.json",
+      "path": "/data/exams/exam_007.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_008",
+      "title": "Saunders Practice Set 8",
+      "file": "exam_008.json",
+      "path": "/data/exams/exam_008.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_009",
+      "title": "Saunders Practice Set 9",
+      "file": "exam_009.json",
+      "path": "/data/exams/exam_009.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_010",
+      "title": "Saunders Practice Set 10",
+      "file": "exam_010.json",
+      "path": "/data/exams/exam_010.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_011",
+      "title": "Saunders Practice Set 11",
+      "file": "exam_011.json",
+      "path": "/data/exams/exam_011.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_012",
+      "title": "Saunders Practice Set 12",
+      "file": "exam_012.json",
+      "path": "/data/exams/exam_012.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_013",
+      "title": "Saunders Practice Set 13",
+      "file": "exam_013.json",
+      "path": "/data/exams/exam_013.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_014",
+      "title": "Saunders Practice Set 14",
+      "file": "exam_014.json",
+      "path": "/data/exams/exam_014.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_015",
+      "title": "Saunders Practice Set 15",
+      "file": "exam_015.json",
+      "path": "/data/exams/exam_015.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_016",
+      "title": "Saunders Practice Set 16",
+      "file": "exam_016.json",
+      "path": "/data/exams/exam_016.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_017",
+      "title": "Saunders Practice Set 17",
+      "file": "exam_017.json",
+      "path": "/data/exams/exam_017.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_018",
+      "title": "Saunders Practice Set 18",
+      "file": "exam_018.json",
+      "path": "/data/exams/exam_018.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_019",
+      "title": "Saunders Practice Set 19",
+      "file": "exam_019.json",
+      "path": "/data/exams/exam_019.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_020",
+      "title": "Saunders Practice Set 20",
+      "file": "exam_020.json",
+      "path": "/data/exams/exam_020.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_021",
+      "title": "Saunders Practice Set 21",
+      "file": "exam_021.json",
+      "path": "/data/exams/exam_021.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_022",
+      "title": "Saunders Practice Set 22",
+      "file": "exam_022.json",
+      "path": "/data/exams/exam_022.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_023",
+      "title": "Saunders Practice Set 23",
+      "file": "exam_023.json",
+      "path": "/data/exams/exam_023.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_024",
+      "title": "Saunders Practice Set 24",
+      "file": "exam_024.json",
+      "path": "/data/exams/exam_024.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_025",
+      "title": "Saunders Practice Set 25",
+      "file": "exam_025.json",
+      "path": "/data/exams/exam_025.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_026",
+      "title": "Saunders Practice Set 26",
+      "file": "exam_026.json",
+      "path": "/data/exams/exam_026.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_027",
+      "title": "Saunders Practice Set 27",
+      "file": "exam_027.json",
+      "path": "/data/exams/exam_027.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_028",
+      "title": "Saunders Practice Set 28",
+      "file": "exam_028.json",
+      "path": "/data/exams/exam_028.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_029",
+      "title": "Saunders Practice Set 29",
+      "file": "exam_029.json",
+      "path": "/data/exams/exam_029.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_030",
+      "title": "Saunders Practice Set 30",
+      "file": "exam_030.json",
+      "path": "/data/exams/exam_030.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_031",
+      "title": "Saunders Practice Set 31",
+      "file": "exam_031.json",
+      "path": "/data/exams/exam_031.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_032",
+      "title": "Saunders Practice Set 32",
+      "file": "exam_032.json",
+      "path": "/data/exams/exam_032.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_033",
+      "title": "Saunders Practice Set 33",
+      "file": "exam_033.json",
+      "path": "/data/exams/exam_033.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_034",
+      "title": "Saunders Practice Set 34",
+      "file": "exam_034.json",
+      "path": "/data/exams/exam_034.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_035",
+      "title": "Saunders Practice Set 35",
+      "file": "exam_035.json",
+      "path": "/data/exams/exam_035.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_036",
+      "title": "Saunders Practice Set 36",
+      "file": "exam_036.json",
+      "path": "/data/exams/exam_036.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_037",
+      "title": "Saunders Practice Set 37",
+      "file": "exam_037.json",
+      "path": "/data/exams/exam_037.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_038",
+      "title": "Saunders Practice Set 38",
+      "file": "exam_038.json",
+      "path": "/data/exams/exam_038.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_039",
+      "title": "Saunders Practice Set 39",
+      "file": "exam_039.json",
+      "path": "/data/exams/exam_039.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_040",
+      "title": "Saunders Practice Set 40",
+      "file": "exam_040.json",
+      "path": "/data/exams/exam_040.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_041",
+      "title": "Saunders Practice Set 41",
+      "file": "exam_041.json",
+      "path": "/data/exams/exam_041.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_042",
+      "title": "Saunders Practice Set 42",
+      "file": "exam_042.json",
+      "path": "/data/exams/exam_042.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_043",
+      "title": "Saunders Practice Set 43",
+      "file": "exam_043.json",
+      "path": "/data/exams/exam_043.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_044",
+      "title": "Saunders Practice Set 44",
+      "file": "exam_044.json",
+      "path": "/data/exams/exam_044.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_045",
+      "title": "Saunders Practice Set 45",
+      "file": "exam_045.json",
+      "path": "/data/exams/exam_045.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_046",
+      "title": "Saunders Practice Set 46",
+      "file": "exam_046.json",
+      "path": "/data/exams/exam_046.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_047",
+      "title": "Saunders Practice Set 47",
+      "file": "exam_047.json",
+      "path": "/data/exams/exam_047.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_048",
+      "title": "Saunders Practice Set 48",
+      "file": "exam_048.json",
+      "path": "/data/exams/exam_048.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_049",
+      "title": "Saunders Practice Set 49",
+      "file": "exam_049.json",
+      "path": "/data/exams/exam_049.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_050",
+      "title": "Saunders Practice Set 50",
+      "file": "exam_050.json",
+      "path": "/data/exams/exam_050.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_051",
+      "title": "Saunders Practice Set 51",
+      "file": "exam_051.json",
+      "path": "/data/exams/exam_051.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_052",
+      "title": "Saunders Practice Set 52",
+      "file": "exam_052.json",
+      "path": "/data/exams/exam_052.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_053",
+      "title": "Saunders Practice Set 53",
+      "file": "exam_053.json",
+      "path": "/data/exams/exam_053.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_054",
+      "title": "Saunders Practice Set 54",
+      "file": "exam_054.json",
+      "path": "/data/exams/exam_054.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_055",
+      "title": "Saunders Practice Set 55",
+      "file": "exam_055.json",
+      "path": "/data/exams/exam_055.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_056",
+      "title": "Saunders Practice Set 56",
+      "file": "exam_056.json",
+      "path": "/data/exams/exam_056.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_057",
+      "title": "Saunders Practice Set 57",
+      "file": "exam_057.json",
+      "path": "/data/exams/exam_057.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_058",
+      "title": "Saunders Practice Set 58",
+      "file": "exam_058.json",
+      "path": "/data/exams/exam_058.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_059",
+      "title": "Saunders Practice Set 59",
+      "file": "exam_059.json",
+      "path": "/data/exams/exam_059.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_060",
+      "title": "Saunders Practice Set 60",
+      "file": "exam_060.json",
+      "path": "/data/exams/exam_060.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_061",
+      "title": "Saunders Practice Set 61",
+      "file": "exam_061.json",
+      "path": "/data/exams/exam_061.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_062",
+      "title": "Saunders Practice Set 62",
+      "file": "exam_062.json",
+      "path": "/data/exams/exam_062.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_063",
+      "title": "Saunders Practice Set 63",
+      "file": "exam_063.json",
+      "path": "/data/exams/exam_063.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_064",
+      "title": "Saunders Practice Set 64",
+      "file": "exam_064.json",
+      "path": "/data/exams/exam_064.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_065",
+      "title": "Saunders Practice Set 65",
+      "file": "exam_065.json",
+      "path": "/data/exams/exam_065.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_066",
+      "title": "Saunders Practice Set 66",
+      "file": "exam_066.json",
+      "path": "/data/exams/exam_066.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_067",
+      "title": "Saunders Practice Set 67",
+      "file": "exam_067.json",
+      "path": "/data/exams/exam_067.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_068",
+      "title": "Saunders Practice Set 68",
+      "file": "exam_068.json",
+      "path": "/data/exams/exam_068.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_069",
+      "title": "Saunders Practice Set 69",
+      "file": "exam_069.json",
+      "path": "/data/exams/exam_069.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_070",
+      "title": "Saunders Practice Set 70",
+      "file": "exam_070.json",
+      "path": "/data/exams/exam_070.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_071",
+      "title": "Saunders Practice Set 71",
+      "file": "exam_071.json",
+      "path": "/data/exams/exam_071.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_072",
+      "title": "Saunders Practice Set 72",
+      "file": "exam_072.json",
+      "path": "/data/exams/exam_072.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_073",
+      "title": "Saunders Practice Set 73",
+      "file": "exam_073.json",
+      "path": "/data/exams/exam_073.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_074",
+      "title": "Saunders Practice Set 74",
+      "file": "exam_074.json",
+      "path": "/data/exams/exam_074.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_075",
+      "title": "Saunders Practice Set 75",
+      "file": "exam_075.json",
+      "path": "/data/exams/exam_075.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_076",
+      "title": "Saunders Practice Set 76",
+      "file": "exam_076.json",
+      "path": "/data/exams/exam_076.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_077",
+      "title": "Saunders Practice Set 77",
+      "file": "exam_077.json",
+      "path": "/data/exams/exam_077.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_078",
+      "title": "Saunders Practice Set 78",
+      "file": "exam_078.json",
+      "path": "/data/exams/exam_078.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_079",
+      "title": "Saunders Practice Set 79",
+      "file": "exam_079.json",
+      "path": "/data/exams/exam_079.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_080",
+      "title": "Saunders Practice Set 80",
+      "file": "exam_080.json",
+      "path": "/data/exams/exam_080.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_081",
+      "title": "Saunders Practice Set 81",
+      "file": "exam_081.json",
+      "path": "/data/exams/exam_081.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_082",
+      "title": "Saunders Practice Set 82",
+      "file": "exam_082.json",
+      "path": "/data/exams/exam_082.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_083",
+      "title": "Saunders Practice Set 83",
+      "file": "exam_083.json",
+      "path": "/data/exams/exam_083.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_084",
+      "title": "Saunders Practice Set 84",
+      "file": "exam_084.json",
+      "path": "/data/exams/exam_084.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_085",
+      "title": "Saunders Practice Set 85",
+      "file": "exam_085.json",
+      "path": "/data/exams/exam_085.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_086",
+      "title": "Saunders Practice Set 86",
+      "file": "exam_086.json",
+      "path": "/data/exams/exam_086.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_087",
+      "title": "Saunders Practice Set 87",
+      "file": "exam_087.json",
+      "path": "/data/exams/exam_087.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_088",
+      "title": "Saunders Practice Set 88",
+      "file": "exam_088.json",
+      "path": "/data/exams/exam_088.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_089",
+      "title": "Saunders Practice Set 89",
+      "file": "exam_089.json",
+      "path": "/data/exams/exam_089.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_090",
+      "title": "Saunders Practice Set 90",
+      "file": "exam_090.json",
+      "path": "/data/exams/exam_090.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_091",
+      "title": "Saunders Practice Set 91",
+      "file": "exam_091.json",
+      "path": "/data/exams/exam_091.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_092",
+      "title": "Saunders Practice Set 92",
+      "file": "exam_092.json",
+      "path": "/data/exams/exam_092.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_093",
+      "title": "Saunders Practice Set 93",
+      "file": "exam_093.json",
+      "path": "/data/exams/exam_093.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_094",
+      "title": "Saunders Practice Set 94",
+      "file": "exam_094.json",
+      "path": "/data/exams/exam_094.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_095",
+      "title": "Saunders Practice Set 95",
+      "file": "exam_095.json",
+      "path": "/data/exams/exam_095.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_096",
+      "title": "Saunders Practice Set 96",
+      "file": "exam_096.json",
+      "path": "/data/exams/exam_096.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_097",
+      "title": "Saunders Practice Set 97",
+      "file": "exam_097.json",
+      "path": "/data/exams/exam_097.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_098",
+      "title": "Saunders Practice Set 98",
+      "file": "exam_098.json",
+      "path": "/data/exams/exam_098.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_099",
+      "title": "Saunders Practice Set 99",
+      "file": "exam_099.json",
+      "path": "/data/exams/exam_099.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_100",
+      "title": "Saunders Practice Set 100",
+      "file": "exam_100.json",
+      "path": "/data/exams/exam_100.json",
+      "question_count": 15,
+      "categories": [
+        "Management of Care",
+        "Safety and Infection Control",
+        "Health Promotion and Maintenance",
+        "Psychosocial Integrity",
+        "Basic Care and Comfort",
+        "Pharmacological and Parenteral Therapies",
+        "Reduction of Risk Potential",
+        "Physiological Adaptation"
+      ],
+      "question_types": [
+        "sata",
+        "single_choice"
+      ],
+      "source_group": "saunders"
+    },
+    {
+      "id": "exam_101",
+      "title": "Web Practice Set 1",
+      "file": "exam_101.json",
+      "path": "/data/exams/exam_101.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Management of Care",
+        "Pharmacological and Parenteral Therapies",
+        "Physiological Adaptation",
+        "Safety and Infection Control"
+      ]
+    },
+    {
+      "id": "exam_102",
+      "title": "Web Practice Set 2",
+      "file": "exam_102.json",
+      "path": "/data/exams/exam_102.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance",
+        "Management of Care",
+        "Pharmacological and Parenteral Therapies",
+        "Physiological Adaptation",
+        "Reduction of Risk Potential",
+        "Safety and Infection Control"
+      ]
+    },
+    {
+      "id": "exam_103",
+      "title": "Web Practice Set 3",
+      "file": "exam_103.json",
+      "path": "/data/exams/exam_103.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance",
+        "Pharmacological and Parenteral Therapies",
+        "Physiological Adaptation",
+        "Reduction of Risk Potential",
+        "Safety and Infection Control"
+      ]
+    },
+    {
+      "id": "exam_104",
+      "title": "Web Practice Set 4",
+      "file": "exam_104.json",
+      "path": "/data/exams/exam_104.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Pharmacological and Parenteral Therapies"
+      ]
+    },
+    {
+      "id": "exam_105",
+      "title": "Web Practice Set 5",
+      "file": "exam_105.json",
+      "path": "/data/exams/exam_105.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Pharmacological and Parenteral Therapies"
+      ]
+    },
+    {
+      "id": "exam_106",
+      "title": "Web Practice Set 6",
+      "file": "exam_106.json",
+      "path": "/data/exams/exam_106.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance",
+        "Pharmacological and Parenteral Therapies"
+      ]
+    },
+    {
+      "id": "exam_107",
+      "title": "Web Practice Set 7",
+      "file": "exam_107.json",
+      "path": "/data/exams/exam_107.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_108",
+      "title": "Web Practice Set 8",
+      "file": "exam_108.json",
+      "path": "/data/exams/exam_108.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_109",
+      "title": "Web Practice Set 9",
+      "file": "exam_109.json",
+      "path": "/data/exams/exam_109.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_110",
+      "title": "Web Practice Set 10",
+      "file": "exam_110.json",
+      "path": "/data/exams/exam_110.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_111",
+      "title": "Web Practice Set 11",
+      "file": "exam_111.json",
+      "path": "/data/exams/exam_111.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_112",
+      "title": "Web Practice Set 12",
+      "file": "exam_112.json",
+      "path": "/data/exams/exam_112.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_113",
+      "title": "Web Practice Set 13",
+      "file": "exam_113.json",
+      "path": "/data/exams/exam_113.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_114",
+      "title": "Web Practice Set 14",
+      "file": "exam_114.json",
+      "path": "/data/exams/exam_114.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_115",
+      "title": "Web Practice Set 15",
+      "file": "exam_115.json",
+      "path": "/data/exams/exam_115.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_116",
+      "title": "Web Practice Set 16",
+      "file": "exam_116.json",
+      "path": "/data/exams/exam_116.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_117",
+      "title": "Web Practice Set 17",
+      "file": "exam_117.json",
+      "path": "/data/exams/exam_117.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_118",
+      "title": "Web Practice Set 18",
+      "file": "exam_118.json",
+      "path": "/data/exams/exam_118.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_119",
+      "title": "Web Practice Set 19",
+      "file": "exam_119.json",
+      "path": "/data/exams/exam_119.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_120",
+      "title": "Web Practice Set 20",
+      "file": "exam_120.json",
+      "path": "/data/exams/exam_120.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_121",
+      "title": "Web Practice Set 21",
+      "file": "exam_121.json",
+      "path": "/data/exams/exam_121.json",
+      "question_count": 15,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    },
+    {
+      "id": "exam_122",
+      "title": "Web Practice Set 22",
+      "file": "exam_122.json",
+      "path": "/data/exams/exam_122.json",
+      "question_count": 2,
+      "source_group": "web",
+      "question_types": [
+        "single_choice"
+      ],
+      "categories": [
+        "Health Promotion and Maintenance"
+      ]
+    }
+  ],
+  "core_exam_count": 100,
+  "base_distinct_question_count": 795,
+  "web_question_count": 317,
+  "web_sources": [
+    {
+      "title": "NCLEX Practice Quiz",
+      "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+      "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "Open RN Nursing Pharmacology 2e",
+      "author": "WisTech Open / Open Resources for Nursing",
+      "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/1-12-learning-activities/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "HOSA Nutrition question bank (supplemental; not NCLEX-specific)",
+      "author": "Samkarya",
+      "url": "https://github.com/Samkarya/online-exam-questions/tree/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition",
+      "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+      "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+      "use_restriction": "noncommercial_educational"
+    }
+  ]
+}

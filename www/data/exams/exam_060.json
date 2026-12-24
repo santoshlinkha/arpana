@@ -1,0 +1,412 @@
+{
+ "id": "exam_060",
+ "title": "Saunders Practice Set 60",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0642_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "During the admission assessment of a client with advanced ovarian cancer, the nurse recognizes which manifestation as typical of the disease?",
+   "options": [
+    "Diarrhea",
+    "Hypermenorrhea",
+    "Abnormal bleeding",
+    "Abdominal distention"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clinical manifestations of ovarian cancer include abdominal distention, urinary frequency and urgency, pleural effusion, malnutrition, pain from pressure caused by the growing tumor and the effects of urinary or bowel obstruction, constipation, ascites with dyspnea, and ultimately general severe pain. Abnormal bleeding, often resulting in hypermenorrhea, is associated with uterine cancer.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0686_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with diabetes mellitus demonstrates acute anxiety when admitted to the hospital for the treatment of hyperglycemia. What is the appropriate intervention to decrease the client’s anxiety?",
+   "options": [
+    "Administer a sedative.",
+    "Convey empathy, trust, and respect toward the client.",
+    "Ignore the signs and symptoms of anxiety, anticipating that they will soon disappear.",
+    "Make sure that the client is familiar with the correct medical terms to promote understanding of what is happening."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Anxiety is a subjective feeling of apprehension, uneasiness, or dread. The appropriate intervention is to address the client’s feelings related to the anxiety. Administering a sedative is not the most appropriate intervention and does not address the source of the client’s anxiety. The nurse should not ignore the client’s anxious feelings. Anxiety needs to be managed before meaningful client education can occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p1101_q04",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is creating a plan of care for a client in a crisis state. When developing the plan, the nurse would consider which factor?",
+   "options": [
+    "A crisis state indicates that the client has a mental illness.",
+    "A crisis state indicates that the client has an emotional illness.",
+    "Presenting symptoms in a crisis situation are similar for all clients experiencing a crisis.",
+    "A client’s response to a crisis is individualized, and what constitutes a crisis for one client may not constitute a crisis for another client."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Although each crisis response can be described in similar terms as far as presenting symptoms are concerned, what constitutes a crisis for one client may not constitute a crisis for another client, because each is a unique individual. Being in the crisis state does not mean that the client has a mental or emotional illness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1101,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p1027_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The community health nurse is conducting a research study and is identifying clients in the community at risk for latex allergy. Which client population is most at risk for developing this type of allergy?",
+   "options": [
+    "Hairdressers",
+    "The homeless",
+    "Children in day care centers",
+    "Individuals living in a group home"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Individuals most at risk for developing a latex allergy include health care workers; individuals who work in the rubber industry; or those who have had multiple surgeries, have spina bifida, wear gloves frequently (such as food handlers, hairdressers, and auto mechanics), or are allergic to kiwis, bananas, pineapples, tropical fruits, grapes, avocados, potatoes, hazelnuts, or water chestnuts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1027,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.5"
+  },
+  {
+   "id": "saunders_p0891_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client complains of fever, perineal pain, urinary urgency, frequency, and dysuria. To assess whether the client’s problem is related to bacterial prostatitis, the nurse reviews the results of the prostate examination for which characteristic of this disorder?",
+   "options": [
+    "Soft and swollen prostate gland",
+    "Swollen and boggy prostate gland",
+    "Tender and edematous prostate gland",
+    "Tender, indurated prostate gland that is warm to the touch"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The client with bacterial prostatitis has a swollen and tender prostate gland that is also warm to the touch, firm, and indurated. Systemic symptoms include fever with chills, perineal and low back pain, and signs of urinary tract infection, which often accompany the disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1118_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is administering risperidone to a client with schizophrenia who is scheduled to be discharged. Before discharge, which instruction would the nurse provide to the client?",
+   "options": [
+    "Get adequate sunlight.",
+    "Continue driving as usual.",
+    "Avoid foods rich in potassium.",
+    "Get up slowly when changing positions."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Risperidone can cause orthostatic hypotension. Sunlight should be avoided by clients taking this medication. With any psychotropic medication, individuals need to take caution with driving or other activities requiring alertness until they can determine whether their level of alertness is affected. Food interaction is not a concern.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1118,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0751_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with Crohn’s disease is scheduled to receive an infusion of infliximab. What intervention by the nurse will determine the effectiveness of treatment?",
+   "options": [
+    "Monitoring the leukocyte count for 2 days after the infusion",
+    "Checking the frequency and consistency of bowel movements",
+    "Checking serum liver enzyme levels before and after the infusion",
+    "Carrying out a Hematest on gastric fluids after the infusion is completed"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The principal manifestations of Crohn’s disease are diarrhea and abdominal pain. Infliximab is an immunomodulator that reduces the degree of inflammation in the colon, thereby reducing the diarrhea. Options 1, 3, and 4 are unrelated to this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0531_q02",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse reviews the laboratory results for a child with a suspected diagnosis of rheumatic fever , knowing that which laboratory study would assist in confirming the diagnosis?",
+   "options": [
+    "Immunoglobulin",
+    "Red blood cell count",
+    "White blood cell count",
+    "Anti–streptolysin O titer"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Rheumatic fever is an inflammatory autoimmune disease that affects the connective tissues of the heart, joints , skin (subcutaneous tissues), blood vessels, and central nervous system. A diagnosis of rheumatic fever is confirmed by the presence of two major manifestations or one major and two minor manifestations from the Jones criteria. In addition, evidence of a recent streptococcal infection is confirmed by a positive anti–streptolysin O titer, Streptozyme assay, or anti- DNase B assay. Options 1, 2, and 3 would not help confirm the diagnosis of rheumatic fever.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0686_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "The nurse provides instructions to a client newly diagnosed with type 1 diabetes mellitus about measures to take if feeling sick to prevent diabetic ketoacidosis (DKA). The nurse recognizes accurate understanding of measures to prevent DKA when the client makes which statement?",
+   "options": [
+    "“I will stop taking my insulin if I’m too sick to eat.”",
+    "“I will decrease my insulin dose during times of illness.”",
+    "“I will adjust my insulin dose according to the level of glucose in my urine.”",
+    "“I will notify my primary health care provider (PHCP) if my blood glucose level is higher than 250 mg/dL (13.9 mmol/L).”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "During illness, the client with type 1 diabetes mellitus is at increased risk of diabetic ketoacidosis, due to hyperglycemia associated with the stress response and due to a typically decreased caloric intake. As part of sick day management, the client with diabetes should monitor blood glucose levels and should notify the PHCP if the level is higher than 250 mg/dL (13.9 mmol/L). Insulin should never be stopped. In fact, insulin may need to be increased during times of illness. Doses should not be adjusted without the PHCP’s advice and are usually adjusted on the basis of blood glucose levels, not urinary glucose readings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0576_q13",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a child diagnosed with erythema infectiosum (fifth disease). Which clinical manifestation would the nurse expect to note in the child?",
+   "options": [
+    "An intense fiery red edematous rash on the cheeks",
+    "Pinkish-rose maculopapular rash on the face, neck, and scalp",
+    "Reddish and pinpoint petechiae spots found on the soft palate",
+    "Small bluish-white spots with a red base found on the buccal mucosa"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Fifth disease is characterized by the presence of an intense fiery red edematous rash on the cheeks, which gives an appearance that the child has been slapped. Options 2 and 3 are manifestations related to rubella (German measles). Koplik’s spots (option 4) are found in rubeola (measles).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 576,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0103_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The registered nurse is planning the client assignments for the day. Which is the most appropriate assignment for an assistive personnel (AP)?",
+   "options": [
+    "A client requiring a colostomy irrigation",
+    "A client receiving continuous tube feedings",
+    "A client who requires urine specimen collections",
+    "A client with difficulty swallowing food and fluids"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse must determine the most appropriate assignment based on the skills of the staff member and the needs of the client. In this case, the most appropriate assignment for the AP would be to care for the client who requires urine specimen collections. The AP is skilled in this procedure. Colostomy irrigations and tube feedings are not performed by APs because these are invasive procedures. The client with difficulty swallowing food and fluids is at risk for aspiration.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p1119_q12",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client gives the home health nurse a bottle of clomipramine. The nurse notes that the medication has not been taken by the client in 2 months. Which behavior observed in the client would validate noncompliance with this medication?",
+   "options": [
+    "Complaints of insomnia",
+    "Complaints of hunger and fatigue",
+    "A pulse rate of less than 60 beats per minute",
+    "Frequent handwashing with hot, soapy water"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clomipramine is a tricyclic antidepressant used to treat obsessive-compulsive disorder. Sedation sometimes occurs. Insomnia seldom is a side effect. Weight gain and tachycardia are side and adverse effects of this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1119,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0857_q10",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is monitoring a client with heart failure who is taking digoxin. Which findings are characteristic of digoxin toxicity? Select all that apply.",
+   "options": [
+    "Tremors",
+    "Diarrhea",
+    "Irritability",
+    "Blurred vision",
+    "Nausea and vomiting"
+   ],
+   "correct_indices": [
+    1,
+    3,
+    4
+   ],
+   "rationale": "Digoxin is a cardiac glycoside. The risk of toxicity can occur with the use of this medication. Toxicity can lead to life-threatening events and the nurse needs to monitor the client closely for signs of toxicity. Early signs of toxicity include gastrointestinal manifestations such as anorexia, nausea, vomiting, and diarrhea. Subsequent manifestations include headache; visual disturbances such as diplopia, blurred vision, yellow-green halos, and photophobia; drowsiness; fatigue; and weakness. Cardiac rhythm abnormalities can also occur. The nurse also monitors the digoxin level. The optimal therapeutic range for digoxin is 0.5 to 2.0 ng/mL (0.63 to 2.56 nmol/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0643_q19",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client who has a new ureterostomy. Which statement by the client indicates the need for more education about urinary stoma care?",
+   "options": [
+    "“I change my pouch every week.”",
+    "“I change the appliance in the morning.”",
+    "“I empty the urinary collection bag when it is two-thirds full.”",
+    "“When I’m in the shower, I direct the flow of water away from my stoma.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The urinary collection bag needs to be changed when it is one-third full to prevent pulling of the appliance and leakage. The remaining options identify correct statements about the care of a urinary stoma.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0336_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A nonstress test is performed on a client who is pregnant, and the results of the test indicate nonreactive findings. The primary health care provider prescribes a contraction stress test, and the results are documented as negative. How would the nurse document this finding?",
+   "options": [
+    "A normal test result",
+    "An abnormal test result",
+    "A high risk for fetal demise",
+    "The need for a cesarean section"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Contraction stress test results may be interpreted as negative (normal), positive (abnormal), or equivocal. A negative test result indicates that no late decelerations occurred in the fetal heart rate, although the fetus was stressed by 3 contractions of at least 40 seconds’ duration in a 10-minute period. Options 2, 3, and 4 are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "7.2"
+  }
+ ]
+}

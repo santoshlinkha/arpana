@@ -1,0 +1,419 @@
+{
+ "id": "exam_088",
+ "title": "Saunders Practice Set 88",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1051_q15",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is participating in a therapy group and focuses on viewing all team members as equally important in helping the clients meet their goals. The nurse is implementing which therapeutic approach?",
+   "options": [
+    "Milieu therapy",
+    "Interpersonal therapy",
+    "Behavior modification",
+    "Support group therapy"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "All treatment team members are viewed as significant and valuable to the client’s successful treatment outcomes in milieu therapy. Interpersonal therapy is based on a one-to-one or group therapy approach in which the therapist– client relationship is often used as a way for clients to examine other relationships in their lives. Behavior modification is based on rewards and punishment. Support groups are based on the premise that individuals who have experienced and are insightful concerning a problem are able to help others who have a similar problem.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.16"
+  },
+  {
+   "id": "saunders_p0642_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "During the admission assessment of a client with advanced ovarian cancer, the nurse recognizes which manifestation as typical of the disease?",
+   "options": [
+    "Diarrhea",
+    "Hypermenorrhea",
+    "Abnormal bleeding",
+    "Abdominal distention"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clinical manifestations of ovarian cancer include abdominal distention, urinary frequency and urgency, pleural effusion, malnutrition, pain from pressure caused by the growing tumor and the effects of urinary or bowel obstruction, constipation, ascites with dyspnea, and ultimately general severe pain. Abnormal bleeding, often resulting in hypermenorrhea, is associated with uterine cancer.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1088_q09",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The spouse of a client admitted to the mental health unit for alcohol withdrawal says to the nurse, “I need to get out of this bad situation.” Which is the most helpful response by the nurse?",
+   "options": [
+    "“Why don’t you tell your spouse about this?”",
+    "“What do you find difficult about this situation?”",
+    "“This is not the best time to make that decision.”",
+    "“I agree with you. You should get out of this situation.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The most helpful response is one that encourages the client to solve problems. Giving advice implies that the nurse knows what is best and can foster dependency. The nurse would not agree with the client, and the nurse would not request that the client provide explanations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0927_q19",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a hearing-impaired client. Which approach will facilitate communication?",
+   "options": [
+    "Speak loudly.",
+    "Speak frequently.",
+    "Speak at a normal volume.",
+    "Speak directly into the impaired ear."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Speaking in a normal tone to the client with impaired hearing and not shouting are important. The nurse would talk directly to the client while facing the client and speak clearly. If the client does not seem to understand what is said, the nurse would express it differently. Moving closer to the client and toward the better ear may facilitate communication, but the nurse would avoid talking directly into the impaired ear.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.12"
+  },
+  {
+   "id": "saunders_p0575_q08",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Which home care instructions would the nurse provide to the parent of a child with acquired immunodeficiency syndrome (AIDS)? Select all that apply.",
+   "options": [
+    "Monitor the child’s weight.",
+    "Frequent handwashing is important.",
+    "The child needs to avoid exposure to other illnesses.",
+    "The child’s immunization schedule will need revision.",
+    "Clean up body fluid spills with bleach solution (10:1 ratio of water to bleach).",
+    "Fever, malaise, fatigue, weight loss, vomiting, and diarrhea are expected to occur and do not require special intervention."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "rationale": "AIDS is a disorder caused by human immunodeficiency virus (HIV) infection and is characterized by a generalized dysfunction of the immune system. Home care instructions include the following: frequent handwashing; monitoring for fever, malaise, fatigue, weight loss, vomiting, and diarrhea and notifying the pediatrician if these occur; monitoring for signs and symptoms of opportunistic infections; administering antiretroviral medications and other medications as prescribed; avoiding exposure to other illnesses; keeping immunizations up to date; monitoring weight and providing a high-calorie, high-protein diet; washing eating utensils in the dishwasher; and avoiding the sharing of eating utensils. Gloves are worn for care, especially when in contact with body fluids and changing diapers; diapers are changed frequently and away from food areas, and soiled disposable diapers are folded inward, closed with the tabs, and disposed of in a tightly covered plastic-lined container. Any body fluid spills are cleaned with a bleach solution (10:1 ratio of water to bleach).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0705_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing discharge teaching for a client newly diagnosed with type 2 diabetes mellitus who has been prescribed metformin. Which client statement indicates the need for further teaching?",
+   "options": [
+    "“It is okay if I skip meals once in a while.”",
+    "“I need to let my doctor know if I get unusually tired.”",
+    "“I need to constantly watch for signs of low blood sugar.”",
+    "“I will be sure to not drink alcohol excessively while on this medication.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Metformin is classified as a biguanide and is the most commonly used medication for type 2 diabetes mellitus initially. It is also often used as a preventive medication for those at high risk for developing diabetes mellitus. When used alone, metformin lowers the blood glucose after meal intake, as well as fasting blood glucose levels. Metformin does not stimulate insulin release and therefore poses little risk for hypoglycemia. For this reason, metformin is well suited for clients who skip meals. Unusual somnolence as well as hyperventilation, myalgia, and malaise are early signs of lactic acidosis, a toxic effect associated with metformin. If any of these signs or symptoms occur, the client needs to inform the primary health care provider immediately. While it is best to avoid consumption of alcohol, it is not always realistic or feasible for clients to quit drinking altogether; for this reason, clients need to be informed that excessive alcohol intake can cause an adverse reaction with metformin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 705,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1074_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A manic client begins to make sexual advances toward visitors in the dayroom. When the nurse firmly states that this is inappropriate and will not be allowed, the client becomes verbally abusive and threatens physical violence to the nurse. Based on the analysis of this situation, which interv ention would the nurse implement?",
+   "options": [
+    "Place the client in seclusion for 30 minutes.",
+    "Tell the client that the behavior is inappropriate.",
+    "Escort the client to their room, with the assistance of other staff.",
+    "Tell the client that their telephone privileges are revoked for 24 hours."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client is at risk for injury to self and others and should be escorted out of the dayroom. Seclusion is premature in this situation. Telling the client that the behavior is inappropriate has already been attempted by the nurse. Denying privileges may increase the agitation that already exists in this client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0642_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is creating a plan of care for the client with multiple myeloma and includes which priority intervention in the plan?",
+   "options": [
+    "Encouraging fluids",
+    "Providing frequent oral care",
+    "Coughing and deep breathing",
+    "Monitoring the red blood cell count"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hypercalcemia caused by bone destruction is a priority concern in the client with multiple myeloma. The nurse would administer fluids in adequate amounts to maintain a urine output of 1.5 to 2 L/day; this requires about 3 L of fluid intake per day. The fluid is needed not only to dilute the calcium overload but also to prevent protein from precipitating in the renal tubules. Options 2, 3, and 4 may be components of the plan of care but are not the priority in this client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0297_q17",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The clinic nurse is assessing a child who is scheduled to receive a live virus vaccine (immunization). What are the general contraindications associated with receiving a live virus vaccine? Select all that apply.",
+   "options": [
+    "The child has symptoms of a cold.",
+    "The child had a previous anaphylactic reaction to the vaccine.",
+    "The parent reports that the child is having intermittent episodes of diarrhea.",
+    "The parent reports that the child has not had an appetite and has been fussy.",
+    "The child has a disorder that caused a severely deficient immune system.",
+    "The parent reports that the child has recently been exposed to an infectious disease."
+   ],
+   "correct_indices": [
+    1,
+    4
+   ],
+   "rationale": "The general contraindications for receiving live virus vaccines include a previous anaphylactic reaction to a vaccine or a component of a vaccine. In addition, live virus vaccines generally are not administered to individuals with a severely deficient immune system, individuals with a severe sensitivity to gelatin, or pregnant women. A vaccine is administered with caution to an individual with a moderate or severe acute illness, with or without fever. Options 1, 3, 4, and 6 are not contraindications to receiving a vaccine.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 297,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "saunders_p0124_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Which client is at risk for the development of a sodium level at 130 mEq/L (130 mmol/L)?",
+   "options": [
+    "The client who is taking diuretics",
+    "The client with hyperaldosteronism",
+    "The client with Cushing’s syndrome",
+    "The client who is taking corticosteroids"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum sodium level is 135 to 145 mEq/L (135 to 145 mmol/L). A serum sodium level of 130 mEq/L (130 mmol/L) indicates hyponatremia. Hyponatremia can occur in the client taking diuretics. The client taking corticosteroids and the client with hyperaldosteronism or Cushing’s syndrome are at risk for hypernatremia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0705_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The home care nurse visits a client recently diagnosed with diabetes mellitus who is taking Humulin NPH insulin daily. The client asks the nurse how to store the unopened vials of insulin. The nurse would tell the client to take which action?",
+   "options": [
+    "Freeze the insulin.",
+    "Refrigerate the insulin.",
+    "Store the insulin in a dark, dry place.",
+    "Keep the insulin at room temperature."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Insulin in unopened vials needs to be stored under refrigeration until needed. Vials are not to be frozen. When stored unopened under refrigeration, insulin can be used up to the expiration date on the vial. Options 1, 3, and 4 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 705,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0531_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse provides home care instructions to the parents of a child with heart failure regarding the procedure for administration of digoxin. Which statement made by the parent indicates the need for further instruction?",
+   "options": [
+    "“I will not mix the medication with food.”",
+    "“If more than one dose is missed, I will call the pediatrician.”",
+    "“I will take my child’s pulse before administering the medication.”",
+    "“If my child vomits after medication administration, I will repeat the dose.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Digoxin is a cardiac glycoside. The parents need to be instructed that if the child vomits after digoxin is administered, they are not to repeat the dose. Options 1, 2, and 3 are accurate instructions regarding the administration of this medication. In addition, the parents need to be instructed that if a dose is missed and the missed dose is not identified until 4 hours later, the dose would not be administered.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1192_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is admitted to a hospital with a diagnosis of diabetic ketoacidosis (DKA). The initial blood glucose level is 950 mg/dL (52.9 mmol/L). A continuous intravenous (IV) infusion of short-acting insulin is initiated, along with IV rehydration with normal saline. The serum glucose level is now decreased to 240 mg/dL (13.37 mmol/L). The nurse would prepare to administer which medication next?",
+   "options": [
+    "An ampule of 50% dextrose",
+    "NPH insulin subcutaneously",
+    "IV fluids containing dextrose",
+    "Phenytoin for the prevention of seizures"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Emergency management of DKA focuses on correcting fluid and electrolyte imbalances and normalizing the serum glucose level. If the corrections occur too quickly, serious consequences, including hypoglycemia and cerebral edema, can occur. During management of DKA, when the blood glucose level falls to 250 to 300 mg/dL (13.9 to 16.7 mmol/L), the IV infusion rate is reduced and a dextrose solution is added to maintain a blood glucose level of about 250 mg/dL (13.9 mmol/L), or until the client recovers from ketosis. Fifty percent dextrose is used to treat hypoglycemia. NPH insulin is not used to treat DKA. Phenytoin is not a usual treatment measure for DKA.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "saunders_p1102_q11",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is planning care for a client being admitted to the nursing unit who attempted suicide . Which priority nursing intervention would the nurse include in the plan of care?",
+   "options": [
+    "One-to-one suicide precautions",
+    "Suicide precautions with 30-minute checks",
+    "Checking the whereabouts of the client every 15 minutes",
+    "Asking the client to report suicidal thoughts immediately"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "One-to-one suicide precautions are required for a client who has attempted suicide. Options 2 and 3 may be appropriate, but not at the present time, considering the situation. Option 4 also may be an appropriate nursing intervention, but the priority is identified in the correct option. The best intervention for clients who may attempt to harm themselves is constant supervision so that the nurse may intervene as needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p0451_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is preparing home care instructions for the parents of a 10-year-old child with hemophilia. Which sport activity would the nurse suggest for this child?",
+   "options": [
+    "Soccer",
+    "Basketball",
+    "Swimming",
+    "Field hockey"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Hemophilia refers to a group of bleeding disorders resulting from a deficiency of specific coagulation proteins. Children with hemophilia need to avoid contact sports and to take precautions with other sports, such as wearing elbow and knee pads and helmets. The safe activity for them is swimming.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 451,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  }
+ ]
+}

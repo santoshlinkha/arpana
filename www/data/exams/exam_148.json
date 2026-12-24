@@ -1,0 +1,478 @@
+{
+ "id": "exam_148",
+ "title": "Study PDF Practice Set 26",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0649_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Asymptomatic newborn hypoglycemia",
+   "stem": "A newborn has a low blood glucose level but no symptoms. What is the initial nursing action?",
+   "options": [
+    "Withhold feeding until symptoms appear",
+    "Administer IV glucose immediately",
+    "Begin immediate feeding with breast milk or formula",
+    "Give plain water to rehydrate"
+   ],
+   "rationale": "An asymptomatic newborn with low blood glucose should receive immediate feeding with breast milk or formula to raise blood glucose. IV glucose is for symptomatic or persistent cases, and plain water is not appropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 653
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0315_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "NSAID administration",
+   "stem": "A client with rheumatoid arthritis is prescribed ibuprofen once daily. The client asks when to take it. Which instruction is most appropriate?",
+   "options": [
+    "Take it at bedtime with a glass of water only",
+    "Take it with breakfast and again at dinner",
+    "Take it on an empty stomach in the morning for fastest absorption",
+    "Take it in the evening after dinner"
+   ],
+   "rationale": "NSAIDs should not be taken on an empty stomach because they can cause gastrointestinal upset. For once-daily dosing, the evening after dinner is recommended because RA symptoms slowly increase during the night and worsen in the morning. Bedtime with water only does not provide food, and twice-daily scheduling applies to a different prescription.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 316
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:44:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0372_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "HPV",
+   "stem": "A nurse is teaching a client about human papillomavirus. Which statement by the nurse is accurate?",
+   "options": [
+    "HPV types six and eleven cause nearly all cervical cancer cases.",
+    "HPV cannot be transmitted without visible symptoms.",
+    "HPV infection always causes painful genital warts.",
+    "HPV types sixteen and eighteen cause nearly all cervical cancer cases."
+   ],
+   "rationale": "HPV types sixteen and eighteen are responsible for nearly all cervical cancer cases, so this statement is correct. HPV does not always cause painful warts, and transmission can occur even without visible symptoms.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 372
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0765_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "statin adverse effects",
+   "stem": "A client taking a statin reports muscle aches and weakness. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Anticipate a blood sample to assess creatine kinase level.",
+    "Advise the client to stop the statin immediately without contacting the provider.",
+    "Encourage the client to increase statin dosage for better cholesterol control.",
+    "Instruct the client to report muscle aches or weakness to the health care provider.",
+    "Tell the client that muscle aches are an expected harmless effect."
+   ],
+   "rationale": "Muscle aches or weakness may signal rhabdomyolysis or myopathy, so the client should contact the provider and creatine kinase may be assessed. Stopping without provider direction, dismissing symptoms, or increasing dosage are unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 769
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0878_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Involuntary Admission",
+   "stem": "A client with a psychiatric disorder refuses voluntary admission. Which finding meets a legal criterion for involuntary admission?",
+   "options": [
+    "The client prefers a residential treatment facility",
+    "The client appears to be an imminent danger to self or others",
+    "The client has a history of missed outpatient appointments",
+    "The client requests a second opinion from another psychiatrist"
+   ],
+   "rationale": "Imminent danger to self or others is a legal criterion for involuntary admission. Missed appointments, requesting a second opinion, or preferring a residential facility do not meet the legal criteria described.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 880
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.14"
+  },
+  {
+   "id": "studypdf_guide_0873_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "acute asthma exacerbation",
+   "stem": "A client is experiencing a moderate to severe asthma exacerbation. Which intervention is the priority to correct hypoxemia?",
+   "options": [
+    "Give an inhaled corticosteroid immediately.",
+    "Encourage the client to drink warm fluids.",
+    "Administer montelukast orally.",
+    "Provide oxygen to maintain saturation greater than 90%."
+   ],
+   "rationale": "Oxygen is the priority intervention to correct hypoxemia during an asthma exacerbation. Montelukast and inhaled corticosteroids are not rescue treatments for acute episodes, and warm fluids do not address oxygenation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 873
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0985_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "epiglottitis",
+   "stem": "A nurse is prioritizing care for four clients. Which client should the nurse assess first?",
+   "options": [
+    "A client after valve replacement with a fever of 102 F and petechiae.",
+    "A client one day after tubal myringotomy with purulent drainage.",
+    "A client with a patent ductus arteriosus and a continuous machinery murmur.",
+    "A client with a respiratory illness who is drooling and has inspiratory stridor."
+   ],
+   "rationale": "The client with a respiratory illness who is drooling and has inspiratory stridor shows signs of an airway disorder and respiratory distress, making this client unstable and the priority. Purulent drainage after tubal myringotomy is expected and shows the procedure was successful. Fever and petechiae after valve replacement could indicate endocarditis and is a circulation disorder, so this client is seen second. A murmur is expected with patent ductus arteriosus.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 985
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_book_0346_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Molar pregnancy assessment",
+   "stem": "A pregnant client has an absent fetal heart rate, elevated HCG, and vaginal bleeding. Which additional finding would most strongly support a molar pregnancy?",
+   "options": [
+    "Normal uterine growth",
+    "Reduced fetal movement",
+    "Increased appetite",
+    "A positive snowstorm pattern on ultrasound"
+   ],
+   "rationale": "The key is the characteristic snowstorm pattern on ultrasound. Absent fetal heart rate and bleeding support concern but are not specific, while normal growth or fetal movement are not described findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 346
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:49"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0561_q0",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Osteogenesis imperfecta handling",
+   "stem": "An infant with osteogenesis imperfecta needs repositioning and a blood pressure check. Which actions should the nurse include? Select all that apply.",
+   "options": [
+    "Reposition frequently with supportive devices and gel padding",
+    "Lift under both arms",
+    "Use an automatic blood pressure cuff",
+    "Check blood pressure manually",
+    "Lift the infant by the ankles",
+    "Lift using the broadest areas of the back and buttocks"
+   ],
+   "rationale": "Manual pressure checks reduce cuff over-tightening. Supporting the broad back or buttocks distributes pressure, and frequent padded repositioning protects fragile bones. Automatic cuffs can over-tighten; lifting by ankles or under arms puts excessive pressure on fragile bones.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 561
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    5
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "studypdf_guide_0340_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Huntington disease genetic counseling",
+   "stem": "A client tells the nurse that a parent has Huntington disease and the client is considering having biological children. What should the nurse recommend?",
+   "options": [
+    "Immediate pregnancy testing",
+    "Genetic counseling",
+    "Starting carbamazepine",
+    "Beginning BiPAP therapy"
+   ],
+   "rationale": "Clients who have a parent with HD and are considering having biological children should receive genetic counseling. HD is confirmed by genetic testing, but the recommended action for family planning is counseling. Carbamazepine and BiPAP are not indicated based on the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 346
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:35"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "1.16"
+  },
+  {
+   "id": "studypdf_guide_0278_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "HIV infection prevention teaching",
+   "stem": "A nurse is teaching a client with HIV about safer sex practices. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Avoid barriers if the viral load is undetectable",
+    "Use barriers even with HIV-positive partners",
+    "Use lambskin condoms because they are natural",
+    "Use synthetic dental dams during oral sex",
+    "Use latex condoms during sexual activity"
+   ],
+   "rationale": "Clients with HIV should use latex or synthetic condoms and dental dams during sexual activity involving mucous membrane exposure. Protected sex is important even with HIV-positive partners because multiple strains can cause superinfection. Natural lambskin barriers have small pores and do not prevent STI transmission. An undetectable viral load lowers but does not eliminate transmission risk, so barriers are still recommended.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 282
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3,
+    4
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0311_q3",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Halo pin concern",
+   "stem": "A client with a halo external fixation device asks who may tighten a loose pin. What is the nurse's best response?",
+   "options": [
+    "Only the health care provider can adjust the pins",
+    "Any family member may use the wrench",
+    "The client may adjust the pin with the emergency wrench",
+    "The nurse may tighten the pin with sterile gloves"
+   ],
+   "rationale": "Only the health care provider is authorized to adjust halo pins. The emergency wrench is for emergency use, not routine pin adjustment by the client or family.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 313
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "1.14"
+  },
+  {
+   "id": "studypdf_guide_0985_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "glyburide ingestion",
+   "stem": "A toddler is brought to the emergency department after possibly ingesting a parent's glyburide. The child is irritable and confused. What is the most likely problem?",
+   "options": [
+    "Hypoglycemia.",
+    "Hyperkalemia.",
+    "Hyperglycemia.",
+    "Hyponatremia."
+   ],
+   "rationale": "Glyburide can cause significantly low blood sugar when ingested by someone without diabetes, especially a child. Irritability and confusion are consistent with hypoglycemia, which requires immediate intervention because severe hypoglycemia can result in coma or death. The source does not support hyperglycemia, hyperkalemia, or hyponatremia as the likely problem.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 987
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_book_0142_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "pulse deficit",
+   "stem": "A nurse finds the radial pulse lower than the apical pulse. What does this finding indicate?",
+   "options": [
+    "The peripheral pulse is stronger than the apical pulse",
+    "Cardiac contractions are ineffective at reaching the periphery",
+    "The client has a normal pulse rhythm",
+    "The apical pulse is not a reliable measurement"
+   ],
+   "rationale": "A pulse deficit means the peripheral radial rate is lower than the ventricular apical rate. This can indicate ineffective contractions and reduced peripheral perfusion. It is not a normal finding or evidence that the apical measurement is unreliable.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 143
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "studypdf_guide_0158_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Heart failure assessment",
+   "stem": "A client with chronic heart failure has crackles on inspiration. Which finding is most consistent with the cause of these lung sounds?",
+   "options": [
+    "Systemic venous pressure",
+    "Jugular venous distention",
+    "Dependent pitting edema",
+    "Pulmonary congestion"
+   ],
+   "rationale": "Crackles heard on inspiration indicate pulmonary congestion associated with left-sided failure. The other findings indicate systemic congestion associated with right-sided failure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 158
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

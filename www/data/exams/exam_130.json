@@ -1,0 +1,485 @@
+{
+ "id": "exam_130",
+ "title": "Study PDF Practice Set 8",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0118_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pulse oximeter accuracy",
+   "stem": "A nurse obtains a low pulse oximeter reading after observing dark fingernail polish on the client. Which factor most likely affected the measurement?",
+   "options": [
+    "Adequate cardiac output",
+    "A nonrestrictive sensor",
+    "Dark nail polish",
+    "Normal peripheral circulation"
+   ],
+   "rationale": "Dark fingernail polish can affect light transmission and cause a falsely low reading. Normal circulation, adequate output, and a nonrestrictive sensor do not explain the suspected interference.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 119
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:11"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "studypdf_guide_0299_q2",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Buck traction",
+   "stem": "A client is in Buck's skin traction for a hip fracture. Which action should the nurse avoid to prevent neurovascular and orthopedic compromise?",
+   "options": [
+    "Assessing capillary refill in the affected limb",
+    "Keeping the limb in a neutral position",
+    "Ensuring weights remain free-hanging",
+    "Repositioning the client side-to-side"
+   ],
+   "rationale": "Side-to-side repositioning can cause the affected leg to be adducted or abducted, increasing spasm, pain, and the risk of neurovascular and orthopedic compromise when paired with traction force. Keeping the limb neutral, assessing neurovascular status, and maintaining free-hanging weights are appropriate actions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 303
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "studypdf_guide_0894_q3",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "schizophrenia negative symptoms",
+   "stem": "A nurse is planning care to improve social interaction skills for a client with schizophrenia. Which interventions should the nurse include? Select all that apply.",
+   "options": [
+    "Encourage immediate large-group participation",
+    "Remain close by during group activities",
+    "Offer positive reinforcement when the client interacts with others",
+    "Make brief, frequent contacts",
+    "Set high performance expectations during every contact"
+   ],
+   "rationale": "Brief, frequent contacts, positive reinforcement for interaction, and being close by during group activities are supported interventions. Immediate large-group participation and high expectations are not supported and may increase anxiety.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 896
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0901_q3",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Acute stress disorder",
+   "stem": "A client reports disturbing memories and anxiety after a traumatic event. Which nursing response is most therapeutic?",
+   "options": [
+    "Insist that the client describe every detail immediately",
+    "Acknowledge the feelings and encourage discussion",
+    "Tell the client to avoid discussing the event",
+    "State that the symptoms will not affect daily life"
+   ],
+   "rationale": "Acknowledging feelings and encouraging discussion validate the client's experience. Avoidance and immediate detailed recall do not support the debriefing response described in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 905
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "studypdf_guide_0177_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Aortic Stenosis",
+   "stem": "A nurse assesses a client with aortic stenosis. Which manifestations are expected? Select all that apply.",
+   "options": [
+    "Exertional dyspnea",
+    "Syncope",
+    "Anginal chest pain",
+    "Warm, flushed extremities",
+    "Strong, bounding peripheral pulses"
+   ],
+   "rationale": "With exertion, insufficient blood volume is pumped to meet metabolic demands, resulting in exertional dyspnea, anginal chest pain, and syncope. Aortic stenosis causes weak, thready pulses, not strong bounding pulses, and warm flushed extremities are not a described manifestation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 177
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0353_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Cushing's triad signs",
+   "stem": "A nurse monitors a client for increased intracranial pressure. Which finding is a later sign of Cushing's triad?",
+   "options": [
+    "Bradycardia",
+    "Rapid regular respirations",
+    "Increased level of consciousness",
+    "Decreased systolic blood pressure"
+   ],
+   "rationale": "Later signs of Cushing's triad include bradycardia, increased systolic blood pressure with widened pulse pressure, and slowed irregular respirations. Change in level of consciousness is an early sign, not a later sign.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 356
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.7"
+  },
+  {
+   "id": "studypdf_guide_0202_q2",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Vegan diet and B12",
+   "stem": "A vegan client reports numbness and tingling in both feet. Which teaching is most appropriate?",
+   "options": [
+    "Take supplemental vitamin B12 and eat B12-fortified foods",
+    "Avoid all vitamins since they are unnecessary on a vegan diet",
+    "Stop all dairy and eggs and eat only whole grains",
+    "Increase red meat intake for a short period"
+   ],
+   "rationale": "Vegans are at risk for B12 deficiency, which can cause peripheral neuropathy, so supplements and fortified foods are the right teaching. Adding red meat or avoiding vitamins does not fit a vegan plan, and dropping dairy and eggs is already part of the diet.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 207
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:28:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0253_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "HIT",
+   "stem": "A client receiving heparin develops a significant drop in platelets and new calf tenderness. The nurse suspects heparin-induced thrombocytopenia. Which action is most important?",
+   "options": [
+    "Apply a warm compress to the calf",
+    "Stop heparin and anticipate a non-heparin anticoagulant",
+    "Continue heparin and monitor platelets daily",
+    "Give aspirin to reduce clot risk"
+   ],
+   "rationale": "HIT is a serious immune reaction to heparin that causes thrombocytopenia and a paradoxical increase in thrombosis. Heparin must be stopped immediately and replaced with a non-heparin anticoagulant. Aspirin increases bleeding risk, and warming a possibly thrombotic limb is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 253
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0259_q4",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Iron-rich foods",
+   "stem": "A nurse is reviewing dietary iron sources with a client. Which foods should the nurse identify as good sources of iron? Select all that apply.",
+   "options": [
+    "Green leafy vegetables",
+    "Beef",
+    "Carrots",
+    "Chicken",
+    "Dried beans",
+    "Milk"
+   ],
+   "rationale": "Beef, chicken, green leafy vegetables, and dried beans are identified in the source as good sources of iron. Carrots and milk do not contain significant amounts of iron.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 261
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0806_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Tamoxifen endometrial cancer warning sign",
+   "stem": "A postmenopausal client taking tamoxifen for breast cancer reports a new symptom. Which finding requires the most urgent follow-up?",
+   "options": [
+    "Hot flashes",
+    "Decreased libido",
+    "Vaginal bleeding",
+    "Vaginal dryness"
+   ],
+   "rationale": "Tamoxifen has estrogen-stimulating activity in the uterus, which can cause endometrial hyperplasia and cancer. Any bleeding in postmenopausal women can be a sign of endometrial cancer and requires urgent follow-up. Hot flashes, vaginal dryness, and decreased libido are common menopausal symptoms related to decreased estrogen but are less concerning.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 808
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0265_q3",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Oral mucositis care",
+   "stem": "A client receiving radiation therapy develops oral mucositis. Which oral care measures should the nurse include in the plan of care? Select all that apply.",
+   "options": [
+    "Apply prescribed viscous lidocaine HCl to alleviate oral pain.",
+    "Encourage hot citrus juice to stimulate saliva and cleanse the mouth.",
+    "Cleanse the mouth with normal saline after meals and at bedtime.",
+    "Use an alcohol-based antiseptic mouthwash after every meal.",
+    "Brush with a soft-bristle toothbrush to decrease gum irritation."
+   ],
+   "rationale": "Normal saline rinses after meals and at bedtime promote oral health, a soft-bristle toothbrush decreases gum irritation, and prescribed viscous lidocaine alleviates oral pain. Alcohol-based mouthwashes irritate mucous membranes, and hot citrus juice is acidic and can worsen discomfort.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 265
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:57"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "test_plan_topic": "5.6"
+  },
+  {
+   "id": "studypdf_guide_0224_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Dumping syndrome dietary management",
+   "stem": "A client with dumping syndrome asks how to slow gastric emptying after meals. Which recommendation should the nurse provide?",
+   "options": [
+    "Consume meals high in simple carbohydrates.",
+    "Lie down after meals.",
+    "Drink a glass of water with each meal.",
+    "Sit upright for thirty minutes after eating."
+   ],
+   "rationale": "Lying down after meals uses gravity to slow gastric emptying, which reduces dumping symptoms. Fluids with meals speed emptying, sitting upright increases emptying, and simple carbohydrates can trigger symptoms.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 227
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0965_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "warfarin INR in atrial fibrillation",
+   "stem": "A client with atrial fibrillation takes warfarin. Which INR result is most important to report to the health care provider?",
+   "options": [
+    "INR three point zero",
+    "INR two point five",
+    "INR one point three",
+    "INR two point zero"
+   ],
+   "rationale": "The therapeutic INR for warfarin in atrial fibrillation is two to three, so an INR of one point three is subtherapeutic and indicates increased stroke risk, requiring dose adjustment. Values of two point zero, two point five, and three point zero fall within the therapeutic range.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 967
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "studypdf_guide_0601_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "placental abruption",
+   "stem": "A client reports severe abdominal pain and has a rigid uterus with dark red vaginal bleeding. Which condition is most likely?",
+   "options": [
+    "Placenta previa",
+    "Gestational diabetes mellitus",
+    "Intrahepatic cholestasis of pregnancy",
+    "Placental abruption"
+   ],
+   "rationale": "Abdominal or back pain, uterine contractions, uterine rigidity, and dark red vaginal bleeding are symptoms of placental abruption. Placenta previa typically involves painless bleeding, cholestasis causes itching without rash, and gestational diabetes is a glucose regulation disorder.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 602
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0052_q4",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Ebola PPE and isolation",
+   "stem": "A nurse is caring for a client with Ebola in a single-client airborne isolation room. Which personal protective equipment items should the nurse wear when entering the room? Select all that apply.",
+   "options": [
+    "Doubled gloves with extended cuffs.",
+    "N95 respirator.",
+    "Impermeable gown or coveralls.",
+    "Full face shield.",
+    "Cloth face covering.",
+    "Surgical mask only."
+   ],
+   "rationale": "Ebola requires full PPE including impermeable gown or coveralls, N95 respirator, full face shield, and doubled gloves with extended cuffs. A surgical mask only or cloth face covering does not meet airborne and contact protection requirements for Ebola.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 52
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "test_plan_topic": "2.9"
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "id": "exam_015",
+ "title": "Saunders Practice Set 15",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0540_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A 7-year-old child is seen in a clinic, and the pediatrician documents a diagnosis of nighttime (nocturnal) enuresis. The nurse would plan to provide which information to the parents?",
+   "options": [
+    "Nighttime (nocturnal) enuresis does not respond to treatment.",
+    "Nighttime (nocturnal) enuresis is caused by a psychiatric problem.",
+    "Nighttime (nocturnal) enuresis requires surgical intervention to improve the problem.",
+    "Nighttime (nocturnal) enuresis is usually outgrown without therapeutic intervention."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Nighttime (nocturnal) enuresis occurs in a child who has never been dry at night for extended periods. The condition is common in children, and most children eventually outgrow bed-wetting without therapeutic intervention. The child is unable to sense a full bladder and does not awaken to void. The child may have delayed maturation of the central nervous system. The condition is not caused by a psychiatric problem.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0575_q11",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The parent of a child with mumps calls the health care clinic to tell the nurse that the child has been lethargic and vomiting. What instruction would the nurse give to the parent?",
+   "options": [
+    "To continue to monitor the child",
+    "That lethargy and vomiting are normal with mumps",
+    "To bring the child to the clinic to be seen by the pediatrician",
+    "That there is nothing to be concerned about as long as there is no fever"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Mumps generally affects the salivary glands, but it can also affect multiple organs. The most common complication is septic meningitis, with the virus being identified in the cerebrospinal fluid. Common signs include nuchal rigidity, lethargy, and vomiting. The child needs to be seen by the pediatrician.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0231_q04",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client with a gastric ulcer is scheduled for surgery. The client cannot sign the operative consent form because of sedation from opioid analgesics that have been administered. The nurse would take which most appropriate action in the care of this client?",
+   "options": [
+    "Obtain a court order for the surgery.",
+    "Have the charge nurse sign the informed consent immediately.",
+    "Send the client to surgery without the consent form being signed.",
+    "Obtain a telephone consent from a family member, following agency policy."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Every effort would be made to obtain permission from a responsible family member to perform surgery if the client is unable to sign the consent form. A telephone consent must be witnessed by two persons who hear the family member’s oral consent. The two witnesses then sign the consent with the name of the family member, noting that an oral consent was obtained. Consent is not informed if it is obtained from a client who is confused, unconscious, mentally incompetent, or under the influence of sedatives. In an emergency, a client may be unable to sign and family members may be unavailable. In this situation, a surgeon is permitted legally to perform surgery without consent, but the data in the question do not indicate an emergency. Options 1, 2, and 3 are inappropriate in this situation. Also, agency policies regarding informed consent would always be followed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "saunders_p0518_q09",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is caring for an infant with bronchiolitis, and diagnostic tests have confirmed respiratory syncytial virus (RSV). On the basis of this finding, which is the most appropriate nursing action?",
+   "options": [
+    "Initiate strict enteric precautions.",
+    "Move the infant to a private room.",
+    "Leave the infant in the present room, because RSV is not contagious.",
+    "Inform the staff that using standard precautions is all that is necessary when caring for the child."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "RSV is a highly communicable disorder and is transmitted via droplets and direct contact with respiratory secretions. The use of contact, droplet, and standard precautions during care is necessary. Good handwashing technique and protection with gloves, gown, and a mask are needed to prevent transmission. An infant with RSV would be placed in a private room to prevent transmission. Enteric precautions are unnecessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 518,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0738_q15",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is reviewing the prescription for a client admitted to the hospital with a diagnosis of acute pancreatitis. Which interventions would the nurse expect to be prescribed for the client? Select all that apply.",
+   "options": [
+    "Maintain NPO (nothing by mouth) status.",
+    "Encourage coughing and deep breathing.",
+    "Give small, frequent high-calorie feedings.",
+    "Maintain the client in a supine and flat position.",
+    "Give hydromorphone intravenously as prescribed for pain.",
+    "Maintain intravenous fluids at 10 mL/hr to keep the vein open."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "The client with acute pancreatitis normally is placed on NPO status to rest the pancreas and suppress gastrointestinal secretions, so adequate intravenous hydration is necessary. Because abdominal pain is a prominent symptom of pancreatitis, pain medications such as hydromorphone are prescribed. Some clients experience lessened pain by assuming positions that flex the trunk, with the knees drawn up to the chest. A side-lying position with the head elevated 45 degrees decreases tension on the abdomen and may help ease the pain. The client is susceptible to respiratory infections because the retroperitoneal fluid raises the diaphragm, which causes the client to take shallow, guarded abdominal breaths. Therefore, measures such as turning, coughing, and deep breathing are instituted.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0794_q15",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is teaching a client who is beginning antiviral therapy for influenza. Which statement by the client indicates an understanding of the instructions?",
+   "options": [
+    "“I must take the medication exactly as prescribed.”",
+    "“Once I start the medication, I will no longer be contagious.”",
+    "“I will not get any colds or infections while taking this medication.”",
+    "“This medication has minimal side effects, and I can return to normal activities.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Antiviral medications for influenza must be taken exactly as prescribed. These medications do not prevent the spread of influenza, and clients are usually contagious for up to 2 days after the initiation of antiviral medications. Secondary bacterial infections may occur despite antiviral treatment. Side effects occur with these medications and may necessitate a change in activities, especially when driving or operating machinery if dizziness occurs.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0263_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client with bladder cancer who had a cystectomy and creation of a ureterostomy. Which statement by the client indicates the need for more education about urinary stoma care?",
+   "options": [
+    "“I change my pouch every week.”",
+    "“I change the appliance in the morning.”",
+    "“I empty the urinary collection bag when it is two-thirds full.”",
+    "“When I’m in the shower, I direct the flow of water away from my stoma.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The urinary collection bag needs to be changed when it is one-third full to prevent pulling of the appliance and leakage. The remaining options identify correct statements about the care of a urinary stoma.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 263,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0737_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client with a diagnosis of peptic ulcer. Which assessment finding would most likely indicate perforation of the ulcer?",
+   "options": [
+    "Bradycardia",
+    "Numbness in the legs",
+    "Nausea and vomiting",
+    "A rigid, boardlike abdomen"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Perforation of an ulcer is a surgical emergency and is characterized by sudden, sharp, intolerably severe pain beginning in the midepigastric area and spreading over the abdomen, which becomes rigid and boardlike. Nausea and vomiting may occur. Tachycardia may occur as hypovolemic shock develops. Numbness in the legs is not an associated finding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0203_q02",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse obtains a prescription from a primary health care provider to restrain a client and instructs an assistive personnel (AP) to apply the safety device to the client. Which observation of unsafe application of the safety device would indicate that further instruction is required for the AP?",
+   "options": [
+    "Placing a safety knot in the safety device straps",
+    "Safely securing the safety device straps to the side rails",
+    "Applying safety device straps that do not tighten when force is applied against them",
+    "Securing so that two fingers can slide easily between the safety device and the client’s skin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The safety device straps are secured to the bed frame and never to the side rails to avoid accidental injury in the event that the side rails are released. A half-bow or safety knot or device with a quick release buckle would be used to apply a safety device because it does not tighten when force is applied against it and it allows quick and easy removal of the safety device in case of an emergency. The safety device would be secure, and one or two fingers need to slide easily between the safety device and the client’s skin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.10"
+  },
+  {
+   "id": "saunders_p0891_q11",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse monitoring a client receiving peritoneal dialysis notes that the client’s outflow is less than the inflow. Which actions would the nurse take? Select all that apply.",
+   "options": [
+    "Check the level of the drainage bag.",
+    "Reposition the client to the side.",
+    "Place the client in good body alignment.",
+    "Check the peritoneal dialysis system for kinks.",
+    "Contact the primary health care provider (PHCP).",
+    "Increase the flow rate of the peritoneal dialysis solution."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "If outflow drainage is inadequate, the nurse attempts to stimulate outflow by changing the client’s position. Turning the client to the side or making sure that the client is in good body alignment may assist with outflow drainage. The drainage bag needs to be lower than the client’s abdomen to enhance gravity drainage. The connecting tubing and peritoneal dialysis system are also checked for kinks or twisting, and the clamps on the system are checked to ensure that they are open. There is no reason to contact the PHCP. Increasing the flow rate would not be done and also is not associated with the amount of outflow solution.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p1038_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client who is human immunodeficiency virus seropositive has been taking stavudine. The nurse would monitor which most closely while the client is taking this medication?",
+   "options": [
+    "Gait",
+    "Appetite",
+    "Level of consciousness",
+    "Gastrointestinal function"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Stavudine is an antiretroviral used to manage human immunodeficiency virus infection in clients who do not respond to or who cannot tolerate conventional therapy. The medication can cause peripheral neuropathy, and the nurse would monitor the client’s gait closely and ask the client about paresthesia. Options 2, 3, and 4 are unrelated to this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1038,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0891_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client complains of fever, perineal pain, urinary urgency, frequency, and dysuria. To assess whether the client’s problem is related to bacterial prostatitis, the nurse reviews the results of the prostate examination for which characteristic of this disorder?",
+   "options": [
+    "Soft and swollen prostate gland",
+    "Swollen and boggy prostate gland",
+    "Tender and edematous prostate gland",
+    "Tender, indurated prostate gland that is warm to the touch"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The client with bacterial prostatitis has a swollen and tender prostate gland that is also warm to the touch, firm, and indurated. Systemic symptoms include fever with chills, perineal and low back pain, and signs of urinary tract infection, which often accompany the disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0836_q17",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client’s electrocardiogram strip shows atrial and ventricular rates of 110 beats per minute. The PR interval is 0.14 seconds, the QRS complex measures 0.08 seconds, and the PP and RR intervals are regular. How would the nurse interpret this rhythm?",
+   "options": [
+    "Sinus tachycardia",
+    "Sinus bradycardia",
+    "Sinus dysrhythmia",
+    "Normal sinus rhythm"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Sinus tachycardia has the characteristics of normal sinus rhythm, including a regular PP interval and normalwidth PR and QRS intervals; however, the rate is the differentiating factor. In sinus tachycardia, the atrial and ventricular rates are greater than 100 beats per minute.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0422_q07",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is assessing a newborn who was born to a birthing parent who is addicted to drugs. Which findings would the nurse expect to note during the assessment of this newborn? Select all that apply.",
+   "options": [
+    "Lethargy",
+    "Sleepiness",
+    "Irritability",
+    "Constant crying",
+    "Difficult to comfort",
+    "Cuddles when being held"
+   ],
+   "correct_indices": [
+    2,
+    3,
+    4
+   ],
+   "rationale": "A newborn of a birthing parent who uses drugs is irritable. The infant is overloaded easily by sensory stimu lation. The infant may cry incessantly and be difficult to console. The infant would hyperextend and posture rather than cuddle when being held. This infant is not lethargic or sleepy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0125_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse reviews a client’s laboratory report and notes that the client’s serum phosphorus (phosphate) level is 1.8 mg/dL (0.58 mmol/L). Which condition most likely caused this serum phosphorus level?",
+   "options": [
+    "Malnutrition",
+    "Renal insufficiency",
+    "Hypoparathyroidism",
+    "Tumor lysis syndrome"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum phosphorus (phosphate) level is 3.0 to 4.5 mg/dL (0.97 to 1.45 mmol/L). The client is experiencing hypophosphatemia. Causative factors relate to malnutrition or starvation and the use of aluminum hydroxide–based or magnesium-based antacids. Renal insufficiency, hypoparathyroidism, and tumor lysis syndrome are causative factors of hyperphosphatemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

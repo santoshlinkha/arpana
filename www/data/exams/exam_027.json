@@ -1,0 +1,422 @@
+{
+ "id": "exam_027",
+ "title": "Saunders Practice Set 27",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0320_q01",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to teach a prenatal class about fetal circulation. Which statements would be included in the teaching plan? Select all that apply.",
+   "options": [
+    "“The ductus arteriosus allows blood to bypass the fetal lungs.”",
+    "“One vein carries oxygenated blood from the placenta to the fetus.”",
+    "“The normal fetal heartbeat range is 160 to 180 beats per minute in pregnancy.”",
+    "“Two arteries carry deoxygenated blood and waste products away from the fetus to the placenta.”",
+    "“Two veins carry blood that is high in carbon dioxide and other waste products away from the fetus to the placenta.”"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "The ductus arteriosus is a unique fetal circulation structure that allows blood to bypass the nonfunctioning fetal lungs. Oxygenated blood is transported to the fetus by one umbilical vein. The normal fetal heartbeat range is considered to be 110 to 160 beats per minute. Two arteries carry deoxygenated blood and waste products from the fetus, and one umbilical vein carries oxygenated blood and provides oxygen and nutrients to the fetus. Blood pumped by the embryo’s heart leaves the embryo through two umbilical arteries.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0738_q17",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is reviewing the record of a client with a diagnosis of cirrhosis and notes that there is documentation of the presence of asterixis. How would the nurse assess for its presence?",
+   "options": [
+    "Dorsiflex the client’s foot.",
+    "Measure the abdominal girth.",
+    "Ask the client to extend the arms.",
+    "Instruct the client to lean forward."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Asterixis is irregular flapping movements of the fingers and wrists when the hands and arms are outstretched, with the palms down, wrists bent up, and fingers spread. Asterixis is the most common and reliable sign that hepatic encephalopathy is developing. Options 1, 2, and 4 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0154_q14",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with peptic ulcer disease and a history of upper gastrointestinal bleeding has a platelet count of 300,000 mm3 (300 × 109/L). The nurse would plan to take which action after seeing the laboratory results?",
+   "options": [
+    "Report the abnormally low count.",
+    "Report the abnormally high count.",
+    "Place the client on bleeding precautions.",
+    "Place the normal report in the client’s medical record."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A normal platelet count ranges from 150,000 to 400,000 mm3 (150 to 400 × 109/L). The nurse should place the report containing the normal laboratory value in the client’s medical record. A platelet count of 300,000 mm3 (300 × 109/L) is not an elevated count. The count also is not low; therefore, bleeding precautions are not needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 154,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0964_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with increased intracranial pressure as a result of a head injury. The nurse would note which trend in vital signs if the intracranial pressure is rising?",
+   "options": [
+    "Increasing temperature, increasing pulse, increasing respirations, decreasing blood pressure",
+    "Increasing temperature, decreasing pulse, decreasing respirations, increasing blood pressure",
+    "Decreasing temperature, decreasing pulse, increasing respirations, decreasing blood pressure",
+    "Decreasing temperature, increasing pulse, decreasing respirations, increasing blood pressure"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A change in vital signs may be a late sign of increased intracranial pressure. Trends include increasing temperature, widening pulse pressure, increased systolic blood pressure, and decreasing pulse and respirations. Respiratory irregularities also may occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0836_q20",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with variant angina is scheduled to receive an oral calcium channel blocker twice daily. Which statement by the client indicates the need for further teaching?",
+   "options": [
+    "“I need to notify my cardiologist if my feet or legs start to swell.”",
+    "“I am supposed to report to my cardiologist if my pulse rate decreases below 60.”",
+    "“Avoiding grapefruit juice will definitely be a challenge for me, since I usually drink it every morning with breakfast.”",
+    "“My spouse told me that since I have this problem, we are going to stop walking in the mall every morning.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Variant angina, or Prinzmetal’s angina, is prolonged and severe and occurs at the same time each day, most often at rest. The pain is a result of coronary artery spasm . The treatment of choice is usually a calcium channel blocker , which relaxes and dilates the vascular smooth muscle , thus relieving the coronary artery spasm in variant angina . Adverse effects can include peripheral edema, hypotension , bradycardia, and heart failure. Grapefruit juice interact s with calcium channel blockers and needs to be avoided. I f bradycardia occurs, the client needs to contact the primary health care provider or cardiologist. Clients need to also be taught to change positions slowly to prevent orthostatic hypotension. Physical exertion does not cause this type of angina; therefore, the client would be able to continue morning walks with their spouse.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 20
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1118_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with schizophrenia has been started on medication therapy with clozapine. The nurse would assess the results of which laboratory study to monitor for adverse effects from this medication?",
+   "options": [
+    "Platelet count",
+    "Blood glucose level",
+    "Liver function studies",
+    "White blood cell count"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A client taking clozapine may experience agranulocytosis, which is monitored by reviewing the results of the white blood cell count. Treatment is interrupted if the white blood cell count decreases to less than 3000 mm3 (3 × 109/L). Agranulocytosis could be fatal if undetected and untreated. The other laboratory studies are not related specifically to the use of this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1118,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0357_q05",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse in a maternity unit is reviewing the clients’ records. Which clients would the nurse identify as being at the most risk for developing disseminated intravascular coagulation (DIC)? Select all that apply.",
+   "options": [
+    "A primigravida with abruptio placentae",
+    "A primigravida who delivered a 10-lb infant 3 hours ago",
+    "A gravida 2 who has just been diagnosed with dead fetus syndrome",
+    "A gravida 4 who delivered 8 hours ago and has lost 500 mL of blood",
+    "A primigravida at 29 weeks of gestation who was recently diagnosed with gestational hypertension"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "rationale": "In a pregnant client, DIC is a condition in which the clotting cascade is activated, resulting in the formation of clots in the microcirculation. Predisposing conditions include abruptio placentae, amniotic fluid embolism, gestational hypertension, HELLP syndrome, intrauterine fetal death, liver disease, sepsis, severe postpartum hemorrhage, and blood loss. Delivering a large newborn is not considered a risk factor for DIC. Hemorrhage is a risk factor for DIC; however, a loss of 500 mL is not considered hemorrhage.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 357,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0687_q15",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "A client with type 1 diabetes mellitus who takes NPH daily in the morning calls the nurse to report recurrent episodes of hypoglycemia with exercising. Which statement by the client indicates an adequate understanding of the peak action of NPH insulin and exercise?",
+   "options": [
+    "“I should not exercise since I am taking insulin.”",
+    "“The best time for me to exercise is after breakfast.”",
+    "“The best time for me to exercise is mid- to late afternoon.”",
+    "“NPH is a basal insulin, so I should exercise in the evening.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Exercise is an important part of diabetes management. It promotes weight loss, decreases insulin resistance, and helps control blood glucose levels. A hypoglycemic reaction may occur in response to increased exercise, so clients should exercise either an hour after mealtime or after consuming a 10- to 15-g carbohydrate snack, and they should check their blood glucose level before exercising. Option 1 is incorrect because clients with diabetes should exercise, though they should check with their primary health care provider before starting a new exercise program. Option 3 is incorrect; clients should avoid exercise during the peak time of insulin. NPH insulin peaks at 4 to 12 hours; therefore, afternoon exercise takes place during the peak of the medication. Option 4 is incorrect; NPH insulin is an intermediate-acting insulin, not a basal insulin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0383_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse has created a plan of care for a client experiencing dystocia and includes several nursing actions in the plan of care. What is the priority nursing action?",
+   "options": [
+    "Providing comfort measures",
+    "Monitoring the fetal heart rate",
+    "Changing the client’s position frequently",
+    "Keeping the significant other informed of the progress of the labor"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Dystocia is difficult labor that is prolonged or more painful than expected. The priority is to monitor the fetal heart rate. Although providing comfort measures, changing the client’s position frequently, and keeping the significant other informed of the progress of the labor are components of the plan of care, the fetal status would be the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0540_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has provided discharge instructions to the parents of a 2-year-old child who underwent an orchiopexy to correct cryptorchidism. Which statement by the parents indicates a need for further instruction?",
+   "options": [
+    "“I’ll check my child’s temperature.”",
+    "“I’ll give medication so that my child will be comfortable.”",
+    "“I’ll check my child’s voiding to be sure there’s no problem.”",
+    "“I’ll let my child decide when to return to play activities.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cryptorchidism is a condition in which one or both testes fail to descend through the inguinal canal into the scrotal sac. Surgical correction may be necessary. All vigorous activities need to be restricted for 2 weeks after surgery to promote healing and prevent injury. This prevents dislodging of the suture, which is internal. Normally, 2-year-olds want to be active; allowing the child to decide when to return to play activities may prevent healing and cause injury. The parents would be taught to monitor the temperature, provide analgesics as needed, and monitor the urine output.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0297_q12",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Which interventions are appropriate for the care of an infant? Select all that apply.",
+   "options": [
+    "Provide swaddling.",
+    "Talk in a loud voice.",
+    "Provide the infant with a bottle of juice at nap time.",
+    "Hang mobiles with black and white contrast designs.",
+    "Caress the infant while bathing or during diaper changes.",
+    "Allow the infant to cry for at least 10 minutes before responding."
+   ],
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "Holding, caressing, and swaddling provide warmth and tactile stimulation for the infant. To provide auditory stimulation, the nurse should talk to the infant in a soft voice and should instruct the parent to do so also. Additional interventions include playing a music box, radio, or television, or having a ticking clock or metronome nearby. Hanging a bright shiny object in midline within 20 to 25 cm of the infant’s face and hanging mobiles with contrasting colors, such as black and white, provide visual stimulation. Crying is an infant’s way of communicating; therefore, the nurse would respond to the infant’s crying. The parent is taught to do so also. An infant or child should never be allowed to fall asleep with a bottle containing milk, juice, soda pop, sweetened water, or another sweet liquid because of the risk of nursing (bottlemouth) caries.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 297,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0964_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is assessing the adaptation of a client to changes in functional status after a stroke (brain attack). Which observation indicates to the nurse that the client is adapting most successfully?",
+   "options": [
+    "Gets angry with family if they interrupt a task",
+    "Experiences bouts of depression and irritability",
+    "Has difficulty with using modified feeding utensils",
+    "Consistently uses adaptive equipment in dressing self"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients are evaluated as coping successfully with lifestyle changes after a stroke if they make appropriate lifestyle alterations, use the assistance of others, and have appropriate social interactions. Options 1 and 2 are not adaptive behaviors; option 3 indicates a not yet successful attempt to adapt.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.4"
+  },
+  {
+   "id": "saunders_p0687_q11",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client after hypophysectomy and notes clear nasal drainage from the client’s nostril. The nurse would take which initial action?",
+   "options": [
+    "Lower the head of the bed.",
+    "Test the drainage for glucose.",
+    "Obtain a culture of the drainage.",
+    "Continue to observe the drainage."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "After hypophysectomy, the client should be monitored for rhinorrhea, which could indicate a cerebrospinal fluid leak. If this occurs, the drainage should be collected and tested for the presence of cerebrospinal fluid. Cerebrospinal fluid contains glucose, and if positive, this would indicate that the drainage is cerebrospinal fluid. The head of the bed should remain elevated to prevent increased intracranial pressure. Clear nasal drainage would not indicate the need for a culture. Continuing to observe the drainage without taking action could result in a serious complication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0493_q10",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "Which interventions would the nurse include when creating a care plan for a child with hepatitis? Select all that apply.",
+   "options": [
+    "Providing a low-fat, well-balanced diet",
+    "Teaching the child effective handwashing techniques",
+    "Scheduling playtime in the playroom with other children",
+    "Notifying the primary health care provider (PHCP) if jaundice is present",
+    "Instructing the parents to avoid administering medications unless prescribed",
+    "Arranging for indefinite homeschooling because the child will not be able to return to school"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "Hepatitis is an acute or chronic inflammation of the liver that may be caused by a virus, a medication reaction, or another disease process. Because hepatitis can be viral, standard precautions need to be instituted in the hospital. The child would be discouraged from sharing toys, so playtime in the playroom with other children is not part of the plan of care. The child will be allowed to return to school 1 week after the onset of jaundice, so indefinite homeschooling would not need to be arranged. Jaundice is an expected finding with hepatitis and would not warrant notification of the PHCP. Provision of a low-fat, well-balanced diet is recommended. Parents are cautioned about administering any medication to the child, because normal doses of many medications may become dangerous, owing to the liver’s inability to detoxify and excrete them. Handwashing is the most effective measure for control of hepatitis in any setting, and effective handwashing can prevent the immunocompromised child from contracting an opportunistic type of infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 493,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0263_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is providing care for a client with ulcerative colitis who underwent the creation of a transverse colostomy. Which observation requires immediate notification of the surgeon?",
+   "options": [
+    "Stoma is beefy red and shiny.",
+    "Stoma has a purple discoloration.",
+    "Skin excoriation is noted around the stoma.",
+    "Semiformed stool is noted in the ostomy pouch."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Ischemia of the stoma would be associated with a dusky or bluish or purple color. A beefy red and shiny stoma is normal and expected. Skin excoriation needs to be addressed and treated but does not require as immediate attention as purple discoloration of the stoma. Semiformed stool is a normal finding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 263,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  }
+ ]
+}

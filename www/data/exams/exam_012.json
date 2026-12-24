@@ -1,0 +1,412 @@
+{
+ "id": "exam_012",
+ "title": "Saunders Practice Set 12",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1038_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "Amikacin is prescribed for a client with a bacterial infection. The nurse instructs the client to contact the primary health care provider (PHCP) immediately if which occurs?",
+   "options": [
+    "Nausea",
+    "Lethargy",
+    "Hearing loss",
+    "Muscle aches"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Amikacin is an aminoglycoside. Adverse effects of aminoglycosides include ototoxicity (hearing problems), confusion, disorientation, gastrointestinal irritation, palpitations, blood pressure changes, nephrotoxicity, and hypersensitivity. The nurse instructs the client to report hearing loss to the PHCP immediately. Lethargy and muscle aches are not associated with the use of this medication. It is not necessary to contact the PHCP immediately if nausea occurs. If nausea persists or results in vomiting, the PHCP would be notified.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1038,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0153_q08",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is assessing a client who takes ibuprofen for pain. The nurse is gathering information on the client’s medication history and determines it is necessary to notify the primary health care provider (PHCP) if the client is also taking which medications? Select all that apply.",
+   "options": [
+    "Warfarin",
+    "Glimepiride",
+    "Amlodipine",
+    "Simvastatin",
+    "Atorvastatin"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "rationale": "Nonsteroidal antiinflammatory drugs (NSAIDs) can amplify the effects of anticoagulants; therefore, these medications should not be taken together. Hypoglycemia may result for the client taking ibuprofen if the client is concurrently taking an oral antidiabetic agent such as glimepiride; these medications should not be combined. A high risk of toxicity exists if the client is taking ibuprofen concurrently with a calcium channel blocker such as amlodipine; therefore, this combination should be avoided. There is no known interaction between ibuprofen and simvastatin or atorvastatin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0068_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse working in a correctional facility is caring for a new prisoner. The client asks about health risks associated with living in a prison. How would the nurse respond?",
+   "options": [
+    "“Health care is very limited in the prison setting.”",
+    "“Living in a prison isn’t different than living at home.”",
+    "“Living in a prison can predispose a person to different health conditions.”",
+    "“Living in a prison is similar to living in a condominium complex or dormitory.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The environment of a prison predisposes a person to different health conditions, such as tuberculosis, sexually transmitted infections, or other infectious diseases. Option 1 does not address the client’s question. Options 2 and 4 convey incorrect information.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 68,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.6"
+  },
+  {
+   "id": "saunders_p1102_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The police arrive at the emergency department with a client who has lacerated both wrists. Which is the initial nursing action?",
+   "options": [
+    "Administer an antianxiety agent.",
+    "Assess and treat the wound sites.",
+    "Secure and record a detailed history.",
+    "Encourage and assist the client to ventilate feelings."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The initial nursing action is to assess and treat the self-inflicted injuries. Injuries from lacerated wrists can lead to a life-threatening situation. Other interventions, such as options 1, 3, and 4, may follow after the client has been treated medically.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0125_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "On review of the clients’ medical records, the nurse determines that which client is at risk for fluid volume excess?",
+   "options": [
+    "The client taking diuretics who has tenting of the skin",
+    "The client with an ileostomy from a recent abdominal surgery",
+    "The client who requires intermittent gastrointestinal suctioning",
+    "The client with kidney disease that developed as a complication of diabetes mellitus"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A fluid volume excess is also known as overhydration or fluid overload and occurs when fluid intake or fluid retention exceeds the fluid needs of the body. The causes of fluid volume excess include decreased kidney function, heart failure, use of hypotonic fluids to replace isotonic fluid losses, excessive irrigation of wounds and body cavities, and excessive ingestion of sodium. Kidney disease is a complication of diabetes mellitus and as a result of the kidney disease, the elimination of fluid is affected and the client retains fluid. The client taking diuretics, the client with an ileostomy, and the client who requires gastrointestinal suctioning are at risk for fluid volume deficit.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0541_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "Which question would the nurse ask the parents of a child suspected of having glomerulonephritis?",
+   "options": [
+    "“Did your child fall off a bike onto the handlebars?”",
+    "“Has the child had persistent nausea and vomiting?”",
+    "“Has the child been itching or had a rash anytime in the last week?”",
+    "“Has the child had a sore throat or a throat infection in the last few weeks?”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Glomerulonephritis refers to a group of kidney disorders characterized by inflammatory injury in the glomerulus. Group A beta-hemolytic streptococcal infection is a cause of glomerulonephritis. Often, a child becomes ill with streptococcal infection of the upper respiratory tract and then develops symptoms of acute poststreptococcal glomerulonephritis after an interval of 1 to 2 weeks. The assessment data in options 1, 2, and 3 are unrelated to a diagnosis of glomerulonephritis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 541,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1001_q14",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client with diabetes mellitus has had a right below-knee amputation. Given the client’s history of diabetes mellitus, which complication is the client at most risk for after surgery?",
+   "options": [
+    "Hemorrhage",
+    "Edema of the residual limb",
+    "Slight redness of the incision",
+    "Separation of the wound edges"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients with diabetes mellitus are more prone to wound infection, wound separation, and delayed wound healing because of the disease. Postoperative hemorrhage and edema of the residual limb are complications in the immediate postoperative period that apply to any client with an amputation. Slight redness of the incision is considered normal, as long as the incision is dry and intact.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p1074_q11",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is preparing a client with schizophrenia and a history of command hallucinations for discharge by providing instructions on interventions for managing hallucinations and anxiety. Which statement in response to these instructions suggests to the nurse that the client has a need for additional information?",
+   "options": [
+    "“My medications will help my anxious feelings.”",
+    "“I’ll go to support group and talk about what I am feeling.”",
+    "“When I have command hallucinations, I’ll call a friend for help.”",
+    "“I need to get enough sleep and eat well to help prevent feeling anxious.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The risk for impulsive and aggressive behavior may increase if a client is receiving command hallucinations to harm self or others. If the client is experiencing a hallucination, the nurse or health care counselor, not a friend, would be contacted to discuss whether the client has intentions for self-harm or to hurt others. Talking about auditory hallucinations can interfere with subvocal muscular activity associated with a hallucination. The client statements in the remaining options will aid in wellness but are not specific interventions for hallucinations, if they occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.12"
+  },
+  {
+   "id": "saunders_p0904_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Following kidney transplantation, cyclosporine is prescribed for a client. Which laboratory result would indicate an adverse effect from the use of this medication?",
+   "options": [
+    "Hemoglobin level of 14.0 g/dL (140 mmol/L)",
+    "Creatinine level of 0.6 mg/dL (53 mcmol/L)",
+    "Blood urea nitrogen level of 25 mg/dL (8.8 mmol/L)",
+    "Fasting blood glucose level of 99 mg/dL (5.5 mmol/L)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cyclosporine is an immunosuppressant. Nephrotoxicity can occur from the use of cyclosporine. Nephrotoxicity is evaluated by monitoring for elevated blood urea nitrogen and serum creatinine levels. The normal blood urea nitrogen level is 10 to 20 mg/dL (3.6 to 7.1 mmol/L). The normal creatinine level ranges from 0.5 to 1.2 mg/dL (44 to 106 mcmol/L). Cyclosporine can lower complete blood cell count levels. A normal hemoglobin ranges from12 to 18 g/dL (120 to 180 mmol/L). A normal hemoglobin is not an adverse effect. The normal fasting glucose is 70 to 99 mg/dL (3.9–5.5 mmol/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1192_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is admitted to a hospital with a diagnosis of diabetic ketoacidosis (DKA). The initial blood glucose level is 950 mg/dL (52.9 mmol/L). A continuous intravenous (IV) infusion of short-acting insulin is initiated, along with IV rehydration with normal saline. The serum glucose level is now decreased to 240 mg/dL (13.37 mmol/L). The nurse would prepare to administer which medication next?",
+   "options": [
+    "An ampule of 50% dextrose",
+    "NPH insulin subcutaneously",
+    "IV fluids containing dextrose",
+    "Phenytoin for the prevention of seizures"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Emergency management of DKA focuses on correcting fluid and electrolyte imbalances and normalizing the serum glucose level. If the corrections occur too quickly, serious consequences, including hypoglycemia and cerebral edema, can occur. During management of DKA, when the blood glucose level falls to 250 to 300 mg/dL (13.9 to 16.7 mmol/L), the IV infusion rate is reduced and a dextrose solution is added to maintain a blood glucose level of about 250 mg/dL (13.9 mmol/L), or until the client recovers from ketosis. Fifty percent dextrose is used to treat hypoglycemia. NPH insulin is not used to treat DKA. Phenytoin is not a usual treatment measure for DKA.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "saunders_p0540_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse reviews the record of a child who is suspected to have glomerulonephritis. Which statement that relates to this diagnosis would the nurse expect to hear from the child’s parents?",
+   "options": [
+    "“The pediatrician said the kidneys are working well.”",
+    "“I noticed the urine was the color of cola lately.”",
+    "“I’m so glad they didn’t find any protein in the urine.”",
+    "“The nurse who admitted my child said the blood pressure was low.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Glomerulonephritis refers to a group of kidney disorders characterized by inflammatory injury in the glomerulus. Gross hematuria, resulting in dark, smoky, cola-colored or brown-colored urine, is a classic symptom of glomerulonephritis. Blood urea nitrogen levels and serum creatinine levels may be elevated, indicating that kidney function is compromised. A mild to moderate elevation in protein in the urine is associated with glomerulonephritis. Hypertension is also common because of fluid volume overload secondary to the kidneys not working properly.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1012_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Colchicine is prescribed for a client with a diagnosis of gout. The nurse reviews the client’s record, knowing that this medication would be used with caution in which disorder?",
+   "options": [
+    "Myxedema",
+    "Kidney disease",
+    "Hypothyroidism",
+    "Diabetes mellitus"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Colchicine is used with caution in older clients, debilitated clients, and clients with cardiac, kidney, or gastrointestinal disease. The disorders in options 1, 3, and 4 are not concerns with administration of this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0336_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse in a health care clinic is instructing a pregnant client how to perform “kick counts.” Which statement by the client indicates a need for further instruction?",
+   "options": [
+    "“I will record the number of movements or kicks.”",
+    "“I need to lie flat on my back to perform the procedure.”",
+    "“If I count fewer than 10 kicks in a 2-hour period, it could be because my baby is sleeping.”",
+    "“I need to place my hands on the largest part of my abdomen and concentrate on the fetal movements to count the kicks.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The client would sit or lie quietly on the side to perform kick counts. Lying flat on the back is not necessary to perform this procedure, can cause discomfort, and presents a risk of vena cava (supine hypotensive) syndrome. The client is instructed to place the hands on the largest part of the abdomen and concentrate on the fetal movements. The client records the number of movements felt during a specified time period. If the client feels fewer than 10 movements within a 2-hour period it could be because the baby is sleeping.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0375_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The nurse is monitoring a client in active labor and notes that the client is having contractions every 3 minutes that last 45 seconds. The nurse notes that the fetal heart rate between contractions is 100 beats per minute. Which nursing action is most appropriate?",
+   "options": [
+    "Notify the primary health care provider (PHCP).",
+    "Continue to monitor the fetal heart rate.",
+    "Encourage the client to continue pushing with each contraction.",
+    "Instruct the client’s coach to continue to encourage breathing techniques."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A normal fetal heart rate is 110 to 160 beats per minute, and the fetal heart rate should be within this range between contractions. Fetal bradycardia between contractions may indicate the need for immediate medical management, and the PHCP needs to be notified. Options 2, 3, and 4 are inappropriate nursing actions in this situation and delay necessary intervention.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0473_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "An adolescent client with type 1 diabetes mellitus is admitted to the emergency department for treatment of diabetic ketoacidosis. Which assessment findings would the nurse expect to note?",
+   "options": [
+    "Sweating and tremors",
+    "Hunger and hypertension",
+    "Cold, clammy skin and irritability",
+    "Fruity breath odor and decreasing level of consciousness"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Diabetic ketoacidosis is a complication of diabetes mellitus that develops when a severe insulin deficiency occurs. Hyperglycemia occurs with diabetic ketoacidosis. Signs of hyperglycemia include fruity breath odor and a decreasing level of consciousness. Hunger can be a sign of hypoglycemia or hyperglycemia, but hypertension is not a sign of diabetic ketoacidosis. Hypotension occurs because of a decrease in blood volume related to the dehydrated state that occurs during diabetic ketoacidosis. Cold, clammy skin; irritability; sweating; and tremors all are signs of hypoglycemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

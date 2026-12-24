@@ -1,0 +1,473 @@
+{
+ "id": "exam_170",
+ "title": "Study PDF Practice Set 48",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0368_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Bisphosphonate Safety",
+   "stem": "The nurse is teaching a client how to take alendronate (Fosamax). Which instruction is essential to prevent esophageal irritation?",
+   "options": [
+    "Take the medication with juice and other morning drugs.",
+    "Lie down immediately after swallowing the tablet.",
+    "Take the medication at bedtime with a snack.",
+    "Remain upright for at least 30 minutes after taking the medication."
+   ],
+   "rationale": "The source states the client must remain upright for at least 30 minutes to aid absorption and prevent esophageal irritation. Taking it at bedtime, lying down, or taking it with juice and other drugs contradicts the required empty stomach, full glass of water, and upright positioning.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 368
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:59"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0443_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "peritoneal dialysis priority assessment",
+   "stem": "A client receiving peritoneal dialysis has an elevated blood pressure and crackles in the lungs. Which finding is the priority for the nurse to address?",
+   "options": [
+    "Elevated blood pressure",
+    "Nausea from electrolyte abnormalities",
+    "Crackles in the lungs",
+    "Edema in the extremities"
+   ],
+   "rationale": "Crackles indicate direct seeping of excess peritoneal cavity fluid into the thorax through diaphragmatic channels and signal respiratory distress, so they are the priority. Elevated blood pressure, edema, and nausea are important but are not the priority over crackles.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 444
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0578_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Epiglottitis",
+   "stem": "A preschool child has drooling, stridor, fever, and sits leaning forward. What is the nurse’s priority?",
+   "options": [
+    "Encourage vigorous coughing",
+    "Wait for symptoms to resolve",
+    "Protect the airway",
+    "Lay the child flat for examination"
+   ],
+   "rationale": "The key is to protect the airway because drooling, stridor, fever, and tripod positioning describe impending epiglottitis obstruction. Lying flat and waiting can worsen airflow, while vigorous coughing is not the priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 580
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0985_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "epiglottitis manifestations",
+   "stem": "A nurse is assessing a child with suspected epiglottitis. Which findings are associated with this condition? Select all that apply.",
+   "options": [
+    "Severe sore throat.",
+    "Drooling.",
+    "Rash.",
+    "Inspiratory stridor.",
+    "Abrupt onset of high-grade fever."
+   ],
+   "rationale": "Epiglottitis begins with abrupt high-grade fever and severe sore throat, followed by drooling, dysphonia, dysphagia, and distressed airway with inspiratory stridor. Rash is not listed as a manifestation of epiglottitis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 985
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0601_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "intrahepatic cholestasis",
+   "stem": "A pregnant client reports intense generalized itching without a rash, especially on the hands and feet at night. What is the priority nursing action?",
+   "options": [
+    "Encourage increased fluid intake and rest",
+    "Apply anti-itch lotion and reassess in one hour",
+    "Notify the health care provider for priority assessment",
+    "Schedule a routine glucose challenge test"
+   ],
+   "rationale": "Intrahepatic cholestasis of pregnancy increases the risk of intrauterine fetal demise and requires priority assessment by the health care provider. Lotions, fluids, and glucose testing do not address the urgent fetal risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 601
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0387_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Rapid response activation",
+   "stem": "A client becomes dyspneic, confused, and restless. Which response should the nurse take?",
+   "options": [
+    "Activate the rapid response team",
+    "Call for the code team immediately",
+    "Teach the client huff coughing",
+    "Wait until the client stops breathing"
+   ],
+   "rationale": "Dyspnea, confusion, and restlessness are early signs of deterioration for which the rapid response team provides bedside critical care expertise. The code team is for respiratory arrest or cardiac arrest; huff coughing does not address the immediate need for rapid assessment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 390
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:39"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0543_q0",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Measles",
+   "stem": "A school-age child is admitted with measles. Which action is priority for infection control?",
+   "options": [
+    "Place the child in a negative-pressure isolation room",
+    "Keep a tracheostomy tray at the bedside",
+    "Apply calamine lotion to the rash",
+    "Administer vitamin A only if blindness develops"
+   ],
+   "rationale": "Measles requires airborne precautions, including placement in a negative-pressure isolation room and N95 respirator use by staff. Calamine lotion is for pruritic rashes such as varicella, not measles. A tracheostomy tray is not required because respiratory paralysis or emergency intubation is not expected. Vitamin A prevents severe deficiency but is not the priority infection-control action.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 543
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0724_q2",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "hallucinations",
+   "stem": "A client reports hearing voices that command self-harm. What is the priority nursing action?",
+   "options": [
+    "Challenge the client about the locked unit.",
+    "Tell the client the voices are not real.",
+    "Direct the client to a reality-oriented activity.",
+    "Explore the content of the hallucinations."
+   ],
+   "rationale": "The priority is to explore the content of the hallucinations because command auditory hallucinations may lead to self-directed or other-directed injury. Telling the client the voices are not real may dismiss the experience and is not the priority. Challenging the client is nontherapeutic. Reality-oriented activities may be used after content is explored and safety is addressed.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 727
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "4.12"
+  },
+  {
+   "id": "studypdf_guide_0932_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Floating",
+   "stem": "A nurse is asked to float to an unfamiliar unit. Which response best reflects safe and professional practice?",
+   "options": [
+    "Accept only after clarifying duties and exploring ways to provide safe care within personal limitations.",
+    "Accept and perform all tasks, including telemetry monitoring and pacemaker assistance, without orientation.",
+    "Refuse the assignment because the nurse has never worked on that unit.",
+    "Leave a note for the supervisor stating personal discomfort with floating and then clock out."
+   ],
+   "rationale": "The nurse should clarify duties, receive orientation, and explore options that allow safe care rather than making an across-the-board refusal. Specialized tasks such as telemetry monitoring or pacemaker assistance should remain with experienced unit nurses, and personal feelings should not be shared with clients or staff.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 933
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "studypdf_guide_0664_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Newborn safe sleep",
+   "stem": "A parent asks how to position a newborn for sleep at home. Which instruction should the nurse provide?",
+   "options": [
+    "Place the newborn supine",
+    "Use pillows around the head",
+    "Leave a loose blanket in the crib",
+    "Place the newborn prone"
+   ],
+   "rationale": "The newborn should always be placed supine during sleep. Prone positioning and loose bedding or pillows increase safety concerns and are not recommended in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 666
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0253_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "hemophilia",
+   "stem": "A client with hemophilia reports severe knee pain and swelling after a fall. Which finding should the nurse recognize as most consistent with a complication of hemophilia?",
+   "options": [
+    "Localized infection at the knee",
+    "Bleeding into the joint",
+    "Cellulitis of the surrounding skin",
+    "Degenerative osteoarthritis"
+   ],
+   "rationale": "Hemophilia causes impaired clot formation, which increases the risk of bleeding into joints, known as hemarthrosis, leading to pain and swelling after trauma. Infection, osteoarthritis, and cellulitis are not direct complications of the clotting factor deficiency described.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 253
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0839_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Neuroleptic malignant syndrome",
+   "stem": "A client taking clozapine develops fever, muscle rigidity, confusion, and autonomic dysfunction. What should the nurse do first?",
+   "options": [
+    "Wait for the symptoms to resolve naturally",
+    "Discontinue clozapine and begin supportive care",
+    "Encourage the client to continue the medication",
+    "Increase the next antipsychotic dose"
+   ],
+   "rationale": "This presentation indicates neuroleptic malignant syndrome, a life-threatening adverse reaction. Immediate discontinuation of clozapine and supportive care are required.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 844
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0029_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Transdermal Patch Safety",
+   "stem": "A nurse is preparing to administer a transdermal patch to a client. Which action by the nurse is appropriate?",
+   "options": [
+    "Apply the patch to a hairy area of the skin.",
+    "Cut the patch in half to adjust the dose.",
+    "Apply the patch to an area of flat, intact skin.",
+    "Rub the site vigorously before applying the patch."
+   ],
+   "rationale": "Transdermal patches should be applied to flat, intact skin with little hair to prevent accidental removal and ensure proper delivery. Cutting the patch damages the delivery system and results in an imprecise dose. Rubbing the site is not part of the standard application process described.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 29
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0765_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "opioid toxicity",
+   "stem": "A client receiving methadone has a pulse oximetry reading of 90%. What does this indicate?",
+   "options": [
+    "Normal oxygenation for a nonsmoking adult.",
+    "Expected finding requiring no intervention.",
+    "Inadequate depth or rate of respiration with possible respiratory depression.",
+    "Sign of opioid tolerance."
+   ],
+   "rationale": "A reading of 90% is low and indicates inadequate depth or rate of respiration with possible respiratory depression. It is not normal, expected without intervention, or a sign of tolerance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 766
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0029_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Transdermal Patch Risks",
+   "stem": "A nurse cuts a transdermal patch to adjust the dosage for a client. What is the primary risk associated with this action?",
+   "options": [
+    "The patch will become sterile.",
+    "The medication will be absorbed too quickly by the client.",
+    "The person cutting the patch may be exposed to the medication.",
+    "The patch will not adhere to the skin."
+   ],
+   "rationale": "Cutting a transdermal patch risks exposure to the person cutting the patch and results in an imprecise dose. It does not make the patch sterile or necessarily change absorption speed in the manner described.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 29
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.6",
+   "weak": true,
+   "cat_eligible": false
+  }
+ ]
+}

@@ -1,0 +1,549 @@
+{
+ "id": "exam_111",
+ "title": "Web Practice Set 11",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_4bbd6f8975f34f",
+   "type": "single_choice",
+   "stem": "A school nurse is managing a student with Type 1 Diabetes who becomes shaky and sweaty before lunch. A blood glucose check reveals a level of 60 mg/dL. What is the most appropriate immediate intervention using the '15-15 Rule'?",
+   "options": [
+    "Administer 15 grams of fast-acting carbohydrates (e.g., 4 oz juice) and recheck in 15 minutes.",
+    "Provide a turkey sandwich with whole wheat bread.",
+    "Send the student to the cafeteria to eat lunch immediately.",
+    "Give the student a chocolate bar due to its high fat content."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hypoglycemia (blood glucose < 70 mg/dL) requires immediate treatment with the 15-15 Rule: Consume 15g of simple carbs (juice, glucose tablets), wait 15 minutes, and recheck. Chocolate contains fat which delays absorption; a sandwich is too slow.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Diabetes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:2",
+    "original_correct_text": "Administer 15 grams of fast-acting carbohydrates (e.g., 4 oz juice) and recheck in 15 minutes.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "web_samkarya_ef6de7b214de2c",
+   "type": "single_choice",
+   "stem": "A patient with End-Stage Renal Disease (ESRD) on hemodialysis complains of severe itching and fatigue. Lab results show elevated serum phosphorus. Which of the following foods should the patient be instructed to limit?",
+   "options": [
+    "White rice and green beans",
+    "Apples and grapes",
+    "Dairy products like milk and hard cheeses",
+    "Olive oil and unsalted butter"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Dairy products are high in phosphorus. In ESRD, the kidneys cannot excrete excess phosphorus, leading to hyperphosphatemia (itching, bone damage). MNT for renal patients restricts high-phosphorus foods.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Renal",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:3",
+    "original_correct_text": "Dairy products like milk and hard cheeses",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_c5d533ee89c861",
+   "type": "single_choice",
+   "stem": "A 68-year-old female is admitted with an exacerbation of Congestive Heart Failure (CHF). She has 3+ pitting edema. The dietician recommends a diet restriction to help manage her fluid retention. What is the standard sodium restriction often prescribed for this condition?",
+   "options": [
+    "3000 mg/day",
+    "4000 mg/day",
+    "Sodium restriction is not necessary for CHF.",
+    "2000 mg/day or less"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "CHF patients retain fluid. Sodium restriction (typically 2000 mg/day or 2g/day) helps reduce fluid retention and edema. Higher intakes exacerbate symptoms.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Cardiac",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:4",
+    "original_correct_text": "2000 mg/day or less",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_1b8c6a9efd76ff",
+   "type": "single_choice",
+   "stem": "A client has recently been diagnosed with Celiac Disease. Which of the following lunch options is safe for them to consume?",
+   "options": [
+    "Barley soup with vegetables",
+    "Quinoa salad with grilled salmon and olive oil dressing",
+    "Rye bread sandwich with turkey",
+    "Whole wheat wrap with grilled chicken"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Celiac disease requires a strictly Gluten-Free diet. Wheat, Barley, and Rye contain gluten. Quinoa is a naturally gluten-free grain.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - GI",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:5",
+    "original_correct_text": "Quinoa salad with grilled salmon and olive oil dressing",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_32a7da080a8e55",
+   "type": "single_choice",
+   "stem": "A patient with Diverticulosis asks for dietary advice to prevent complications. Which dietary modification is most appropriate?",
+   "options": [
+    "Liquid diet only",
+    "Avoidance of all seeds and nuts",
+    "High fiber diet with adequate fluid intake",
+    "Low fiber diet to rest the bowel"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "For Diverticulosis (the asymptomatic condition), a high fiber diet is recommended to prevent constipation and diverticula formation. (Contrast with Diverticulitis, where low fiber is used during acute inflammation).",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - GI",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:6",
+    "original_correct_text": "High fiber diet with adequate fluid intake",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_eb83f4f1d5a1c9",
+   "type": "single_choice",
+   "stem": "A patient with Irritable Bowel Syndrome (IBS) is advised to follow a Low-FODMAP diet. Which of the following foods should be avoided during the elimination phase?",
+   "options": [
+    "Maple syrup and hard cheese",
+    "Carrots and cucumbers",
+    "Bananas and blueberries",
+    "Onions and garlic"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Onions and garlic are high in fructans (a type of FODMAP) and are common triggers for IBS symptoms. The other options are generally low-FODMAP.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - GI",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:7",
+    "original_correct_text": "Onions and garlic",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_7f93c9662f6ab4",
+   "type": "single_choice",
+   "stem": "A patient with Chronic Kidney Disease (Stage 3) who is not on dialysis asks about protein intake. What is the general recommendation to preserve kidney function?",
+   "options": [
+    "Moderate restriction (0.6 - 0.8 g/kg) to reduce nitrogenous waste.",
+    "No restriction on protein is needed until Stage 5.",
+    "High protein intake (>1.5 g/kg) to build muscle.",
+    "Protein-free diet."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In predialysis CKD, restricting protein to 0.6–0.8 g/kg helps slow the progression of renal damage and reduces the buildup of urea (nitrogenous waste). Once on dialysis, protein needs increase.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Renal",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:8",
+    "original_correct_text": "Moderate restriction (0.6 - 0.8 g/kg) to reduce nitrogenous waste.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_b5ac87cc25ec8f",
+   "type": "single_choice",
+   "stem": "A 50-year-old male with hypertension is starting the DASH diet. Which of the following nutrient profiles best describes the DASH diet?",
+   "options": [
+    "Exclusively plant-based with no animal products.",
+    "High in sodium, low in potassium.",
+    "High in protein and fat, low in carbohydrates.",
+    "High in fruits, vegetables, and low-fat dairy; low in saturated fat and sodium."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Dietary Approaches to Stop Hypertension (DASH) emphasizes fruits, vegetables, low-fat dairy, whole grains, and limits saturated fat and sodium.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Cardiovascular",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:9",
+    "original_correct_text": "High in fruits, vegetables, and low-fat dairy; low in saturated fat and sodium.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_cc7aba2bef850f",
+   "type": "single_choice",
+   "stem": "A chemotherapy patient is experiencing severe neutropenia (low white blood cell count). Which food safety practice is critical for this patient?",
+   "options": [
+    "Eating fresh, organic salads from a buffet.",
+    "Taking high-dose probiotic supplements.",
+    "Consuming raw sushi to increase protein intake.",
+    "Avoiding raw fruits/vegetables unless peeled/cooked and ensuring meat is well-done."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Neutropenic patients are highly susceptible to infection. A low-microbial (neutropenic) diet often excludes raw unpeeled produce, raw meats/fish, and unpasteurized items to minimize pathogen exposure.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Oncology",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:10",
+    "original_correct_text": "Avoiding raw fruits/vegetables unless peeled/cooked and ensuring meat is well-done.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "web_samkarya_df06d43d4d9293",
+   "type": "single_choice",
+   "stem": "A stroke patient has been diagnosed with dysphagia and is cleared for a 'Level 2: Mechanically Altered' diet. Which food item is appropriate?",
+   "options": [
+    "Thin vegetable soup with large chunks",
+    "Whole apple with skin",
+    "Dry toast",
+    "Ground turkey with gravy"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Mechanically altered diets require moist, soft-textured foods that are easily formed into a bolus. Ground meat with gravy is appropriate. Dry, hard, or mixed-texture foods (thin soup with chunks) are aspiration risks.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Dysphagia",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:11",
+    "original_correct_text": "Ground turkey with gravy",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_167633142e315c",
+   "type": "single_choice",
+   "stem": "A patient with Type 1 Diabetes plans to exercise for an hour. His blood glucose is currently 110 mg/dL. What is the recommended nutritional adjustment before starting?",
+   "options": [
+    "Avoid eating anything to burn more fat.",
+    "Inject a correction dose of insulin.",
+    "Eat a small carbohydrate snack (approx. 15g) to prevent hypoglycemia.",
+    "Drink 1 liter of water only."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Exercise increases glucose uptake by muscles, risking hypoglycemia in T1DM. If BG is < 100-110 mg/dL before exercise, a 15g carb snack is recommended.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Diabetes",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:12",
+    "original_correct_text": "Eat a small carbohydrate snack (approx. 15g) to prevent hypoglycemia.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_63fc6ddb3a66a5",
+   "type": "single_choice",
+   "stem": "A patient with liver cirrhosis and elevated ammonia levels is demonstrating signs of encephalopathy. How might protein intake be managed in this specific acute phase?",
+   "options": [
+    "Temporarily restrict protein, then gradually increase as tolerated.",
+    "Eliminate all protein permanently.",
+    "Increase protein to 2.0 g/kg immediately.",
+    "Focus only on fat intake."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "While adequate protein is needed for liver regeneration, in severe hepatic encephalopathy (where ammonia, a protein byproduct, accumulates), protein may be temporarily restricted and then re-introduced based on tolerance.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Hepatic",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:13",
+    "original_correct_text": "Temporarily restrict protein, then gradually increase as tolerated.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "web_samkarya_2597c7adc0188c",
+   "type": "single_choice",
+   "stem": "An elderly patient with a Stage IV pressure ulcer is admitted. Which two nutrients are most critical to increase for wound healing?",
+   "options": [
+    "Fat and Vitamin K",
+    "Fiber and Calcium",
+    "Carbohydrates and Iron",
+    "Protein and Vitamin C"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Wound healing requires increased Protein (for tissue rebuilding) and Vitamin C (for collagen synthesis).",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Wound Healing",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:14",
+    "original_correct_text": "Protein and Vitamin C",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_e128cb23f645a0",
+   "type": "single_choice",
+   "stem": "A patient with COPD (Chronic Obstructive Pulmonary Disease) reports early satiety and fatigue while eating. Which dietary strategy is best?",
+   "options": [
+    "Three large meals a day.",
+    "A strictly low-fat diet.",
+    "Drinking large amounts of fluid with meals.",
+    "Small, frequent, nutrient-dense meals."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "COPD patients often struggle to breathe while eating. Large meals increase diaphragm pressure. Small, frequent, calorie-dense meals reduce the work of eating and breathing. Fluids should be taken between meals to avoid fullness.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Pulmonary",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:15",
+    "original_correct_text": "Small, frequent, nutrient-dense meals.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_c86ca9e8e219a1",
+   "type": "single_choice",
+   "stem": "A patient asks about the Glycemic Index (GI). Which statement correctly explains the concept to the patient?",
+   "options": [
+    "It ranks carbohydrates based on how quickly they raise blood glucose compared to a reference food.",
+    "It counts the total grams of sugar in a serving.",
+    "It measures how much fat is in the food.",
+    "It determines if a food is gluten-free."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The Glycemic Index measures the speed at which a carbohydrate-containing food raises blood glucose levels compared to pure glucose or white bread.",
+   "topic": "HOSA Nutrition: Medical Nutrition Therapy - Diabetes",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/medicalNutritionTherapy.json",
+    "title": "HOSA Nutrition — Medical Nutrition Therapy",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/medicalNutritionTherapy.json:16",
+    "original_correct_text": "It ranks carbohydrates based on how quickly they raise blood glucose compared to a reference food.",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  }
+ ]
+}

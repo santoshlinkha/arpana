@@ -1,0 +1,495 @@
+{
+ "id": "exam_101",
+ "title": "Web Practice Set 1",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_nsnm_003",
+   "type": "single_choice",
+   "stem": "A nurse is preparing to administer medication through a nasogastric (NG) tube. Before instilling the medication, which action is the highest priority?",
+   "options": [
+    "Flush the tube with 60 mL of water after the medication",
+    "Verify tube placement by checking the pH of aspirated gastric contents or confirming with X-ray",
+    "Warm the medication to body temperature before administration",
+    "Crush all medications together and dissolve them in 30 mL of water"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B is correct. Confirming NG tube placement is the highest priority before any instillation to prevent pulmonary aspiration. Methods include testing aspirated fluid pH (a pH of 5.5 or lower, or 5 or lower under some protocols, supports gastric placement) and radiographic confirmation, the gold standard for initial placement. Option C is incorrect because warming medication is not a standard requirement and is not a safety priority. Option A is incorrect because post-dose flushing is appropriate practice but is performed after – not before – verifying placement. Option D is incorrect because medications must not automatically be crushed together (some are incompatible or enteric-coated) and this does not address the safety priority of tube placement confirmation.",
+   "topic": "Web clinical practice: fundamentals",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "3",
+    "original_correct_text": "Verify tube placement by checking the pH of aspirated gastric contents or confirming with X-ray",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "web_nsnm_004",
+   "type": "single_choice",
+   "stem": "A nurse documents assessment findings using the SOAP format. Which component of SOAP includes the nurse's clinical interpretation of the data, including any identified nursing diagnoses or problems?",
+   "options": [
+    "Plan",
+    "Objective",
+    "Subjective",
+    "Assessment"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. In SOAP charting, the Assessment component contains the clinician's interpretation of the subjective and objective data — including identified problems, nursing diagnoses, or clinical impressions. Option C is incorrect because Subjective data is what the patient reports (symptoms, pain ratings, complaints). Option B is incorrect because Objective data includes measurable, observable findings (vital signs, lab results, physical exam findings). Option A is incorrect because the Plan outlines the interventions, orders, or next steps based on the assessment — it follows interpretation rather than constituting it.",
+   "topic": "Web clinical practice: fundamentals",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "analyze_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "4",
+    "original_correct_text": "Assessment",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.9"
+  },
+  {
+   "id": "web_nsnm_007",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient with a new order for 0.9% normal saline at 125 mL/hr via IV. The IV tubing drop factor is 15 gtt/mL. What is the correct drip rate in drops per minute (gtt/min)?",
+   "options": [
+    "31 gtt/min",
+    "42 gtt/min",
+    "25 gtt/min",
+    "15 gtt/min"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Option A is correct. The formula is: (Volume in mL/hr × Drop factor) ÷ 60 minutes = gtt/min. Calculation: (125 × 15) ÷ 60 = 1875 ÷ 60 = 31.25 ≈ 31 gtt/min. Option D is incorrect (15 gtt/min) — this confuses the drop factor with the answer. Option C is incorrect (25 gtt/min) — this may result from dividing 125 by 5 rather than applying the formula correctly. Option B is incorrect (42 gtt/min) — this results from using an incorrect drop factor or skipping a step in the calculation.",
+   "topic": "Web clinical practice: fundamentals",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "7",
+    "original_correct_text": "31 gtt/min",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "web_nsnm_009",
+   "type": "single_choice",
+   "stem": "A nurse receives a verbal order from a physician over the telephone. Which action best reflects safe practice for accepting and documenting telephone orders?",
+   "options": [
+    "Write down the order, read it back to the physician for confirmation, then document it as a verbal order and implement",
+    "Ask a second nurse to listen on the line and co-sign the order before it is implemented",
+    "Document the order immediately in the chart under the physician's name and begin implementation",
+    "Refuse the verbal order and request that the physician come to the unit to enter the order directly"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Option A is correct. The standard safe practice for telephone orders is the 'write down and read back' (WDRB) process: write the order, read it back verbatim, and receive confirmation before documenting and implementing. Read-back of verbal and telephone orders is a Joint Commission requirement that began as a National Patient Safety Goal. Option C is incorrect because documenting and implementing without read-back bypasses the verification step designed to catch errors. Option D is incorrect because telephone orders are an accepted and often necessary practice; refusing all verbal/telephone orders is not practical or standard policy. Option B is incorrect because a second nurse listening is not a required component of the standard verbal order process, though some institutions have individual policies.",
+   "topic": "Web clinical practice: fundamentals",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "9",
+    "original_correct_text": "Write down the order, read it back to the physician for confirmation, then document it as a verbal order and implement",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "1.13"
+  },
+  {
+   "id": "web_nsnm_010",
+   "type": "single_choice",
+   "stem": "A nurse is providing discharge teaching to a patient going home with a new prescription for warfarin. Which statement by the patient indicates a need for further education?",
+   "options": [
+    "'I will need to have my INR checked regularly.'",
+    "'I should take aspirin if I develop a mild headache.'",
+    "'I will let my dentist know I am on a blood thinner before any procedures.'",
+    "'I should report any unusual bruising or blood in my urine to my doctor.'"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B indicates a need for further teaching. Aspirin and NSAIDs should be avoided with warfarin because they increase anticoagulant effect and GI bleeding risk. Patients should use acetaminophen (Tylenol) for mild pain. Option A is correct knowledge — INR monitoring is essential for warfarin dose adjustment and safety. Option C is correct — all healthcare providers must know about anticoagulation before procedures to manage bleeding risk. Option D is correct — unusual bruising, hematuria, or other bleeding signs are warfarin adverse effects requiring prompt reporting.",
+   "topic": "Web clinical practice: fundamentals",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "10",
+    "original_correct_text": "'I should take aspirin if I develop a mild headache.'",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_nsnm_011",
+   "type": "single_choice",
+   "stem": "A nurse is administering digoxin to a patient with heart failure. Before giving the medication, the nurse checks the apical pulse for one full minute and finds it to be 54 beats per minute. Which action should the nurse take?",
+   "options": [
+    "Give half the ordered dose and reassess the heart rate in 30 minutes",
+    "Administer the digoxin and place the patient on continuous cardiac monitoring",
+    "Administer the digoxin as ordered because 54 bpm is within normal range",
+    "Hold the digoxin, document the finding, and notify the provider"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. Digoxin should be held if the apical pulse is below 60 bpm in adults (the standard threshold). Digoxin decreases heart rate and conduction through the AV node, and administering it to a patient with bradycardia risks further rate suppression and toxicity. The nurse must hold the dose, document the assessment, and notify the provider. Option C is incorrect because 54 bpm falls below the 60 bpm hold parameter for digoxin; it is not within safe range for this medication. Option A is incorrect because dose modification without provider order is outside the nurse's scope of practice. Option B is incorrect because administering digoxin to a bradycardic patient is unsafe regardless of monitoring status.",
+   "topic": "Web clinical practice: pharmacology",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "11",
+    "original_correct_text": "Hold the digoxin, document the finding, and notify the provider",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "web_nsnm_013",
+   "type": "single_choice",
+   "stem": "A nurse is preparing to administer metoprolol succinate to a patient. Which vital sign assessment finding should cause the nurse to hold the medication and contact the provider?",
+   "options": [
+    "Temperature 37.8°C (100°F)",
+    "Heart rate 44 bpm",
+    "Respiratory rate 18 breaths/min",
+    "Blood pressure 148/92 mmHg"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B is correct. Metoprolol is a beta-1 selective blocker that reduces heart rate. A heart rate of 44 bpm represents significant bradycardia; the standard hold parameter for beta-blockers is a heart rate below 60 bpm. Administering the drug risks further rate reduction and hemodynamic compromise. Option D is incorrect because hypertension is the indication for beta-blockers — an elevated BP is not a reason to hold it. Option C is incorrect because a respiratory rate of 18 is normal and not a contraindication for metoprolol (though severe bronchospasm in COPD/asthma patients warrants caution). Option A is incorrect because a mildly elevated temperature is not a reason to withhold metoprolol.",
+   "topic": "Web clinical practice: pharmacology",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "13",
+    "original_correct_text": "Heart rate 44 bpm",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "web_nsnm_014",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient receiving heparin infusion for deep vein thrombosis. The patient's aPTT result is 210 seconds (therapeutic range: 60–100 seconds). Which action should the nurse take first?",
+   "options": [
+    "Continue the infusion at the same rate and recheck aPTT in 6 hours",
+    "Administer vitamin K as the reversal agent for heparin toxicity",
+    "Reduce the infusion rate by 10% and recheck aPTT in 4 hours",
+    "Stop the infusion, assess for signs of bleeding, and notify the provider immediately"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. An aPTT of 210 seconds is more than double the upper limit of the therapeutic range, indicating dangerous supratherapeutic anticoagulation. The nurse must stop the infusion immediately, assess for active bleeding (hematuria, GI bleeding, intracranial signs), and notify the provider urgently. The reversal agent for heparin is protamine sulfate if needed. Option A is incorrect because continuing an infusion at supratherapeutic levels risks life-threatening hemorrhage. Option C is incorrect because a 10% rate reduction is inadequate when aPTT is this far out of range — the infusion must be stopped. Option B is incorrect because vitamin K reverses warfarin, not heparin. Heparin's reversal agent is protamine sulfate.",
+   "topic": "Web clinical practice: pharmacology",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "14",
+    "original_correct_text": "Stop the infusion, assess for signs of bleeding, and notify the provider immediately",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_nsnm_017",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient with myasthenia gravis who is prescribed pyridostigmine (Mestinon). The patient develops increased muscle weakness, excessive salivation, miosis, and bradycardia. Which condition does the nurse suspect and what is the priority action?",
+   "options": [
+    "Myasthenic crisis — administer the next dose of pyridostigmine immediately",
+    "Myasthenic relapse — increase the dose of pyridostigmine per sliding scale",
+    "Anaphylaxis — stop the medication and administer epinephrine",
+    "Cholinergic crisis — hold pyridostigmine and notify the provider urgently"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. The patient is experiencing cholinergic crisis — a toxic state caused by excess acetylcholinesterase inhibition from too much pyridostigmine. Signs include the SLUDGE/DUMBELS symptoms: salivation, lacrimation, urination, defecation, GI distress, emesis, bradycardia, bronchospasm, and miosis. Weakness occurs because of depolarizing blockade. The nurse must hold the medication and notify the provider; atropine is the antidote. Option A is incorrect — giving more pyridostigmine to a patient in cholinergic crisis would worsen the toxicity and could cause respiratory failure. Option C is incorrect because this is not anaphylaxis (which presents with urticaria, hypotension, bronchospasm without the SLUDGE pattern). Option B is incorrect and dangerous for the same reason as A.",
+   "topic": "Web clinical practice: pharmacology",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "17",
+    "original_correct_text": "Cholinergic crisis — hold pyridostigmine and notify the provider urgently",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_nsnm_018",
+   "type": "single_choice",
+   "stem": "A nurse is administering IV morphine 4 mg to a post-operative patient. Thirty minutes later, the nurse reassesses and finds: respiratory rate 6 breaths/min, oxygen saturation 84%, and the patient is unarousable. Which medication should the nurse prepare to administer?",
+   "options": [
+    "Protamine sulfate",
+    "Physostigmine",
+    "Naloxone (Narcan)",
+    "Flumazenil (Romazicon)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. Naloxone (Narcan) is the opioid reversal agent. This patient is showing signs of opioid-induced respiratory depression: RR 6 (severely low), SpO2 84%, and unresponsiveness. Naloxone competitively antagonizes opioid receptors and rapidly reverses respiratory depression. Option D is incorrect — flumazenil reverses benzodiazepine overdose (e.g., lorazepam, midazolam), not opioids. Option A is incorrect — protamine sulfate reverses heparin anticoagulation, not opioid toxicity. Option B is incorrect — physostigmine is a cholinesterase inhibitor used in anticholinergic toxicity, not opioid overdose.",
+   "topic": "Web clinical practice: pharmacology",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "18",
+    "original_correct_text": "Naloxone (Narcan)",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_nsnm_019",
+   "type": "single_choice",
+   "stem": "A nurse is teaching a patient who has been newly prescribed lithium carbonate for bipolar disorder. Which laboratory value requires ongoing monitoring to prevent toxicity?",
+   "options": [
+    "Serum calcium",
+    "Prothrombin time (PT/INR)",
+    "Serum lithium level",
+    "Serum uric acid"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. Lithium has a narrow therapeutic index (therapeutic range: 0.6–1.2 mEq/L for maintenance). Serum lithium levels must be monitored regularly (every 3–6 months when stable; more frequently during initiation or dose changes). Signs of toxicity begin at levels above 1.5 mEq/L and include tremor, confusion, nausea, and ataxia; levels above 2.0 mEq/L can be life-threatening. Option A is incorrect because serum calcium is not specifically indicated for lithium monitoring, though lithium can affect thyroid function (TSH monitoring is important). Option B is incorrect because lithium does not affect coagulation. Option D is incorrect because serum uric acid is monitored for gout or allopurinol therapy, not lithium.",
+   "topic": "Web clinical practice: pharmacology",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "19",
+    "original_correct_text": "Serum lithium level",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_nsnm_020",
+   "type": "single_choice",
+   "stem": "A nurse is preparing to administer phenytoin (Dilantin) 200 mg IV to a patient with status epilepticus. Which action is most important regarding the infusion rate?",
+   "options": [
+    "Mix phenytoin with lactated Ringer's solution and infuse over 30 minutes",
+    "Push phenytoin IV over 2 minutes for fastest seizure control",
+    "Infuse phenytoin at a maximum rate of 50 mg/min and mix with dextrose 5% in water (D5W)",
+    "Infuse phenytoin at a maximum rate of 50 mg/min using normal saline; monitor cardiac rhythm"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. IV phenytoin must be administered at a maximum rate of 50 mg/min (25 mg/min for elderly patients) using normal saline — rapid infusion causes hypotension, bradycardia, and cardiac arrhythmias. Continuous cardiac monitoring is essential. Option C is incorrect because phenytoin must never be mixed with dextrose solutions (D5W) — it precipitates in glucose-containing solutions, rendering it inactive and potentially blocking the IV line. Option B is incorrect because IV push over 2 minutes is far too rapid; this can cause fatal cardiac dysrhythmias and hypotension. Option A is incorrect because lactated Ringer's contains calcium and other electrolytes that can cause precipitation with phenytoin; normal saline is the only compatible diluent.",
+   "topic": "Web clinical practice: pharmacology",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "20",
+    "original_correct_text": "Infuse phenytoin at a maximum rate of 50 mg/min using normal saline; monitor cardiac rhythm",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "web_nsnm_021",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient with chronic kidney disease (CKD stage 4) who reports shortness of breath and fatigue. The nurse reviews lab results and finds: hemoglobin 7.8 g/dL, serum potassium 5.9 mEq/L, and BUN 82 mg/dL. Which lab result requires the most immediate nursing action?",
+   "options": [
+    "Hemoglobin 7.8 g/dL",
+    "Serum potassium 5.9 mEq/L",
+    "All results are expected in CKD and require no immediate action",
+    "BUN 82 mg/dL"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B is correct. A potassium of 5.9 mEq/L represents hyperkalemia (normal: 3.5–5.0 mEq/L), which is life-threatening due to its cardiac effects — peaked T waves, widened QRS, ventricular fibrillation, and cardiac arrest. The nurse must notify the provider immediately and prepare for interventions (cardiac monitoring, calcium gluconate for membrane stabilization, sodium bicarbonate, insulin/dextrose, sodium polystyrene sulfonate, or dialysis). Option A is incorrect because hemoglobin 7.8 is significant anemia but is more chronic in CKD and less immediately life-threatening than hyperkalemia. Option D is incorrect because elevated BUN is expected in CKD and, while serious, is not as immediately dangerous as the potassium level. Option C is incorrect because these are not normal values, and hyperkalemia requires urgent intervention.",
+   "topic": "Web clinical practice: med-surg",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "21",
+    "original_correct_text": "Serum potassium 5.9 mEq/L",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "web_nsnm_023",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient with cirrhosis who develops sudden hematemesis with bright red blood. The patient is pale, diaphoretic, and blood pressure has dropped to 82/54 mmHg. Which action should the nurse perform first?",
+   "options": [
+    "Prepare the patient for an emergent endoscopy",
+    "Administer oral sucralfate to protect the gastric mucosa",
+    "Establish IV access and initiate fluid resuscitation with normal saline",
+    "Insert a large-bore nasogastric tube for gastric lavage"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. This patient is in hemorrhagic shock (hypotension, pallor, diaphoresis). The first priority using the ABCs is circulatory resuscitation — establish large-bore IV access and begin fluid bolus with isotonic saline. Simultaneously call for emergency support. Option D is incorrect because NGT insertion is a later step (to assess and decompress bleeding), not the first priority when the patient is hemodynamically unstable. Option A is incorrect because endoscopy for esophageal varices (the likely source in cirrhosis) is definitive treatment, but the patient must first be stabilized hemodynamically. Option B is incorrect because sucralfate is for peptic ulcers and is not appropriate for acute hemorrhage from esophageal varices.",
+   "topic": "Web clinical practice: med-surg",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "23",
+    "original_correct_text": "Establish IV access and initiate fluid resuscitation with normal saline",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "web_nsnm_025",
+   "type": "single_choice",
+   "stem": "A nurse is reviewing morning lab results for a patient admitted with diabetic ketoacidosis (DKA). The results show: glucose 498 mg/dL, pH 7.21, HCO3 10 mEq/L, potassium 5.8 mEq/L. After initiating IV insulin infusion, which electrolyte does the nurse anticipate needing to monitor and supplement most closely?",
+   "options": [
+    "Potassium",
+    "Sodium",
+    "Phosphorus",
+    "Calcium"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Option A is correct. In DKA, the initial serum potassium may be normal or high due to acidosis shifting K+ out of cells. However, as insulin therapy is initiated and acidosis corrects, potassium rapidly shifts back into cells – causing a precipitous drop in serum potassium (hypokalemia). This can lead to fatal cardiac arrhythmias. Potassium is checked every 2 to 4 hours (more often per protocol) and added to IV fluids once it falls to about 5.0 to 5.2 mEq/L or lower with adequate urine output; if it is below about 3.3 to 3.5 mEq/L, insulin is delayed until potassium is replaced. Option B is incorrect because sodium is monitored in DKA but potassium shifts are the more immediately dangerous concern during insulin therapy. Option D is incorrect because calcium is not the primary concern in DKA management. Option C is incorrect because phosphorus repletion is sometimes needed in DKA but is secondary to the critical potassium monitoring.",
+   "topic": "Web clinical practice: med-surg",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "25",
+    "original_correct_text": "Potassium",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.2"
+  }
+ ]
+}

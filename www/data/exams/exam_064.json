@@ -1,0 +1,414 @@
+{
+ "id": "exam_064",
+ "title": "Saunders Practice Set 64",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0137_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with a nasogastric tube that is attached to low suction. The nurse monitors the client for manifestations of which disorder that the client is at risk for?",
+   "options": [
+    "Metabolic acidosis",
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Respiratory alkalosis"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Metabolic alkalosis is defined as a deficit or loss of hydrogen ions or acids or an excess of base (bicarbonate) that results from the accumulation of base or from a loss of acid without a comparable loss of base in the body fluids. This occurs in conditions resulting in hypovolemia, the loss of gastric fluid, excessive bicarbonate intake, the massive transfusion of whole blood, and hyperaldosteronism. Loss of gastric fluid via nasogastric suction or vomiting causes metabolic alkalosis as a result of the loss of hydrochloric acid. The remaining options are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0596_q06",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client returns to the clinic for follow-up treatment after a skin biopsy of a suspicious lesion performed 1 week ago. The biopsy report indicates that the lesion is a melanoma. The nurse recognizes that melanoma has which characteristics? Select all that apply.",
+   "options": [
+    "Lesion is painful to touch.",
+    "Lesion is highly metastatic.",
+    "Lesion is a nevus that has changes in color.",
+    "Skin under the lesion is reddened and warm to touch.",
+    "Lesion occurs in body areas exposed to outdoor sunlight."
+   ],
+   "correct_indices": [
+    1,
+    2
+   ],
+   "rationale": "Melanomas are pigmented malignant lesions originating in the melanin-producing cells of the epidermis. Melanomas cause changes in a nevus (mole), including color and borders. This skin cancer is highly metastatic, and a person’s survival depends on early diagnosis and treatment. Melanomas are not painful or accompanied by signs of inflammation. Although sun exposure increases the risk of melanoma, lesions may occur any place on the body, especially where birthmarks or new moles are apparent.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0575_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse caring for a child diagnosed with rubeola (measles) notes that the pediatrician has documented the presence of Koplik’s spots. On the basis of this documentation, which observation is expected?",
+   "options": [
+    "Pinpoint petechiae noted on both legs",
+    "Whitish vesicles located across the chest",
+    "Petechiae spots that are reddish and pinpoint on the soft palate",
+    "Small blue-white spots with a red base found on the buccal mucosa"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In rubeola (measles), Koplik’s spots appear approximately 2 days before the appearance of the rash. These are small blue-white spots with a red base that are found on the buccal mucosa. The spots last approximately 3 days, after which time they slough off. Based on this information, the remaining options are all incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1051_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "When reviewing the admission assessment, the nurse notes that a client was admitted to the mental health unit involuntarily. Based on this type of admission, the nurse would provide which intervention for this client?",
+   "options": [
+    "Monitor closely for harm to self or others.",
+    "Assist in completing an application for admission.",
+    "Supply the client with written information about their mental health problem.",
+    "Provide an opportunity for family members to discuss why they felt the admission was needed."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Involuntary admission is necessary when a person is a danger to self or others or is in need of psychiatric treatment regardless of the client’s willingness to consent to the hospitalization. A written request is a component of a voluntary admission. Providing written information regarding the mental health problem is probably premature initially. The family may have had no role to play in the client’s admission.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p0738_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse provides instructions to a client about measures to treat irritable bowel syndrome (IBS). Which statement by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to limit my intake of dietary fiber.”",
+    "“I need to drink plenty, at least 8 to 10 cups daily.”",
+    "“I need to eat regular meals and chew my food well.”",
+    "“I will take the prescribed medications because they will regulate my bowel patterns.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "IBS is a functional gastrointestinal disorder that causes chronic or recurrent diarrhea, constipation, and/or abdominal pain and bloating. Dietary fiber and bulk help produce bulky, soft stools and establish regular bowel elimination habits. Therefore, the client would consume a highfiber diet. Eating regular meals, drinking 8 to 10 cups of liquid a day, and chewing food slowly help promote normal bowel function. Medication therapy depends on the main symptoms of IBS. Bulk-forming laxatives or antidiarrheal agents or other agents may be prescribed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0375_q10",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is reviewing true and false labor signs with a multiparous client. The nurse determines that the client understands the signs of true labor if the client makes which statement?",
+   "options": [
+    "“I won’t be in labor until my baby drops.”",
+    "“My contractions will be felt in my abdominal area.”",
+    "“My contractions will not be as painful if I walk around.”",
+    "“My contractions will last longer and be more intense.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "True labor is present when contractions increase in duration and intensity. Lightening or dropping leads to engagement (presenting part reaches the level of the ischial spine) and occurs when the fetus descends into the pelvis about 2 weeks before delivery. Contractions felt in the abdominal area and contractions that ease with walking are signs of false labor.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0444_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The school nurse has provided an instructional session about impetigo to parents of the children attending the school. Which statement, if made by a parent, indicates a need for further instruction?",
+   "options": [
+    "“It is extremely contagious.”",
+    "“It is most common in humid weather.”",
+    "“Lesions most often are located on the arms and chest.”",
+    "“It might show up in an area of broken skin, such as an insect bite.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Impetigo is a contagious bacterial infection of the skin caused by group A streptococcus (GAS; Streptococcus pyogenes) and Staphylococcus aureus. Impetigo is most common during hot, humid summer months. Impetigo may begin in an area of broken skin, such as an insect bite or atopic dermatitis. Impetigo is extremely contagious. Lesions usually are located around the mouth and nose but may be present on the hands and extremities.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 444,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0927_q10",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client following enucleation to treat an ocular tumor and notes the presence of bright red drainage on the dressing. Which action would the nurse take at this time?",
+   "options": [
+    "Document the finding.",
+    "Continue to monitor the drainage.",
+    "Notify the primary health care provider (PHCP).",
+    "Mark the drainage on the dressing and monitor for any increase in bleeding."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "If the nurse notes the presence of bright red drainage on the dressing, it must be reported to the PHCP, because this indicates hemorrhage. Options 1, 2, and 4 are inappropriate at this time.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0137_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who is found unresponsive has arterial blood gases drawn, and the results indicate the following: pH is 7.12, Paco2 is 90 mm Hg, and HCO3– is 22 mEq/L (22 mmol/L). The nurse interprets the results as indicating which condition?",
+   "options": [
+    "Metabolic acidosis with compensation",
+    "Respiratory acidosis with compensation",
+    "Metabolic acidosis without compensation",
+    "Respiratory acidosis without compensation"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The acid-base disturbance is respiratory acidosis without compensation. The normal pH is 7.35 to 7.45. The normal Paco2 is 35 to 45 mm Hg. In respiratory acidosis the pH is decreased and the Pco2 is elevated. The normal bicarbonate HCO3– level is 21 to 28 mEq/L (21 to 28 mmol/L). Because the bicarbonate is still within normal limits, the kidneys have not had time to adjust for this acid-base disturbance. In addition, the pH is not within normal limits. Therefore, the condition is without compensation. The remaining options are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0737_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is providing discharge instructions to a client following gastrectomy and would instruct the client to take which measure to assist in preventing dumping syndrome?",
+   "options": [
+    "Ambulate following a meal.",
+    "Limit the fluids taken with meals.",
+    "Eat cakes and pastries only if they are homemade.",
+    "Eat three meals a day rather than small frequent meals."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Dumping syndrome is a term that refers to a constellation of vasomotor symptoms that occurs after eating, especially following a gastrojejunostomy (Billroth II procedure). Early manifestations usually occur within 30 minutes of eating and include vertigo, tachycardia, syncope, sweating, pallor, palpitations, and the desire to lie down. The nurse would instruct the client to decrease the amount of fluid taken at meals. Complex carbohydrate foods such as oatmeal and other whole-grain foods high in fiber will help to prevent dumping syndrome but high sugar foods, such as candy, table sugar, syrup, sodas and juices, cakes, and pastries need to be avoided whether they are homemade or store bought. The client needs to lie down for 15 to 30 minutes after eating to delay gastric emptying; ambulation will cause rapid gastric emptying.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0103_q03",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A nursing graduate is attending an agency orientation regarding the nursing model of practice implemented in the health care facility. The nurse is told that the nursing model is a team nursing approach. The nurse determines that which scenario is characteristic of the team-based model of nursing practice?",
+   "options": [
+    "Each staff member is assigned a specific task for a group of clients.",
+    "A staff member is assigned to determine the client’s needs at home and begin discharge planning.",
+    "A single registered nurse (RN) is responsible for providing care to a group of six clients with the aid of an assistive personnel (AP).",
+    "An RN leads two licensed practical nurses (LPNs) and three APs in providing care to a group of 12 clients."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In team nursing, nursing personnel are led by a registered nurse leader in providing care to a group of clients. Option 1 identifies functional nursing. Option 2 identifies a component of case management. Option 3 identifies primary nursing (relationship-based practice).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.7"
+  },
+  {
+   "id": "saunders_p0473_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has just administered ibuprofen to a child with a temperature of 102° F (38.8° C). The nurse would also take which action?",
+   "options": [
+    "Withhold oral fluids for 8 hours.",
+    "Sponge the child with cold water.",
+    "Plan to administer salicylate in 4 hours.",
+    "Remove excess clothing and blankets."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "After administering ibuprofen, excess clothing and blankets need to be removed. The child would not be spongebathed, especially with cold water, because the cold water can cause shivering, which increases metabolic requirements above those already caused by the fever. Aspirin (a salicylate) is not administered to a child with fever because of the risk of Reye’s syndrome. Fluids should be encouraged to prevent dehydration, so oral fluids would not be withheld.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1118_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is describing the medication side and adverse effects to a client who is taking amitriptyline. Which information would the nurse incorporate in the discussion?",
+   "options": [
+    "Consume a low-fiber diet.",
+    "Increase fluids and bulk in the diet.",
+    "Rest if the heart begins to beat rapidly.",
+    "Walk if you have difficulty urinating because this is a normal side effect."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Amitriptyline causes constipation, and the client is instructed to increase fluid intake and bulk (high fiber) in the diet. If the heart begins to beat fast, the primary health care provider (PHCP) is notified, because this could indicate an adverse effect. Difficulty urinating is an adverse effect and indicates urinary retention; this should also be reported.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1118,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0891_q11",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse monitoring a client receiving peritoneal dialysis notes that the client’s outflow is less than the inflow. Which actions would the nurse take? Select all that apply.",
+   "options": [
+    "Check the level of the drainage bag.",
+    "Reposition the client to the side.",
+    "Place the client in good body alignment.",
+    "Check the peritoneal dialysis system for kinks.",
+    "Contact the primary health care provider (PHCP).",
+    "Increase the flow rate of the peritoneal dialysis solution."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "If outflow drainage is inadequate, the nurse attempts to stimulate outflow by changing the client’s position. Turning the client to the side or making sure that the client is in good body alignment may assist with outflow drainage. The drainage bag needs to be lower than the client’s abdomen to enhance gravity drainage. The connecting tubing and peritoneal dialysis system are also checked for kinks or twisting, and the clamps on the system are checked to ensure that they are open. There is no reason to contact the PHCP. Increasing the flow rate would not be done and also is not associated with the amount of outflow solution.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0383_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse in a labor room is performing a vaginal assessment on a pregnant client in labor. The nurse notes the presence of the umbilical cord protruding from the vagina. What is the first nursing action with this finding?",
+   "options": [
+    "Gently push the cord into the vagina.",
+    "Place the client in Trendelenburg’s position.",
+    "Find the closest telephone and page the primary health care provider stat.",
+    "Call the delivery room to notify the staff that the client will be transported immediately."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "When cord prolapse occurs, prompt actions are taken to relieve cord compression and increase fetal oxygenation. The client would be positioned with the hips higher than the head to shift the fetal presenting part toward the diaphragm. The nurse would push the call light to summon help, and other staff members would call the primary health care provider and notify the delivery room. If the cord is protruding from the vagina, no attempt is made to replace it because to do so could traumatize it and reduce blood flow further. Also as a first action, the examiner would place a gloved hand into the vagina and hold the presenting part off the umbilical cord. Oxygen, 8 to 10 L/minute, by face mask is administered to the client to increase fetal oxygenation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.5"
+  }
+ ]
+}

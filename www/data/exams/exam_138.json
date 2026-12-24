@@ -1,0 +1,473 @@
+{
+ "id": "exam_138",
+ "title": "Study PDF Practice Set 16",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0052_q2",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "violence de-escalation",
+   "stem": "A client in the emergency department becomes verbally aggressive and threatens staff. Which action by the nurse best supports de-escalation of the situation?",
+   "options": [
+    "Explain the dangers of refusing treatment to the client.",
+    "Move closer to the client to show authority and control.",
+    "Maintain a calm demeanor and keep the hands visible.",
+    "Promise the client that authorities will not be involved."
+   ],
+   "rationale": "Maintaining a calm demeanor with visible hands helps reduce tension and promotes safety during de-escalation. Reasoning is avoided during extreme anxiety, and false reassurance such as promising not to involve authorities is nontherapeutic. Moving closer can escalate the situation and removes a safe distance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 53
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0976_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Hypertensive encephalopathy",
+   "stem": "A client with chronic hypertension reports a sudden severe headache and has confusion and epistaxis. What should the nurse do first?",
+   "options": [
+    "Recommend food-poisoning supportive care.",
+    "Give only an antihistamine for the headache.",
+    "Arrange immediate assessment and treatment.",
+    "Provide only migraine environmental care."
+   ],
+   "rationale": "Sudden headache with confusion and epistaxis suggests hypertensive encephalopathy and requires immediate assessment and treatment. Migraine care, food-poisoning support, or antihistamines are inappropriate for this potentially life-threatening presentation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 978
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0926_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "anticipatory guidance",
+   "stem": "A nurse is planning education for a client facing a major health-related change. Which teaching plan best reflects anticipatory guidance?",
+   "options": [
+    "Identify future needs and set a realistic, measurable goal",
+    "Wait until the change occurs and provide information reactively",
+    "Teach every available topic without prioritizing client needs",
+    "Ask the UAP to complete the client’s initial teaching"
+   ],
+   "rationale": "Anticipatory guidance should prepare for future needs and use goals that are client-oriented, realistic, objective, measurable, and relevant. Waiting reactively, using generic teaching, or delegating RN teaching does not meet the source guidance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 927
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:49"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "1.4"
+  },
+  {
+   "id": "studypdf_guide_0270_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Directly observed therapy",
+   "stem": "A client with tuberculosis has difficulty completing medication therapy. Which strategy should the nurse recommend?",
+   "options": [
+    "Stopping medication during side effects",
+    "Switching to a shorter regimen without assessment",
+    "Directly observed therapy",
+    "Relying only on memory to take doses"
+   ],
+   "rationale": "DOT uses a designated observer to watch every dose swallowed, improving adherence and limiting resistance and reinfection. Stopping or self-managing missed doses does not provide the stated support.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 273
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0851_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "buspirone",
+   "stem": "A client newly prescribed buspirone asks when anxiety relief will begin. Which response by the nurse is accurate?",
+   "options": [
+    "Symptom relief begins after one week of therapy",
+    "Relief begins only after three months of therapy",
+    "Full effects occur within twenty-four hours",
+    "Relief occurs immediately after the first dose"
+   ],
+   "rationale": "Buspirone does not work immediately. Symptom relief begins after one week, with full effects between two and four weeks. Immediate relief, twenty-four-hour full effects, or three-month onset are not consistent with the expected timeline.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 851
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "studypdf_guide_0364_q3",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Sexual assault evidence preservation",
+   "stem": "A client arrives after a sexual assault. Which question best supports evidence preservation?",
+   "options": [
+    "Whether the client has previously used a condom",
+    "Whether the client knows the perpetrator",
+    "Whether the client has bathed, showered, or douched",
+    "Whether the client wants to discuss contraception later"
+   ],
+   "rationale": "The key is right because bathing, showering, or douching can compromise evidence. Discussing contraception, prior condom use, or the perpetrator's identity may be important, but these questions do not directly address evidence preservation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 367
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "studypdf_guide_0959_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Tension pneumothorax",
+   "stem": "A client has a tension pneumothorax with tracheal deviation, hypotension, and markedly reduced cardiac output. What should the nurse identify as the priority emergency action?",
+   "options": [
+    "Schedule a routine chest radiograph.",
+    "Provide fluids for the low blood pressure.",
+    "Reassure the client and reassess later.",
+    "Prepare for emergency large-bore needle decompression."
+   ],
+   "rationale": "The key is correct because marked compression of mediastinal structures is a life-threatening emergency requiring immediate needle decompression. Fluids do not relieve the compression, imaging delays treatment, and reassessment alone is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 960
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0839_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Bupropion missed dose",
+   "stem": "A client taking bupropion realizes that a scheduled dose was missed. What should the client be taught to do?",
+   "options": [
+    "Crush the next dose to accelerate absorption",
+    "Do not double up on the medication",
+    "Stop the medication until the next scheduled appointment",
+    "Take twice the usual amount at once"
+   ],
+   "rationale": "A missed bupropion dose should not be replaced by doubling up. Crushing it or stopping treatment can create additional risks and is not an appropriate response.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 839
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0110_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Arterial access during venipuncture",
+   "stem": "During venipuncture, the nurse observes pulsating bright red blood in the tubing. What should the nurse do first?",
+   "options": [
+    "Continue the blood draw",
+    "Flush the needle with saline",
+    "Apply a tourniquet above the site",
+    "Remove the needle immediately"
+   ],
+   "rationale": "Pulsating bright red blood indicates that an artery was accessed. The needle should be removed immediately and pressure applied for at least five minutes, followed by a pressure dressing to prevent a hematoma.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 112
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0615_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reassuring FHR findings",
+   "stem": "The nurse reviews a fetal heart rate tracing and notes accelerations with moderate variability. What do these findings indicate?",
+   "options": [
+    "Maternal dehydration requiring fluid restriction.",
+    "Fetal distress requiring immediate cesarean birth.",
+    "A reassuring finding most often indicating fetal movement.",
+    "Uteroplacental insufficiency requiring oxygen."
+   ],
+   "rationale": "Accelerations of at least fifteen beats per minute above baseline lasting at least fifteen seconds, with moderate variability, are reassuring and most often indicate fetal movement. They do not indicate fetal distress, dehydration, or uteroplacental insufficiency.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 626
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0680_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Infant reflux positioning",
+   "stem": "A nurse is caring for an infant with gastroesophageal reflux. Which intervention should the nurse implement after feedings to reduce reflux?",
+   "options": [
+    "Hold the baby upright for twenty to thirty minutes",
+    "Rock the infant actively to promote burping",
+    "Place the infant in a car seat for thirty minutes",
+    "Place the infant on the stomach after feeding"
+   ],
+   "rationale": "Holding the baby upright for twenty to thirty minutes uses gravity to keep food in the stomach while it settles. Car seats increase intra-abdominal pressure, active rocking can aggravate reflux, and stomach positioning creates abdominal pressure that worsens reflux.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 682
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0920_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Handoff report content",
+   "stem": "Which information is essential to include in a handoff report?",
+   "options": [
+    "Vague statements such as good relief of pain.",
+    "Visitor information regardless of involvement in care.",
+    "The nurse's personal opinion about the client's family.",
+    "The client's current respiratory status."
+   ],
+   "rationale": "Current respiratory status is objective information related to the client's current condition and is essential in handoff. Biased opinions, vague terms, and unrelated visitor details should not be included.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 920
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:42"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "1.9"
+  },
+  {
+   "id": "studypdf_guide_0736_q2",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Routine for autism spectrum disorder",
+   "stem": "A hospitalized client with autism spectrum disorder becomes anxious during an unfamiliar schedule. What should the nurse do first?",
+   "options": [
+    "Remove all daily activities from the schedule.",
+    "Delay bathing and play until the client requests them.",
+    "Ask the caregiver about the client's usual daily patterns.",
+    "Keep the schedule unpredictable."
+   ],
+   "rationale": "The nurse should determine usual meal, bath, and play patterns from the parent or caregiver, then establish a predictable schedule. Removing or varying activities does not meet the need for routine.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 737
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0572_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Acute otitis media",
+   "stem": "A parent brings a child age one to the clinic. Which finding is most consistent with acute otitis media?",
+   "options": [
+    "Dry cough with wheezing",
+    "Clear fluid draining from both nostrils",
+    "Bulging, very red tympanic membrane",
+    "Generalized maculopapular rash"
+   ],
+   "rationale": "A bulging, very red tympanic membrane is a classic manifestation of acute otitis media. Clear nasal drainage suggests a respiratory issue rather than middle ear infection. Wheezing and dry cough point to lower airway problems. A generalized rash is not a typical sign of acute otitis media.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 572
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0425_q4",
+   "type": "ordered_response",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Creatinine clearance collection",
+   "stem": "Place the steps for a creatinine clearance collection in the correct order.",
+   "options": [
+    "At the end, void once more and add that specimen",
+    "Obtain a blood specimen for serum creatinine",
+    "Discard the first urine specimen and note the start time",
+    "Collect all voided urine in a cool container"
+   ],
+   "rationale": "Collection starts by discarding the first specimen and recording the start time. Every subsequent void is collected in a cool container for the full period. A final void is added at the end, and blood is drawn for serum creatinine.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 427
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "test_plan_topic": "7.3",
+   "weak": true,
+   "cat_eligible": false
+  }
+ ]
+}

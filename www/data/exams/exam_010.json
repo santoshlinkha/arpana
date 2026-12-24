@@ -1,0 +1,416 @@
+{
+ "id": "exam_010",
+ "title": "Saunders Practice Set 10",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0575_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A birthing parent with human immunodeficiency virus (HIV) infection brings a 10-month-old infant to the clinic for a routine checkup. The pediatrician has documented that the infant is asymptomatic for HIV infection. After the checkup the parent tells the nurse about being so pleased that the infant will not get HIV infection. The nurse would make which most appropriate response to the parent?",
+   "options": [
+    "“I am so pleased also that everything has turned out fine.”",
+    "“Because symptoms have not developed, it is unlikely that your infant will develop HIV infection.”",
+    "“Everything looks great, but be sure to return with your infant next month for the scheduled visit.”",
+    "“Most children infected with HIV develop symptoms within the first 9 months of life, and some become symptomatic sometime before they are 3 years old.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Acquired immunodeficiency syndrome (AIDS) is caused by HIV infection and characterized by generalized dysfunction of the immune system. Most children infected with HIV develop symptoms within the first 9 months of life. The remaining infected children become symptomatic sometime before age 3 years. With their immature immune systems, children have a much shorter incubation period than adults. Options 1, 2, and 3 are incorrect. Additionally, these options offer false reassurance.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0375_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client in labor is transported to the delivery room and prepared for a cesarean delivery. After the client is transferred to the delivery room table, the nurse would place the client in which position?",
+   "options": [
+    "Supine position with a wedge under the right hip",
+    "Trendelenburg’s position with the legs in stirrups",
+    "Prone position with the legs separated and elevated",
+    "Semi-Fowler’s position with a pillow under the knees"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Vena cava and descending aorta compression by the pregnant uterus impedes blood return from the lower trunk and extremities. This leads to decreasing cardiac return, cardiac output, and blood flow to the uterus and subsequently the fetus. The best position to prevent this would be side-lying, with the uterus displaced off the abdominal vessels. Positioning for abdominal surgery necessitates a supine position, however; a wedge placed under the right hip provides displacement of the uterus. Trendelenburg’s position places pressure from the pregnant uterus on the diaphragm and lungs, decreasing respiratory capacity and oxygenation. A prone or semi-Fowler’s position is impractical for this type of abdominal surgery.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0320_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is conducting a prenatal class on the reproductive system. When a client in the class asks why the fertilized ovum stays in the fallopian tube for 3 days, what is the nurse’s best response?",
+   "options": [
+    "“It promotes the fertilized ovum’s chances of survival.”",
+    "“It promotes the fertilized ovum’s exposure to estrogen and progesterone.”",
+    "“It promotes the fertilized ovum’s normal implantation in the top portion of the uterus.”",
+    "“It promotes the fertilized ovum’s exposure to luteinizing hormone and follicle-stimulating hormone.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The tubal isthmus remains contracted until 3 days after conception to allow the fertilized ovum to develop within the tube. This initial growth of the fertilized ovum promotes its normal implantation in the fundal portion of the uterine corpus. Estrogen is a hormone produced by the ovarian follicles, corpus luteum, adrenal cortex, and placenta during pregnancy. Progesterone is a hormone secreted by the corpus luteum of the ovary, adrenal glands, and placenta during pregnancy. Luteinizing hormone and follicle-stimulating hormone are excreted by the anterior pituitary gland . The survival of the fertilized ovum does not depend on it staying in the fallopian tube for 3 days.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0687_q19",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client who was diagnosed with type 1 diabetes mellitus and is being treated with NPH and regular insulin. Which manifestations would alert the nurse to the presence of a possible hypoglycemic reaction? Select all that apply.",
+   "options": [
+    "Tremors",
+    "Anorexia",
+    "Irritability",
+    "Nervousness",
+    "Hot, dry skin",
+    "Muscle cramps"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Decreased blood glucose levels produce autonomic nervous system symptoms, which are manifested classically as nervousness, irritability, and tremors. Option 5 is more likely to occur with hyperglycemia. Options 2 and 6 are unrelated to the manifestations of hypoglycemia. In hypoglycemia, usually the client feels hunger.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1037_q03",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Ketoconazole is prescribed for a client with a diagnosis of candidiasis. Which interventions would the nurse include when administering this medication? Select all that apply.",
+   "options": [
+    "Restrict fluid intake.",
+    "Monitor liver function studies.",
+    "Instruct the client to avoid alcohol.",
+    "Administer the medication with an antacid.",
+    "Instruct the client to avoid exposure to the sun.",
+    "Administer the medication on an empty stomach."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Ketoconazole is an antifungal medication. There is no reason for the client to restrict fluid intake; in fact, this could be harmful to the client. The medication is hepatotoxic, and the nurse monitors liver function. It is administered with food (not on an empty stomach), and antacids are avoided for 2 hours after taking the medication to ensure absorption. The client is also instructed to avoid alcohol. In addition, the client is instructed to avoid exposure to the sun, because the medication increases photosensitivity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1037,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0736_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client diagnosed with viral hepatitis is complaining of “no appetite” and “losing my taste for food.” What instruction would the nurse give the client to provide adequate nutrition?",
+   "options": [
+    "Select foods high in fat.",
+    "Increase intake of fluids, including juices.",
+    "Eat a good supper, when anorexia is less severe.",
+    "Eat less often, preferably only three large meals daily."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Although no special diet is required to treat viral hepatitis, it is generally recommended that clients consume a low-fat diet, as fat may be tolerated poorly because of decreased bile production. Small, frequent meals are preferable and may even prevent nausea. Frequently, appetite is better in the morning, so it is easier to eat a good breakfast. An adequate fluid intake of 2500 to 3000 mL/day that includes nutritional juices is also important.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0927_q14",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client following craniotomy for removal of an acoustic neuroma. Assessment of which cranial nerve would identify a complication specifically associated with this surgery?",
+   "options": [
+    "Cranial nerve I, olfactory",
+    "Cranial nerve IV, trochlear",
+    "Cranial nerve III, oculomotor",
+    "Cranial nerve VII, facial nerve"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "An acoustic neuroma (or vestibular schwannoma) is a unilateral benign tumor that occurs where the vestibulocochlear or acoustic nerve (cranial nerve VIII) enters the internal auditory canal. It is important that an early diagnosis be made, because the tumor can compress the trigeminal and facial nerves and arteries within the internal auditory canal. Treatment for acoustic neuroma is surgical removal via a craniotomy. Assessment of the trigeminal and facial nerves is important. Extreme care is taken to preserve remaining hearing and preserve the function of the facial nerve. Acoustic neuromas rarely recur after surgical removal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0084_q09",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "A nursing instructor delivers a lecture to nursing students regarding the issue of clients’ rights and asks a nursing student to identify a situation that represents an example of invasion of client privacy. Which situation, if identified by the student, indicates an understanding of a violation of this client right?",
+   "options": [
+    "Performing a procedure without consent",
+    "Threatening to give a client a medication",
+    "Telling the client that they cannot leave the hospital",
+    "Observing care provided to the client without the client’s permission"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Invasion of privacy occurs with unreasonable intrusion into an individual’s private affairs. Performing a procedure without consent is an example of battery. Threatening to give a client a medication constitutes assault. Telling the client that the client cannot leave the hospital constitutes false imprisonment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.8"
+  },
+  {
+   "id": "saunders_p0737_q13",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with severe ulcer disease in the distal stomach undergoes a gastrojejunostomy (Billroth II procedure). Which postoperative prescription would the nurse question and verify?",
+   "options": [
+    "Leg exercises",
+    "Early ambulation",
+    "Irrigating the nasogastric tube",
+    "Coughing and deep-breathing exercises"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In a gastrojejunostomy (Billroth II procedure), the proximal remnant of the stomach is anastomosed to the proximal jejunum. Patency of the nasogastric tube is critical for preventing the retention of gastric secretions. The nurse would never irrigate or reposition the gastric tube after gastric surgery, unless specifically prescribed by the primary health care provider. In this situation, the nurse needs to clarify the prescription. Options 1, 2, and 4 are appropriate postoperative interventions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0606_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with severe acne is seen in the clinic, and the primary health care provider (PHCP) prescribes isotretinoin. The nurse reviews the client’s medication record and would collaborate with the PHCP about the prescription if the client is also taking which medication?",
+   "options": [
+    "Digoxin",
+    "Phenytoin",
+    "Vitamin A",
+    "Furosemide"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Isotretinoin is a metabolite of vitamin A and can produce generalized intensification of isotretinoin toxicity. Because of the potential for increased toxicity, vitamin A supplements should be discontinued before isotretinoin therapy. There are no contraindications associated with digoxin, phenytoin, or furosemide.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0231_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has conducted preoperative teaching for a client scheduled for surgery in 1 week. The client has a history of arthritis and has been taking acetylsalicylic acid. The nurse determines that the client needs additional teaching if the client makes which statement?",
+   "options": [
+    "“Aspirin can cause bleeding after surgery.”",
+    "“Aspirin can cause my ability to clot blood to be abnormal.”",
+    "“I need to continue to take the aspirin until the day of surgery.”",
+    "“I need to check with my doctor about the need to stop the aspirin before the scheduled surgery.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Antiplatelets alter normal clotting factors and increase the risk of bleeding after surgery. Aspirin has properties that can alter platelet aggregation and would be discontinued at least 48 hours before surgery. However, the client needs to check with the surgeon regarding when to stop taking the aspirin when a surgical procedure is scheduled. Options 1, 2, and 4 are accurate client statements.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1074_q13",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client diagnosed with paranoid personality disorder who is experiencing disturbed thought processes. In formulating a nursing plan of care, which best intervention would the nurse include?",
+   "options": [
+    "Increase socialization of the client with peers.",
+    "Avoid using a whisper voice in front of the client.",
+    "Begin to educate the client about social supports in the community.",
+    "Have the client sign a release of information to appropriate parties for assessment purposes."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Disturbed thought process related to paranoid personality disorder is the client’s problem, and the plan of care must address this problem. The client is distrustful and suspicious of others. The members of the health care team need to establish a rapport and trust with the client. Laughing or whispering in front of the client would be counterproductive. The remaining options ask the client to trust on a multitude of levels. These options are actions that are too intrusive for a client with this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0391_q02",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is assessing a client who is 6 hours postpartum after delivering a full-term healthy newborn. The client complains to the nurse of feelings of dizziness. Which nursing action is most appropriate?",
+   "options": [
+    "Raise the head of the client’s bed.",
+    "Obtain hemoglobin and hematocrit levels.",
+    "Instruct the client to request help when getting out of bed.",
+    "Inform the nursery room nurse to avoid bringing the newborn to the client until the client’s symptoms have subsided."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Orthostatic hypotension may be evident during the first 8 hours after birth. Feelings of dizziness are signs that caution the nurse to focus interventions on the client’s safety. The nurse would advise the client to get help the first few times getting out of bed. Option 1 is not a helpful action in this situation and would not relieve the symptoms. Option 2 requires a prescription. Option 4 is unnecessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0473_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A child has fluid volume deficit. The nurse performs an assessment and determines that the child is improving and the deficit is resolving if which finding is noted?",
+   "options": [
+    "The child has no tears.",
+    "Urine specific gravity is 1.035.",
+    "Capillary refill is less than 2 seconds.",
+    "Urine output is less than 1 mL/kg/hr."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Indicators that fluid volume deficit is resolving would be capillary refill less than 2 seconds, specific gravity of 1.003 to 1.030, urine output of at least 1 mL/kg/hr, and adequate tear production. A capillary refill time less than 2 seconds is the only indicator that the child is improving. Urine output of less than 1 mL/kg/hr, a specific gravity of 1.035, and no tears would indicate that the deficit is not resolving.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1051_q09",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "When a client is admitted to an inpatient mental health unit with the diagnosis of anorexia nervosa, a cognitive behavioral approach is used as part of the treatment plan. The nurse plans care based on which purpose of this approach?",
+   "options": [
+    "Providing a supportive environment",
+    "Examining intrapsychic confiicts and past issues",
+    "Emphasizing social interaction with clients who withdraw",
+    "Helping the client to examine dysfunctional thoughts and beliefs"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cognitive behavioral therapy is used to help the client identify and examine dysfunctional thoughts and to identify and examine values and beliefs that maintain these thoughts. The remaining options, while therapeutic in certain situations, are not the focus of cognitive behavioral therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  }
+ ]
+}

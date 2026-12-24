@@ -1,0 +1,484 @@
+{
+ "id": "exam_151",
+ "title": "Study PDF Practice Set 29",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0609_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Preconception health",
+   "stem": "A client planning a future pregnancy asks how to reduce risk before conception. Which instruction is most appropriate?",
+   "options": [
+    "Begin alcohol avoidance only after pregnancy is confirmed",
+    "Wait for symptoms before discussing folic acid",
+    "Begin folic acid and avoid alcohol before conception",
+    "Stop folic acid as soon as conception occurs"
+   ],
+   "rationale": "Folic acid before pregnancy supports neural tube development, and no amount of alcohol is considered safe in pregnancy. Waiting for symptoms or for confirmation of pregnancy is inappropriate. Continuing folic acid beyond conception is not contradicted by the source, but the correct option identifies the key preconception actions.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 609
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0325_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Rhabdomyolysis",
+   "stem": "A client with severe muscle trauma has dark urine and oliguria. Which actions should the nurse prioritize? Select all that apply.",
+   "options": [
+    "Obtain laboratory testing before treatment",
+    "Provide aggressive fluids for third-spacing losses",
+    "Initiate rapid IV fluid resuscitation",
+    "Begin cardiac monitoring",
+    "Address kidney protection as a priority"
+   ],
+   "rationale": "Rapid fluids preserve kidney function and replace fluid lost into injured muscles. Cardiac monitoring detects potassium-related arrhythmias. Laboratory testing and routine specimen collection should not delay treatment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 326
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0889_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Types of Delusions",
+   "stem": "A client tells the nurse, Everyone on this unit is trying to poison my food because they want me to die. Which type of delusion is the client experiencing?",
+   "options": [
+    "Somatic",
+    "Persecutory",
+    "Grandiose",
+    "Nihilistic"
+   ],
+   "rationale": "A persecutory delusion involves the belief that others are out to harm or get the client. Grandiose delusions involve special importance or powers. Somatic delusions involve false ideas about bodily functioning. Nihilistic delusions involve beliefs such as being already dead.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 891
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:14"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0549_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "hemophilia bleeding sites",
+   "stem": "The nurse is assessing a child with hemophilia for signs of bleeding. Which site is the most frequent location for bleeding episodes in this client?",
+   "options": [
+    "The knee",
+    "The scalp",
+    "The abdomen",
+    "The elbow"
+   ],
+   "rationale": "The joints are the most frequent bleeding sites, especially the knee. The elbow, scalp, and abdomen are not identified as the most frequent sites.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 549
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0594_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Fetal Movement Matters",
+   "stem": "A client at thirty-six weeks gestation reports decreased fetal movement over the past day. Which action is the nurse's priority?",
+   "options": [
+    "Encourage the client to drink water and lie on her left side",
+    "Document the finding and reassess in one week",
+    "Assess fetal well-being with a nonstress test",
+    "Tell the client that decreased movement is normal near term"
+   ],
+   "rationale": "Decreased fetal movement may indicate impaired oxygenation and fetal compromise, so the nurse prioritizes assessment of fetal well-being, such as a nonstress test. Movement should not decrease as the fetus increases in size, so it should not be dismissed as normal near term.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 594
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0259_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Radiation therapy to head and neck",
+   "stem": "A client receiving radiation therapy to the head and neck develops mucositis and xerostomia. Which instruction should the nurse include in the teaching plan?",
+   "options": [
+    "Avoid spicy, acidic, dry, or crumbly foods, coffee, and alcohol.",
+    "Use commercial mouthwash with alcohol after every meal.",
+    "Drink coffee throughout the day to keep the mouth moist.",
+    "Eat dry, crumbly foods to stimulate saliva production."
+   ],
+   "rationale": "The correct instruction is to avoid spicy, acidic, dry, or crumbly foods, coffee, and alcohol because these irritants can worsen mucositis and dry mouth. Alcohol-based mouthwash, dry crumbly foods, and coffee are not recommended and may increase discomfort or interfere with oral intake.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 259
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0315_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "compartment syndrome",
+   "stem": "A client with a cast after forearm fracture reports severe pain unrelieved by analgesic medication. Which finding is the earliest indicator of compartment syndrome?",
+   "options": [
+    "Paralysis of the hand",
+    "Pallor of the fingers",
+    "Absent pedal pulse",
+    "Pain unrelieved by medication"
+   ],
+   "rationale": "Pain or numbness unrelieved by medication is the earliest symptom of compartment syndrome. Pallor, pulselessness, and paralysis are subsequent findings that indicate progressing compromise and require urgent intervention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 319
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:44:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0521_q0",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Cystic fibrosis nutrition",
+   "stem": "A nurse is teaching a family about supporting a client with cystic fibrosis. Which interventions should the nurse include? Select all that apply.",
+   "options": [
+    "Limit fluid intake throughout the day.",
+    "Give multiple vitamin supplements as prescribed.",
+    "Restrict all dietary fat.",
+    "Withhold pancreatic enzymes when eating a small snack.",
+    "Administer pancreatic enzymes with meals.",
+    "Provide a diet high in calories, fat, and protein."
+   ],
+   "rationale": "Pancreatic enzymes should accompany meals, vitamins support nutrition, and calorie-dense dietary needs support growth. Restricting fat conflicts with the needed high-fat diet. Withholding enzymes or limiting fluids is not supported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 521
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    4,
+    5
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0360_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Breast Cancer",
+   "stem": "A client reports finding a breast lump during self-examination. Which characteristic of the lump is most suggestive of breast cancer?",
+   "options": [
+    "Fluctuant, well-defined, and tender",
+    "Small, round, mobile, and painful",
+    "Hard, irregularly shaped, non-mobile, and nontender",
+    "Soft, smooth, mobile, and tender"
+   ],
+   "rationale": "A hard, irregularly shaped, non-mobile, and nontender lump is most suggestive of breast cancer. Soft, smooth, mobile, and tender lumps are more typical of benign conditions. Fluctuant, well-defined, and tender lumps often indicate cysts or abscesses. Small, round, mobile, and painful lumps are less characteristic of malignancy.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 360
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:22"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0408_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Obstructive sleep apnea manifestations",
+   "stem": "A nurse is assessing a client for possible obstructive sleep apnea. Which findings support this diagnosis? Select all that apply.",
+   "options": [
+    "Loud snoring",
+    "Morning headache",
+    "Increased appetite",
+    "Daytime sleepiness",
+    "Frequent urination"
+   ],
+   "rationale": "The source lists snoring, morning headache, daytime sleepiness, difficulty concentrating, forgetfulness, mood changes, and depression as common symptoms. Frequent urination and increased appetite are not mentioned and are not supported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 411
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0283_q1",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Genital herpes topical medication application",
+   "stem": "A nurse is preparing to apply a topical antiviral medication to a client's active genital herpes lesions. Which action is most important?",
+   "options": [
+    "Rub the medication into nearby skin to prevent spread.",
+    "Apply the medication with bare fingers for better absorption.",
+    "Wear gloves while applying the medication.",
+    "Cover the lesions with a bandage after applying medication."
+   ],
+   "rationale": "Gloves should be used when applying topical antiviral or analgesic medications because touching lesions and then another body part can spread infection. Bandages are not applied to lesions, and bare-hand application risks transmission.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 283
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:02"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0215_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Wound Evisceration",
+   "stem": "A client who had abdominal surgery six days ago calls the nurse because internal organs are protruding through the incision. Which action should the nurse take first?",
+   "options": [
+    "Place the client in a supine position with legs flat.",
+    "Cover the wound with sterile normal saline dressings.",
+    "Push the organs back into the abdominal cavity.",
+    "Apply a dry sterile dressing to the wound."
+   ],
+   "rationale": "The wound must be covered with sterile normal saline dressings to keep tissues moist and prevent further injury. A dry dressing can stick to organs, pushing organs back can cause damage, and supine position with legs flat does not reduce abdominal tension as effectively as low Fowler's with knees bent.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 215
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0816_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Vancomycin administration",
+   "stem": "A nurse is preparing to administer IV vancomycin to a client. Which action should the nurse take to reduce the risk of red man syndrome?",
+   "options": [
+    "Infuse the medication over at least sixty minutes",
+    "Give the medication with food to decrease gastrointestinal side effects",
+    "Shake the liquid well prior to administration",
+    "Administer the medication as a rapid IV push"
+   ],
+   "rationale": "Red man syndrome is usually a rate-related infusion reaction that can be reduced by infusing vancomycin over a minimum of sixty minutes. Rapid IV push increases the likelihood of complications. Taking medication with food applies to amoxicillin-clavulanate. Shaking the liquid applies to amoxicillin-clavulanate suspension.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 817
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_book_0281_q4",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Pediatric vehicle safety",
+   "stem": "The nurse is reviewing a ride-home plan with a parent of a young child. Where should the nurse recommend that the child ride?",
+   "options": [
+    "On a parent’s lap",
+    "In the back seat",
+    "In the front passenger seat",
+    "In an enclosed trunk area"
+   ],
+   "rationale": "The source states that the back seat is the safest place for all children to ride. The front seat, lap, and trunk are not supported safety recommendations.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 282
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0908_q3",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Child Neglect",
+   "stem": "A nurse discovers that a ten-year-old child is left alone to supervise a four-year-old sibling while the caregiver runs errands. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Advise the caregiver that children under twelve can supervise during short errands",
+    "Recognize this as supervisory neglect",
+    "Allow the arrangement to continue if the ten-year-old seems responsible",
+    "Intervene because this is an unsafe situation for the young children",
+    "Report the situation to child protective services or law enforcement"
+   ],
+   "rationale": "Leaving children without adequate guardianship is supervisory neglect. Children under twelve lack formal operational reasoning and cannot anticipate safety risks or respond to emergencies, so this is an unsafe situation requiring priority intervention. The nurse should report to child protective services or law enforcement. It is not appropriate to allow the arrangement or advise that children under twelve can supervise.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 912
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3,
+    4
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.1"
+  }
+ ]
+}

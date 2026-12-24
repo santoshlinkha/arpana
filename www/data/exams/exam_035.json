@@ -1,0 +1,425 @@
+{
+ "id": "exam_035",
+ "title": "Saunders Practice Set 35",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0751_q11",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse determines that the client needs further instruction on cimetidine if which statements were made? Select all that apply.",
+   "options": [
+    "“I will take the cimetidine with my meals.”",
+    "“I’ll know the medication is working if my diarrhea stops.”",
+    "“My episodes of heartburn will decrease if the medication is effective.”",
+    "“Taking the cimetidine with an antacid will increase its effectiveness.”",
+    "“I will notify my doctor if I become depressed or anxious.”",
+    "“Some of my blood levels will need to be monitored closely since I also take warfarin for atrial fibrillation.”"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "Cimetidine, a histamine (H2)-receptor antagonist, helps alleviate the symptom of heartburn, not diarrhea. Because cimetidine crosses the blood–brain barrier, central nervous system side and adverse effects, such as mental confusion, agitation, depression, and anxiety, can occur. Food reduces the rate of absorption, so if cimetidine is taken with meals, absorption will be slowed. Antacids decrease the absorption of cimetidine and need to be taken at least 1 hour apart. If cimetidine is concomitantly administered with warfarin therapy, warfarin doses may need to be reduced, so prothrombin and international normalized ratio results must be followed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0736_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client diagnosed with viral hepatitis is complaining of “no appetite” and “losing my taste for food.” What instruction would the nurse give the client to provide adequate nutrition?",
+   "options": [
+    "Select foods high in fat.",
+    "Increase intake of fluids, including juices.",
+    "Eat a good supper, when anorexia is less severe.",
+    "Eat less often, preferably only three large meals daily."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Although no special diet is required to treat viral hepatitis, it is generally recommended that clients consume a low-fat diet, as fat may be tolerated poorly because of decreased bile production. Small, frequent meals are preferable and may even prevent nausea. Frequently, appetite is better in the morning, so it is easier to eat a good breakfast. An adequate fluid intake of 2500 to 3000 mL/day that includes nutritional juices is also important.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0400_q11",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "On assessment of a postpartum client, the nurse notes that the uterus feels soft and boggy. The nurse would take which initial action?",
+   "options": [
+    "Document the findings.",
+    "Elevate the client’s legs.",
+    "Massage the fundus until it is firm.",
+    "Push on the uterus to assist in expressing clots."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "If the uterus is not contracted firmly (i.e., it is soft and boggy), the initial intervention is to massage the fundus until it is firm and to express clots that may have accumulated in the uterus. Elevating the client’s legs would not assist in managing uterine atony. Documenting the findings is an appropriate action but is not the initial action. Pushing on an uncontracted uterus can invert the uterus and cause massive hemorrhage.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1001_q15",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is caring for a client who had an aboveknee amputation 2 days ago. The residual limb was wrapped with an elastic compression bandage, which has come off. Which immediate action would the nurse take?",
+   "options": [
+    "Apply ice to the site.",
+    "Call the primary health care provider (PHCP).",
+    "Rewrap the residual limb with an elastic compression bandage.",
+    "Apply a dry, sterile dressing, and elevate the residual limb on one pillow."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "If the client with an amputation has a cast or elastic compression bandage that slips off, the nurse must wrap the residual limb immediately with another elastic compression bandage. Otherwise, excessive edema will form rapidly, which could cause a significant delay in rehabilitation. If the client had a cast that slipped off, the nurse would have to call the PHCP so that a new one could be applied. Elevation on one pillow is not going to impede the development of edema greatly once compression is released. Ice would be of limited value in controlling edema from this cause. If the PHCP were called, the prescription likely would be to reapply the compression dressing anyway.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0561_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A 4-year-old child sustains a fall at home. After an x-ray examination, the child is determined to have a fractured arm, and a plaster cast is applied. The nurse provides instructions to the parents regarding care for the child’s cast. Which statement by the parents indicates a need for further instruction?",
+   "options": [
+    "“The cast may feel warm as the cast dries.”",
+    "“I can use lotion or powder around the cast edges to relieve itching.”",
+    "“A small amount of white shoe polish can touch up a soiled white cast.”",
+    "“If the cast becomes wet, a blow-dryer set on the cool setting may be used to dry the cast.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Teaching about cast care is essential to prevent complications from the cast. The parents need to be instructed not to use lotion or powders on the skin around the cast edges or inside the cast. Lotions or powders can become sticky or caked and cause skin irritation. Options 1, 3, and 4 are appropriate statements and indicate that the parents understand cast care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 561,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0309_q08",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on an older adult client. Which assessment data would indicate a potential complication associated with the skin?",
+   "options": [
+    "Crusting",
+    "Wrinkling",
+    "Deepening of expression lines",
+    "Thinning and loss of elasticity in the skin"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal physiological changes that occur in the skin of older adults include thinning of the skin, loss of elasticity, deepening of expression lines, and wrinkling. Crusting noted on the skin would indicate a potential complication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 309,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "saunders_p0231_q02",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is teaching a client about coughing and deep-breathing techniques to prevent postoperative complications. Which statement is most appropriate for the nurse to make to the client at this time as it relates to these techniques?",
+   "options": [
+    "“Use of an incentive spirometer will help prevent pneumonia.”",
+    "“Close monitoring of your oxygen saturation will detect hypoxemia.”",
+    "“Administration of intravenous fluids will prevent or treat fluid imbalance.”",
+    "“Early ambulation and administration of blood thinners will prevent pulmonary embolism.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Postoperative respiratory problems are atelectasis, pneumonia, and pulmonary emboli. Pneumonia is the inflammation of lung tissue that causes productive cough, dyspnea, and lung crackles and can be caused by retained pulmonary secretions. Use of an incentive spirometer helps prevent pneumonia and atelectasis. Hypoxemia is an inadequate concentration of oxygen in arterial blood. While close monitoring of the oxygen saturation will help detect hypoxemia, monitoring is not directly related to coughing and deep-breathing techniques. Fluid imbalance can be a deficit or excess related to fluid loss or overload, and surgical clients are often given intravenous fluids to prevent a deficit; however, this is not related to coughing and deep breathing. Pulmonary embolus occurs as a result of a blockage of the pulmonary artery that disrupts blood flow to one or more lobes of the lung; this is usually due to clot formation. Early ambulation and administration of blood thinners help prevent this complication; however, it is not related to coughing and deep-breathing techniques.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0643_q18",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is reviewing the history of a client with bladder cancer. The nurse expects to note documentation of which most common sign or symptom of this type of cancer?",
+   "options": [
+    "Dysuria",
+    "Hematuria",
+    "Urgency on urination",
+    "Frequency of urination"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The most common sign in clients with cancer of the bladder is hematuria. The client also may experience irritative voiding symptoms such as frequency, urgency, and dysuria, and these symptoms often are associated with carcinoma in situ. Dysuria, urgency, and frequency of urination are also symptoms of a bladder infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0336_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A nonstress test is performed on a client who is pregnant, and the results of the test indicate nonreactive findings. The primary health care provider prescribes a contraction stress test, and the results are documented as negative. How would the nurse document this finding?",
+   "options": [
+    "A normal test result",
+    "An abnormal test result",
+    "A high risk for fetal demise",
+    "The need for a cesarean section"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Contraction stress test results may be interpreted as negative (normal), positive (abnormal), or equivocal. A negative test result indicates that no late decelerations occurred in the fetal heart rate, although the fetus was stressed by 3 contractions of at least 40 seconds’ duration in a 10-minute period. Options 2, 3, and 4 are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0190_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "While performing a cardiac assessment on a client with an incompetent heart valve, the nurse auscultates a murmur. The nurse documents the finding and describes the sound as which?",
+   "options": [
+    "Lub-dub sounds",
+    "Scratchy, leathery heart noise",
+    "A blowing or swooshing noise",
+    "Abrupt, high-pitched snapping noise"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A heart murmur is an abnormal heart sound and is described as a faint or loud blowing, swooshing sound with a high, medium, or low pitch. Lub-dub sounds are normal and represent the S1 (first) heart sound and S2 (second) heart sound, respectively. A pericardial friction rub is described as a scratchy, leathery heart sound. A click is described as an abrupt, high-pitched snapping sound.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0124_q04",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Potassium chloride intravenously is prescribed for a client with heart failure experiencing hypokalemia. Which actions would the nurse take to plan for preparation and administration of the potassium? Select all that apply.",
+   "options": [
+    "Obtain an intravenous (IV) infusion pump.",
+    "Monitor urine output during administration.",
+    "Prepare the medication for bolus administration.",
+    "Monitor the IV site for signs of infiltration or phlebitis.",
+    "Ensure that the medication is diluted in the appropriate volume of fluid.",
+    "Ensure that the bag is labeled with the volume of potassium in the solution."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "rationale": "Potassium chloride administered intravenously must always be diluted in IV fluid and infused via an infusion pump. Potassium chloride is never given by bolus (IV push). Giving potassium chloride by IV push can result in cardiac arrest. The nurse should ensure that the potassium is diluted in the appropriate amount of diluent or fluid. The IV bag containing the potassium chloride is always labeled with the volume of potassium it contains. The IV site is monitored closely, because potassium chloride is irritating to the veins and there is risk of phlebitis. In addition, the nurse needs to monitor for infiltration. The nurse monitors urinary output during administration and contacts the physician if the urinary output is less than 30 mL/hr.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0642_q05",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse would plan to implement which intervention in the care of a client experiencing neutropenia as a result of chemotherapy?",
+   "options": [
+    "Restrict all visitors.",
+    "Restrict fluid intake.",
+    "Teach the client and family about the need for hand hygiene.",
+    "Insert an indwelling urinary catheter to prevent skin breakdown."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In the neutropenic client, meticulous hand hygiene education is implemented for the client, family, visitors, and staff. Not all visitors are restricted, but the client is protected from persons with known infections. Fluids need to be encouraged. Invasive measures such as an indwelling urinary catheter need to be avoided to prevent infections.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0738_q16",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Management of Care",
+   "stem": "The nurse is providing discharge teaching for a client with newly diagnosed Crohn’s disease about dietary measures to implement during exacerbation episodes. Which statement made by the client indicates a need for further instruction?",
+   "options": [
+    "“I need to increase the fiber in my diet.”",
+    "“I will need to avoid caffeinated beverages.”",
+    "“I’m going to learn some stress-reduction techniques.”",
+    "“I can have exacerbations and remissions with Crohn’s disease.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Crohn’s disease is an inflammatory disease that can occur anywhere in the gastrointestinal tract but most often affects the terminal ileum and leads to thickening and scarring, a narrowed lumen, fistulas, ulcerations, and abscesses. It is characterized by exacerbations and remissions. If stress increases the symptoms of the disease, the client is taught stress-management techniques and may require additional counseling. The client is taught to avoid gastrointestinal stimulants containing caffeine and to follow a high-calorie and high-protein diet. A low-fiber diet may be prescribed, especially during periods of exacerbation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0375_q11",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "Which assessment finding after an amniotomy needs to be conducted first?",
+   "options": [
+    "Cervical dilation",
+    "Bladder distention",
+    "Fetal heart rate pattern",
+    "Maternal blood pressure"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Fetal heart rate is assessed immediately after amniotomy to detect any changes that may indicate cord compression or prolapse. When the membranes are ruptured, minimal vaginal examinations would be done because of the risk of infection. Bladder distention or maternal blood pressure would not be the first thing to check after an amniotomy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0688_q23",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing a client with a new diagnosis of hypothyroidism for discharge. The nurse determines that the client understands discharge instructions if the client states that which signs and symptoms are associated with this diagnosis? Select all that apply.",
+   "options": [
+    "Tremors",
+    "Weight loss",
+    "Feeling cold",
+    "Loss of body hair",
+    "Persistent lethargy",
+    "Puffiness of the face"
+   ],
+   "correct_indices": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "rationale": "Feeling cold, hair loss, lethargy, and facial puffiness are signs of hypothyroidism. Tremors and weight loss are signs of hyperthyroidism.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 688,
+    "question_number": 23
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

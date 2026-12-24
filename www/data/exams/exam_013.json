@@ -1,0 +1,425 @@
+{
+ "id": "exam_013",
+ "title": "Saunders Practice Set 13",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1037_q02",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse caring for a client who is taking an aminoglycoside would monitor the client for which adverse effects of the medication? Select all that apply.",
+   "options": [
+    "Seizures",
+    "Ototoxicity",
+    "Renal toxicity",
+    "Dysrhythmias",
+    "Hepatotoxicity"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "Aminoglycosides are administered to inhibit the growth of bacteria. Adverse effects of this medication include confusion, ototoxicity, renal toxicity, gastrointestinal irritation, palpitations, blood pressure changes, and hypersensitivity reactions. Therefore, the remaining options are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1037,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0576_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is assessing a child admitted with a diagnosis of rheumatic fever. Which significant question would the nurse ask the child’s parent during the assessment?",
+   "options": [
+    "“Has your child had difficulty urinating?”",
+    "“Has your child been exposed to anyone with chicken pox?”",
+    "“Has any family member had a sore throat within the past few weeks?”",
+    "“Has any family member had a gastrointestinal disorder in the past few weeks?”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Rheumatic fever characteristically presents 2 to 6 weeks after an untreated or partially treated group A betahemolytic streptococcal infection of the respiratory tract. Initially the nurse determines whether any family member has had a sore throat or unexplained fever within the past few weeks. The remaining options are unrelated to the assessment findings of rheumatic fever.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 576,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0835_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse in a medical unit is caring for a client with heart failure. The client suddenly develops extreme dyspnea, tachycardia, and lung crackles. The nurse immediately asks another nurse to contact the primary health care provider and prepares to implement which priority interventions? Select all that apply.",
+   "options": [
+    "Administering oxygen",
+    "Inserting a Foley catheter",
+    "Administering furosemide",
+    "Administering morphine sulfate intravenously",
+    "Transporting the client to the coronary care unit",
+    "Placing the client in a low-Fowler’s side-lying position"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "Extreme dyspnea, tachycardia, and lung crackles in a client with heart failure indicate pulmonary edema, a life-threatening event. In pulmonary edema, the left ventricle fails to eject sufficient blood, and pressure increases in the lungs because of the accumulated blood. Oxygen is always prescribed, and the client is placed in a high-Fowler’s position to ease the work of breathing. Furosemide, a rapid-acting diuretic, will eliminate accumulated fluid. A Foley catheter is inserted to measure output accurately. Intravenously administered morphine sulfate reduces venous return (preload), decreases anxiety, and also reduces the work of breathing. Transporting the client to the coronary care unit is not a priority intervention. In fact, this may not be necessary at all if the client’s response to treatment is successful.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0422_q10",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse administers erythromycin ointment (0.5%) to the eyes of a newborn, and the birthing parent asks the nurse why this is performed. Which explanation is best for the nurse to provide about neonatal eye prophylaxis?",
+   "options": [
+    "Protects the newborn’s eyes from possible infections acquired while hospitalized.",
+    "Prevents cataracts in the newborn born to a parent who is susceptible to rubella.",
+    "Minimizes the spread of microorganisms to the newborn from invasive procedures during labor.",
+    "Prevents an infection called ophthalmia neonatorum from occurring after birth in a newborn born to a parent with an untreated gonococcal infection."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Erythromycin ophthalmic ointment 0.5% is used as a prophylactic treatment for ophthalmia neonatorum, which is caused by the bacterium Neisseria gonorrhoeae. Preventive treatment of gonorrhea is required by law. Options 1, 2, and 3 are not the purposes for administering this medication to a newborn infant.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0375_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client in labor. The nurse suspects umbilical cord compression if which is noted on the external monitor tracing during a contraction?",
+   "options": [
+    "Variability",
+    "Accelerations",
+    "Early decelerations",
+    "Variable decelerations"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Variable decelerations occur if the umbilical cord becomes compressed, reducing blood flow between the placenta and the fetus. Variability refers to fluctuations in the baseline fetal heart rate. Accelerations are a reassuring sign and usually occur with fetal movement. Early decelerations result from pressure on the fetal head during a contraction.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0660_q10",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Megestrol acetate, an antineoplastic medication, is prescribed for a client with metastatic endometrial carcinoma. The nurse reviews the client’s history and would contact the primary health care provider if which diagnosis is documented in the client’s history?",
+   "options": [
+    "Gout",
+    "Asthma",
+    "Myocardial infarction",
+    "Venous thromboembolism"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Megestrol acetate suppresses the release of luteinizing hormone from the anterior pituitary by inhibiting pituitary function and regressing tumor size. Megestrol is used with caution if the client has a history of venous thromboembolism. Options 1, 2, and 3 are not contraindications for this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0751_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with gastroenteritis has an as-needed prescription for loperamide hydrochloride. For which condition would the nurse administer this medication?",
+   "options": [
+    "Constipation",
+    "Abdominal pain",
+    "An episode of diarrhea",
+    "Hematest-positive nasogastric tube drainage"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Loperamide is an antidiarrheal agent. It is used to manage acute and chronic diarrhea in conditions such as inflammatory bowel disease. Loperamide also can be used to reduce the volume of drainage from an ileostomy. It is not used for the conditions in options 1, 2, and 4.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0137_q08",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse reviews the blood gas results of a client with atelectasis. The nurse analyzes the results and determines that the client is experiencing respiratory acidosis. Which result validates the nurse’s findings?",
+   "options": [
+    "pH 7.25, Paco2 50 mm Hg",
+    "pH 7.35, Paco2 40 mm Hg",
+    "pH 7.50, Paco2 52 mm Hg",
+    "pH 7.52, Paco2 28 mm Hg"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Atelectasis is a condition characterized by the collapse of alveoli, preventing the respiratory exchange of oxygen and carbon dioxide in a part of the lungs. The normal pH is 7.35 to 7.45. The normal Paco2 is 35 to 45 mm Hg. In respiratory acidosis, the pH is decreased and the Paco2 is elevated. Option 2 identifies normal values. Option 3 identifies an alkalotic condition, and option 4 identifies respiratory alkalosis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0836_q16",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client who has just had implantation of an automatic internal cardioverterdefibrillator. Which assessment is the nursing priority?",
+   "options": [
+    "Anxiety level of the client and family",
+    "Activation status and settings of the device",
+    "Presence of a MedicAlert card for the client to carry",
+    "Knowledge of restrictions on postdischarge physical activity"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The nurse who is caring for the client after insertion of an automatic internal cardioverter-defibrillator needs to assess device settings, similar to care after insertion of a permanent pacemaker. Specifically, the nurse needs to know whether the device is activated, the heart rate cutoff above which it will fire, and the number of shocks it is programmed to deliver. The remaining options are also nursing interventions but are not the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0445_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The school nurse is performing pediculosis capitis (head lice) assessments. Which assessment finding indicates that a child has a “positive” head check for lice?",
+   "options": [
+    "Maculopapular lesions behind the ears",
+    "Lesions in the scalp that extend to the hairline or neck",
+    "White flaky particles throughout the entire scalp region",
+    "White sacs attached to the hair shafts in the occipital area"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pediculosis capitis is an infestation of the hair and scalp with lice. The nits are visible and attached firmly to the hair shaft near the scalp. The occiput is an area in which nits can be seen. Maculopapular lesions behind the ears or lesions that extend to the hairline or neck are indicative of an infectious process, not pediculosis. White flaky particles are indicative of dandruff.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 445,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0904_q12",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing the laboratory results for a client receiving tacrolimus. Which laboratory result would indicate to the nurse that the client is experiencing an adverse effect of the medication?",
+   "options": [
+    "Potassium level of 3.8 mEq/L (3.8 mmol/L)",
+    "Platelet count of 300,000 mm3 (300 × 109/L)",
+    "Fasting blood glucose of 200 mg/dL (11.1 mmol/L)",
+    "White blood cell count of 6000 mm3 (6.0 × 109/L)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A fasting blood glucose level of 200 mg/dL (1 1. 1 mmol/L) is significantly elevated above the normal range of 70 to 99 mg/dL (3.9–5.5 mmol/L) and suggests an adverse effect. Recall that fasting blood glucose levels are sometimes based on primary health care provider preference. Other adverse effects include neurotoxicity evidenced by headache , tremor, and insomnia; gastrointestinal effects such as diarrhea, nausea, and vomiting; hypertension ; and hyperkalemia. The remaining options identify normal reference levels . The normal potassium level is 3.5 to 5.0 mEq/L (3.5 to 5. 0 mmol/L). The normal platelet count is 150,000 to 400,000 mm3 (150 to 400 × 109/L). The normal white blood cell count is 5000 to 10,000 mm3 (5 to 10 × 109/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0737_q07",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is planning to teach a client with gastroesophageal reflux disease (GERD) about substances to avoid. Which items would the nurse include on this list? Select all that apply.",
+   "options": [
+    "Coffee",
+    "Chocolate",
+    "Peppermint",
+    "Nonfat milk",
+    "Fried chicken",
+    "Scrambled eggs"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "rationale": "Foods that decrease lower esophageal sphincter (LES) pressure and irritate the esophagus will increase reflux and exacerbate the symptoms of GERD and therefore need to be avoided. Aggravating substances include coffee, chocolate, peppermint, fried or fatty foods, carbonated beverages, and alcohol. Options 4 and 6 do not promote this effect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0561_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A child who has undergone spinal fusion for scoliosis complains of abdominal discomfort and begins to have episodes of vomiting. On further assessment, the nurse notes abdominal distention. On the basis of these findings, the nurse would take which action?",
+   "options": [
+    "Administer an antiemetic.",
+    "Increase the intravenous fluids.",
+    "Place the child in a left lateral position.",
+    "Notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Scoliosis is a three-dimensional spinal deformity that usually involves lateral curvature, spinal rotation resulting in rib asymmetry, and hypokyphosis of the thorax. A complication after surgical treatment of scoliosis is superior mesenteric artery syndrome. This disorder is caused by mechanical changes in the position of the child’s abdominal contents, resulting from lengthening of the child’s body. The disorder results in a syndrome of emesis and abdominal distention similar to that which occurs with intestinal obstruction or paralytic ileus. Postoperative vomiting in children with body casts or children who have undergone spinal fusion warrants attention because of the possibility of superior mesenteric artery syndrome. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 561,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p1118_q07",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A hospitalized client is started on a monoamine oxidase inhibitor (MAOI) for the treatment of depression. The nurse would instruct the client that which foods are acceptable to consume while taking this medication? Select all that apply.",
+   "options": [
+    "Figs",
+    "Yogurt",
+    "Crackers",
+    "Aged cheese",
+    "Tossed salad",
+    "Oatmeal raisin cookies"
+   ],
+   "correct_indices": [
+    2,
+    4
+   ],
+   "rationale": "With MAOIs, the client should avoid ingesting foods that are high in tyramine. Ingestion of these foods could trigger a potentially fatal hypertensive crisis. Foods to avoid include yogurt; aged cheeses; smoked or processed meats; red wines; and fruits such as avocados, raisins, or figs.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1118,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0104_q09",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse employed in a long-term care facility is planning assignments for the clients on a nursing unit. The nurse needs to assign four clients and has a licensed practical nurse and three assistive personnel (APs) on a nursing team. Which client would the nurse most appropriately assign to the licensed practical nurse?",
+   "options": [
+    "A client who requires a bed bath",
+    "An older client requiring frequent ambulation",
+    "A client who requires hourly measurement of vital signs",
+    "A client requiring abdominal wound irrigations and dressing changes every 3 hours"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "When delegating nursing assignments, the nurse needs to consider the skills and educational level of the nursing staff. Giving a bed bath, assisting with frequent ambulation, and taking vital signs can be assigned most appropriately to an AP. The licensed practical nurse is skilled in wound irrigations and dressing changes and most appropriately would be assigned to the client who needs this care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 104,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.3"
+  }
+ ]
+}

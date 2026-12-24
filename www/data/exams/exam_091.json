@@ -1,0 +1,414 @@
+{
+ "id": "exam_091",
+ "title": "Saunders Practice Set 91",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0904_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "Phenazopyridine is prescribed for a client with a urinary tract infection. The nurse evaluates that the medication is effective based on which observation?",
+   "options": [
+    "Urine is clear amber.",
+    "Urination is not painful.",
+    "Urge incontinence is not present.",
+    "A reddish-orange discoloration of the urine is present."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Phenazopyridine is a urinary analgesic. It is effective when it eliminates pain and burning with urination. I t does not eliminate the bacteria causing the infection, so i t would not make the urine clear amber. It does not treat urge incontinence. It will cause the client to have reddish-orange discoloration of urine, but this is a side effect of the medication, not the desired effect. Adult—IRenal and Urinary",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0125_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse reviews a client’s laboratory report and notes that the client’s serum phosphorus (phosphate) level is 1.8 mg/dL (0.58 mmol/L). Which condition most likely caused this serum phosphorus level?",
+   "options": [
+    "Malnutrition",
+    "Renal insufficiency",
+    "Hypoparathyroidism",
+    "Tumor lysis syndrome"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum phosphorus (phosphate) level is 3.0 to 4.5 mg/dL (0.97 to 1.45 mmol/L). The client is experiencing hypophosphatemia. Causative factors relate to malnutrition or starvation and the use of aluminum hydroxide–based or magnesium-based antacids. Renal insufficiency, hypoparathyroidism, and tumor lysis syndrome are causative factors of hyperphosphatemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0473_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A school-age child with type 1 diabetes mellitus has soccer practice, and the school nurse provides instructions regarding how to prevent hypoglycemia during practice. Which would the school nurse tell the child to do?",
+   "options": [
+    "Eat twice the amount normally eaten at lunchtime.",
+    "Take half the amount of prescribed insulin on practice days.",
+    "Take the prescribed insulin at noontime rather than in the morning.",
+    "Eat a small box of raisins or drink a cup of orange juice before soccer practice."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hypoglycemia is a blood glucose level of less than 70 mg/dL (4 mmol/L) and results from too much insulin, not enough food, or excessive activity. An extra snack of 15 to 30 g of carbohydrates eaten before activities such as soccer practice would prevent hypoglycemia. A small box of raisins or a cup of orange juice provides 15 to 30 g of carbohydrates. The child or parents would not be instructed to adjust the amount or time of insulin administration. Meal amounts would not be doubled.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0473_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A child with type 1 diabetes mellitus is brought to the emergency department by the parents, who state that the child has been complaining of abdominal pain and has been lethargic. Diabetic ketoacidosis is diagnosed. Anticipating the plan of care, the nurse prepares to administer which type of intravenous (IV) infusion?",
+   "options": [
+    "Potassium infusion",
+    "NPH insulin infusion",
+    "5% dextrose infusion",
+    "Normal saline infusion"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Diabetic ketoacidosis is a complication of diabetes mellitus that develops when a severe insulin deficiency occurs. Hyperglycemia occurs with diabetic ketoacidosis. Rehydration is the initial step in resolving diabetic ketoacidosis. Normal saline is the initial IV rehydration fluid. NPH insulin is never administered by the IV route. Dextrose solutions are added to the treatment when the blood glucose level decreases to an acceptable level. Intravenously administered potassium may be required, depending on the potassium level, but would not be part of the initial treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0392_q10",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring the amount of lochia drainage in a client who is 2 hours postpartum and notes that the client has saturated a perineal pad in 15 minutes. What action would the nurse take initially?",
+   "options": [
+    "Document the finding.",
+    "Encourage the client to ambulate.",
+    "Encourage the client to increase fluid intake.",
+    "Contact the obstetrician (OB) to report this finding."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Lochia is the discharge from the uterus in the postpartum period; it consists of blood from the vessels of the placental site and debris from the decidua. The following can be used as a guide to determine the amount of flow: scant = less than 2.5 cm (<1 inch) on menstrual pad in 1 hour; light = less than 10 cm (<4 inches) on menstrual pad in 1 hour; moderate = less than 15 cm (<6 inches) on menstrual pad in 1 hour; heavy = saturated menstrual pad in 1 hour; and excessive = menstrual pad saturated in 15 minutes. If the client is experiencing excessive bleeding, the nurse would contact the OB in the event that postpartum hemorrhage is occurring. It may be appropriate to encourage increased fluid intake, but this is not the initial action. It is not appropriate to encourage ambulation at this time. Documentation should occur once the client has been stabilized.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 392,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1012_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Cyclobenzaprine is prescribed for a client for muscle spasms, and the nurse is reviewing the client’s record. Which disorder, if noted in the record, would indicate a need to contact the primary health care provider about the administration of this medication?",
+   "options": [
+    "Glaucoma",
+    "Emphysema",
+    "Hypothyroidism",
+    "Diabetes mellitus"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Because cyclobenzaprine has anticholinergic effects, it should be used with caution in clients with a his - tory of urinary retention, glaucoma, and increased intraocular pressure. Cyclobenzaprine should be used only for a short time (2 to 3 weeks). The conditions in options 2, 3, and 4 are not a concern with this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0275_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is preparing to describe Piaget’s cognitive developmental theory to pediatric nursing staff. The nurse would plan to tell the staff that which child behavior is characteristic of the formal operations stage?",
+   "options": [
+    "The child’s basic abilities to think abstractly and problem-solve are similar to an adult’s.",
+    "The child learns to think in a concrete fashion and expects others to view the world in the same way.",
+    "The child begins to understand the environment and conceptualize objects that are no longer visible.",
+    "The child is able to classify, order, and sort facts and is able to see a variety of solutions to a problem."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In the formal operations stage, the child’s basic abilities to think abstractly and problem-solve are similar to an adult’s. Option 2 identifies the preoperational stage; the child learns to think in a concrete fashion and expects others to view the world in the same way, called egocentric thinking. Option 3 identifies the sensorimotor stage; object permanence is achieved around 9 months of age and the child can conceptualize objects that are no longer visible. Option 4 identifies the concrete operational stage; the child is able to see another’s point of view and is able to classify, order, and sort facts and see a variety of solutions to a problem.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0084_q06",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A hospitalized client tells the nurse that an instructional directive is being prepared and that the lawyer will be bringing the document to the hospital today for witness signatures. The client asks the nurse for assistance in obtaining a witness to the will. The nurse plans to make which most appropriate response to the client?",
+   "options": [
+    "“I will sign as a witness to your signature.”",
+    "“You will need to find a witness on your own.”",
+    "“Whoever is available at the time will sign as a witness for you.”",
+    "“I will call the nursing supervisor to seek assistance regarding your request.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Instructional directives (living wills) are required to be in writing and signed by the client. The client’s signature must be witnessed by specified individuals or notarized. Laws and guidelines regarding instructional directives vary from state to state, and it is the responsibility of the nurse to know the laws. Many states prohibit any employee, including the nurse of a facility where the client is receiving care, from being a witness. Option 2 is nontherapeutic and not a helpful response. The nurse would seek the assistance of the nursing supervisor.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.1"
+  },
+  {
+   "id": "saunders_p1118_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is describing the medication side and adverse effects to a client who is taking amitriptyline. Which information would the nurse incorporate in the discussion?",
+   "options": [
+    "Consume a low-fiber diet.",
+    "Increase fluids and bulk in the diet.",
+    "Rest if the heart begins to beat rapidly.",
+    "Walk if you have difficulty urinating because this is a normal side effect."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Amitriptyline causes constipation, and the client is instructed to increase fluid intake and bulk (high fiber) in the diet. If the heart begins to beat fast, the primary health care provider (PHCP) is notified, because this could indicate an adverse effect. Difficulty urinating is an adverse effect and indicates urinary retention; this should also be reported.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1118,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0103_q01",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse is assigned to care for four clients. In planning client rounds, which client would the nurse assess first?",
+   "options": [
+    "A postoperative client preparing for discharge with a new medication",
+    "A client requiring daily dressing changes of a recent surgical incision",
+    "A client scheduled for a chest x-ray after insertion of a nasogastric tube",
+    "A client with asthma who requested a breathing treatment during the previous shift"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Airway is always the highest priority, and the nurse would attend to the client with asthma who requested a breathing treatment during the previous shift. This could indicate that the client was experiencing difficulty breathing. The clients described in options 1, 2, and 3 have needs that would be identified as intermediate priorities.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "saunders_p1074_q11",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is preparing a client with schizophrenia and a history of command hallucinations for discharge by providing instructions on interventions for managing hallucinations and anxiety. Which statement in response to these instructions suggests to the nurse that the client has a need for additional information?",
+   "options": [
+    "“My medications will help my anxious feelings.”",
+    "“I’ll go to support group and talk about what I am feeling.”",
+    "“When I have command hallucinations, I’ll call a friend for help.”",
+    "“I need to get enough sleep and eat well to help prevent feeling anxious.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The risk for impulsive and aggressive behavior may increase if a client is receiving command hallucinations to harm self or others. If the client is experiencing a hallucination, the nurse or health care counselor, not a friend, would be contacted to discuss whether the client has intentions for self-harm or to hurt others. Talking about auditory hallucinations can interfere with subvocal muscular activity associated with a hallucination. The client statements in the remaining options will aid in wellness but are not specific interventions for hallucinations, if they occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.12"
+  },
+  {
+   "id": "saunders_p1001_q16",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is complaining of low back pain that radiates down the left posterior thigh. The nurse would ask the client if the pain is worsened or aggravated by which factor?",
+   "options": [
+    "Bed rest",
+    "Ibuprofen",
+    "Bending or lifting",
+    "Application of heat"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Low back pain that radiates down one leg (sciatica) is consistent with herniated lumbar disc. The nurse assesses the client to see whether the pain is aggravated by events that increase intraspinal pressure, such as bending, lifting, sneezing, and coughing, or by lifting the leg straight up while supine (straight leg-raising test). Bed rest, heat (or sometimes ice), and nonsteroidal antiinflammatory drugs (NSAIDs) usually relieve back pain.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0642_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing the laboratory results of a client diagnosed with multiple myeloma. Which would the nurse expect to note specifically in this disorder?",
+   "options": [
+    "Increased calcium level",
+    "Increased white blood cells",
+    "Decreased blood urea nitrogen level",
+    "Decreased number of plasma cells in the bone marrow"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Findings indicative of multiple myeloma are an increased number of plasma cells in the bone marrow, anemia, hypercalcemia caused by the release of calcium from the deteriorating bone tissue, and an elevated blood urea nitrogen level. An increased white blood cell count may or may not be present and is not related specifically to multiple myeloma.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0232_q10",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who has had abdominal surgery complains of feeling as though “something gave way” in the incisional site. The nurse removes the dressing and notes the presence of a loop of bowel protruding through the incision. Which interventions would the nurse take? Select all that apply.",
+   "options": [
+    "Contact the surgeon.",
+    "Instruct the client to remain quiet.",
+    "Prepare the client for wound closure.",
+    "Document the findings and actions taken.",
+    "Place a sterile saline dressing and ice packs over the wound.",
+    "Place the client in a supine position without a pillow under the head."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "Wound dehiscence is the separation of the wound edges. Wound evisceration is protrusion of the internal organs through an incision. If wound dehiscence or evisceration occurs, the nurse would call for help, stay with the client, ask another nurse to contact the surgeon, and obtain needed supplies to care for the client. The nurse places the client in a low- Fowler’s position, and the client is kept quiet and instructed not to cough. Protruding organs are covered with a sterile saline dressing. Ice is not applied because of its vasoconstrictive effect. The treatment for evisceration is usually immediate wound closure under local or general anesthesia. The nurse also documents the findings and actions taken.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0203_q09",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The emergency department (ED) nurse receives a telephone call and is informed that a tornado has hit a local residential area and that numerous casualties have occurred. The victims will be brought to the ED. The nurse would take which initial action?",
+   "options": [
+    "Prepare the triage rooms.",
+    "Activate the emergency response plan specific to the facility.",
+    "Obtain additional supplies from the central supply department.",
+    "Obtain additional nursing staff to assist in treating the casualties."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In an external disaster (a disaster that occurs outside of the institution or agency), many victims may be brought to the ED for treatment. The initial nursing action must be to activate the emergency response plan specific to the facility. Once the emergency response plan is activated, the actions in the other options will occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.2"
+  }
+ ]
+}

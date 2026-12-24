@@ -1,0 +1,477 @@
+{
+ "id": "exam_159",
+ "title": "Study PDF Practice Set 37",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0294_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "IV fluids for burns",
+   "stem": "A client with severe burns requires fluid resuscitation. Which IV solution is the solution of choice?",
+   "options": [
+    "5% dextrose in 0.9% normal saline",
+    "0.45% normal saline",
+    "Lactated Ringer's",
+    "5% dextrose in water"
+   ],
+   "rationale": "Lactated Ringer's is the solution of choice for fluid resuscitation of a burned client because it is similar in chemical composition to human plasma and remains in the intravascular space longer. Hypotonic solutions quickly leave the intravascular space. Hypertonic solutions can cause further electrolyte imbalances. D5W behaves as a hypotonic solution when dextrose is metabolized.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 296
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0236_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "postoperative hernia care",
+   "stem": "After inguinal hernia repair, the nurse teaches the client to avoid which activity to prevent recurrence?",
+   "options": [
+    "Keeping the mouth open while sneezing",
+    "Coughing and heavy lifting",
+    "Walking short distances several times daily",
+    "Splinting the incision when sneezing"
+   ],
+   "rationale": "Activities that increase intra-abdominal pressure, such as coughing and heavy lifting, should be avoided for 6-8 weeks to prevent recurrence. Walking, splinting, and keeping the mouth open during sneezing are encouraged or safe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 237
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "studypdf_guide_0724_q3",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "domestic abuse",
+   "stem": "A nurse suspects a client is a victim of domestic abuse. Which actions are priorities? Select all that apply.",
+   "options": [
+    "Remove the suspected abuser from the room.",
+    "Prevent further potential harm to the client or staff.",
+    "Assess the client alone.",
+    "Confront the suspected abuser in front of the client.",
+    "Ask the spouse to answer questions for the client."
+   ],
+   "rationale": "Removing the suspected abuser from the room and assessing the client alone are priorities because they protect the client from immediate danger and intimidation and allow truthful responses. Preventing further potential harm to the client or staff is also a priority. Asking the spouse to answer for the client can allow the abuser to guide responses. Confronting the abuser in front of the client may increase danger.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 726
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "studypdf_guide_0404_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Hospital-acquired pneumonia improvement",
+   "stem": "A client receiving intravenous antibiotics for hospital-acquired pneumonia is being reassessed. Which finding is the strongest indicator that treatment is effective?",
+   "options": [
+    "A decreasing white blood cell count",
+    "A new crackle on lung auscultation",
+    "A change to yellow sputum",
+    "A report that fever was present previously"
+   ],
+   "rationale": "A falling WBC is the source's best indicator because antibiotic activity reduces bacterial burden and inflammation. Sputum color is variable and not the strongest measure, while crackles can persist or signal a complication.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 407
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "studypdf_guide_0680_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Cleft palate feeding",
+   "stem": "A nurse is teaching a caregiver how to bottle-feed an infant with a cleft palate. Which position should the nurse instruct the caregiver to use during feedings?",
+   "options": [
+    "Prone position",
+    "Lying flat on the back",
+    "Upright position",
+    "Left side-lying position"
+   ],
+   "rationale": "An upright position promotes passage of formula into the stomach and decreases aspiration risk. Lying flat, side-lying, and prone positions do not provide the same protection against aspiration for an infant who cannot create adequate suction.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 680
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0994_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Meningococcal meningitis",
+   "stem": "A client has fever, headache, stiff neck, and photophobia. What should the nurse prepare for promptly?",
+   "options": [
+    "Ambulation and incentive spirometry",
+    "A nasal examination and 10-minute bleeding reassessment",
+    "Lumbar puncture and cultures with immediate antibiotics after the procedure",
+    "An insulin renewal visit"
+   ],
+   "rationale": "The key is right because these findings are characteristic of meningococcal meningitis and require prompt lumbar puncture, cultures, and antibiotic therapy. Nasal care, respiratory exercises, and insulin renewal address unrelated or lower-risk situations.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 994
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:54"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0438_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Hyperkalemia with ECG changes",
+   "stem": "A client with hyperkalemia has peaked T waves. Which prescription should the nurse expect first for immediate cardiac protection?",
+   "options": [
+    "Intravenous calcium gluconate",
+    "Intravenous regular insulin with dextrose",
+    "Sodium polystyrene sulfonate",
+    "Hemodialysis"
+   ],
+   "rationale": "Calcium gluconate immediately stabilizes the myocardium and raises the threshold for dysrhythmias in hyperkalemic clients with ECG changes. Insulin, sodium polystyrene, and dialysis lower potassium but do not provide immediate cardiac protection.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 439
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:35"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0196_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pheochromocytoma care",
+   "stem": "A nurse is caring for a client with pheochromocytoma. Which actions should the nurse take to prevent a hypertensive crisis? Select all that apply.",
+   "options": [
+    "Teach the client to avoid straining.",
+    "Perform deep abdominal massage to promote comfort.",
+    "Keep the client on strict bed rest with the head of bed flat.",
+    "Assist the client to avoid bending and lifting.",
+    "Avoid abdominal palpation.",
+    "Encourage the client to perform the Valsalva maneuver during bowel movements."
+   ],
+   "rationale": "Abdominal palpation, bending, lifting, and straining can trigger catecholamine release and hypertensive crisis, so these should be avoided. The Valsalva maneuver and abdominal massage are forms of straining or manipulation and are unsafe. Strict bed rest with a flat head of bed is not specified in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 199
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0449_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "DKA clinical manifestations",
+   "stem": "A client with type 1 diabetes presents with deep, rapid respirations and a fruity breath odor. Which complication is most likely?",
+   "options": [
+    "Diabetic ketoacidosis",
+    "Hypoglycemia",
+    "Hyperosmolar hyperglycemic state",
+    "Syndrome of inappropriate antidiuretic hormone"
+   ],
+   "rationale": "Deep, rapid respirations with a fruity or acetone smell are Kussmaul respirations, a compensatory response to metabolic acidosis in diabetic ketoacidosis. Hypoglycemia does not cause these respiratory findings, and the other options do not match the described compensation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 454
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0701_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "reflux positioning",
+   "stem": "A nurse is caring for an infant with gastroesophageal reflux. Which action should the nurse teach the caregiver to do after feedings?",
+   "options": [
+    "Place the infant on the stomach after feeding",
+    "Hold the baby upright for 20-30 minutes after feedings",
+    "Place the infant in a car seat to keep the infant calm",
+    "Rock the infant vigorously to help expel trapped air"
+   ],
+   "rationale": "Holding the baby upright uses gravity to keep food in the stomach while it settles. Car seats increase intra-abdominal pressure, active rocking can aggravate reflux, and stomach positioning creates abdominal pressure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 702
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0320_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Joint replacement infection",
+   "stem": "After joint replacement surgery, which laboratory result should the nurse report to the health care provider immediately?",
+   "options": [
+    "Elevated random glucose level",
+    "BUN slightly above normal limits",
+    "Decreased hematocrit and hemoglobin",
+    "White blood cell count eleven thousand per cubic millimeter"
+   ],
+   "rationale": "A white blood cell count greater than eleven thousand per cubic millimeter indicates possible wound infection or postoperative pneumonia and is the greatest concern. The other results are expected after surgery or less urgent and should be monitored.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 321
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:45"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "7.6",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0096_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "sling fit",
+   "stem": "A nurse is assessing the fit of a client's arm sling after shoulder surgery. Which finding indicates proper sling fit?",
+   "options": [
+    "Hand held below the level of the elbow",
+    "Elbow flexed at 90 degrees",
+    "Bottom of the sling ends at the wrist",
+    "Thumb facing outward away from the body"
+   ],
+   "rationale": "An elbow flexed at 90 degrees supports the forearm, prevents swelling, and relieves shoulder pressure. Holding the hand below the elbow can cause venous pooling and edema. The bottom of the sling should end in the middle of the palm with fingers visible, not at the wrist. The thumb should face upward or inward toward the body to maintain proper alignment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 96
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "5.1"
+  },
+  {
+   "id": "studypdf_guide_0368_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Menopause Health",
+   "stem": "A client who is fifty-two years old asks the nurse about the typical age for menopause. Which statement by the nurse is accurate based on the average age of menopause in the United States?",
+   "options": [
+    "Menopause typically occurs between fifty and fifty-two years of age.",
+    "Menopause typically occurs between fifty-five and sixty years of age.",
+    "Menopause typically occurs between forty and forty-five years of age.",
+    "Menopause typically occurs between thirty-five and forty years of age."
+   ],
+   "rationale": "The source states the average age of menopause in the United States is 50-52, so the nurse should tell the client that menopause typically occurs between fifty and fifty-two years of age. The other options list age ranges that are not supported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 368
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:59"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "studypdf_guide_0741_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Schizophrenia negative symptoms",
+   "stem": "A nurse is caring for a client with schizophrenia who has flat affect, apathy, and social withdrawal. Which statement best describes these symptoms?",
+   "options": [
+    "They are negative symptoms that tend to persist even with medication.",
+    "They indicate catatonic schizophrenia and require immediate restraint.",
+    "They are positive symptoms that usually improve quickly with medication.",
+    "They are caused by recent alcohol use and will resolve with detoxification."
+   ],
+   "rationale": "Flat affect, apathy, and social withdrawal are negative symptoms of schizophrenia. Negative symptoms tend to persist even with medication and are more difficult to treat than positive symptoms. They are not caused by alcohol use, and they do not automatically indicate catatonia or require restraint.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 741
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_book_0281_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "School-age hospitalization",
+   "stem": "A school-age child asks to help care for a surgical dressing and wants a private place to discuss feelings. What is the nurse’s priority response?",
+   "options": [
+    "Complete all dressing care without explanation",
+    "Encourage the child’s participation and provide privacy",
+    "Tell the child to wait until the parent decides",
+    "Dismiss the concerns because they are age-related"
+   ],
+   "rationale": "School-age children benefit from involvement, choices, privacy, and explanations. Waiting for a parent, dismissal, or unexplained care ignores those developmental needs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 281
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:43"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.3"
+  }
+ ]
+}

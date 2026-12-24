@@ -1,0 +1,480 @@
+{
+ "id": "exam_140",
+ "title": "Study PDF Practice Set 18",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0811_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "enoxaparin injection site care",
+   "stem": "A client receiving enoxaparin asks what to do about mild bruising at the injection site. Which action should the nurse teach the client?",
+   "options": [
+    "Apply a heating pad to the injection site.",
+    "Apply an ice cube to the injection site for relief.",
+    "Rub the site gently with the hand to relieve discomfort.",
+    "Massage the area vigorously to improve absorption."
+   ],
+   "rationale": "Applying an ice cube to the injection site can provide relief for mild pain, bruising, irritation, or redness. Rubbing or massaging the site is not recommended, and a heating pad is not mentioned as a comfort measure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 811
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:14"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0724_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "anorexia nervosa nutrition support",
+   "stem": "A client with severe anorexia nervosa is receiving enteral tube feeding after failing oral nutritional therapy. Which action is the priority nursing intervention during the feeding?",
+   "options": [
+    "Provide one-on-one supervision during the tube feeding.",
+    "Teach the client about outpatient follow-up after weight gain.",
+    "Present the reality of the condition to the client.",
+    "Encourage the client to keep a feelings journal."
+   ],
+   "rationale": "One-on-one supervision during tube feeding is the priority because it ensures the client actually receives the feeding and prevents the client from stopping the feeding or pulling out the nasogastric tube. Journaling helps express feelings but is not the priority action. Outpatient teaching occurs after acceptable weight gain is achieved and maintained. Presenting reality supports the therapeutic relationship but does not directly meet the immediate physiological and safety need during feeding.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 724
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0164_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "synchronized cardioversion",
+   "stem": "A nurse is preparing to perform synchronized cardioversion. Why must the synchronizer switch be turned on?",
+   "options": [
+    "To deliver a shock during the T wave",
+    "To defibrillate a pulseless client",
+    "To time the shock to avoid the T wave",
+    "To increase the client's heart rate"
+   ],
+   "rationale": "The synchronize circuit is programmed to deliver a shock on the R wave of the QRS complex to avoid having it occur during the T wave, because a shock during the T wave could cause a more lethal rhythm such as ventricular tachycardia or ventricular fibrillation. The synchronizer is not used to deliver during the T wave, is turned off if the client becomes pulseless, and does not increase heart rate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 168
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "studypdf_guide_0970_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Status asthmaticus",
+   "stem": "A child with status asthmaticus receives an inhaled beta agonist. Which assessment finding should the nurse recognize as the most urgent sign of worsening respiratory status?",
+   "options": [
+    "A sudden decrease in wheezing.",
+    "Increased wheezing throughout both lung fields.",
+    "A respiratory rate within the expected reference range.",
+    "A strong cough with clear sputum production."
+   ],
+   "rationale": "A sudden decrease in wheezing may signal silent chest from rapidly reduced airflow and can progress to respiratory failure, unconsciousness, and death. Increased wheezing, a normal respiratory rate, and an effective cough are less immediately ominous than a silent chest.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 972
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0177_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Aortic Dissection",
+   "stem": "A client arrives with acute excruciating ripping chest pain radiating to the back, suspected aortic dissection. Before surgical repair, what is the priority intervention?",
+   "options": [
+    "Encourage deep breathing and coughing every hour",
+    "Administer IV beta blocker medication to lower heart rate and blood pressure",
+    "Apply ice packs to the chest to reduce pain",
+    "Give a rapid IV fluid bolus to maintain perfusion"
+   ],
+   "rationale": "Before surgical repair, the priority is decreasing rupture risk by maintaining normal aortic pressure. IV beta blockers lower heart rate and blood pressure. Rapid fluid boluses can increase pressure and workload, and the other options do not address the immediate risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 182
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0183_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "SIADH fluid management",
+   "stem": "A client with SIADH has dilutional hyponatremia and fluid retention. Which prescription should the nurse question?",
+   "options": [
+    "Hypotonic sodium chloride",
+    "Hyponatremia monitoring",
+    "Fluid restriction",
+    "A measured dose of hypertonic sodium chloride"
+   ],
+   "rationale": "In SIADH, hypotonic fluid worsens water retention and dilutional hyponatremia. Fluid restriction and carefully measured hypertonic sodium chloride can shift water toward the vascular compartment and correct sodium. Monitoring alone does not worsen the imbalance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 185
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:18"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0434_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "severe hyperkalemia",
+   "stem": "A client has severe hyperkalemia with a potassium level of seven point one mEq/L and no ECG changes. What is the priority prescribed intervention?",
+   "options": [
+    "Prepare for immediate hemodialysis.",
+    "Administer furosemide intravenously.",
+    "Administer IV fifty percent dextrose with ten units regular insulin.",
+    "Administer sodium polystyrene sulfonate by mouth."
+   ],
+   "rationale": "Without ECG changes, insulin with dextrose is the priority because it most quickly reduces serum potassium by shifting it into cells. Sodium polystyrene sulfonate and furosemide are not the priority due to delayed onset, and hemodialysis is reserved when conservative therapies fail.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 437
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0364_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Fertility education",
+   "stem": "A client who is distressed by infertility asks to discuss the best timing for intercourse. What should the nurse address first?",
+   "options": [
+    "The client's psychosocial needs",
+    "Ovarian hormone testing",
+    "The client's most fertile intercourse dates",
+    "A daily exercise schedule"
+   ],
+   "rationale": "The key is right because psychosocial needs come first before this education. Fertility timing is not the priority before emotional concerns are addressed. Exercise and ovarian hormone testing may be considered later but are not the immediate priority stated by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 364
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "studypdf_book_0209_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Small-volume medication measurement",
+   "stem": "A nurse needs to measure a medication volume less than 5 mL for a client. Which method should the nurse use?",
+   "options": [
+    "An oral liquid capsule",
+    "A medicine cup without calibration",
+    "A syringe with the needle removed",
+    "A medicine cup poured at eye level"
+   ],
+   "rationale": "For volumes less than 5 mL, the source directs use of a syringe with the needle removed. A medicine cup is not described as the method for this small volume.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 209
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0135_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Transfusion monitoring",
+   "stem": "A client begins a blood transfusion. How long should the nurse remain with the client to monitor for a reaction?",
+   "options": [
+    "For 15 minutes",
+    "For 30 minutes",
+    "Until the transfusion is complete",
+    "For 48-72 hours"
+   ],
+   "rationale": "The nurse should remain with the client for 15 minutes after starting the transfusion to monitor for reaction signs. The other durations are not specified for this initial monitoring period.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 137
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.2"
+  },
+  {
+   "id": "studypdf_guide_1028_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Overdose versus localized injury priority",
+   "stem": "The nurse is caring for several clients. Which client should be seen first?",
+   "options": [
+    "A client with a scratched cornea",
+    "A client with an anterior cruciate ligament injury and knee swelling",
+    "A client with a possible tricyclic antidepressant overdose",
+    "A client with glomerulonephritis and smoky urine"
+   ],
+   "rationale": "A systemic problem such as overdose takes priority over a localized orthopedic, renal, or eye injury because overdose dosing and client response are unpredictable and can be lethal.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1028
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0022_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Subcutaneous injection technique",
+   "stem": "A nurse can grasp 1 in of subcutaneous tissue when preparing an injection. Which angle should the nurse use?",
+   "options": [
+    "90 degrees",
+    "Perpendicular to the client",
+    "45 degrees",
+    "Flat against the skin"
+   ],
+   "rationale": "The nurse should use 45 degrees when only 1 in of subcutaneous tissue can be grasped. Ninety degrees is used when 2 in can be grasped. Flat or general perpendicular positioning does not follow the tissue-based angle guidance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 23
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.6",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0123_q4",
+   "type": "ordered_response",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Lumbar Puncture Assistance",
+   "stem": "A nurse is assisting with a lumbar puncture. Place the following nursing actions in the correct order before the procedure begins.",
+   "options": [
+    "Have the client empty the bladder.",
+    "Verify informed consent.",
+    "Gather the lumbar puncture tray and needed supplies.",
+    "Explain the procedure to the client.",
+    "Place the client in the appropriate position."
+   ],
+   "rationale": "The nurse should verify consent, gather supplies, explain the procedure, have the client empty the bladder, and then position the client for the lumbar puncture.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 125
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3,
+    0,
+    4
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.8",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_book_0142_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "respiratory depression",
+   "stem": "A client is receiving opioid analgesics and has shallow, slowed respirations. Which explanation is most likely?",
+   "options": [
+    "Opioids may depress the respiratory drive",
+    "Opioids raise carbon dioxide clearance",
+    "Opioids always increase oxygen intake",
+    "The client may have stronger respiratory muscles"
+   ],
+   "rationale": "Opioid analgesics are identified as a cause of respiratory depression. Shallow or slowed breathing is therefore expected to raise concern in this context; the other options describe unsupported or opposite effects.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 143
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0360_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Marfan Syndrome",
+   "stem": "A client with Marfan syndrome and aortic root dilation asks about pregnancy. What is the priority nursing instruction?",
+   "options": [
+    "Pregnancy is safe if beta blockers are continued",
+    "Use reliable birth control to prevent pregnancy",
+    "Aortic root dilation resolves after childbirth",
+    "Pregnancy should be delayed until after age thirty-five"
+   ],
+   "rationale": "Pregnancy in clients with Marfan syndrome, especially those with aortic root dilation, poses a high risk of maternal mortality due to increased blood volume and cardiac workload. The priority instruction is to consistently use reliable birth control to prevent pregnancy. Beta blockers do not make pregnancy safe. Delaying pregnancy until after age thirty-five does not eliminate the risk. Aortic root dilation does not resolve after childbirth.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 361
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:22"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

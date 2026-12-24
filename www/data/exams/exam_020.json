@@ -1,0 +1,415 @@
+{
+ "id": "exam_020",
+ "title": "Saunders Practice Set 20",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0856_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse provides discharge instructions to a client with atrial fibrillation who is taking warfarin sodium. Which statement by the client reflects the need for further teaching?",
+   "options": [
+    "“I will avoid alcohol consumption.”",
+    "“I will take coated aspirin for my headaches.”",
+    "“I will take my pills every day at the same time.”",
+    "“I have already called my family to pick up a MedicAlert bracelet.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Aspirin-containing products need to be avoided when a client is taking this medication. Alcohol consumption needs to be avoided by a client taking warfarin sodium. Taking the prescribed medication at the same time each day increases client compliance. The MedicAlert bracelet provides health care personnel with emergency information.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 856,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0687_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is caring for a client admitted to the emergency department with diabetic ketoacidosis (DKA). In the acute phase, the nurse plans for which priority intervention?",
+   "options": [
+    "Correct the acidosis.",
+    "Administer 5% dextrose intravenously.",
+    "Apply a monitor for an electrocardiogram.",
+    "Administer short-duration insulin intravenously."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Lack of insulin (absolute or relative) is the primary cause of DKA. Treatment consists of insulin administration (short- or rapid-acting), intravenous fluid administration (normal saline initially, not 5% dextrose), and potassium replacement, followed by correcting acidosis. Cardiac monitoring is important due to alterations in potassium levels associated with DKA and its treatment, but applying an electrocardiogram monitor is not the priority action.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0383_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "The nurse in a labor room is preparing to care for a client with hypertonic uterine contractions. The nurse is told that the client is experiencing uncoordinated contractions that are erratic in their frequency, duration, and intensity. What is the priority nursing action?",
+   "options": [
+    "Provide pain relief measures.",
+    "Prepare the client for an amniotomy.",
+    "Promote ambulation every 30 minutes.",
+    "Monitor the oxytocin infusion closely."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hypertonic uterine contractions are painful, occur frequently, and are uncoordinated. Management of hypertonic labor depends on the cause. Relief of pain is the primary intervention to promote a normal labor pattern. An amniotomy and oxytocin infusion are not treatment measures for hypertonic contractions; however, these treatments may be used in clients with hypotonic dysfunction. A client with hypertonic uterine contractions would not be encouraged to ambulate every 30 minutes but would be encouraged to rest.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0493_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is preparing to care for a child with a diagnosis of intussusception. The nurse reviews the child’s record and expects to note which sign of this disorder documented?",
+   "options": [
+    "Watery diarrhea",
+    "Ribbon-like stools",
+    "Profuse projectile vomiting",
+    "Bright red blood and mucus in the stools"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Intussusception is a telescoping of one portion of the bowel into another. The condition results in an obstruction to the passage of intestinal contents. A child with intussusception typically has severe abdominal pain that is crampy and intermittent, causing the child to draw in the knees to the chest. Vomiting may be present, but is not projectile. Bright red blood and mucus are passed through the rectum and commonly are described as currant jelly–like stools. Watery diarrhea and ribbon-like stools are not manifestations of this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 493,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0501_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing the laboratory results for a child scheduled for a tonsillectomy. The nurse determines that which laboratory value is most signifi- cant to review?",
+   "options": [
+    "Creatinine level",
+    "Prothrombin time",
+    "Sedimentation rate",
+    "Blood urea nitrogen level"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Because the tonsillar area is so vascular, postoperative bleeding is a concern. Prothrombin time, partial thromboplastin time, platelet count, hemoglobin and hematocrit, white blood cell count, and urinalysis are performed preoperatively. The prothrombin time results would identify a potential for bleeding. Creatinine level, sedimentation rate, and blood urea nitrogen would not determine the potential for bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p1119_q10",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client who has been taking buspirone for 1 month returns to the clinic for a follow-up assessment. The nurse determines that the medication is effective if the absence of which manifestation has occurred?",
+   "options": [
+    "Paranoid thought process",
+    "Rapid heartbeat or anxiety",
+    "Alcohol withdrawal symptoms",
+    "Thought broadcasting or delusions"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Buspirone is not recommended for the treatment of paranoid thought disorders, drug or alcohol withdrawal, or schizophrenia. Buspirone most often is indicated for the treatment of anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1119,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0688_q22",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse performs a physical assessment on a client with type 2 diabetes mellitus. Findings include a fasting blood glucose level of 70 mg/dL (3.9 mmol/L), temperature of 101° F (38.3° C), pulse of 82 beats per minute, respirations of 20 breaths per minute, and blood pressure of 118/68 mm Hg. Which finding would be the priority concern to the nurse?",
+   "options": [
+    "Pulse",
+    "Respiration",
+    "Temperature",
+    "Blood pressure"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In the client with type 2 diabetes mellitus, an elevated temperature may indicate infection. Infection is a leading cause of hyperosmolar hyperglycemic syndrome in the client with type 2 diabetes mellitus. The other findings are within normal limits.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 688,
+    "question_number": 22
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "saunders_p0068_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "Which teaching method is most effective when providing health care instructions to members of specific populations?",
+   "options": [
+    "Teach-back",
+    "Video instruction",
+    "Written materials",
+    "Verbal explanation"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "When providing health care instructions to members of specific populations, return explanation and demonstration (teach-back) are of particular importance to ensure safety and mutual understanding. This method is the most reliable in confirming client understanding of the instructions. Video instruction, written materials, and verbal explanation are helpful and may be incorporated with the teach-back method.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 68,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "saunders_p1074_q14",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is planning activities for a client diagnosed with bipolar disorder with aggressive social behavior. Which activity would be most appropriate for this client?",
+   "options": [
+    "Chess",
+    "Writing",
+    "Board games",
+    "Group exercise"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Solitary activities that require a short attention span with mild physical exertion are the most appropriate activities for a client who is exhibiting aggressive behavior. Writing (journaling), walks with staff, and finger painting are activities that minimize stimuli and provide a constructive release for tension. The remaining options have a competitive element to them or are group activities and need to be avoided because they can stimulate aggression and increase psychomotor activity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0531_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A child with rheumatic fever will be arriving at the nursing unit for admission. On admission assessment, the nurse would ask the parents which question to elicit assessment information specific to the development of rheumatic fever?",
+   "options": [
+    "“Has the child complained of back pain?”",
+    "“Has the child complained of headaches?”",
+    "“Has the child had any nausea or vomiting?”",
+    "“Did the child have a sore throat or fever within the last 2 months?”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Rheumatic fever is an inflammatory autoimmune disease that affects the connective tissues of the heart, joints, skin (subcutaneous tissues), blood vessels, and central nervous system. Rheumatic fever characteristically manifests 2 to 6 weeks after an untreated or partially treated group A betahemolytic streptococcal infection of the upper respiratory tract. Initially, the nurse determines whether the child had a sore throat or an unexplained fever within the past 2 months. Options 1, 2, and 3 are unrelated to rheumatic fever.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0927_q17",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is preparing to test the visual acuity of a client, using a Snellen chart. Which identifies the accurate procedure for this visual acuity test?",
+   "options": [
+    "The right eye is tested, followed by the left eye, and then both eyes are tested.",
+    "Both eyes are assessed together, followed by an assessment of the right eye and then the left eye.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the largest line on the chart.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the line that can be read 200 feet (60 meters) away by an individual with unimpaired vision."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Visual acuity is assessed in one eye at a time, and then in both eyes together, with the client comfortably standing or sitting. The right eye is tested with the left eye covered; then the left eye is tested with the right eye covered. Both eyes are then tested together. Visual acuity is measured with or without corrective lenses, and the client stands at a distance of 20 feet (6 meters) from the chart.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0531_q05",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is closely monitoring the intake and output of an infant with heart failure who is receiving diuretic therapy. The nurse would use which most appropriate method to assess the urine output?",
+   "options": [
+    "Weighing the diapers",
+    "Inserting a urinary catheter",
+    "Comparing intake with output",
+    "Measuring the amount of water added to formula"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Heart failure is the inability of the heart to pump a sufficient amount of blood to meet the oxygen and metabolic needs of the body. The most appropriate method for assessing urine output in an infant receiving diuretic therapy is to weigh the diapers. Comparing intake with output would not provide an accurate measure of urine output. Measuring the amount of water added to formula is unrelated to the amount of output. Although urinary catheter drainage is most accurate in determining output, it is not the most appropriate method in an infant and places the infant at risk for infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "saunders_p0383_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Fetal distress is occurring with a laboring client. As the nurse prepares the client for a cesarean birth, what is the most important nursing action?",
+   "options": [
+    "Slow the intravenous flow rate.",
+    "Continue the oxytocin drip if infusing.",
+    "Place the client in a high Fowler’s position.",
+    "Administer oxygen, 8 to 10 L/minute, via face mask."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Oxygen is administered, 8 to 10 L/minute, via face mask to optimize oxygenation of the circulating blood . Option 1 is incorrect, because the intravenous infusion needs to be increased (per primary health care provider prescription) to increase the maternal blood volume. Option 2 is incorrect, because oxytocin stimulation of the uterus is discontinue d if fetal heart rate patterns change for any reason. Option 3 is incorrect because the client is placed in the lateral position with the legs raised to increase maternal blood volume and improve fetal perfusion.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0926_q08",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The client sustains a contusion of the eyeball following a traumatic injury with a blunt object. Which intervention would be initiated immediately?",
+   "options": [
+    "Apply ice to the affected eye.",
+    "Irrigate the eye with cool water.",
+    "Notify the primary health care provider (PHCP).",
+    "Accompany the client to the emergency department."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Treatment for a contusion begins at the time of injury. Ice is applied immediately. The client then needs to be seen by a PHCP and receive a thorough eye examination to rule out the presence of other eye injuries.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p1102_q07",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has been closely observing a client who has been displaying aggressive behaviors. The nurse observes that the behavior displayed by the client is escalating. Which nursing intervention is most helpful to this client at this time? Select all that apply.",
+   "options": [
+    "Initiate confinement measures.",
+    "Acknowledge the client’s behavior.",
+    "Assist the client to an area that is quiet.",
+    "Maintain a safe distance from the client.",
+    "Allow the client to take control of the situation."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "During the escalation period, the client’s behavior is moving toward loss of control. Nursing actions include taking control, maintaining a safe distance, acknowledging behavior, moving the client to a quiet area, and medicating the client if appropriate. To initiate confinement measures during this period is inappropriate. Initiation of confinement measures, if needed, is most appropriate during the crisis period.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  }
+ ]
+}

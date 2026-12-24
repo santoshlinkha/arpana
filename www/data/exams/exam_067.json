@@ -1,0 +1,422 @@
+{
+ "id": "exam_067",
+ "title": "Saunders Practice Set 67",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0422_q15",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse prepares to administer a phytonadione (vitamin K) injection to a newborn, and the parent asks the nurse why the infant needs the injection. What best response would the nurse provide?",
+   "options": [
+    "“Your newborn needs the medicine to develop immunity.”",
+    "“The medicine will protect your newborn from being jaundiced.”",
+    "“Newborns have sterile bowels, and the medicine promotes the growth of bacteria in the bowel.”",
+    "“Newborns are deficient in vitamin K, and this injection prevents your newborn from bleeding.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Phytonadione is necessary for the body to synthesize coagulation factors. It is administered to the newborn to prevent bleeding disorders. It also promotes liver formation of the clotting factors II, VII, IX, and X. Newborns are vitamin K–deficient because the bowel does not have the bacteria necessary to synthesize fat-soluble vitamin K. The normal flora in the intestinal tract produces vitamin K. The newborn’s bowel does not support the normal production of vitamin K until bacteria adequately colonize it. The bowel becomes colonized by bacteria as food is ingested. Vitamin K does not promote the development of immunity or prevent the infant from becoming jaundiced.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p1027_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is assisting in planning care for a client with a diagnosis of immunodeficiency and would incorporate which action as a priority in the plan?",
+   "options": [
+    "Protecting the client from infection",
+    "Providing emotional support to decrease fear",
+    "Encouraging discussion about lifestyle changes",
+    "Identifying factors that decreased the immune function"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The client with immunodeficiency has inadequate or absence of immune bodies and is at risk for infection. The priority nursing intervention would be to protect the client from infection. Options 2, 3, and 4 may be components of care but are not the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1027,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0084_q11",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse calls the primary health care provider (PHCP) regarding a new medication prescription because the dosage prescribed is higher than the recommended dosage. The nurse is unable to locate the PHCP, and the medication is due to be administered. Which action would the nurse take?",
+   "options": [
+    "Contact the nursing supervisor.",
+    "Administer the dose prescribed.",
+    "Hold the medication until the PHCP can be contacted.",
+    "Administer the recommended dose until the PHCP can be located."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "If the PHCP writes a prescription that requires clarification, the nurse’s responsibility is to contact the PHCP. If there is no resolution regarding the prescription because the PHCP cannot be located or because the prescription remains as it was written after talking with the PHCP, the nurse would contact the nurse manager or nursing supervisor for further clarification as to what the next step needs to be. Under no circumstances would the nurse proceed to carry out the prescription until obtaining clarification.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "1.14"
+  },
+  {
+   "id": "saunders_p0979_q04",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Oxycodone has been prescribed for a client to treat pain. Which side and adverse effects would the nurse monitor for? Select all that apply.",
+   "options": [
+    "Diarrhea",
+    "Tremors",
+    "Drowsiness",
+    "Hypotension",
+    "Urinary frequency",
+    "Increased respiratory rate"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "Oxycodone is an opioid analgesic. Side and adverse effects include respiratory depression, drowsiness, hypotension, constipation, urinary retention, nausea, vomiting, and tremors. These effects are potentially life-threatening and therefore are important for the client to be aware of so that they can be reported immediately if noticed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1119_q10",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client who has been taking buspirone for 1 month returns to the clinic for a follow-up assessment. The nurse determines that the medication is effective if the absence of which manifestation has occurred?",
+   "options": [
+    "Paranoid thought process",
+    "Rapid heartbeat or anxiety",
+    "Alcohol withdrawal symptoms",
+    "Thought broadcasting or delusions"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Buspirone is not recommended for the treatment of paranoid thought disorders, drug or alcohol withdrawal, or schizophrenia. Buspirone most often is indicated for the treatment of anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1119,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0927_q16",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with Ménière’s disease is experiencing severe vertigo. Which instruction would the nurse give to the client to assist in controlling the vertigo?",
+   "options": [
+    "Increase sodium in the diet.",
+    "Avoid sudden head movements.",
+    "Lie still and watch the television.",
+    "Increase fluid intake to 3000 mL a day."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The nurse instructs the client to make slow head movements to prevent worsening of the vertigo. Dietary changes such as salt and fluid restrictions that reduce the amount of endolymphatic fluid are sometimes prescribed. Lying still and watching television will not control vertigo.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0737_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client has developed hepatitis A after eating contaminated oysters. The nurse assesses the client for which expected assessment finding?",
+   "options": [
+    "Malaise",
+    "Dark stools",
+    "Weight gain",
+    "Left upper quadrant discomfort"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hepatitis causes gastrointestinal symptoms such as anorexia, nausea, right upper quadrant discomfort, and weight loss. Fatigue and malaise are common. Stools will be light- or clay-colored if conjugated bilirubin is unable to flow out of the liver because of inflammation or obstruction of the bile ducts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0084_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Management of Care",
+   "stem": "An older client is brought to the emergency department for treatment of a fractured arm. On physical assessment, the nurse notes old and new ecchymotic areas on the client’s chest and legs and asks the client how the bruises were sustained. The client, although reluctant, tells the nurse in confidence that a family member frequently hits the client if supper is not prepared on time when the family member arrives home from work. The nurse plans to make which most appropriate response?",
+   "options": [
+    "“Oh, really? I will discuss this situation with your family member.”",
+    "“Let’s talk about the ways you can manage your time to prevent this from happening.”",
+    "“Do you have any friends who can help you out until you resolve these important issues with your family member?”",
+    "“As a nurse, I am legally bound to report abuse. I will stay with you while you give the report and help find a safe place for you to stay.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse must report situations related to child or elder abuse, gunshot wounds and other criminal acts, and certain infectious diseases. Confidential issues are not to be discussed with nonmedical personnel or the client’s family or friends without the client’s permission. Clients need to be assured that information is kept confidential unless it places the nurse under a legal obligation. Options 1, 2, and 3 do not address the legal implications of the situation and do not ensure a safe environment for the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0375_q11",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "Which assessment finding after an amniotomy needs to be conducted first?",
+   "options": [
+    "Cervical dilation",
+    "Bladder distention",
+    "Fetal heart rate pattern",
+    "Maternal blood pressure"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Fetal heart rate is assessed immediately after amniotomy to detect any changes that may indicate cord compression or prolapse. When the membranes are ruptured, minimal vaginal examinations would be done because of the risk of infection. Bladder distention or maternal blood pressure would not be the first thing to check after an amniotomy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0320_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on a client who is at 38 weeks’ gestation and notes that the fetal heart rate (FHR) is 174 beats per minute. On the basis of this finding, what is the priority nursing action?",
+   "options": [
+    "Document the finding.",
+    "Notify the obstetrician (OB).",
+    "Check the mother’s heart rate.",
+    "Tell the client that the fetal heart rate is normal."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The FHR depends on gestational age and ranges from 160 to 170 beats per minute in the first trimester but slows with fetal growth to 110 to 160 beats per minute. If the FHR is less than 110 beats per minute or more than 160 beats per minute with the uterus at rest, the fetus may be in distress. Because the FHR is increased from the reference range, the nurse would notify the OB. Options 3 and 4 are inappropriate actions based on the information in the question. Although the nurse documents the findings, based on the information in the question, the OB needs to be notified.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "saunders_p0137_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who is found unresponsive has arterial blood gases drawn, and the results indicate the following: pH is 7.12, Paco2 is 90 mm Hg, and HCO3– is 22 mEq/L (22 mmol/L). The nurse interprets the results as indicating which condition?",
+   "options": [
+    "Metabolic acidosis with compensation",
+    "Respiratory acidosis with compensation",
+    "Metabolic acidosis without compensation",
+    "Respiratory acidosis without compensation"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The acid-base disturbance is respiratory acidosis without compensation. The normal pH is 7.35 to 7.45. The normal Paco2 is 35 to 45 mm Hg. In respiratory acidosis the pH is decreased and the Pco2 is elevated. The normal bicarbonate HCO3– level is 21 to 28 mEq/L (21 to 28 mmol/L). Because the bicarbonate is still within normal limits, the kidneys have not had time to adjust for this acid-base disturbance. In addition, the pH is not within normal limits. Therefore, the condition is without compensation. The remaining options are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p1037_q02",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse caring for a client who is taking an aminoglycoside would monitor the client for which adverse effects of the medication? Select all that apply.",
+   "options": [
+    "Seizures",
+    "Ototoxicity",
+    "Renal toxicity",
+    "Dysrhythmias",
+    "Hepatotoxicity"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "Aminoglycosides are administered to inhibit the growth of bacteria. Adverse effects of this medication include confusion, ototoxicity, renal toxicity, gastrointestinal irritation, palpitations, blood pressure changes, and hypersensitivity reactions. Therefore, the remaining options are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1037,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0736_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client admitted to the hospital with a diagnosis of appendicitis who is scheduled for surgery in 2 hours. The client begins to complain of increased abdominal pain and begins to vomit. On assessment, the nurse notes that the abdomen is distended and bowel sounds are diminished. Which is the most appropriate nursing intervention?",
+   "options": [
+    "Notify the surgeon.",
+    "Administer the prescribed pain medication.",
+    "Call and ask the operating room team to perform surgery as soon as possible.",
+    "Reposition the client and apply a heating pad on the warm setting to the client’s abdomen."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "On the basis of the signs and symptoms presented in the question, the nurse would suspect peritonitis and notify the surgeon. Administering pain medication is not an appropriate intervention. Heat would never be applied to the abdomen of a client with suspected appendicitis because of the risk of rupture. Scheduling surgical time is not within the scope of nursing practice, although the surgeon probably would perform the surgery earlier than the prescheduled time.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0358_q13",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is planning to admit a pregnant client who is obese. In planning care for this client, which potential client needs would the nurse anticipate? Select all that apply.",
+   "options": [
+    "Bed rest as a necessary preventive measure may be prescribed.",
+    "Administration of subcutaneous heparin post-delivery as prescribed.",
+    "An overbed lift may be necessary if the client requires a cesarean section.",
+    "Less frequent cleansing of a cesarean incision, if present, may be prescribed.",
+    "Thromboembolism stockings or sequential compression devices may be pre-"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "The obese pregnant client is at risk for complications such as venous thromboembolism and increased need for cesarean section. Additionally, the obese client requires special considerations pertaining to nursing care. To prevent venous thromboembolism, particularly in the client who required cesarean section, frequent and early ambulation (not bed rest), prior to and after surgery, is recommended. Routine administration of prophylactic pharmacological venous thromboembolism medications such as heparin is also commonly prescribed. An overbed lift may be needed to transfer a client from an operating table to bed if cesarean section is necessary. Increased monitoring and cleansing of a cesarean incision, if present, is necessary due to the increased risk for infection secondary to increased abdominal fat. Thromboembolism stockings or sequential compression devices will likely be prescribed because of the client’s increased risk of blood clots.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0399_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client in the immediate postpartum period for signs of hemorrhage. Which sign, if noted, would be an early sign of excessive blood loss?",
+   "options": [
+    "A temperature of 100.4° F (38° C)",
+    "An increase in the pulse rate from 88 to 102 beats per minute",
+    "A blood pressure change from 130/88 to 124/80 mm Hg",
+    "An increase in the respiratory rate from 18 to 22 breaths per minute"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "During the fourth stage of labor, the birth parent blood pressure, pulse, and respiration should be checked every 15 minutes during the first hour. An increasing pulse is an early sign of excessive blood loss because the heart pumps faster to compensate for reduced blood volume. A slight increase in temperature is normal. The blood pressure decreases as the blood volume diminishes, but a decreased blood pressure would not be the earliest sign of hemorrhage. The respiratory rate is slightly increased from normal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 399,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

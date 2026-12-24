@@ -1,0 +1,415 @@
+{
+ "id": "exam_090",
+ "title": "Saunders Practice Set 90",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0926_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "During the early postoperative period, a client who has undergone a cataract extraction complains of nausea and severe eye pain over the operative site. What would be the initial nursing action?",
+   "options": [
+    "Call the surgeon.",
+    "Reassure the client that this is normal.",
+    "Turn the client onto their operative side.",
+    "Administer the prescribed pain medication and antiemetic."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Severe pain or pain accompanied by nausea following a cataract extraction is an indicator of increased intraocular pressure and would be reported to the surgeon immediately. Options 2, 3, and 4 are inappropriate actions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0203_q05",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is reviewing a plan of care for a client with an internal radiation implant. Which intervention, if noted in the plan, indicates the need for revision of the plan?",
+   "options": [
+    "Wearing gloves when emptying the client’s bedpan",
+    "Keeping all linens in the room until the implant is removed",
+    "Wearing a lead apron when providing direct care to the client",
+    "Placing the client in a semiprivate room at the end of the hallway"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A private room with a private bath is essential if a client has an internal radiation implant. This is necessary to prevent accidental exposure of other clients to radiation. The remaining options identify accurate interventions for a client with an internal radiation implant and protect the nurse from exposure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "saunders_p0687_q15",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "A client with type 1 diabetes mellitus who takes NPH daily in the morning calls the nurse to report recurrent episodes of hypoglycemia with exercising. Which statement by the client indicates an adequate understanding of the peak action of NPH insulin and exercise?",
+   "options": [
+    "“I should not exercise since I am taking insulin.”",
+    "“The best time for me to exercise is after breakfast.”",
+    "“The best time for me to exercise is mid- to late afternoon.”",
+    "“NPH is a basal insulin, so I should exercise in the evening.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Exercise is an important part of diabetes management. It promotes weight loss, decreases insulin resistance, and helps control blood glucose levels. A hypoglycemic reaction may occur in response to increased exercise, so clients should exercise either an hour after mealtime or after consuming a 10- to 15-g carbohydrate snack, and they should check their blood glucose level before exercising. Option 1 is incorrect because clients with diabetes should exercise, though they should check with their primary health care provider before starting a new exercise program. Option 3 is incorrect; clients should avoid exercise during the peak time of insulin. NPH insulin peaks at 4 to 12 hours; therefore, afternoon exercise takes place during the peak of the medication. Option 4 is incorrect; NPH insulin is an intermediate-acting insulin, not a basal insulin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0857_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Intravenous heparin therapy is prescribed for a client with atrial fibrillation. While implementing this prescription, the nurse ensures that which medication is available on the nursing unit?",
+   "options": [
+    "Vitamin K",
+    "Protamine sulfate",
+    "Potassium chloride",
+    "Aminocaproic acid"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The antidote to heparin is protamine sulfate; it needs to be readily available for use if excessive bleeding or hemorrhage occurs. Vitamin K is an antidote for warfarin sodium. Potassium chloride is administered for a potassium deficit. Aminocaproic acid is the antidote for thrombolytic therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0375_q09",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is admitting a pregnant client to the labor room and attaches an external electronic fetal monitor to the client’s abdomen. After attachment of the electronic fetal monitor, what is the next nursing action?",
+   "options": [
+    "Identify the types of accelerations.",
+    "Assess the baseline fetal heart rate.",
+    "Determine the intensity of the contractions.",
+    "Determine the frequency of the contractions."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Assessing the baseline fetal heart rate is important so that abnormal variations of the baseline rate can be identified if they occur. The intensity of contractions is assessed by an internal fetal monitor, not an external fetal monitor. Options 1 and 4 are important to assess, but not as the first priority. Fetal heart rate is evaluated by assessing baseline and periodic changes. Periodic changes occur in response to the intermittent stress of uterine contractions and the baseline beat-to-beat variability of the fetal heart rate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1102_q15",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "analyze_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted with a recent history of severe anxiety following a home invasion and robbery . During the initial assessment interview, which statement by the client would indicate to the nurse the possible diagnosis of post-traumatic stress disorder? Select all that apply.",
+   "options": [
+    "“I’m afraid of spiders.”",
+    "“I keep reliving the robbery.”",
+    "“I see that face everywhere I go.”",
+    "“I don’t want anything to eat now.”",
+    "“I might have died over a few dollars in my pocket.”",
+    "“I have to wash my hands over and over again many times.”"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Reliving an event, experiencing emotional numbness (facing possible death), and having flashbacks of the event (seeing the same face everywhere) are all common occurrences with post-traumatic stress disorder. The statement “I’m afraid of spiders” relates more to having a phobia. The statement “I have to wash my hands over and over again many times” describes ritual compulsive behaviors to decrease anxiety for someone with obsessive-compulsive disorder. Stating “I don’t want anything to eat now” is vague and could relate to numerous conditions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0357_q02",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The home care nurse visits a pregnant client who has a diagnosis of preeclampsia. Which assessment finding indicates a worsening of the preeclampsia and the need to notify the primary health care provider (PHCP)?",
+   "options": [
+    "Urinary output has increased.",
+    "Dependent edema has resolved.",
+    "Blood pressure reading is at the prenatal baseline.",
+    "The client complains of a headache and blurred vision."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "If the client complains of a headache and blurred vision, the PHCP needs to be notified because these are signs of worsening preeclampsia. Options 1, 2, and 3 are normal findings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 357,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1012_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is analyzing the laboratory studies on a client receiving dantrolene to treat muscle spasms from an injury. Which laboratory test would identify an adverse effect associated with the administration of this medication?",
+   "options": [
+    "Platelet count",
+    "Creatinine level",
+    "Liver function tests",
+    "Blood urea nitrogen level"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Dose-related liver damage is the most serious adverse effect of dantrolene. To reduce the risk of liver damage, liver function tests should be performed before treatment and throughout the treatment interval. Dantrolene is administered at the lowest effective dosage for the shortest time necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0774_q09",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is preparing to give a bed bath to an immobilized client with tuberculosis. The nurse would wear which items when performing this care?",
+   "options": [
+    "Surgical mask and gloves",
+    "Particulate respirator, gown, and gloves",
+    "Particulate respirator and protective eyewear",
+    "Surgical mask, gown, and protective eyewear"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The nurse who is in contact with a client with tuberculosis needs to wear an individually fitted particulate respirator. The nurse also would wear gloves as per standard precautions. The nurse wears a gown when the possibility exists that the clothing could become contaminated, such as when giving a bed bath.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0688_q22",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse performs a physical assessment on a client with type 2 diabetes mellitus. Findings include a fasting blood glucose level of 70 mg/dL (3.9 mmol/L), temperature of 101° F (38.3° C), pulse of 82 beats per minute, respirations of 20 breaths per minute, and blood pressure of 118/68 mm Hg. Which finding would be the priority concern to the nurse?",
+   "options": [
+    "Pulse",
+    "Respiration",
+    "Temperature",
+    "Blood pressure"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In the client with type 2 diabetes mellitus, an elevated temperature may indicate infection. Infection is a leading cause of hyperosmolar hyperglycemic syndrome in the client with type 2 diabetes mellitus. The other findings are within normal limits.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 688,
+    "question_number": 22
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "saunders_p0890_q02",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with chronic kidney disease being hemodialyzed suddenly becomes short of breath and complains of chest pain. The client is tachycardic, pale, and anxious, and the nurse suspects air embolism. What are the priority nursing actions? Select all that apply.",
+   "options": [
+    "Administer oxygen to the client.",
+    "Continue dialysis at a slower rate after checking the lines for air.",
+    "Notify the primary health care provider (PHCP) and Rapid Response Team.",
+    "Stop dialysis, and turn the client on the left side with head lower than feet.",
+    "Bolus the client with 500 mL of normal saline to break up the air embolus."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "If the client experiences air embolus during hemodialysis, the nurse would terminate dialysis immediately, position the client so that the air embolus is in the right side of the heart, notify the PHCP and Rapid Response Team, and administer oxygen as needed. Slowing the dialysis treatment or giving an intravenous bolus will not correct the air embolism or prevent complications.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0517_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The parent of an 8-year-old child being treated for right lower lobe pneumonia at home calls the clinic nurse. The parent tells the nurse that the child complains of discomfort on the right side and that ibuprofen is ineffective. Which instruction would the nurse provide to the parent?",
+   "options": [
+    "Increase the dose of ibuprofen.",
+    "Increase the frequency of ibuprofen.",
+    "Encourage the child to lie on the left side.",
+    "Encourage the child to lie on the right side."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pneumonia is an inflammation of the pulmonary parenchyma or alveoli, or both, caused by a virus, mycoplasmal agents, bacteria, or aspiration of foreign substances . Splinting of the affected side by lying on that side may decrease discomfort. It would be inappropriate to advise the parent to increase the dose or frequency of the ibuprofen. Lying on the left side would not be helpful in alleviating discomfort.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0707_q17",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with diabetes mellitus visits a health care clinic. The client’s diabetes mellitus previously had been well controlled with glyburide daily, but recently the fasting blood glucose level has been 180 to 200 mg/dL (10 to 11.1 mmol/L). Which medication, if added to the client’s regimen, may have contributed to the hyperglycemia?",
+   "options": [
+    "Atenolol",
+    "Prednisone",
+    "Phenelzine",
+    "Allopurinol"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Prednisone may decrease the effect of oral hypoglycemics, insulin, diuretics, and potassium supplements. Option 1, a beta blocker, and option 3, a monoamine oxidase inhibitor, have their own intrinsic hypoglycemic activity. Option 4 decreases urinary excretion of sulfonylurea agents, causing increased levels of the oral agents, which can lead to hypoglycemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 707,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0774_q15",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is instructing a hospitalized client with a diagnosis of emphysema about measures that will enhance the effectiveness of breathing during dyspneic periods. Which position would the nurse instruct the client to assume?",
+   "options": [
+    "Sitting up in bed",
+    "Side-lying in bed",
+    "Sitting in a recliner chair",
+    "Sitting up and leaning on an overbed table"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Positions that will assist the client with emphysema with breathing include sitting up and leaning on an overbed table, sitting up and resting the elbows on the knees, and standing and leaning against the wall.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0659_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with squamous cell carcinoma of the larynx is receiving bleomycin intravenously. The nurse caring for the client anticipates that which diagnostic study will be prescribed?",
+   "options": [
+    "Echocardiography",
+    "Electrocardiography",
+    "Cervical radiography",
+    "Pulmonary function studies"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Bleomycin is an antineoplastic medication that can cause interstitial pneumonitis, which can progress to pulmonary fibrosis. Pulmonary function studies along with hematological, hepatic, and renal function tests need to be monitored. The nurse needs to monitor lung sounds for dyspnea and crackles, which indicate pulmonary toxicity. The medication needs to be discontinued immediately if pulmonary toxicity occurs. Options 1, 2, and 3 are unrelated to the specific use of this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 659,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

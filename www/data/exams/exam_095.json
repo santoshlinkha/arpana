@@ -1,0 +1,415 @@
+{
+ "id": "exam_095",
+ "title": "Saunders Practice Set 95",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0203_q06",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "Contact precautions are initiated for a client with a health care–associated (nosocomial) infection caused by methicillin-resistant Staphylococcus aureus (MRSA). The nurse prepares to provide colostomy care and would obtain which protective items to perform this procedure?",
+   "options": [
+    "Gloves and gown",
+    "Gloves and goggles",
+    "Gloves, gown, and shoe protectors",
+    "Gloves, gown, goggles, and a mask or face shield"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Splashes of body secretions can occur when providing colostomy care. Goggles and a mask or face shield are worn to protect the face and mucous membranes of the eyes during interventions that may produce splashes of blood, body fluids, secretions, or excretions. In addition, contact precautions require the use of gloves, and a gown needs to be worn if direct client contact is anticipated. Shoe protectors are not necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0104_q09",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse employed in a long-term care facility is planning assignments for the clients on a nursing unit. The nurse needs to assign four clients and has a licensed practical nurse and three assistive personnel (APs) on a nursing team. Which client would the nurse most appropriately assign to the licensed practical nurse?",
+   "options": [
+    "A client who requires a bed bath",
+    "An older client requiring frequent ambulation",
+    "A client who requires hourly measurement of vital signs",
+    "A client requiring abdominal wound irrigations and dressing changes every 3 hours"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "When delegating nursing assignments, the nurse needs to consider the skills and educational level of the nursing staff. Giving a bed bath, assisting with frequent ambulation, and taking vital signs can be assigned most appropriately to an AP. The licensed practical nurse is skilled in wound irrigations and dressing changes and most appropriately would be assigned to the client who needs this care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 104,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0738_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse provides instructions to a client about measures to treat irritable bowel syndrome (IBS). Which statement by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to limit my intake of dietary fiber.”",
+    "“I need to drink plenty, at least 8 to 10 cups daily.”",
+    "“I need to eat regular meals and chew my food well.”",
+    "“I will take the prescribed medications because they will regulate my bowel patterns.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "IBS is a functional gastrointestinal disorder that causes chronic or recurrent diarrhea, constipation, and/or abdominal pain and bloating. Dietary fiber and bulk help produce bulky, soft stools and establish regular bowel elimination habits. Therefore, the client would consume a highfiber diet. Eating regular meals, drinking 8 to 10 cups of liquid a day, and chewing food slowly help promote normal bowel function. Medication therapy depends on the main symptoms of IBS. Bulk-forming laxatives or antidiarrheal agents or other agents may be prescribed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0835_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse in a medical unit is caring for a client with heart failure. The client suddenly develops extreme dyspnea, tachycardia, and lung crackles. The nurse immediately asks another nurse to contact the primary health care provider and prepares to implement which priority interventions? Select all that apply.",
+   "options": [
+    "Administering oxygen",
+    "Inserting a Foley catheter",
+    "Administering furosemide",
+    "Administering morphine sulfate intravenously",
+    "Transporting the client to the coronary care unit",
+    "Placing the client in a low-Fowler’s side-lying position"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "Extreme dyspnea, tachycardia, and lung crackles in a client with heart failure indicate pulmonary edema, a life-threatening event. In pulmonary edema, the left ventricle fails to eject sufficient blood, and pressure increases in the lungs because of the accumulated blood. Oxygen is always prescribed, and the client is placed in a high-Fowler’s position to ease the work of breathing. Furosemide, a rapid-acting diuretic, will eliminate accumulated fluid. A Foley catheter is inserted to measure output accurately. Intravenously administered morphine sulfate reduces venous return (preload), decreases anxiety, and also reduces the work of breathing. Transporting the client to the coronary care unit is not a priority intervention. In fact, this may not be necessary at all if the client’s response to treatment is successful.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0137_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client having respiratory distress related to an anxiety attack. Recent arterial blood gas (ABG) values are pH = 7.53, Pao2 = 72 mm Hg, Paco2 = 32 mm Hg, and HCO3 = 28 mEq/L (28 mmol/L). Which conclusion about the client would the nurse make?",
+   "options": [
+    "The client has acidotic blood.",
+    "The client is probably overreacting.",
+    "The client is fluid volume overloaded.",
+    "The client is probably hyperventilating."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The ABG values are abnormal, which supports a physiological problem. The ABGs indicate respiratory alkalosis, not acidosis, as a result of hyperventilating. Concluding that the client is overreacting is an inaccurate analysis. No conclusion can be made about a client’s fluid volume status from the information provided.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0562_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A 1-month-old infant is seen in a clinic and is diagnosed with developmental dysplasia of the hip. On assessment, the nurse understands that which finding would be noted in this condition?",
+   "options": [
+    "Limited range of motion in the affected hip",
+    "An apparent lengthened femur on the affected side",
+    "Asymmetrical adduction of the affected hip when the infant is placed supine with the knees and hips flexed",
+    "Symmetry of the gluteal skinfolds when the infant is placed prone and the legs are extended against the examining table"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In developmental dysplasia of the hip, the head of the femur is seated improperly in the acetabulum or hip socket of the pelvis. Asymmetrical and restricted abduction of the affected hip when the child is placed supine with the knees and hips flexed would be an assessment finding in developmental dysplasia of the hip in infants beyond the newborn period. Other findings include an apparent short femur on the affected side, asymmetry of the gluteal skinfolds, and limited range of motion in the affected extremity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 562,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0540_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is planning care for a child with hemolyticuremic syndrome who has been anuric and will be receiving peritoneal dialysis treatment. The nurse would plan to implement which measure?",
+   "options": [
+    "Restrict fluids as prescribed.",
+    "Care for the arteriovenous fistula.",
+    "Encourage foods high in potassium.",
+    "Administer analgesics as prescribed."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hemolytic-uremic syndrome is thought to be associated with bacterial toxins, chemicals, and viruses that result in acute kidney injury in children. Clinical manifestations of the disease include acquired hemolytic anemia, thrombocytopenia, renal injury, and central nervous system symptoms. A child with hemolytic-uremic syndrome undergoing peritoneal dialysis because of anuria would be on fluid restriction. Pain is not associated with hemolytic-uremic syndrome, and potassium would be restricted, not encouraged, if the child is anuric. Peritoneal dialysis does not require an arteriovenous fistula (only hemodialysis).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0232_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse receives a telephone call from the postanesthesia care unit, stating that a client is being transferred to the surgical unit. The nurse plans to take which action first on arrival of the client?",
+   "options": [
+    "Assess the patency of the airway.",
+    "Check tubes or drains for patency.",
+    "Check the dressing to assess for bleeding.",
+    "Assess the vital signs to compare with preoperative measurements."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The first action of the nurse is to assess the patency of the airway and respiratory function. If the airway is not patent, the nurse must take immediate measures for the survival of the client. The nurse then takes vital signs followed by checking the dressing and the tubes or drains. The other nursing actions would be performed after a patent airway has been established.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0642_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is admitted to the hospital with a suspected diagnosis of Hodgkin’s disease. Which assessment finding would the nurse expect to note specifically in the client?",
+   "options": [
+    "Fatigue",
+    "Weakness",
+    "Weight gain",
+    "Enlarged lymph nodes"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hodgkin’s disease is a chronic progressive neoplastic disorder of lymphoid tissue characterized by the painless enlargement of lymph nodes with progression to extralymphatic sites, such as the spleen and liver. Weight loss is most likely to be noted. Fatigue and weakness may occur but are not related specifically to the disease.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0794_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client begins therapy with theophylline. The nurse plans to teach the client to limit the intake of which items while taking this medication?",
+   "options": [
+    "Coffee, cola, and chocolate",
+    "Oysters, lobster, and shrimp",
+    "Melons, oranges, and pineapple",
+    "Cottage cheese, cream cheese, and dairy creamers"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Theophylline is a methylxanthine bronchodilator. The nurse teaches the client to limit the intake of xanthinecontaining foods while taking this medication. These foods include coffee, cola, and chocolate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0309_q06",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is performing an assessment on an older client who is having difficulty sleeping at night. Which statement by the client indicates the need for further teaching regarding measures to improve sleep?",
+   "options": [
+    "“I swim 3 times a week.”",
+    "“I have stopped smoking cigars.”",
+    "“I drink hot chocolate before bedtime.”",
+    "“I read for 40 minutes before bedtime.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Many nonpharmacological sleep aids can be used to influence sleep. However, the client should avoid caffeinated beverages and stimulants such as tea, cola, and chocolate. The client needs to exercise regularly, because exercise promotes sleep by burning off tension that accumulates during the day. A 20- to 30-minute walk, swim, or bicycle ride 3 times a week is helpful. Smoking and alcohol need to be avoided. Reading is also a helpful measure and is relaxing.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 309,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "5.7"
+  },
+  {
+   "id": "saunders_p0856_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with atrial fibrillation is receiving a continuous heparin infusion at 1000 units/hr. Which result would indicate to the nurse that the client is receiving a therapeutic dose?",
+   "options": [
+    "Prothrombin time of 12.5 seconds",
+    "Activated partial thromboplastin time of 28 seconds",
+    "Activated partial thromboplastin time of 60 seconds",
+    "Activated partial thromboplastin time longer than 120 seconds"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Common laboratory ranges for activated partial thromboplastin time (aPTT) are 30 to 40 seconds. Because the aPTT should be 1.5 to 2.5 times the normal value, the client’s aPTT would be considered therapeutic if it was 60 seconds. Prothrombin time assesses response to warfarin therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 856,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1012_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Allopurinol is prescribed for a client and the nurse provides medication instructions to the client. Which instruction would the nurse provide?",
+   "options": [
+    "Drink 3000 mL of fluid a day.",
+    "Take the medication on an empty stomach.",
+    "The effect of the medication will occur immediately.",
+    "Any swelling of the lips is a normal expected response."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Clients taking allopurinol are encouraged to drink 3000 mL of fluid a day, unless otherwise contraindicated. A full therapeutic effect may take 1 week or longer. Allopurinol is to be given with, or immediately after, meals or milk. A client who develops a rash, irritation of the eyes, or swelling of the lips or mouth needs to contact the primary health care provider because this may indicate hypersensitivity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1192_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client with multiple trauma who is at risk for developing acute respiratory distress syndrome. The nurse would assess for which earliest sign of acute respiratory distress syndrome?",
+   "options": [
+    "Bilateral wheezing",
+    "Inspiratory crackles",
+    "Intercostal retractions",
+    "Increased respiratory rate"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The earliest detectable sign of acute respiratory distress syndrome is an increased respiratory rate, which can begin from 1 to 96 hours after the initial insult to the body. This is followed by increasing dyspnea, air hunger, retraction of accessory muscles, and cyanosis. Breath sounds may be clear or consist of fine inspiratory crackles or diffuse coarse crackles.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1088_q05",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to perform an admission assessment on a client with a diagnosis of bulimia nervosa. Which assessment findings would the nurse expect to note? Select all that apply.",
+   "options": [
+    "Dental decay",
+    "Moist, oily skin",
+    "Loss of tooth enamel",
+    "Electrolyte imbalances",
+    "Body weight well below ideal range"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Clients with bulimia nervosa initially may not appear to be physically or emotionally ill. They are often at or slightly below ideal body weight. On further inspection, a client exhibits dental decay and loss of tooth enamel if the client has been inducing vomiting. Electrolyte imbalances are present. Dry, scaly skin (rather than moist, oily skin) is present.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.10"
+  }
+ ]
+}

@@ -1,0 +1,474 @@
+{
+ "id": "exam_163",
+ "title": "Study PDF Practice Set 41",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0506_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Autism assessment",
+   "stem": "A parent reports concerns about possible autism spectrum disorder in a two-year-old. Which assessment is the priority for the nurse?",
+   "options": [
+    "Check head circumference.",
+    "Assess language abilities.",
+    "Ask about play routines.",
+    "Measure birth weight."
+   ],
+   "rationale": "Language assessment is the priority because communication skills are delayed more significantly than other developmental functioning in ASD. Play activities are important but not the priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 506
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:59"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_guide_0633_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Second-stage preparation",
+   "stem": "A client feels a strong urge to push, but examination shows the cervix is not completely dilated. What action should the nurse prioritize?",
+   "options": [
+    "Begin coaching the client to push forcefully.",
+    "Instruct the client to delay pushing.",
+    "Administer meperidine for the urge to push.",
+    "Place the client in lithotomy position."
+   ],
+   "rationale": "Pushing before complete dilation should be delayed because it can cause cervical swelling or lacerations. The other actions do not address this safety priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 633
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0110_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Neonatal heel stick site selection",
+   "stem": "A nurse is preparing to perform a neonatal heel stick. Which site should the nurse select for the puncture?",
+   "options": [
+    "Center of the heel",
+    "Over edematous skin",
+    "Over infected skin",
+    "Medial or lateral side of the outer aspect of the heel"
+   ],
+   "rationale": "The center of the heel should be avoided to prevent accidental insult to the calcaneus, and edematous or infected skin should not be punctured. The medial or lateral side of the outer aspect of the heel is the appropriate location.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 110
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0491_q4",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "analyze_cues",
+   "topic": "bedtime routines",
+   "stem": "A parent asks how to help a school-age child sleep better at night. Which recommendation aligns with the source?",
+   "options": [
+    "Plan quiet activities such as coloring or reading before bedtime.",
+    "Let the child decide bedtime based on how tired they feel.",
+    "Allow active play immediately before bedtime to tire the child out.",
+    "Give a sugary snack before bed to promote relaxation."
+   ],
+   "rationale": "The source states quiet activities such as coloring or reading before bedtime should be planned to promote restful sleep. Active play, child-determined bedtimes, and sugary snacks are not supported and may interfere with sleep.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 491
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.7"
+  },
+  {
+   "id": "studypdf_guide_0506_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Infant growth",
+   "stem": "The nurse is teaching parents about normal infant growth. Which finding indicates expected growth at age twelve months?",
+   "options": [
+    "Birth weight has remained the same.",
+    "Birth weight has quadrupled.",
+    "Birth weight has tripled.",
+    "Birth weight has doubled."
+   ],
+   "rationale": "Birth weight triples by age twelve months, so this is the expected finding. Doubling occurs by age six months, quadrupling is not the stated expectation, and remaining the same indicates poor growth.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 506
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:59"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "studypdf_guide_0857_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Urinary analgesic patient teaching",
+   "stem": "A client with a urinary tract infection receives phenazopyridine for pain and burning. What should the nurse emphasize?",
+   "options": [
+    "Use phenazopyridine as antibiotic therapy",
+    "Avoid antibiotics because pain relief is enough",
+    "Stop the antibiotic when urine changes color",
+    "Complete the full antibiotic course"
+   ],
+   "rationale": "Phenazopyridine provides only symptom relief and has no antibiotic action, so the client must complete the antibiotic course. Stopping antibiotics or substituting phenazopyridine would leave the infection untreated.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 861
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0491_q2",
+   "type": "ordered_response",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "infant assessment sequence",
+   "stem": "Place the following infant assessment steps in the correct order according to the source.",
+   "options": [
+    "Auscultate heart and lung sounds while the infant is quiet.",
+    "Examine the eyes, ears, and mouth near the end of the assessment.",
+    "Perform palpation and percussion while the infant remains relatively still.",
+    "Observe activity level, skin color, and respiratory rate while the infant is calm."
+   ],
+   "rationale": "The source gives the infant assessment order as observation first while calm, auscultation next while quiet, palpation and percussion while still, and traumatic procedures such as eye, ear, and mouth exams near the end.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 493
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0760_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Methotrexate Bleeding Risk",
+   "stem": "An adult client receiving methotrexate develops new petechiae and bleeding gums. What should the nurse do first?",
+   "options": [
+    "Recommend an increased daily fluid intake",
+    "Teach the client to avoid caffeine",
+    "Notify the health care provider promptly",
+    "Give a nonsteroidal anti-inflammatory drug"
+   ],
+   "rationale": "Petechiae and bleeding gums suggest platelet loss from bone marrow suppression and require prompt reporting. Fluid intake, NSAIDs, and caffeine teaching do not address this priority finding.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 761
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0901_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Stages of Change",
+   "stem": "A client is committing to healthier eating and has begun writing realistic goals, but has not fully started the plan. Which stage of change has the client reached?",
+   "options": [
+    "Precontemplation",
+    "Contemplation",
+    "Maintenance",
+    "Preparation"
+   ],
+   "rationale": "Preparation is reached when the client decides to change and starts establishing goals. Precontemplation involves denying a problem, contemplation involves uncertainty, and maintenance involves continuing established behavior.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 901
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "3.7"
+  },
+  {
+   "id": "studypdf_guide_0018_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Otic Medication Administration",
+   "stem": "The nurse is preparing to administer ear drops that have been refrigerated. What action should the nurse take before instillation?",
+   "options": [
+    "Instill the cold drops immediately to save time",
+    "Warm the drops in a microwave for ten seconds",
+    "Warm the drops to room temperature by holding the bottle in the palm of the hand",
+    "Cool the drops further to prevent medication breakdown"
+   ],
+   "rationale": "Cold drops can cause a vestibular reaction resulting in dizziness and vomiting, so the drops should be warmed to room temperature. Holding the bottle in the palm of the hand is an effective warming method. Microwaving or further cooling is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 20
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0694_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "newborn hypoglycemia treatment",
+   "stem": "A newborn remains symptomatic with blood glucose below 40 mg/dL after feeding. Which action should the nurse take next?",
+   "options": [
+    "Give plain water by mouth to dilute the blood",
+    "Notify the health care provider and prepare to administer IV glucose",
+    "Continue feeding every hour and reassess in four hours",
+    "Discharge the newborn with routine newborn care"
+   ],
+   "rationale": "Persistent hypoglycemia after feeding requires provider notification and preparation for IV glucose. Continued observation, water, or discharge would delay treatment for a symptomatic newborn.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 694
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0131_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "IV potassium chloride administration",
+   "stem": "A nurse is preparing to administer an intermittent IV infusion of potassium chloride through a peripheral line. What is the maximum recommended rate?",
+   "options": [
+    "20 mEq over 1 hour",
+    "10 mEq over 30 minutes",
+    "10 mEq over 1 hour",
+    "40 mEq over 1 hour"
+   ],
+   "rationale": "The source states that the recommended rate for intermittent IV potassium chloride through a peripheral line is no greater than 10 mEq over 1 hour. Exceeding this rate can cause vein irritation and phlebitis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 132
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "studypdf_guide_0394_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "cystic fibrosis",
+   "stem": "A client with cystic fibrosis may develop pneumothorax. Which findings indicate this complication? Select all that apply.",
+   "options": [
+    "Tachypnea",
+    "Hypertension",
+    "Drop in oxygen saturation",
+    "Sudden worsening of dyspnea",
+    "Bradycardia",
+    "Tachycardia"
+   ],
+   "rationale": "Pneumothorax presents with sudden dyspnea, rapid breathing, rapid heart rate, and falling oxygen saturation. Bradycardia and hypertension are not listed findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 397
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0994_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Chest pain prioritization",
+   "stem": "An adult client reports chest pain while another client waits for a medication renewal. Which action should the nurse initiate first?",
+   "options": [
+    "Perform an ECG immediately",
+    "Wait for the medication renewal request",
+    "Assess bowel sounds",
+    "Restart total parenteral nutrition"
+   ],
+   "rationale": "The key is right because all adult chest pain should be considered cardiac until proven otherwise, and an ECG is the immediate priority. Medication renewal, bowel function, and nutrition interruption are less urgent in this scenario.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 995
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:54"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0457_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Dopamine adverse effects",
+   "stem": "A client receiving dopamine for shock has a heart rate of 120/min. What should the nurse anticipate?",
+   "options": [
+    "Reduce the dopamine infusion",
+    "Increase the infusion rate",
+    "Continue the current rate without changes",
+    "Stop the infusion and give an antipyretic"
+   ],
+   "rationale": "A heart rate of 120/min may indicate the dopamine infusion needs to be reduced because dopamine increases cardiac workload and can cause tachycardia. Increasing or continuing the rate risks dysrhythmias and ischemia, and an antipyretic is not indicated.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 457
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:31"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

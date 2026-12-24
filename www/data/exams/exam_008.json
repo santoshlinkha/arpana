@@ -1,0 +1,413 @@
+{
+ "id": "exam_008",
+ "title": "Saunders Practice Set 8",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0383_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse has created a plan of care for a client experiencing dystocia and includes several nursing actions in the plan of care. What is the priority nursing action?",
+   "options": [
+    "Providing comfort measures",
+    "Monitoring the fetal heart rate",
+    "Changing the client’s position frequently",
+    "Keeping the significant other informed of the progress of the labor"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Dystocia is difficult labor that is prolonged or more painful than expected. The priority is to monitor the fetal heart rate. Although providing comfort measures, changing the client’s position frequently, and keeping the significant other informed of the progress of the labor are components of the plan of care, the fetal status would be the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0751_q11",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse determines that the client needs further instruction on cimetidine if which statements were made? Select all that apply.",
+   "options": [
+    "“I will take the cimetidine with my meals.”",
+    "“I’ll know the medication is working if my diarrhea stops.”",
+    "“My episodes of heartburn will decrease if the medication is effective.”",
+    "“Taking the cimetidine with an antacid will increase its effectiveness.”",
+    "“I will notify my doctor if I become depressed or anxious.”",
+    "“Some of my blood levels will need to be monitored closely since I also take warfarin for atrial fibrillation.”"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "Cimetidine, a histamine (H2)-receptor antagonist, helps alleviate the symptom of heartburn, not diarrhea. Because cimetidine crosses the blood–brain barrier, central nervous system side and adverse effects, such as mental confusion, agitation, depression, and anxiety, can occur. Food reduces the rate of absorption, so if cimetidine is taken with meals, absorption will be slowed. Antacids decrease the absorption of cimetidine and need to be taken at least 1 hour apart. If cimetidine is concomitantly administered with warfarin therapy, warfarin doses may need to be reduced, so prothrombin and international normalized ratio results must be followed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1001_q17",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is caring for a client who has had spinal fusion, with insertion of hardware. The nurse would be most concerned with which assessment finding?",
+   "options": [
+    "Temperature of 101.6° F (38.7° C) orally",
+    "Complaints of discomfort during repositioning",
+    "Old bloody drainage outlined on the surgical dressing",
+    "Discomfort during coughing and deep-breathing exercises"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The nursing assessment conducted after spinal surgery is similar to that done after other surgical procedures. For this specific type of surgery, the nurse assesses the neurovascular status of the lower extremities, watches for signs and symptoms of infection, and inspects the surgical site for evidence of cerebrospinal fluid leakage (drainage is clear and tests positive for glucose). A mild temperature is expected after insertion of hardware, but a temperature of 101.6° F (38.7° C) should be reported.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0705_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing discharge teaching for a client newly diagnosed with type 2 diabetes mellitus who has been prescribed metformin. Which client statement indicates the need for further teaching?",
+   "options": [
+    "“It is okay if I skip meals once in a while.”",
+    "“I need to let my doctor know if I get unusually tired.”",
+    "“I need to constantly watch for signs of low blood sugar.”",
+    "“I will be sure to not drink alcohol excessively while on this medication.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Metformin is classified as a biguanide and is the most commonly used medication for type 2 diabetes mellitus initially. It is also often used as a preventive medication for those at high risk for developing diabetes mellitus. When used alone, metformin lowers the blood glucose after meal intake, as well as fasting blood glucose levels. Metformin does not stimulate insulin release and therefore poses little risk for hypoglycemia. For this reason, metformin is well suited for clients who skip meals. Unusual somnolence as well as hyperventilation, myalgia, and malaise are early signs of lactic acidosis, a toxic effect associated with metformin. If any of these signs or symptoms occur, the client needs to inform the primary health care provider immediately. While it is best to avoid consumption of alcohol, it is not always realistic or feasible for clients to quit drinking altogether; for this reason, clients need to be informed that excessive alcohol intake can cause an adverse reaction with metformin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 705,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0904_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing discharge instructions to a client receiving trimethoprim-sulfamethoxazole. Which instruction would be included in the list?",
+   "options": [
+    "Advise that sunscreen is not needed.",
+    "Drink 8 to 10 glasses of water per day.",
+    "Decrease the dosage when symptoms are improving to prevent an allergic response.",
+    "If the urine turns dark brown, call the primary health care provider (PHCP) immediately."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Each dose of trimethoprim-sulfamethoxazole should be administered with a full glass of water, and the client would maintain a high fluid intake to avoid crystalluria. The medication is more soluble in alkaline urine. The client would not be instructed to taper or discontinue the dose. Clients would be advised to use sunscreen since the skin becomes sensitive to the sun. Some forms of trimethoprimsulfamethoxazole cause urine to turn dark brown or red. This does not indicate the need to notify the PHCP.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1051_q16",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is working with a client who, despite making a heroic effort, was unable to rescue a neighbor trapped in a house fire. Which client-focused action would the nurse plan to engage in during the working phase of the nurse–client relationship?",
+   "options": [
+    "Exploring the client’s ability to function",
+    "Exploring the client’s potential for self-harm",
+    "Inquiring about the client’s perception or appraisal of why the rescue was unsuccessful",
+    "Inquiring about and examining the client’s feelings for any that may block adaptive coping"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The client must first deal with feelings and negative responses before the client can work through the meaning of the crisis. The correct option pertains directly to the client’s feelings and is client-focused. The remaining options do not directly focus on or address the client’s feelings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0336_q08",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A pregnant client is seen for a regular prenatal visit and tells the nurse about experiencing irregular contractions. The nurse determines that the client is experiencing Braxton Hicks contractions. On the basis of this finding, which nursing action is appropriate?",
+   "options": [
+    "Contact the primary health care provider.",
+    "Instruct the client to maintain bed rest for the remainder of the pregnancy.",
+    "Inform the client that these contractions are common and may occur throughout the pregnancy.",
+    "Call the maternity unit and inform them that the client will be admitted in a preterm labor condition."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Braxton Hicks contractions are irregular, painless contractions that may occur intermittently throughout pregnancy. Because Braxton Hicks contractions may occur and are normal in some pregnant individuals during pregnancy, there is no reason to notify the primary health care provider. This client is not in preterm labor; therefore, the client does not need to be placed on bed rest or be admitted to the hospital to be monitored.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0606_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Salicylic acid is prescribed for a client with a diagnosis of psoriasis. The nurse monitors the client, knowing that which finding indicates the presence of systemic toxicity from this medication?",
+   "options": [
+    "Tinnitus",
+    "Diarrhea",
+    "Constipation",
+    "Decreased respirations"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Salicylic acid is absorbed readily through the skin, and systemic toxicity (salicylism) can result. Symptoms include tinnitus, dizziness, hyperpnea, and psychological disturbances. Constipation and diarrhea are not associated with salicylism.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1101_q03",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is conducting an initial assessment of a client in crisis. When assessing the client’s perception of the precipitating event that led to the crisis, which is the most appropriate question?",
+   "options": [
+    "“With whom do you live?”",
+    "“Who is available to help you?”",
+    "“What leads you to seek help now?”",
+    "“What do you usually do to feel better?”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse’s initial task when assessing a client in crisis is to assess the individual or family and the problem. The more clearly the problem can be defined, the better the chance a solution can be found. The correct option would assist in determining data related to the precipitating event that led to the crisis. Options 1 and 2 assess situational supports. Option 4 assesses personal coping skills.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1101,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p1001_q13",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has conducted teaching with a client in an arm cast about the signs and symptoms of compartment syndrome. The nurse determines that the client understands the information if the client states that they will report which early symptom of compartment syndrome?",
+   "options": [
+    "Cold, bluish-colored fingers",
+    "Numbness and tingling in the fingers",
+    "Pain that increases when the arm is dependent",
+    "Pain that is out of proportion to the severity of the fracture"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The earliest symptom of compartment syndrome is paresthesia (numbness and tingling in the fingers). Other symptoms include pain unrelieved by opioids, pain that increases with limb elevation, and pallor and coolness to the distal limb. Cyanosis is a late sign. Pain that is out of proportion to the severity of the fracture, along with other symptoms associated with the pain, is not an early manifestation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0836_q19",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is caring for a client who had a resection of an abdominal aortic aneurysm yesterday. The client has an intravenous (IV) infusion at a rate of 150 mL/hr, unchanged for the last 10 hours. The client’s urine output for the last 3 hours has been 90, 50, and 28 mL (28 mL is most recent). The client’s blood urea nitrogen level is 35 mg/dL (12.6 mmol/L), and the serum creatinine level is 1.8 mg/ dL (159 mcmol/L), measured this morning. Which nursing action is the priority?",
+   "options": [
+    "Check the serum albumin level.",
+    "Check the urine specific gravity.",
+    "Continue to monitor urine output.",
+    "Call the primary health care provider."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Following abdominal aortic aneurysm resection or repair, the nurse monitors the client for signs of acute kidney injury. Acute kidney injury can occur because often much blood is lost during the surgery and, depending on the aneurysm location, the renal arteries may be hypoperfused for a short period during surgery. Normal reference levels are BUN 10 to 20 mg/dL (3.6 to 7.1 mmol/L), and creatinine 0.5 to 1.2 mg/dL (44 to 106 mcmol/L). Continuing to monitor urine output or checking other parameters can wait. Urine output lower than 30 mL/hr is reported to the PHCP for urgent treatment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0531_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "On assessment of a child admitted with a diagnosis of acute-stage Kawasaki disease, the nurse expects to note which clinical manifestation of the acute stage of the disease?",
+   "options": [
+    "Cracked lips",
+    "Normal appearance",
+    "Conjunctival hyperemia",
+    "Desquamation of the skin"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Kawasaki disease, also known as mucocutaneous lymph node syndrome, is an acute systemic inflammatory illness. In the acute stage, the child has a fever, conjunctival hyperemia, red throat, swollen hands, rash, and enlargement of the cervical lymph nodes. In the subacute stage, cracking lips and fissures, desquamation of the skin on the tips of the fingers and toes, joint pain, cardiac manifestations, and thrombocytosis occur. In the convalescent stage, the child appears normal, but signs of inflammation may be present.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1037_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The client with acquired immunodeficiency syndrome and Pneumocystis jiroveci infection has been receiving pentamidine. The client develops a temperature of 101° F (38.3° C). The nurse continues to assess the client, knowing that this sign most likely indicates which condition?",
+   "options": [
+    "That the dose of the medication is too low",
+    "That the client is experiencing toxic effects of the medication",
+    "That the client has developed inadequacy of thermoregulation",
+    "That the client has developed another infection caused by leukopenic effects of the medication"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Frequent adverse effects of this medication include leukopenia, thrombocytopenia, and anemia. The client would be monitored routinely for signs and symptoms of infection. Options 1, 2, and 3 are inaccurate interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1037,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0927_q18",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Management of Care",
+   "stem": "A client’s vision is tested with a Snellen chart. The results of the tests are documented as 20/60. What action would the nurse implement based on this finding?",
+   "options": [
+    "Provide the client with materials on legal blindness.",
+    "Instruct the client that glasses may be needed when driving.",
+    "Inform the client of where to purchase a white cane with a red tip.",
+    "Inform the client that it is best to sit near the back of the room when attending lectures."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vision that is 20/20 is normal—that is, the client is able to read from 20 feet (6 meters) what a person with normal vision can read from 20 feet (6 meters). A client with a visual acuity of 20/60 can only read at a distance of 20 feet (6 meters) what a person with normal vision can read at 60 feet (18 meters). With this vision, the client may need glasses while driving in order to read signs and to see far ahead. The client needs to be instructed to sit in the front of the room for lectures to aid in visualization. This is not considered to be legal blindness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.5"
+  },
+  {
+   "id": "saunders_p0444_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a child with burns during treatment. Which assessment provides the most accurate guide to determine the adequacy of fluid resuscitation?",
+   "options": [
+    "Skin turgor",
+    "Level of edema at burn site",
+    "Adequacy of capillary filling",
+    "Amount of fluid tolerated in 24 hours"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Parameters such as vital signs (especially heart rate), urinary output volume, adequacy of capillary filling, and state of sensorium determine adequacy of fluid resuscitation. Although options 1, 2, and 4 may provide some information related to fluid volume, in a burn injury, and from the options provided, adequacy of capillary filling is most accurate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 444,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.7"
+  }
+ ]
+}

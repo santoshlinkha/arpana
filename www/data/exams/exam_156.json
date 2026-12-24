@@ -1,0 +1,478 @@
+{
+ "id": "exam_156",
+ "title": "Study PDF Practice Set 34",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0851_q3",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "benzodiazepines",
+   "stem": "A client has been taking a benzodiazepine for several months and wants to stop. Which actions are appropriate? Select all that apply.",
+   "options": [
+    "Taper the medication gradually",
+    "Expect rebound anxiety if stopped abruptly",
+    "Double the dose to prevent withdrawal",
+    "Stop the medication tonight",
+    "Contact the provider before discontinuing"
+   ],
+   "rationale": "Benzodiazepines should not be stopped abruptly because withdrawal and rebound anxiety can occur. The medication should be tapered gradually under provider guidance. Stopping suddenly or doubling the dose is unsafe.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 853
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0394_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "asthma action plan",
+   "stem": "A client uses an asthma action plan with peak flow readings. Which zone requires immediate medical treatment?",
+   "options": [
+    "Green zone",
+    "Yellow zone",
+    "Personal best zone",
+    "Red zone"
+   ],
+   "rationale": "The red zone is a medical alert requiring immediate treatment. Green means control, yellow means caution, and personal best is a reference value, not a zone.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 395
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_1028_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Bronchoscopy complications",
+   "stem": "A client returns from a bronchoscopy. Which complication requires the nurse to see this client first?",
+   "options": [
+    "Airway compromise",
+    "Expected fatigue",
+    "Mild sore throat",
+    "Slight hoarseness"
+   ],
+   "rationale": "Airway compromise after bronchoscopy is life-threatening and takes priority. Mild sore throat, hoarseness, and fatigue are expected or less urgent findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1030
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0265_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Priority assessment in thrombocytopenia cases",
+   "stem": "After receiving shift report, which client should the nurse assess first?",
+   "options": [
+    "A client on a heparin infusion with a platelet count of 86,000/mm3.",
+    "A client with myelodysplastic syndrome and a white blood cell count of 2,000 who is at risk for infection.",
+    "A client with sickle cell disease and a hemoglobin of 7.9 g/dL who may need a transfusion.",
+    "A dehydrated client with a BUN of 24 mg/dL who needs IV fluids."
+   ],
+   "rationale": "Heparin-induced thrombocytopenia can cause paradoxical thrombosis leading to stroke or pulmonary embolism, so this client has the highest priority. The dehydrated client needs IV fluids but is not the priority, the client with myelodysplastic syndrome has expected cytopenias and lower immediate risk than HIT, and the client with sickle cell disease may need a transfusion but is not the priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 267
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:57"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0071_q3",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "MRCP contraindications",
+   "stem": "A nurse is assessing a client scheduled for magnetic resonance cholangiopancreatography. Which findings are contraindications or require further assessment before the procedure? Select all that apply.",
+   "options": [
+    "Client is pregnant",
+    "Client is NPO for four hours",
+    "Allergy to gadolinium",
+    "Presence of a pacemaker",
+    "Client smoked a cigarette this morning",
+    "History of rash after IV contrast"
+   ],
+   "rationale": "Metal or electrical implants such as a pacemaker, prior reaction to contrast, pregnancy, and gadolinium allergy require assessment or are contraindications because gadolinium crosses the placenta. Smoking is not a contraindication, and being NPO is a preparation step, not a contraindication.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 95
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:17"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0566_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Increased ICP",
+   "stem": "A nurse assesses a child with a ventriculoperitoneal shunt and notes the sclera is visible above the iris. What does this finding indicate?",
+   "options": [
+    "Late sign of increased intracranial pressure",
+    "Early sign of shunt infection",
+    "Sign of improved neurological status",
+    "Normal eye position"
+   ],
+   "rationale": "The source identifies sunset eyes, where the sclera is visible above the iris, as a late sign of increased ICP that requires timely treatment. The other options do not match the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 571
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0294_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Burn fluid resuscitation",
+   "stem": "A client with major burn injuries is receiving aggressive fluid resuscitation. Which finding is the greatest indicator that fluid resuscitation has effectively restored tissue perfusion?",
+   "options": [
+    "Blood pressure stabilizing",
+    "Serum potassium decreasing from 5.7 to 5.0 mEq/L",
+    "Urine output at least 30 mL/hr",
+    "Rapid increase in weight"
+   ],
+   "rationale": "Urine output is the greatest indicator that fluid resuscitation therapy has effectively restored tissue perfusion. A decreasing potassium level indicates hyperkalemia is resolving but is not an indicator of tissue perfusion. Rapid weight increase suggests fluid shifts continue and possible fluid overload. Blood pressure stabilization is not identified as the greatest indicator.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 295
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0105_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Enteral tube placement",
+   "stem": "A nurse is about to start continuous feedings through a newly placed nasogastric tube. Which action best confirms placement?",
+   "options": [
+    "Listen for air injected into the tube with a stethoscope",
+    "Advance the tube to the original marking on the tube",
+    "Check the gastric pH of aspirated contents only",
+    "Obtain an x-ray to confirm the tube position"
+   ],
+   "rationale": "X-ray is the standard protocol for confirming placement. Air auscultation is not evidence-based, pH is used after the initial x-ray, and advancing to the old mark does not guarantee correct placement.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 106
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:27:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0465_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Pulseless cardiac rhythm",
+   "stem": "A client is unresponsive and found to be in asystole. Which action should the nurse take?",
+   "options": [
+    "Attempt vagal maneuvers",
+    "Perform immediate defibrillation",
+    "Initiate cardiopulmonary resuscitation and do not defibrillate",
+    "Use synchronized cardioversion"
+   ],
+   "rationale": "Asystole does not need defibrillation, so the nurse should follow the resuscitation process without shocking. Defibrillation, synchronized cardioversion, and vagal maneuvers do not address this identified rhythm.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 470
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0707_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Newborn safe sleep",
+   "stem": "A nurse is teaching parents about safe sleep to reduce the risk of sudden infant death syndrome. Which action is essential?",
+   "options": [
+    "Place the newborn prone for sleep.",
+    "Place the newborn supine for sleep.",
+    "Cover the newborn's head with a loose blanket.",
+    "Place a soft pillow in the crib for comfort."
+   ],
+   "rationale": "Placing the newborn supine for sleep is the essential safe-sleep action. Prone positioning, pillows, and loose blankets increase suffocation or SIDS risk and are not recommended.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 708
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0857_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Expected copper IUD follow-up",
+   "stem": "A client with a copper IUD reports that a menstrual period is missed. Which action should the nurse recommend?",
+   "options": [
+    "Obtain a pregnancy test",
+    "Expect the IUD to stop menstruation",
+    "Ignore the finding if strings are felt",
+    "Douche to prevent infection"
+   ],
+   "rationale": "A pregnancy test is recommended after a missed period because pregnancy remains possible. Copper IUDs do not stop ovulation or menstruation, and douching or ignoring the result is not appropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 860
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "3.7"
+  },
+  {
+   "id": "studypdf_guide_0959_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Smoke inhalation",
+   "stem": "A burn client has inhaled smoke and is showing signs of airway injury. Which initial supportive treatment should the nurse prepare?",
+   "options": [
+    "A pressure dressing",
+    "An antiemetic",
+    "100% oxygen",
+    "Warfarin"
+   ],
+   "rationale": "The key is correct because oxygen displaces carbon monoxide and cyanide from hemoglobin. Antiemetics, warfarin, and pressure dressings do not address toxic gas exposure or smoke inhalation injury.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 961
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0578_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Hemolytic uremic syndrome",
+   "stem": "A child recovering from Escherichia coli diarrhea develops petechiae. What should the nurse do next?",
+   "options": [
+    "Assume the child has asthma",
+    "Initiate further assessment for hemolytic uremic syndrome",
+    "Document the finding as expected bruising",
+    "Delay assessment until abdominal pain develops"
+   ],
+   "rationale": "The key is further assessment because petechiae can indicate hemolytic uremic syndrome after Escherichia coli diarrhea. Bruising without assessment is unsafe, and asthma or abdominal pain is not supported by this finding.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 580
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0959_q1",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Postoperative hemorrhage",
+   "stem": "A postoperative client has a dressing saturated with bright red drainage. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Assess vital signs.",
+    "Inspect the dressing and drainage.",
+    "Leave the dressing unchanged until the next shift.",
+    "Perform a neurovascular assessment.",
+    "Report the drainage immediately to the health care provider."
+   ],
+   "rationale": "Vital signs, dressing and drainage assessment, neurovascular assessment, and immediate reporting address suspected hemorrhage. Leaving the dressing unchanged delays recognition of potentially excessive blood loss.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 959
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "test_plan_topic": "7.6",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0408_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Peak flow meter procedure",
+   "stem": "A nurse is teaching a client with asthma how to use a peak flow meter. How many total exhalations should the client perform?",
+   "options": [
+    "One",
+    "Four",
+    "Two",
+    "Three"
+   ],
+   "rationale": "The source instructs to repeat the procedure two more times after the first attempt, for a total of three exhalations, with rest periods between them. One or two is insufficient, and four exceeds the stated procedure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 409
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "id": "exam_043",
+ "title": "Saunders Practice Set 43",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0688_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has just been admitted to the nursing unit following thyroidectomy. Which assessment is the priority for this client?",
+   "options": [
+    "Hoarseness",
+    "Hypocalcemia",
+    "Audible stridor",
+    "Edema at the surgical site"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Thyroidectomy is the removal of the thyroid gland, which is located in the anterior neck. It is very important to monitor airway status, as any swelling to the surgical site could cause respiratory distress. Although all of the options are important for the nurse to monitor, the priority nursing action is to monitor the airway.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 688,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0575_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A 6-year-old child with human immunodeficiency virus (HIV) infection has been admitted to the hospital for pain management. The child asks the nurse if the pain will ever go away. The nurse would make which best response to the child?",
+   "options": [
+    "“The pain will go away if you lie still and let the medicine work.”",
+    "“Try not to think about it. The more you think it hurts, the more it will hurt.”",
+    "“I know it must hurt, but if you tell me when it does, I will try to make it hurt a little less.”",
+    "“Every time it hurts, press on the call button and I will give you something to make the pain go all away.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The multiple complications associated with HIV are accompanied by a high level of pain. Aggressive pain management is essential for the child to have an acceptable quality of life. The nurse must acknowledge the child’s pain and let the child know that everything will be done to decrease the pain. Telling the child that movement or lack thereof would eliminate the pain is inaccurate. Allowing children to think that they can control pain simply by thinking or not thinking about it oversimplifies the pain cycle associated with HIV. Giving false hope by telling the child that the pain will be taken “all away” is neither truthful nor realistic.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p1012_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client has been on treatment for rheumatoid arthritis for 3 weeks. During the administration of etanercept, which is most important for the nurse to assess?",
+   "options": [
+    "The injection site for itching and edema",
+    "The white blood cell counts and platelet counts",
+    "Whether the client is experiencing fatigue and joint pain",
+    "Whether the client is experiencing a metallic taste in the mouth and a loss of appetite"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Infection and pancytopenia are adverse effects of etanercept. Laboratory studies are performed prior to and during medication treatment. The appearance of abnormal white blood cell counts and abnormal platelet counts can alert the nurse to a potentially life-threatening infection. Injection site itching is a common occurrence following administration. A metallic taste and loss of appetite are not common signs of adverse effects of this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0738_q25",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client for the early signs and symptoms of dumping syndrome. Which findings indicate this occurrence?",
+   "options": [
+    "Sweating and pallor",
+    "Bradycardia and indigestion",
+    "Double vision and chest pain",
+    "Abdominal cramping and pain"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Early manifestations of dumping syndrome occur 5 to 30 minutes after eating. Symptoms include vertigo, tachycardia, syncope, sweating, pallor, palpitations, and the desire to lie down.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 25
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0552_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "An infant with a diagnosis of hydrocephalus is scheduled for surgery. Which is the priority nursing intervention in the preoperative period?",
+   "options": [
+    "Test the urine for protein.",
+    "Reposition the infant frequently.",
+    "Provide a stimulating environment.",
+    "Assess blood pressure every 15 minutes."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Hydrocephalus occurs as a result of an imbalance of cerebrospinal fluid absorption or production that is caused by malformations, tumors, hemorrhage, infections, or trauma. It results in head enlargement and increased intracranial pressure (ICP). In infants with hydrocephalus, the head grows at an abnormal rate, and if the infant is not repositioned frequently, pressure ulcers can occur on the back and side of the head. An egg crate mattress under the head is also a nursing intervention that can help prevent skin breakdown. Proteinuria is not specific to hydrocephalus. Stimulus needs to be kept at a minimum because of the increase in ICP. It is not necessary to check the blood pressure every 15 minutes.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0552_q11",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is creating a plan of care for a child who is at risk for seizures. Which interventions apply if the child has a seizure? Select all that apply.",
+   "options": [
+    "Time the seizure.",
+    "Restrain the child.",
+    "Stay with the child.",
+    "Place the child in a prone position.",
+    "Move furniture away from the child.",
+    "Insert a padded tongue blade in the child’s mouth."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "rationale": "A seizure is a disorder that occurs as a result of excessive and unorganized neuronal discharges in the brain that activate associated motor and sensory organs. During a seizure, the child is placed on the side. Positioning on the side prevents aspiration, because saliva drains out the corner of the child’s mouth. The child is not restrained because this could cause injury to the child. The nurse would loosen clothing around the child’s neck and ensure a patent airway. Nothing is placed into the child’s mouth during a seizure, because this action may cause injury to the child’s mouth, gums, or teeth. The nurse would stay with the child to reduce the risk of injury and allow for observation and timing of the seizure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0190_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a diagnosis of asthma is admitted to the hospital with respiratory distress. Which type of adventitious lung sounds would the nurse expect to hear when performing a respiratory assessment on this client?",
+   "options": [
+    "Stridor",
+    "Crackles",
+    "Wheezes",
+    "Diminished"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Asthma is a respiratory disorder characterized by recurring episodes of dyspnea, constriction of the bronchi, and wheezing. Wheezes are described as high-pitched musical sounds heard when air passes through an obstructed or narrowed lumen of a respiratory passageway. Stridor is a harsh sound noted with an upper airway obstruction and often signals a life-threatening emergency. Crackles are produced by air passing over retained airway secretions or fluid, or the sudden opening of collapsed airways. Diminished lung sounds are heard over lung tissue where poor oxygen exchange is occurring.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0422_q12",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse creates a plan of care for a birthing parent with human immunodeficiency virus (HIV) infection and the newborn. The nurse would include which intervention in the plan of care?",
+   "options": [
+    "Monitoring the newborn’s vital signs routinely",
+    "Maintaining standard precautions at all times while caring for the newborn",
+    "Initiating referral to evaluate for blindness, deafness, learning problems, or behavioral problems",
+    "Instructing the breast-feeding/chest-feeding parent regarding the treatment of the nipples with nystatin ointment"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "An infant born to a birthing parent infected with HIV must be cared for with strict attention to standard precautions. This prevents the transmission of HIV from the newborn, if infected, to others and prevents transmission of other infectious agents to the possibly immunocompromised newborn. Options 1 and 3 are not associated specifically with the care of a potentially HIV-infected newborn. Parents infected with HIV should not feed their newborn human milk.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p1000_q09",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is being discharged to home after application of a plaster leg cast. Which statement indicates that the client understands proper care of the cast?",
+   "options": [
+    "“I need to avoid getting the cast wet.”",
+    "“I need to cover the casted leg with warm blankets.”",
+    "“I need to use my fingertips to lift and move m y leg.”",
+    "“I need to use something like a padded coat hanger end to scratch under the cast if it itches.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A plaster cast must remain dry to keep its strength. The cast needs to be handled with the palms of the hands, not the fingertips, until fully dry; using the fingertips results in indentations in the cast and skin pressure under the cast. Air needs to circulate freely around the cast to help it dry; the cast also gives off heat as it dries. The client would never scratch under the cast because of the risk of altered skin integrity; the client may use a hair dryer on the cool setting to relieve an itch.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "saunders_p1001_q19",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a hip fracture asks the nurse what is involved with Buck’s (extension) traction, which is being applied before surgery. The nurse would provide which information to the client?",
+   "options": [
+    "Allows bony healing to begin before surgery and involves pins and screws",
+    "Provides rigid immobilization of the fracture site and involves pulleys and wheels",
+    "Lengthens the fractured leg to prevent severing of blood vessels and involves pins and screws",
+    "Provides comfort by reducing muscle spasms, provides fracture immobilization, and involves pulleys and wheels"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Buck’s (extension) traction is a type of skin traction often applied after hip fracture before the fracture is reduced in surgery. Traction reduces muscle spasms and helps immobilize the fracture. Traction does not allow for bony healing to begin or provide rigid immobilization. Traction does not lengthen the leg for the purpose of preventing blood vessel severance. This type of traction involves pulleys and wheels, not pins and screws.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "saunders_p0473_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The parents of a 6-year-old child who has type 1 diabetes mellitus call a clinic nurse and tell the nurse that the child has been sick. The parents report that the child’s urine is positive for ketones. The nurse would instruct the parents to take which action?",
+   "options": [
+    "Hold the next dose of insulin.",
+    "Come to the clinic immediately.",
+    "Encourage the child to drink liquids.",
+    "Administer an additional dose of regular insulin."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "When the child is sick, the parents need to test for urinary ketones with each voiding. If ketones are present, liquids are essential to aid in clearing the ketones. The child would be encouraged to drink liquids. Bringing the child to the clinic immediately is unnecessary. Insulin doses would not be adjusted or changed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0391_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is planning care for a postpartum client who had a vaginal delivery 2 hours ago. The client required an episiotomy and has several hemorrhoids. What is the priority nursing consideration for this client?",
+   "options": [
+    "Client pain level",
+    "Inadequate urinary output",
+    "Client perception of body changes",
+    "Potential for imbalanced body fluid volume"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing consideration for a client who delivered 2 hours ago and who has an episiotomy and hemorrhoids is client pain level. Most clients have some degree of discomfort during the immediate postpartum period. There are no data in the question that indicate inadequate urinary output, the presence of client perception of body changes, and potential for imbalanced body fluid volume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0979_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is caring for a client with cancer. Morphine has been prescribed for the client. Specific to this medication, which intervention would the nurse include in the plan of care while the client is taking this medication?",
+   "options": [
+    "Monitor radial pulse.",
+    "Monitor bowel activity.",
+    "Monitor apical heart rate.",
+    "Monitor peripheral pulses."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "While the client is taking morphine, the nurse would monitor vital signs and assess for hypotension and respiratory depression. The nurse would monitor respiratory status and initiate deep breathing and coughing exercises. In addition, the nurse monitors the effectiveness of the pain medication. The nurse also would increase fluid intake, palpate the bladder for urinary retention, auscultate bowel sounds, and monitor the pattern of daily bowel activity and stool consistency, because the medication causes constipation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.8"
+  },
+  {
+   "id": "saunders_p0531_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The clinic nurse reviews the record of a child just seen by the pediatrician and diagnosed with suspected aortic stenosis. The nurse expects to note documentation of which clinical manifestation specifically found in this disorder?",
+   "options": [
+    "Pallor",
+    "Hyperactivity",
+    "Activity intolerance",
+    "Gastrointestinal disturbances"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Aortic stenosis is a narrowing or stricture of the aortic valve, causing resistance to blood flow in the left ventricle, decreased cardiac output, left ventricular hypertrophy, and pulmonary vascular congestion. A child with aortic stenosis shows signs of activity intolerance, chest pain, and dizziness when standing for long periods. Pallor may be noted, but it is not specific to this type of disorder alone. Options 2 and 4 are not related to this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1088_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is assessing a client who was admitted 24 hours ago for a fractured humerus. Which findings would alert the nurse to the potential for alcohol withdrawal delirium?",
+   "options": [
+    "Hypotension, ataxia, hunger",
+    "Stupor, lethargy, muscular rigidity",
+    "Hypotension, coarse hand tremors, lethargy",
+    "Hypertension, changes in level of consciousness, hallucinations"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Symptoms associated with alcohol withdrawal delirium typically include hypertension, tachycardia, nausea and vomiting, tremors (especially in the hand), sweating, anxiety, agitation, tactile disturbances, hallucinations such as auditory or visual disturbances, headache, and disorientation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.3"
+  }
+ ]
+}

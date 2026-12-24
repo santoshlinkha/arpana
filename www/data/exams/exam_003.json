@@ -1,0 +1,423 @@
+{
+ "id": "exam_003",
+ "title": "Saunders Practice Set 3",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0793_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is preparing to administer a dose of naloxone intravenously to a client with an opioid overdose. Which supportive medical equipment would the nurse plan to have at the client’s bedside?",
+   "options": [
+    "Nasogastric tube",
+    "Paracentesis tray",
+    "Resuscitation equipment",
+    "Central line insertion tray"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse administering naloxone for suspected opioid overdose needs to have resuscitation equipment readily available to support naloxone therapy if it is needed. Other adjuncts that may be needed include oxygen, a mechanical ventilator, and vasopressors.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.8"
+  },
+  {
+   "id": "saunders_p0068_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is volunteering with an outreach program to provide basic health care for homeless people. Which finding, if noted, must be addressed first?",
+   "options": [
+    "Blood pressure 154/72 mm Hg",
+    "Visual acuity of 20/200 in both eyes",
+    "Random blood glucose level of 206 mg/dL (11.77 mmol/L)",
+    "Complaints of pain associated with numbness and tingling in both feet"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse needs to address the complaints of pain and numbness and tingling in both feet first with this population. If the client perceives value to the service provided and the complaint is addressed, the client will be more likely to return for follow-up care. While the blood pressure, blood glucose, and vision results need follow-up, the client’s stated concern must be addressed first.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 68,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0686_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client newly diagnosed with diabetes mellitus for signs of complications. Which sign or symptom, if frequently exhibited in the client, indicates that the client is at risk for chronic complications of diabetes if the blood glucose is not adequately managed?",
+   "options": [
+    "Polyuria",
+    "Diaphoresis",
+    "Pedal edema",
+    "Decreased respiratory rate"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Chronic hyperglycemia, resulting from poor glycemic control, contributes to the microvascular and macrovascular complications of diabetes mellitus. Classic symptoms of hyperglycemia include polydipsia, polyuria, and polyphagia. Diaphoresis may occur in hypoglycemia. Hypoglycemia is an acute complication of diabetes mellitus; however, it does not predispose a client to the chronic complications of diabetes mellitus. Therefore, option 2 can be eliminated because this finding is characteristic of hypoglycemia. Options 3 and 4 are not associated with diabetes mellitus.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1088_q09",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The spouse of a client admitted to the mental health unit for alcohol withdrawal says to the nurse, “I need to get out of this bad situation.” Which is the most helpful response by the nurse?",
+   "options": [
+    "“Why don’t you tell your spouse about this?”",
+    "“What do you find difficult about this situation?”",
+    "“This is not the best time to make that decision.”",
+    "“I agree with you. You should get out of this situation.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The most helpful response is one that encourages the client to solve problems. Giving advice implies that the nurse knows what is best and can foster dependency. The nurse would not agree with the client, and the nurse would not request that the client provide explanations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0125_q11",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is reading a physician’s progress notes in the client’s record and reads that the physician has documented “insensible fluid loss of approximately 800 mL daily.” The nurse plans to monitor the client, knowing that insensible fluid loss occurs through which type of excretion?",
+   "options": [
+    "Urinary output",
+    "Wound drainage",
+    "Integumentary output",
+    "The gastrointestinal tract"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Insensible losses may occur without the person’s awareness. Insensible losses occur daily through the skin and the lungs. Sensible losses are those of which the person is aware, such as through urination, wound drainage, and gastrointestinal tract losses.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0687_q12",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse is admitting a client who is diagnosed with syndrome of inappropriate antidiuretic hormone secretion (SIADH) and has serum sodium of 118 mEq/L (118 mmol/L). Which primary health care provider prescriptions would the nurse anticipate receiving? Select all that apply.",
+   "options": [
+    "Initiate an infusion of 3% NaCl.",
+    "Administer intravenous furosemide.",
+    "Restrict fluids to 800 mL over 24 hours.",
+    "Elevate the head of the bed to high-Fowler’s.",
+    "Administer a vasopressin antagonist as prescribed."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "rationale": "Clients with SIADH experience excess secretion of antidiuretic hormone (ADH), which leads to excess intravascular volume, a declining serum osmolarity, and dilutional hyponatremia. Management is directed at correcting the hyponatremia and preventing cerebral edema. Hypertonic saline is prescribed when the hyponatremia is severe, less than 120 mEq/L (120 mmol/L). An intravenous (IV) infusion of 3% saline is hypertonic. Hypertonic saline must be infused slowly as prescribed, and an infusion pump must be used. Fluid restriction is a useful strategy aimed at correcting dilutional hyponatremia. Vasopressin is an ADH; vasopressin antagonists are used to treat SIADH. Furosemide may be used to treat extravascular volume and dilutional hyponatremia in SIADH, but it is only safe to use if the serum sodium is at least 125 mEq/L (125 mmol/L). When furosemide is used, potassium supplementation should also occur and serum potassium levels should be monitored. To promote venous return, the head of the bed should not be raised more than 10 degrees for the client with SIADH. Maximizing venous return helps avoid stimulating stretch receptors in the heart that signal to the pituitary that more ADH is needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0891_q14",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A client with chronic kidney disease returns to the nursing unit following a hemodialysis treatment. On assessment, the nurse notes that the client’s temperature is 101.2° F (38.5° C ). Which nursing action is most appropriate?",
+   "options": [
+    "Encourage fluid intake.",
+    "Continue to monitor vital signs.",
+    "Notify the primary health care provider.",
+    "Monitor the site of the shunt for infection."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A temperature of 101.2° F (38.5° C) is significantly elevated and may indicate infection. The nurse would notify the primary health care provider (PHCP). Dialysis clients cannot have fluid intake encouraged. Vital signs and the shunt site should be monitored, but the PHCP needs to be notified first.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p1050_q06",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "On review of the client’s record, the nurse notes that the admission was voluntary. Based on this information, the nurse plans care, anticipating which client behavior?",
+   "options": [
+    "Fearfulness regarding treatment measures",
+    "Anger and aggressiveness directed toward others",
+    "An understanding of the pathology and symptoms of the diagnosis",
+    "A willingness to participate in the planning of the care and treatment plan"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In general, clients seek voluntary admission. If a client seeks voluntary admission, the most likely expectation is that the client will participate in the treatment program since the client is actively seeking help. The remaining options are not characteristics of this type of admission. Fearfulness, anger, and aggressiveness are more characteristic of an involuntary admission. Voluntary admission does not guarantee that clients understand their mental health problems; it only indicates the client’s desire for help.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1050,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "saunders_p0517_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The parent of an 8-year-old child being treated for right lower lobe pneumonia at home calls the clinic nurse. The parent tells the nurse that the child complains of discomfort on the right side and that ibuprofen is ineffective. Which instruction would the nurse provide to the parent?",
+   "options": [
+    "Increase the dose of ibuprofen.",
+    "Increase the frequency of ibuprofen.",
+    "Encourage the child to lie on the left side.",
+    "Encourage the child to lie on the right side."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pneumonia is an inflammation of the pulmonary parenchyma or alveoli, or both, caused by a virus, mycoplasmal agents, bacteria, or aspiration of foreign substances . Splinting of the affected side by lying on that side may decrease discomfort. It would be inappropriate to advise the parent to increase the dose or frequency of the ibuprofen. Lying on the left side would not be helpful in alleviating discomfort.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0856_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client with hypertension who is taking propranolol. Which assessment finding indicates a potential adverse complication associated with this medication?",
+   "options": [
+    "Report of infrequent insomnia",
+    "Development of expiratory wheezes",
+    "A baseline blood pressure of 150/80 mm Hg followed by a blood pressure of 138/72 mm Hg after two doses of the medication",
+    "A baseline resting heart rate of 88 beats per minute followed by a resting heart rate of 72 beats per minute after two doses of the medication"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Audible expiratory wheezes may indicate a serious adverse reaction, bronchospasm. Beta blockers may induce this reaction, particularly in clients with chronic obstructive pulmonary disease or asthma. Normal decreases in blood pressure and heart rate are expected. Insomnia is a frequent mild side effect and need to be monitored.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 856,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0660_q11",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring the intravenous (IV) infusion of an antineoplastic medication. During the infusion, the client complains of pain at the insertion site. On inspection of the site, the nurse notes redness and swelling and that the infusion of the medication has slowed in rate. The nurse suspects extravasation and would take which actions? Select all that apply.",
+   "options": [
+    "Stop the infusion.",
+    "Prepare to apply ice or heat to the site.",
+    "Restart the IV at a distal part of the same vein.",
+    "Notify the primary health care provider (PHCP).",
+    "Prepare to administer a prescribed antidote into the site.",
+    "Increase the flow rate of the solution to flush the skin and subcutaneous tissue."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "rationale": "Redness and swelling and a slowed infusion indicate signs of extravasation. If the nurse suspects extravasation during the IV administration of an antineoplastic medication, the infusion is stopped and the PHCP is notified. Ice or heat may be prescribed for application to the site, and an antidote may be prescribed to be administered into the site. Increasing the flow rate can increase damage to the tissues. Restarting an IV in the same vein can increase damage to the site and vein.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0308_q02",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for an older client in a long-term care facility. Which action does the nurse plan that will contribute to encouraging autonomy in the client?",
+   "options": [
+    "Planning meals",
+    "Decorating the room",
+    "Scheduling haircut appointments",
+    "Allowing the client to choose social activities"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Autonomy is the personal freedom to direct one’s own life as long as it does not impinge on the rights of others. An autonomous person is capable of rational thought. This individual can identify problems, search for alternatives, and select solutions that allow continued personal freedom as long as others and their rights and property are not harmed. Loss of autonomy, and therefore independence, is a real fear of older clients. The correct option is the only one that allows the client to be a decision maker.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 308,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "saunders_p1027_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client calls the nurse in the emergency department and reports being just stung by a bumblebee while gardening. The client is afraid of a severe reaction because the client’s neighbor experienced such a reaction just 1 week ago. Which action would the nurse take?",
+   "options": [
+    "Advise the client to soak the site in hydrogen peroxide.",
+    "Ask the client if they ever sustained a bee sting in the past.",
+    "Tell the client to call an ambulance for transport to the emergency department.",
+    "Tell the client not to worry about the sting unless difficulty with breathing occurs."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In some types of allergies, a reaction occurs only on second and subsequent contacts with the allergen. The appropriate action, therefore, would be to ask the client if they ever experienced a bee sting in the past. Option 1 is inappropriate advice. Option 3 is unnecessary. The client would not be told “not to worry.”",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1027,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0422_q11",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is preparing to care for a newborn receiving phototherapy. Which interventions would be included in the plan of care? Select all that apply.",
+   "options": [
+    "Avoid stimulation.",
+    "Decrease fluid intake.",
+    "Expose all of the newborn’s skin.",
+    "Monitor skin temperature closely.",
+    "Reposition the newborn every 2 hours.",
+    "Cover the newborn’s eyes with eye shields or patches."
+   ],
+   "correct_indices": [
+    3,
+    4,
+    5
+   ],
+   "rationale": "Phototherapy (bili-light or bili-blanket) is the use of intense fluorescent light to reduce serum bilirubin levels in the newborn. Adverse effects from treatment, such as eye damage, dehydration, or sensory deprivation, can occur. Interventions include exposing as much of the newborn’s skin as possible; however, the genital area is covered. The newborn’s eyes are also covered with eye shields or patches, ensuring that the eyelids are closed when shields or patches are applied. The shields or patches are removed at least once per shift to inspect the eyes for infection or irritation and to allow eye contact. The nurse measures the lamp energy output to ensure efficacy of the treatment (done with a special device known as a photometer), monitors skin temperature closely, and increases fluids to compensate for water loss. The newborn may have loose green stools and green-colored urine. The newborn’s skin color is monitored with the fluorescent light turned off every 4 to 8 hours and is monitored for bronze baby syndrome, a grayish brown discoloration of the skin. The newborn is repositioned every 2 hours, and stimulation is provided. After treatment, the newborn is monitored for signs of hyperbilirubinemia because rebound elevations can occur after therapy is discontinued.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0890_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client has a tentative diagnosis of urethritis. The nurse would assess the client for which manifestation of the disorder?",
+   "options": [
+    "Hematuria and pyuria",
+    "Dysuria and proteinuria",
+    "Hematuria and urgency",
+    "Dysuria and penile discharge"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Urethritis often results from chlamydial infection and is characterized by dysuria, which is accompanied by a clear to mucopurulent discharge. Because this disorder often coexists with gonorrhea, diagnostic tests are done for both and include culture and rapid assays. Hematuria is not associated with urethritis. Proteinuria is associated with kidney dysfunction.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

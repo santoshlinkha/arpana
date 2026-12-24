@@ -1,0 +1,413 @@
+{
+ "id": "exam_016",
+ "title": "Saunders Practice Set 16",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1000_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client has sustained a closed fracture and has just had a cast applied to the affected arm. The client is complaining of intense pain. The nurse elevates the limb, applies an ice bag, and administers an analgesic, with little relief. Which problem may be causing this pain?",
+   "options": [
+    "Infection under the cast",
+    "The anxiety of the client",
+    "Impaired tissue perfusion",
+    "The recent occurrence of the fracture"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Most pain associated with fractures can be minimized with rest, elevation, application of cold, and administration of analgesics. Pain that is not relieved by these measures needs to be reported to the primary health care provider because pain unrelieved by medications and other measures may indicate neurovascular compromise. Because this is a new closed fracture and cast, infection would not have had time to set in. Intense pain after casting is normally not associated with anxiety or the recent occurrence of the injury. Treatment following the fracture should assist in relieving the pain associated with the injury.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0517_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The parent of an 8-year-old child being treated for right lower lobe pneumonia at home calls the clinic nurse. The parent tells the nurse that the child complains of discomfort on the right side and that ibuprofen is ineffective. Which instruction would the nurse provide to the parent?",
+   "options": [
+    "Increase the dose of ibuprofen.",
+    "Increase the frequency of ibuprofen.",
+    "Encourage the child to lie on the left side.",
+    "Encourage the child to lie on the right side."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Pneumonia is an inflammation of the pulmonary parenchyma or alveoli, or both, caused by a virus, mycoplasmal agents, bacteria, or aspiration of foreign substances . Splinting of the affected side by lying on that side may decrease discomfort. It would be inappropriate to advise the parent to increase the dose or frequency of the ibuprofen. Lying on the left side would not be helpful in alleviating discomfort.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0137_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse reviews the arterial blood gas results of a client and notes the following: pH 7.45, Paco2 of 30 mm Hg, and HCO3 of 20 mEq/L (20 mmol/L). The nurse analyzes these results as indicating which condition?",
+   "options": [
+    "Metabolic acidosis, compensated",
+    "Respiratory alkalosis, compensated",
+    "Metabolic alkalosis, uncompensated",
+    "Respiratory acidosis, uncompensated"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The normal pH is 7.35 to 7.45. In a respiratory condition, an opposite effect will be seen between the pH and the Paco2. In this situation, the pH is at the high end of the normal value and the Pco2 is low. In an alkalotic condition, the pH is elevated. Therefore, the values identified in the question indicate a respiratory alkalosis that is compensated by the kidneys through the renal excretion of bicarbonate. Because the pH has returned to a normal value, compensation has occurred.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0660_q15",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is monitoring the laboratory results of a client receiving an antineoplastic medication by the intravenous route. The nurse plans to initiate bleeding precautions if which laboratory result is noted?",
+   "options": [
+    "A clotting time of 10 minutes",
+    "An ammonia level of 10 mcg/dL (6 mcmol/L)",
+    "A platelet count of 50,000 mm3 (50 × 109/L)",
+    "A white blood cell count of 5000 mm3 (5.0 × 109/L)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Bleeding precautions need to be initiated when the platelet count decreases. The normal platelet count is 150,000 to 450,000 mm3 (150 to 400 × 109/L). When the platelet count decreases, the client is at risk for bleeding. The normal white blood cell count is 5000 to 10,000 mm3 (5.0 to 10.0 × 109/L). When the white blood cell count drops, neutropenic precautions need to be implemented. The normal clotting time is 8 to 15 minutes. The normal ammonia value is 10 to 80 mcg/dL (6 to 47 mcmol/L).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0103_q01",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse is assigned to care for four clients. In planning client rounds, which client would the nurse assess first?",
+   "options": [
+    "A postoperative client preparing for discharge with a new medication",
+    "A client requiring daily dressing changes of a recent surgical incision",
+    "A client scheduled for a chest x-ray after insertion of a nasogastric tube",
+    "A client with asthma who requested a breathing treatment during the previous shift"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Airway is always the highest priority, and the nurse would attend to the client with asthma who requested a breathing treatment during the previous shift. This could indicate that the client was experiencing difficulty breathing. The clients described in options 1, 2, and 3 have needs that would be identified as intermediate priorities.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "saunders_p0793_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A cromolyn sodium inhaler is prescribed for a client with allergic asthma. The nurse provides instructions regarding the adverse effects of this medication and would tell the client that which undesirable effect is associated with this medication?",
+   "options": [
+    "Insomnia",
+    "Constipation",
+    "Hypotension",
+    "Bronchospasm"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cromolyn sodium is an inhaled nonsteroidal antiallergy agent and a mast cell stabilizer. Undesirable effects associated with inhalation therapy of cromolyn sodium are bronchospasm, cough, nasal congestion, throat irritation, and wheezing. Clients receiving this medication orally may experience pruritus, nausea, diarrhea, and myalgia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0856_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with valvular heart disease who has a clot in the right atrium is receiving a heparin sodium infusion at 1000 units/hr and warfarin sodium 7.5 mg at 1600 daily. The morning laboratory results are as follows: activated partial thromboplastin time (aPTT), 32 seconds; international normalized ratio (INR), 1.3. Which action would the nurse take based on the client’s laboratory results?",
+   "options": [
+    "Collaborate with the PHCP to discontinue the heparin infusion and administer the warfarin sodium as prescribed.",
+    "Collaborate with the PHCP to obtain a prescription to increase the heparin infusion and continue the warfarin sodium as prescribed.",
+    "Collaborate with the PHCP to withhold the warfarin sodium since the client is receiving a heparin infusion and the aPTT is within the therapeutic range.",
+    "Collaborate with the PHCP to continue the heparin infusion at the same rate and to discuss use of dabigatran etexilate in place of warfarin sodium."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "When a client is receiving warfarin for clot prevention due to atrial fibrillation, an INR of 2 to 3 is appropriate for most clients. Until the INR has achieved a therapeutic range, the client should be maintained on a continuous heparin infusion with the aPTT ranging between 60 and 80 seconds. Therefore, the nurse would collaborate with the HCP to obtain a prescription to increase the heparin infusion and to administer the warfarin as prescribed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 856,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0383_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment on a client who has just been told that a pregnancy test is positive. Which assessment finding indicates that the client is at risk for preterm labor?",
+   "options": [
+    "The client is a 35-year-old primigravida.",
+    "The client has a history of cardiac disease.",
+    "The client’s hemoglobin level is 13.5 g/dL (135 mmol/L).",
+    "The client is a 20-year-old primigravida of average weight and height."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Preterm labor occurs after the 20th week but before the 37th week of gestation. Several factors are associated with preterm labor, including a history of medical conditions, present and past obstetrical problems, social and environmental factors, and substance abuse. Other risk factors include a multifetal pregnancy, which contributes to overdistention of the uterus; anemia, which decreases oxygen supply to the uterus; and age younger than 18 years or first pregnancy at age older than 40 years.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1051_q11",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse employed in a mental health clinic is greeted by a neighbor in a local grocery store. The neighbor says to the nurse, “How is Carol doing? Carol is my best friend and is seen at your clinic every week.” Which is the most appropriate nursing response?",
+   "options": [
+    "“I cannot discuss any client situation with you.”",
+    "“If you want to know about Carol, you need to ask Carol yourself.”",
+    "“Only because you’re worried about a friend, I’ll tell you that Carol is improving.”",
+    "“Being a friend, you know that Carol is having a difficult time and deserves privacy.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The nurse is required to maintain confidentiality regarding the client and the client’s care. Confidentiality is basic to the therapeutic relationship and is a client’s right. The most appropriate response to the neighbor is the statement of that responsibility in a direct, but polite manner. A blunt statement that does not acknowledge why the nurse cannot reveal client information may be taken as disrespectful and uncaring. The remaining options identify statements that do not maintain client confidentiality.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.8"
+  },
+  {
+   "id": "saunders_p0124_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse reviews a client’s electrolyte laboratory report and notes that the potassium level is 2.5 mEq/L (2.5 mmol/L). Which patterns would the nurse watch for on the electrocardiogram (ECG) as a result of the laboratory value? Select all that apply.",
+   "options": [
+    "U waves",
+    "Absent P waves",
+    "Inverted T waves",
+    "Depressed ST segment",
+    "Widened QRS complex"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "The normal serum potassium level is 3.5 to 5.0 mEq/L (3.5 to 5.0 mmol/L). A serum potassium level lower than 3.5 mEq/L (3.5 mmol/L) indicates hypokalemia. Potassium deficit is an electrolyte imbalance that can be potentially life-threatening. Electrocardiographic changes include shallow, flat, or inverted T waves; ST segment depression; and prominent U waves. Absent P waves are not a characteristic of hypokalemia but may be noted in a client with atrial fibrillation, junctional rhythms, or ventricular rhythms. A widened QRS complex may be noted in hyperkalemia and in hypermagnesemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0399_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client in the immediate postpartum period for signs of hemorrhage. Which sign, if noted, would be an early sign of excessive blood loss?",
+   "options": [
+    "A temperature of 100.4° F (38° C)",
+    "An increase in the pulse rate from 88 to 102 beats per minute",
+    "A blood pressure change from 130/88 to 124/80 mm Hg",
+    "An increase in the respiratory rate from 18 to 22 breaths per minute"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "During the fourth stage of labor, the birth parent blood pressure, pulse, and respiration should be checked every 15 minutes during the first hour. An increasing pulse is an early sign of excessive blood loss because the heart pumps faster to compensate for reduced blood volume. A slight increase in temperature is normal. The blood pressure decreases as the blood volume diminishes, but a decreased blood pressure would not be the earliest sign of hemorrhage. The respiratory rate is slightly increased from normal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 399,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1118_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client’s medication sheet contains a prescription for sertraline. To ensure safe administration of the medication, how would the nurse administer the dose?",
+   "options": [
+    "On an empty stomach",
+    "At the same time each evening",
+    "Evenly spaced around the clock",
+    "As needed when the client complains of depression"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Sertraline is classified as an antidepressant. Sertraline generally is administered once every 24 hours. It may be administered in the morning or evening, but evening administration may be preferable because drowsiness is a side effect. The medication may be administered without food or with food if gastrointestinal distress occurs. Sertraline is not prescribed for use as needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1118,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0517_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A new parent expresses concern to the nurse regarding sudden infant death syndrome (SIDS). The parent asks the nurse how to position the new infant for sleep. In which position would the nurse tell the parent to place the infant?",
+   "options": [
+    "Side or prone",
+    "Back or prone",
+    "Stomach with the face turned",
+    "Back rather than on the stomach"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "SIDS is the unexpected death of an apparently healthy infant younger than 1 year for whom an investigation of the death and a thorough autopsy fail to show an adequate cause of death. Several theories are proposed regarding the cause, but the exact cause is unknown. Nurses need to encourage parents to place the infant on the back (supine) for sleep. Infants in the prone position (on the stomach) may be unable to move their heads to the side, increasing the risk of suffocation. The infant may have the ability to turn to a prone position from the side-lying position.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1088_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is caring for a client who was admitted to the mental health unit recently for anorexia nervosa. The nurse enters the client’s room and notes that the client is engaged in rigorous push-ups. Which nursing action is most appropriate?",
+   "options": [
+    "Allow the client to complete the exercise program.",
+    "Interrupt the client and weigh the client immediately.",
+    "Tell the client that exercising rigorously is not allowed.",
+    "Interrupt the client and offer to take the client for a walk."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients with anorexia nervosa frequently are preoccupied with rigorous exercise and push themselves beyond normal limits to work off caloric intake. The nurse must provide for appropriate exercise and place limits on rigorous activities. The correct option stops the harmful behavior yet provides the client with an activity to decrease anxiety that is not harmful. Weighing the client immediately reinforces the client’s preoccupation with weight. Allowing the client to complete the exercise program can be harmful to the client. Telling the client that completing the exercise is not allowed will increase the client’s anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0856_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client is being treated with procainamide for a cardiac dysrhythmia. Following intravenous administration of the medication, the client complains of dizziness. Which intervention would the nurse implement first?",
+   "options": [
+    "Obtain a 12-lead electrocardiogram.",
+    "Check the client’s fingerstick blood glucose level.",
+    "Auscultate the client’s apical pulse and blood pressure.",
+    "Measure the QRS interval duration on the rhythm strip."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Signs of toxicity from procainamide include confusion, dizziness, drowsiness, decreased urination, nausea, vomiting, and tachydysrhythmias. If the client complains of dizziness, the nurse would assess the vital signs first. Although measuring the QRS duration on the rhythm strip and obtaining a 12-lead electrocardiogram may be interventions, these would be done after the vital signs are taken. Dizziness directly following the procainamide indicates that the medication was the likely cause and needs to be addressed before assessing for other possible causes such as hypoglycemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 856,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.1"
+  }
+ ]
+}

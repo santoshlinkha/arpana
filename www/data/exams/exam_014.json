@@ -1,0 +1,413 @@
+{
+ "id": "exam_014",
+ "title": "Saunders Practice Set 14",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0835_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing an electrocardiogram rhythm strip. The P waves and QRS complexes are regular. The PR interval is 0.16 seconds, and QRS complexes measure 0.06 seconds. The overall heart rate is 64 beats per minute. Which action would the nurse take?",
+   "options": [
+    "Check vital signs.",
+    "Check laboratory test results.",
+    "Monitor for any rhythm change.",
+    "Notify the primary health care provider."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Normal sinus rhythm is defined as a regular rhythm, with an overall rate of 60 to 100 beats per minute. The PR and QRS measurements are normal, measuring between 0.12 and 0.20 seconds and 0.04 and 0.10 seconds, respectively. There are no irregularities in this rhythm currently, so there is no immediate need to check vital signs or laboratory results, or to notify the primary health care provider. Therefore, the nurse would continue to monitor the client for any rhythm change.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0103_q03",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A nursing graduate is attending an agency orientation regarding the nursing model of practice implemented in the health care facility. The nurse is told that the nursing model is a team nursing approach. The nurse determines that which scenario is characteristic of the team-based model of nursing practice?",
+   "options": [
+    "Each staff member is assigned a specific task for a group of clients.",
+    "A staff member is assigned to determine the client’s needs at home and begin discharge planning.",
+    "A single registered nurse (RN) is responsible for providing care to a group of six clients with the aid of an assistive personnel (AP).",
+    "An RN leads two licensed practical nurses (LPNs) and three APs in providing care to a group of 12 clients."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In team nursing, nursing personnel are led by a registered nurse leader in providing care to a group of clients. Option 1 identifies functional nursing. Option 2 identifies a component of case management. Option 3 identifies primary nursing (relationship-based practice).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.7"
+  },
+  {
+   "id": "saunders_p0357_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment on a pregnant client in the last trimester with a diagnosis of preeclampsia. The nurse reviews the assessment findings and determines that which finding is most closely associated with a complication of this diagnosis?",
+   "options": [
+    "Enlargement of the breasts",
+    "Complaints of feeling hot when the room is cool",
+    "Periods of fetal movement followed by quiet periods",
+    "Evidence of bleeding, such as in the gums, petechiae, and purpura"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Severe preeclampsia can trigger disseminated intravascular coagulation (DIC) because of the widespread damage to vascular integrity. Bleeding is an early sign of DIC and needs to be reported to the primary health care provider if noted on assessment. Options 1, 2, and 3 are normal occurrences in the last trimester of pregnancy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 357,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0965_q13",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with Guillain-Barré syndrome has ascending paralysis and is intubated and receiving mechanical ventilation. Which strategy would the nurse incorporate in the plan of care to help the client cope with this illness?",
+   "options": [
+    "Giving client full control over care decisions and restricting visitors",
+    "Providing positive feedback and encouraging active range of motion",
+    "Providing information, giving positive feedback, and encouraging relaxation",
+    "Providing intravenously administered sedatives, reducing distractions, and limiting visitors"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client with Guillain-Barré syndrome experiences fear and anxiety from the ascending paralysis and sudden onset of the disorder. The nurse can alleviate these fears by providing accurate information about the client’s condition, giving expert care and positive feedback to the client, and encouraging relaxation and distraction. The family can become involved with selected care activities and provide diversion for the client as well.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.4"
+  },
+  {
+   "id": "saunders_p0231_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting preoperative teaching with a client about the use of an incentive spirometer. The nurse needs to include which piece of information in discussions with the client?",
+   "options": [
+    "Inhale as rapidly as possible.",
+    "Keep a loose seal between the lips and the mouthpiece.",
+    "After maximum inspiration, hold the breath for 15 seconds and exhale.",
+    "The best results are achieved when sitting up or with the head of the bed elevated 45 to 90 degrees."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "For optimal lung expansion with the incentive spirometer, the client would assume the semi-Fowler’s or high-Fowler’s position. The mouthpiece needs to be covered completely and tightly while the client inhales slowly, with a constant flow through the unit. The breath would be held for 5 seconds before exhaling slowly.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0357_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse implements a teaching plan for a pregnant client who is newly diagnosed with gestational diabetes mellitus. Which statement made by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to stay on the diabetic diet.”",
+    "“I need to perform glucose monitoring at home.”",
+    "“I need to avoid exercise because of the negative effects on insulin production.”",
+    "“I need to be aware of any infections and report signs of infection immediately to my obstetrician.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Exercise is safe for a client with gestational diabetes mellitus and is helpful in lowering the blood glucose level. Dietary modifications are the mainstay of treatment, and the client is placed on a standard diabetic diet. Many clients are taught to perform blood glucose monitoring. If the client is not performing the blood glucose monitoring at home, it is performed at the clinic or obstetrician’s office. Signs of infection need to be reported to the obstetrician.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 357,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0359_q18",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment on a client diagnosed with placenta previa. Which assessment findings would the nurse expect to note? Select all that apply.",
+   "options": [
+    "Uterine rigidity",
+    "Uterine tenderness",
+    "Severe abdominal pain",
+    "Bright red vaginal bleeding",
+    "Soft, relaxed, nontender uterus",
+    "Fundal height may be greater than expected for gestational age"
+   ],
+   "correct_indices": [
+    3,
+    4,
+    5
+   ],
+   "rationale": "Placenta previa is an improperly implanted placenta in the lower uterine segment near or over the internal cervical os. Painless, bright red vaginal bleeding in the second or third trimester of pregnancy is a sign of placenta previa. The client has a soft, relaxed, nontender uterus, and fundal height may be more than expected for gestational age. In abruptio placentae, severe abdominal pain is present. Uterine tenderness accompanies placental abruption. In addition, in abruptio placentae, the abdomen feels hard and boardlike on palpation, as the blood penetrates the myometrium and causes uterine irritability.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 359,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0444_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The school nurse has provided an instructional session about impetigo to parents of the children attending the school. Which statement, if made by a parent, indicates a need for further instruction?",
+   "options": [
+    "“It is extremely contagious.”",
+    "“It is most common in humid weather.”",
+    "“Lesions most often are located on the arms and chest.”",
+    "“It might show up in an area of broken skin, such as an insect bite.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Impetigo is a contagious bacterial infection of the skin caused by group A streptococcus (GAS; Streptococcus pyogenes) and Staphylococcus aureus. Impetigo is most common during hot, humid summer months. Impetigo may begin in an area of broken skin, such as an insect bite or atopic dermatitis. Impetigo is extremely contagious. Lesions usually are located around the mouth and nose but may be present on the hands and extremities.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 444,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0584_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing medication instructions to a parent. Which statement by the parent indicates a need for further instruction?",
+   "options": [
+    "“I need to cuddle my child after giving the medication.”",
+    "“I can give my child a frozen juice bar after my child swallows the medication.”",
+    "“I need to mix the medication in the baby food and give it when I feed my child.”",
+    "“If my child does not like the taste of the medicine, I need to encourage my child to pinch the nose and drink the medication through a straw.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse would teach the parent to avoid putting medications in foods because it may give an unpleasant taste to the food, and the child may refuse to accept the same food in the future. In addition, the child may not consume the entire serving and would not receive the required medication dosage. The parent needs to provide comfort measures— such as touching, holding, cuddling, or providing a favorite toy—immediately after medication administration. The parent could offer juice, a soft drink, or a frozen juice bar to the child after the child swallows the medication. If the taste of the medication is unpleasant, the child would pinch the nose and drink the medication through a straw.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 584,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0836_q13",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assisting to defibrillate a client in ventricular fibrillation. Which intervention is a priority after placing the pads on the client’s chest and before discharging the device?",
+   "options": [
+    "Ensure that the client has been intubated.",
+    "Set the defibrillator to “synchronize” mode.",
+    "Administer an amiodarone bolus.",
+    "Confirm the cardiac rhythm."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Until the defibrillator is attached and charged, the client is resuscitated by using cardiopulmonary resuscitation. Once the defibrillator has been attached, the electrocardiogram is checked to verify that the rhythm is ventricular fibrillation or pulseless ventricular tachycardia. Leads also are checked for any loose connections. The client does not have to be intubated to be defibrillated. The machine is not set to the synchronous mode because there is no underlying rhythm with which to synchronize. Defibrillation should not be delayed for administration of any drugs, including amiodarone.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0891_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is assessing a client with epididymitis . The nurse anticipates which findings on physical examination?",
+   "options": [
+    "Fever, diarrhea, groin pain, and ecchymosis",
+    "Nausea, painful scrotal edema, and ecchymosis",
+    "Fever, nausea, vomiting, and painful scrotal edema",
+    "Diarrhea, groin pain, testicular torsion, and scrotal edema"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Typical signs and symptoms of epididymitis include scrotal pain and edema, which often are accompanied by fever, nausea and vomiting, and chills. Epididymitis most often is caused by infection, although sometimes it can be caused by trauma. The remaining options do not present all of the accurate manifestations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0794_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client has been started on long-term therapy with rifampin. The nurse would provide which information to the client about the medication?",
+   "options": [
+    "Would always be taken with food or antacids",
+    "Would be double-dosed if one dose is forgotten",
+    "Causes orange discoloration of sweat, tears, urine, and feces",
+    "May be discontinued independently if symptoms are gone in 3 months"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Rifampin causes orange-red discoloration of body secretions and will stain soft contact lenses permanently. Rifampin needs to be taken exactly as directed. Doses would not be doubled or skipped. The client would not stop therapy until directed to do so by a primary health care provider. It is best to administer the medication on an empty stomach unless it causes gastrointestinal upset; then it may be taken with food. Antacids, if prescribed, need to be taken at least 1 hour before the medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0391_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is planning care for a postpartum client who had a vaginal delivery 2 hours ago. The client required an episiotomy and has several hemorrhoids. What is the priority nursing consideration for this client?",
+   "options": [
+    "Client pain level",
+    "Inadequate urinary output",
+    "Client perception of body changes",
+    "Potential for imbalanced body fluid volume"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing consideration for a client who delivered 2 hours ago and who has an episiotomy and hemorrhoids is client pain level. Most clients have some degree of discomfort during the immediate postpartum period. There are no data in the question that indicate inadequate urinary output, the presence of client perception of body changes, and potential for imbalanced body fluid volume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0275_q02",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is preparing to provide instructions to new parents regarding the psychosocial development of the newborn infant. Using Erikson’s psychosocial development theory, the nurse would instruct the parents to take which measure?",
+   "options": [
+    "Allow the newborn infant to signal a need.",
+    "Anticipate all needs of the newborn infant.",
+    "Attend to the newborn infant immediately when crying.",
+    "Avoid the newborn infant during the first 10 minutes of crying."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "According to Erikson, the caregiver should not try to anticipate the newborn infant’s needs at all times but needs to allow the newborn infant to signal needs. If a newborn infant is not allowed to signal a need, the newborn will not learn how to control the environment. Erikson believed that a delayed or prolonged response to a newborn infant’s signal would inhibit the development of trust and lead to mistrust of others.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0083_q01",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse hears a client calling out for help, hurries down the hallway to the client’s room, and finds the client lying on the floor. The nurse performs an assessment, assists the client back to bed, notifies the primary health care provider, and completes an occurrence report. Which statement would the nurse document on the occurrence report?",
+   "options": [
+    "The client fell out of bed.",
+    "The client climbed over the side rails.",
+    "The client was found lying on the floor.",
+    "The client became restless and tried to get out of bed."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The occurrence report needs to contain a factual description of the occurrence, any injuries experienced by those involved, and the outcome of the situation. The correct option is the only one that describes the facts as observed by the nurse. Options 1, 2, and 4 are interpretations of the situation and are not factual information as observed by the nurse.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 83,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.6"
+  }
+ ]
+}

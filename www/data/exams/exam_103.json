@@ -1,0 +1,502 @@
+{
+ "id": "exam_103",
+ "title": "Web Practice Set 3",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_nsnm_042",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient in active labor who suddenly develops a severe, persistent (non-relenting) abdominal pain with a firm, board-like abdomen, vaginal bleeding, and sudden fetal bradycardia to 80 bpm on the monitor. Which condition should the nurse suspect?",
+   "options": [
+    "Placenta previa — position the patient in Trendelenburg and initiate IV access",
+    "Normal active labor — increase IV fluid rate and reassess in 30 minutes",
+    "Braxton Hicks contractions — encourage the patient to change positions and breathe through contractions",
+    "Abruptio placentae — call for help, notify the provider, and prepare for emergency delivery"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. The presentation is classic for abruptio placentae (placental abruption): sudden severe non-relenting abdominal pain, board-like rigid abdomen, dark vaginal bleeding, and fetal bradycardia indicating fetal compromise. This is a life-threatening obstetric emergency requiring immediate provider notification, emergency cesarean delivery preparation, IV access, blood products, and continuous fetal monitoring. Option A is incorrect because placenta previa typically presents with painless, bright red vaginal bleeding (no abdominal rigidity); Trendelenburg position is not indicated. Option B is incorrect because this symptom cluster is clearly abnormal and urgent — normal active labor does not cause board-like abdominal rigidity or fetal bradycardia of this degree. Option C is incorrect because Braxton Hicks contractions are mild, irregular, non-painful tightenings — they do not cause severe pain, abdominal rigidity, or fetal heart rate changes.",
+   "topic": "Web clinical practice: OB",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "42",
+    "original_correct_text": "Abruptio placentae — call for help, notify the provider, and prepare for emergency delivery",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_nsnm_043",
+   "type": "single_choice",
+   "stem": "A nurse is providing education to a patient at 10 weeks gestation about prenatal nutrition. Which statement by the patient indicates correct understanding of folic acid supplementation?",
+   "options": [
+    "'I should start taking folic acid now that I know I am pregnant to protect my baby's spine.'",
+    "'Folic acid helps prevent neural tube defects, so ideally I should have started it before conception and continue through the first trimester.'",
+    "'Folic acid is only important in the third trimester when the baby's brain is developing rapidly.'",
+    "'I only need folic acid if I have a family history of spina bifida.'"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B is correct. Folic acid (400 to 800 mcg daily, per the USPSTF) should ideally be started at least 1 month before conception and continued through the first trimester (first 12 weeks). The neural tube closes within about 28 days after conception – often before a woman knows she is pregnant – making pre-conception supplementation critical for preventing neural tube defects (spina bifida, anencephaly). Option A is incorrect because while starting at 10 weeks is better than not starting, the neural tube has already closed; the patient should understand ideally supplementation begins before conception. Option C is incorrect because folic acid's critical window is the first trimester (neural tube closure), not the third trimester. Option D is incorrect because folic acid supplementation is recommended for all women of childbearing age, not only those with a family history of neural tube defects.",
+   "topic": "Web clinical practice: OB",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "43",
+    "original_correct_text": "'Folic acid helps prevent neural tube defects, so ideally I should have started it before conception and continue through the first trimester.'",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_nsnm_044",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient 45 minutes after delivery of a healthy term neonate. The nurse assesses the fundus and finds it is displaced to the right of the umbilicus and firm. Which action should the nurse take first?",
+   "options": [
+    "Massage the fundus vigorously until it returns to midline",
+    "Administer oxytocin (Pitocin) IM to strengthen uterine contractions",
+    "Have the patient void or insert a urinary catheter if she cannot urinate",
+    "Document the finding as normal and reassess in 1 hour"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. A fundus displaced to the right of midline immediately post-partum is the classic sign of a full bladder. The bladder fills rapidly after delivery and, when distended, displaces the uterus laterally – which can prevent the uterus from contracting properly and increases the risk of postpartum hemorrhage. The first action is to have the patient urinate; if she cannot, a catheter may be needed. Once the bladder is emptied, the fundus should return to midline. Option B is incorrect because administering oxytocin is premature – the uterus is firm (adequate tone), so the issue is bladder displacement, not uterine atony. Option A is incorrect because vigorous fundal massage is used for a boggy (soft) uterus due to atony – this fundus is firm, and massaging a firm uterus causes needless pain without correcting the displacement. Option D is incorrect because a displaced fundus is not a normal finding and requires prompt intervention.",
+   "topic": "Web clinical practice: OB",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "44",
+    "original_correct_text": "Have the patient void or insert a urinary catheter if she cannot urinate",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_nsnm_046",
+   "type": "single_choice",
+   "stem": "A nurse is teaching a patient at 32 weeks gestation about signs and symptoms that require immediate contact with the obstetric provider. Which symptom reported by the patient is most urgent?",
+   "options": [
+    "'I notice my face and hands seem puffier in the morning but it gets better by noon.'",
+    "'I have been having mild leg cramps at night, especially after walking a lot.'",
+    "'I have had a severe headache that won't go away, blurry vision, and pain under my right ribs for the past 3 hours.'",
+    "'I feel very tired by the end of the day and need to rest in the afternoon.'"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. Severe persistent headache, visual disturbances (blurry vision, scotomata), and right upper quadrant/epigastric pain are classic warning signs of severe preeclampsia or HELLP syndrome (Hemolysis, Elevated Liver enzymes, Low Platelets). These symptoms require immediate provider notification and often hospital evaluation for maternal and fetal safety. Option B is incorrect because nocturnal leg cramps are common in pregnancy due to muscle fatigue and electrolyte shifts – not an emergency. Option A is incorrect because mild morning facial or hand edema that resolves by noon is common in pregnancy and not alone a sign of preeclampsia (edema is common in normal pregnancy and is no longer one of ACOG's diagnostic criteria; preeclampsia is defined by new-onset hypertension after 20 weeks with proteinuria or signs of end-organ involvement). Option D is incorrect because fatigue is a universal pregnancy complaint and is not an urgent symptom without accompanying concerning signs.",
+   "topic": "Web clinical practice: OB",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "46",
+    "original_correct_text": "'I have had a severe headache that won't go away, blurry vision, and pain under my right ribs for the past 3 hours.'",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_nsnm_047",
+   "type": "single_choice",
+   "stem": "A nurse is reviewing the fetal heart rate monitor strip of a patient in active labor at 8 cm dilation. The nurse observes early decelerations that mirror contractions and return to baseline at the end of each contraction. Which interpretation is correct?",
+   "options": [
+    "Early decelerations require immediate cesarean delivery to prevent fetal acidosis",
+    "Early decelerations indicate uteroplacental insufficiency and require immediate repositioning and oxygen",
+    "Early decelerations indicate umbilical cord compression and require amnioinfusion",
+    "Early decelerations are caused by fetal head compression and are a normal, benign finding"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. Early decelerations are uniform, gradual decreases in FHR that mirror the contraction waveform (begin at contraction onset, nadir at contraction peak, return to baseline by contraction end). They result from vagal response to fetal head compression against the cervix or pelvis — particularly common in active labor at 8 cm. They are benign and require no intervention. Option B is incorrect because uteroplacental insufficiency causes late decelerations (FHR nadir occurring after the contraction peak) — not early decelerations. Option C is incorrect because umbilical cord compression causes variable decelerations (sudden, irregular in shape and timing, often with a V or W appearance) — not early decelerations. Option A is incorrect because early decelerations are a normal finding in active labor that does not indicate fetal compromise or acidosis.",
+   "topic": "Web clinical practice: OB",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "47",
+    "original_correct_text": "Early decelerations are caused by fetal head compression and are a normal, benign finding",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_nsnm_048",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient who delivered her first baby 4 hours ago and is breastfeeding for the first time. The patient says: 'My milk hasn't come in yet. My baby keeps crying. Should I give formula?' Which response by the nurse is most appropriate?",
+   "options": [
+    "'Colostrum is present right now and is exactly what your newborn needs. Your milk will come in within 3–4 days.'",
+    "'Newborns do not need to feed in the first 12 hours, so the crying is likely from other discomfort.'",
+    "'You're right — formula supplementation is needed until your milk comes in on day 3 or 4.'",
+    "'Breastfeeding is difficult for first-time mothers, so formula is the more reliable option.'"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Option A is correct. Colostrum — the early breast milk present from the late third trimester and the first days postpartum — is rich in antibodies (IgA), protein, and immune factors. It is produced in small amounts (2–20 mL per feed) perfectly calibrated for the newborn's stomach capacity. Transitional milk arrives around days 3–4 and full mature milk around days 10–14. Reassuring the patient that colostrum is nutritionally adequate is the correct response. Option C is incorrect because formula supplementation is not indicated for a healthy term newborn with an intact milk supply — it can reduce breastfeeding frequency and milk production (supply-and-demand effect). Option B is incorrect because newborns should feed 8–12 times per day starting in the first hour after birth; crying is a late hunger cue. Option D is incorrect because this response undermines breastfeeding without clinical justification and does not reflect evidence-based lactation support.",
+   "topic": "Web clinical practice: OB",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "48",
+    "original_correct_text": "'Colostrum is present right now and is exactly what your newborn needs. Your milk will come in within 3–4 days.'",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_nsnm_049",
+   "type": "single_choice",
+   "stem": "A patient who is 36 weeks pregnant is admitted with blood pressure readings of 158/104 mmHg on two occasions 4 hours apart, 3+ proteinuria on dipstick, and reports a pounding headache and epigastric pain. She has no prior history of hypertension. Which condition does this presentation describe?",
+   "options": [
+    "Eclampsia",
+    "Gestational hypertension",
+    "Chronic hypertension in pregnancy",
+    "Severe preeclampsia"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. ACOG defines preeclampsia as new-onset blood pressure of 140/90 mmHg or higher on two occasions at least 4 hours apart after 20 weeks of gestation, with proteinuria (a dipstick reading of 2+ is used when quantitative testing is unavailable) or other signs of end-organ involvement. This patient's 158/104 mmHg is just below the severe range (160 systolic or 110 diastolic), but a new headache not explained by another diagnosis and persistent epigastric or right upper quadrant pain are severe features in their own right, so the diagnosis is preeclampsia with severe features. Option B is incorrect because gestational hypertension is elevated BP after 20 weeks without proteinuria or severe features. Option C is incorrect because chronic hypertension is present before pregnancy or before 20 weeks; this patient has no hypertension history. Option A is incorrect because eclampsia requires new-onset seizures, and none are reported.",
+   "topic": "Web clinical practice: OB",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "49",
+    "original_correct_text": "Severe preeclampsia",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_nsnm_050",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient who is 39 weeks pregnant and reports her 'water broke' 2 hours ago. The nurse performs a vaginal examination and notes the umbilical cord is visible in the vaginal canal. Which action should the nurse take first?",
+   "options": [
+    "Perform a second vaginal examination to confirm the diagnosis before notifying the provider",
+    "Apply continuous pressure to the presenting part to prevent cord compression while calling for help",
+    "Position the patient in high Fowler's and administer oxygen at 2 L/min via nasal cannula",
+    "Reinsert the cord into the uterus to prevent drying and re-examine in 10 minutes"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B is correct. Umbilical cord prolapse is an obstetric emergency — the cord precedes or lies beside the presenting part and is compressed between the presenting part and the pelvis, causing fetal hypoxia and potential death within minutes. The FIRST action is to relieve cord compression immediately by gloved hand: elevate the presenting part (push it upward), call for emergency assistance, maintain pressure continuously, and prepare for emergent cesarean delivery. Simultaneously, position the patient in knee-chest or Trendelenburg to use gravity to reduce pressure. Option D is incorrect because reinserting the cord into the uterus is not done — it risks further trauma and infection; the goal is to relieve compression, not reposition the cord. Option C is incorrect because high Fowler's position increases gravity pressure on the cord — the correct position is knee-chest or Trendelenburg, not upright. Option A is incorrect because additional examination wastes critical time — cord prolapse is a clinical emergency that requires immediate intervention, not confirmation examinations.",
+   "topic": "Web clinical practice: OB",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "50",
+    "original_correct_text": "Apply continuous pressure to the presenting part to prevent cord compression while calling for help",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_openrn_2c595a9bc966fe",
+   "type": "single_choice",
+   "stem": "True or false: Medication administration route does NOT impact drug absorption",
+   "options": [
+    "False",
+    "True"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: False. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 1: Absorption Knowledge Check",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/1-12-learning-activities/#h5p-2",
+    "title": "Open RN Nursing Pharmacology 2e — 1.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-2:1",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.6",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_df6e7d6da5b699",
+   "type": "single_choice",
+   "stem": "True or false: Drug absorption rate is impacted by fluid status, lipid solubility, blood flow, and surface area.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: True. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 1: Absorption Knowledge Check",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/1-12-learning-activities/#h5p-2",
+    "title": "Open RN Nursing Pharmacology 2e — 1.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-2:2",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.6",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_addcfa542db32b",
+   "type": "single_choice",
+   "stem": "The first-pass effect impacts absorption of medications administered via the:",
+   "options": [
+    "Parenteral route",
+    "Topical route",
+    "Oral route",
+    "Pulmonary route"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Source answer key: Oral route. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 1: Absorption Knowledge Check",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/1-12-learning-activities/#h5p-2",
+    "title": "Open RN Nursing Pharmacology 2e — 1.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-2:3",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.6",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_9a20134518f27e",
+   "type": "single_choice",
+   "stem": "True or false: A patient with damage to the outer layer of skin (or stratum corneum) may experience a more rapid absorption of medication with topical application.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: True. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 1: Absorption Knowledge Check",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/1-12-learning-activities/#h5p-2",
+    "title": "Open RN Nursing Pharmacology 2e — 1.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-2:5",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.6",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_8e1cc578a1ed0b",
+   "type": "single_choice",
+   "stem": "Which of the following classes of antimicrobials does not contain a beta-lactam ring?",
+   "options": [
+    "Sulfonamides",
+    "Penicillins",
+    "Monobactams",
+    "Carbapenums"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: Sulfonamides. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 4: Antimicrobial Classifications Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/3-21-learning-activities/#h5p-8",
+    "title": "Open RN Nursing Pharmacology 2e — 3.21 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-8:1",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_31890aa42b1e7c",
+   "type": "single_choice",
+   "stem": "Which of the following antimicrobial classes contain a blackbox warning regarding potential adverse reactions including central nervous system dysfunction, exacerbation of muscle weakness in patients with Myasthenia Gravis, and tendinitis or tendon rupture?",
+   "options": [
+    "Fluroquinolones",
+    "Tetracyclines",
+    "Aminoglycosides",
+    "Carbapenums"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: Fluroquinolones. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 4: Antimicrobial Classifications Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/3-21-learning-activities/#h5p-8",
+    "title": "Open RN Nursing Pharmacology 2e — 3.21 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-8:3",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_522050d0f3f160",
+   "type": "single_choice",
+   "stem": "Which class of medications poses a significant risk for ototoxicity and hearing loss, especially when administered with a loop diuretic?",
+   "options": [
+    "Macrolides",
+    "Aminoglycosides",
+    "Fluoroquinolones",
+    "Tetracyclines"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: Aminoglycosides. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Module 4: Antimicrobial Classifications Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/3-21-learning-activities/#h5p-8",
+    "title": "Open RN Nursing Pharmacology 2e — 3.21 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-8:5",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  }
+ ]
+}

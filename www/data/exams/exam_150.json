@@ -1,0 +1,488 @@
+{
+ "id": "exam_150",
+ "title": "Study PDF Practice Set 28",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0380_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Chest tube",
+   "stem": "A client with a chest tube is being transported to radiology. Which action by the nurse is correct?",
+   "options": [
+    "Increase wall suction to maximum during transport",
+    "Clamp the chest tube during transport to prevent air entry",
+    "Keep the chest tube unclamped and the collection unit below chest level",
+    "Disconnect the drainage system and cap the tube"
+   ],
+   "rationale": "Clamping the chest tube during transport is contraindicated because trapped air can cause a tension pneumothorax. The tube should remain unclamped, the collection unit should stay below chest level, and wall suction should be disconnected only temporarily and reconnected promptly at the destination.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 385
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0585_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "second trimester",
+   "stem": "A nurse is reviewing expected second trimester findings with a pregnant client. Which statements are accurate? Select all that apply.",
+   "options": [
+    "Quickening is expected around 16 to 20 weeks gestation.",
+    "GDM screening occurs at 12 to 16 weeks gestation.",
+    "Anatomy ultrasound is performed around 18 to 20 weeks gestation.",
+    "Weight gain decreases by approximately 1 lb per week.",
+    "The second trimester is 14 weeks 0 days to 27 weeks 6 days."
+   ],
+   "rationale": "The source defines the second trimester as 14 weeks 0 days to 27 weeks 6 days, expects quickening around 16 to 20 weeks, and places anatomy ultrasound around 18 to 20 weeks. Weight gain increases, not decreases, by approximately 1 lb per week, and GDM screening occurs between 24 and 28 weeks, not 12 to 16 weeks.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 588
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0772_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Adenosine administration",
+   "stem": "A client with paroxysmal supraventricular tachycardia is prescribed adenosine. How should the nurse administer the initial dose?",
+   "options": [
+    "Oral tablet with water",
+    "Rapid IV bolus over 1-2 seconds followed by a 20-mL saline flush",
+    "Slow IV push over five minutes",
+    "Subcutaneous injection in the abdomen"
+   ],
+   "rationale": "Adenosine has an extremely short half-life, so it must be given rapidly as a 6-mg IV bolus over one to two seconds followed by a saline flush to reach the heart quickly. Slow or alternate routes would not be effective.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 774
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_1005_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Low MAP causes and interventions",
+   "stem": "Which conditions are common causes of low mean arterial pressure? Select all that apply.",
+   "options": [
+    "Heart failure",
+    "Severe dehydration",
+    "Hypertension",
+    "Hemorrhage",
+    "Sepsis"
+   ],
+   "rationale": "Hypovolemia from hemorrhage or severe dehydration, sepsis, and heart failure are common causes of low MAP. Hypertension is not listed as a cause of low MAP.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1009
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "studypdf_guide_0052_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "crutch safety",
+   "stem": "A nurse is teaching a client how to use crutches safely at home. Which intervention should the nurse include in the teaching?",
+   "options": [
+    "Keep scatter rugs in place to cushion falls.",
+    "Look down at the feet while walking to watch foot placement.",
+    "Remove clutter and scatter rugs from the walking area.",
+    "Carry personal items in the hands while walking with crutches."
+   ],
+   "rationale": "Removing clutter and scatter rugs reduces fall risk for a client using crutches. Looking down at the feet disrupts balance and upright posture. Carrying items in the hands occupies the hands needed for crutch support and balance.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 52
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "5.1"
+  },
+  {
+   "id": "studypdf_guide_0572_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Strabismus complications",
+   "stem": "A child age five has untreated strabismus. What complication is the nurse most concerned about?",
+   "options": [
+    "Complete hearing loss",
+    "Permanent reduction or loss of visual acuity in the affected eye",
+    "Chronic ear drainage",
+    "Permanent facial nerve paralysis"
+   ],
+   "rationale": "If strabismus is left untreated by age four to six, permanent reduction or loss of visual acuity in the affected eye, known as amblyopia, can occur. Hearing loss, chronic ear drainage, and facial nerve paralysis are not associated complications of strabismus.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 574
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0515_q3",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Hirschsprung postoperative warning signs",
+   "stem": "Which findings require the nurse to notify the health care provider after a newborn has surgery for Hirschsprung disease? Select all that apply.",
+   "options": [
+    "A small amount of bleeding occurs with manipulation",
+    "The stoma is beefy red",
+    "Stool appears from the colostomy",
+    "Fever and worsening abdominal distension occur",
+    "Blood-tinged mucus appears in the first few days",
+    "The stoma is pale or gray"
+   ],
+   "rationale": "Pale or gray stoma tissue indicates decreased blood supply, while fever with worsening distension may signal enterocolitis. Beefy red tissue is expected postoperatively, as are small blood-tinged mucus and minor bleeding with manipulation. Stool by postoperative day six is also expected.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 520
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:51:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3,
+    5
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_book_0003_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Licensure exam readiness",
+   "stem": "A nursing student wants materials specifically designed to prepare for the registered nurse licensure examination. Which resource should the student prioritize?",
+   "options": [
+    "A course catalog from an unrelated program",
+    "A general personal reference collection",
+    "Saunders Pyramid to Success products",
+    "A schedule with no study resources"
+   ],
+   "rationale": "The authors describe Saunders Pyramid to Success products as resources intended to help students prepare for the NCLEX-RN examination. The other choices do not match that stated purpose.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 9
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "1.13"
+  },
+  {
+   "id": "studypdf_guide_0372_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "respiratory failure",
+   "stem": "A nurse is assessing a client with acute severe asthma for impending respiratory failure. Which findings are sensitive indicators of hypoxemia and hypoxia? Select all that apply.",
+   "options": [
+    "Confusion",
+    "Restlessness",
+    "Drowsiness",
+    "Bradypnea",
+    "Lethargy"
+   ],
+   "rationale": "Restlessness, confusion, lethargy, and drowsiness are sensitive indicators of hypoxemia and hypoxia. Bradypnea is not listed as one of these indicators.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 377
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0730_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Post-calming discussion with child",
+   "stem": "After using deep breathing to calm an out-of-control child, what should the nurse do next?",
+   "options": [
+    "Ask the child to blow up another balloon",
+    "Give the child a reward immediately",
+    "Remove the child from the classroom again",
+    "Discuss the disruptive behavior with the child"
+   ],
+   "rationale": "Once the child is calm, the nurse and child can discuss the disruptive behavior, including triggers and acceptable ways to express anger. Rewards and further discussion of consequences come later, not immediately as the next step.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 730
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:55"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "studypdf_guide_0486_q3",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Nonpharmacologic infant pain management",
+   "stem": "A nurse prepares an infant for a painful heel-stick procedure. Which comfort interventions should the nurse offer? Select all that apply.",
+   "options": [
+    "Skin-to-skin kangaroo care",
+    "A nonnutritive sucking pacifier",
+    "Concentrated sucrose, if prescribed",
+    "A puzzle",
+    "Swaddling",
+    "A cold pack"
+   ],
+   "rationale": "Sucrose, skin-to-skin holding, pacifiers, and swaddling are appropriate infant comfort interventions. A cold pack can impair blood flow, and a puzzle is more appropriate for a school-age child.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 490
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "5.4"
+  },
+  {
+   "id": "studypdf_guide_0687_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Newborn respiratory distress",
+   "stem": "A newborn develops sustained rapid breathing, nasal flaring, chest retractions, and grunting. What is the nurse’s priority response?",
+   "options": [
+    "Delay assessment until the newborn voids",
+    "Place the newborn on continuous monitoring and arrange respiratory support",
+    "Document the findings as normal periodic breathing",
+    "Apply a moisturizer and reassess after several days"
+   ],
+   "rationale": "Sustained tachypnea, flaring, retractions, and grunting indicate respiratory distress requiring continuous monitoring and possible oxygen or airway support. Moisturizing and waiting for voiding do not address the respiratory cue.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 690
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_book_0017_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "online review features",
+   "stem": "A nursing student enrolls in the HESI/Saunders Online Review for NCLEX-RN preparation. How many high-level content modules does this course provide?",
+   "options": [
+    "Twenty",
+    "Ten",
+    "Five",
+    "Fifteen"
+   ],
+   "rationale": "The online review provides ten high-level content modules supplemented with videos, animations, audio, illustrations, case studies, and subject matter exams.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 17
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.13"
+  },
+  {
+   "id": "studypdf_guide_0315_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "rheumatoid arthritis",
+   "stem": "A client with rheumatoid arthritis reports severe prolonged morning stiffness that makes dressing difficult. Which intervention should the nurse recommend first?",
+   "options": [
+    "Perform vigorous range-of-motion exercises immediately after waking",
+    "Remain in bed until the stiffness completely resolves",
+    "Take a warm shower or bath upon awakening before dressing",
+    "Apply ice packs to the affected joints before dressing"
+   ],
+   "rationale": "Heat decreases stiffness and promotes muscle relaxation and mobility, making morning activities easier and less painful. Ice is for painful joints rather than stiffness, vigorous exercise may be too aggressive before warming tissues, and remaining in bed does not address the need for mobility.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 315
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:44:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0320_q3",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Cast care instructions",
+   "stem": "The nurse is teaching a client about cast care. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Report foul odors or hot spots in the cast to the provider",
+    "Elevate the affected extremity above heart level for the first forty-eight hours",
+    "Apply lotion under the cast to prevent dry skin",
+    "Use a hair dryer on the cool setting to direct air under the cast for itching",
+    "Insert a padded object inside the cast to relieve itching"
+   ],
+   "rationale": "Elevating the extremity reduces edema, cool air from a hair dryer can relieve itching safely, and foul odors or hot spots may indicate infection and must be reported. Inserting objects or applying lotion inside the cast can cause skin injury or infection.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 322
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:45"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "test_plan_topic": "5.3"
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "id": "exam_036",
+ "title": "Saunders Practice Set 36",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0737_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client has developed hepatitis A after eating contaminated oysters. The nurse assesses the client for which expected assessment finding?",
+   "options": [
+    "Malaise",
+    "Dark stools",
+    "Weight gain",
+    "Left upper quadrant discomfort"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hepatitis causes gastrointestinal symptoms such as anorexia, nausea, right upper quadrant discomfort, and weight loss. Fatigue and malaise are common. Stools will be light- or clay-colored if conjugated bilirubin is unable to flow out of the liver because of inflammation or obstruction of the bile ducts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0264_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to irrigate a client’s sigmoid colostomy. The nurse would plan for which intervention to perform this procedure?",
+   "options": [
+    "Instilling 500 to 1000 mL of lukewarm tap water through the stoma",
+    "Advising the client to hold the breath if cramping occurs during instillation of the solution",
+    "Hanging the irrigation solution so that the bottom of the bag is 18 inches above the client’s torso",
+    "Inserting the irrigation tube with a small amount of force and a twisting motion into the stoma and unclamping the tubing to allow the solution to flow into the stoma"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Clients with sigmoid colostomies may require irrigation of the stoma to promote regular colon emptying. Irrigation is performed by instilling 500 to 1000 mL of lukewarm tap water through the stoma and then allowing the irrigation solution and stool to drain into a collection bag. The nurse hangs the irrigation solution so that the bottom of the bag is level with the client’s shoulder. The nurse inserts the irrigation tube without force into the stoma and unclamps the tubing to allow the solution to flow into the stoma. The nurse would clamp the tubing if cramping occurs and then resume the instillation as tolerated.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 264,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0359_q17",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse in the postpartum unit is caring for a client who has just delivered a newborn infant following a pregnancy with placenta previa. The nurse reviews the plan of care and prepares to monitor the client for which risk associated with placenta previa?",
+   "options": [
+    "Infection",
+    "Hemorrhage",
+    "Chronic hypertension",
+    "Disseminated intravascular coagulation"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In placenta previa, the placenta is implanted in the lower uterine segment. The lower uterine segment does not contain the same intertwining musculature as the fundus of the uterus, and this site is more prone to bleeding. Options 1, 3, and 4 are not risks that are related specifically to placenta previa.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 359,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0336_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment of a pregnant client who is at 28 weeks of gestation. The nurse measures the fundal height in centimeters and notes that the fundal height is 30 cm. How would the nurse interpret this finding?",
+   "options": [
+    "The client is measuring large for gestational age.",
+    "The client is measuring small for gestational age.",
+    "The client is measuring normal for gestational age.",
+    "More evidence is needed to determine size for gestational age."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "During the second and third trimesters (weeks 18 to 30), fundal height in centimeters approximately equals the fetus’s age in weeks ± 2 cm. Therefore, if the client is at 28 weeks’ gestation, a fundal height of 30 cm would indicate that the client is measuring normal for gestational age. At 16 weeks, the fundus can be located halfway between the symphysis pubis and the umbilicus. At 20 to 22 weeks, the fundus is at the umbilicus. At 36 weeks, the fundus is at the xiphoid process.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0435_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Methylergonovine is prescribed for a client to treat postpartum hemorrhage. Before administration of methylergonovine, what is the priority assessment?",
+   "options": [
+    "Uterine tone",
+    "Blood pressure",
+    "Amount of lochia",
+    "Deep tendon reflexes"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Methylergonovine, an ergot alkaloid, is used to prevent or control postpartum hemorrhage by contracting the uterus. Methylergonovine causes continuous uterine contractions and may elevate the blood pressure. A priority assessment before the administration of the medication is to check the blood pressure. The obstetrician needs to be notified if hypertension is present. Although options 1, 3, and 4 may be components of the postpartum assessment, blood pressure is related specifically to the administration of this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0166_q05",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A postoperative client has been placed on a clear liquid diet. The nurse would provide the client with which items that are allowed to be consumed on this diet? Select all that apply.",
+   "options": [
+    "Broth",
+    "Coffee",
+    "Gelatin",
+    "Pudding",
+    "Vegetable juice",
+    "Pureed vegetables"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "rationale": "A clear liquid diet consists of foods that are relatively transparent to light and are clear and liquid at room and body temperature. These foods include items such as water, bouillon, clear broth, carbonated beverages, gelatin, hard candy, lemonade, ice pops, and regular or decaffeinated coffee or tea. The incorrect food items are items that are allowed on a full liquid diet.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 166,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0540_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A 7-year-old child is seen in a clinic, and the pediatrician documents a diagnosis of nighttime (nocturnal) enuresis. The nurse would plan to provide which information to the parents?",
+   "options": [
+    "Nighttime (nocturnal) enuresis does not respond to treatment.",
+    "Nighttime (nocturnal) enuresis is caused by a psychiatric problem.",
+    "Nighttime (nocturnal) enuresis requires surgical intervention to improve the problem.",
+    "Nighttime (nocturnal) enuresis is usually outgrown without therapeutic intervention."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Nighttime (nocturnal) enuresis occurs in a child who has never been dry at night for extended periods. The condition is common in children, and most children eventually outgrow bed-wetting without therapeutic intervention. The child is unable to sense a full bladder and does not awaken to void. The child may have delayed maturation of the central nervous system. The condition is not caused by a psychiatric problem.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0103_q04",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has received the assignment for the day shift. After making initial rounds and checking all of the assigned clients, which client would the nurse plan to care for first?",
+   "options": [
+    "A client who is ambulatory, demonstrating steady gait",
+    "A postoperative client who has just received an opioid pain medication",
+    "A client scheduled for physical therapy for the first crutch-walking session",
+    "A client with a white blood cell count of 14,000 mm3 (14 × 109/L) and a temperature of 38.4° C"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse would plan to care for the client who has an elevated white blood cell count and a fever first, because this client’s needs are the priority. The client who is ambulatory with steady gait and the client scheduled for physical therapy for a crutch-walking session do not have priority needs. Waiting for pain medication to take effect before providing care to the postoperative client is best.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "saunders_p0688_q21",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is monitoring a client diagnosed with acromegaly who was treated with transsphenoidal hypophysectomy and is recovering in the intensive care unit. Which findings would alert the nurse to the presence of a possible postoperative complication? Select all that apply.",
+   "options": [
+    "Anxiety",
+    "Leukocytosis",
+    "Chvostek’s sign",
+    "Urinary output of 800 mL/hr",
+    "Clear drainage on nasal dripper pad"
+   ],
+   "correct_indices": [
+    1,
+    3,
+    4
+   ],
+   "rationale": "Acromegaly results from excess secretion of growth hormone, usually caused by a benign tumor on the anterior pituitary gland. Treatment is surgical removal of the tumor, usually with a sublabial transsphenoidal complete or partial hypophysectomy. The sublabial transsphenoidal approach is often through an incision in the inner upper lip at the gum line. Transsphenoidal surgery is a type of brain surgery, and infection is a primary concern. Leukocytosis, or an elevated white count, may indicate infection. Diabetes insipidus is a possible complication of transsphenoidal hypophysectomy. In diabetes insipidus there is decreased secretion of antidiuretic hormone, and clients excrete large amounts of dilute urine. Following transsphenoidal surgery, the nasal passages are packed and a dripper pad is secured under the nares. Clear drainage on the dripper pad is suggestive of a cerebrospinal fluid leak. The surgeon needs to be notified and the drainage needs to be tested for glucose. A cerebrospinal fluid leak increases the postoperative risk of meningitis. Anxiety is a nonspecific finding that is common to many disorders. Chvostek’s sign is a test of nerve hyperexcitability associated with hypocalcemia and is seen as grimacing in response to tapping on the facial nerve. Chvostek’s sign has no association with complications of sublabial transsphenoidal hypophysectomy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 688,
+    "question_number": 21
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0493_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse provides home care instructions to the parents of a child with celiac disease. The nurse would teach the parents to include which food item in the child’s diet?",
+   "options": [
+    "Rice",
+    "Oatmeal",
+    "Rye toast",
+    "Wheat bread"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Celiac disease also is known as gluten enteropathy or celiac sprue and refers to intolerance to gluten, the protein component of wheat, barley, rye, and oats. The important factor to remember is that all wheat, rye, barley, and oats need to be eliminated from the diet and replaced with corn, rice, or millet. Vitamin supplements—especially the fat-soluble vitamins, iron, and folic acid—may be needed to correct deficiencies. Dietary restrictions are likely to be lifelong.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 493,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0069_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse planning care for a military veteran needs to prioritize nursing interventions targeted at managing which condition, if present, that commonly occurs in this population?",
+   "options": [
+    "Hypertension",
+    "Hyperlipidemia",
+    "Substance abuse disorder",
+    "Post-traumatic stress disorder"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Post-traumatic stress disorder (PTSD) is extremely common in this population. Identifying and treating mental health disorders assists in mitigating suicide risk. Treatment of comorbid conditions such as PTSD may also help to address any substance use disorder. Use of screening tools in identifying substance use disorder is helpful. Treatment of PTSD includes exposure therapy, psychotherapy, and family/group therapy. Hypertension and hyperlipidemia are important but are not the priority; the risk of suicide and other safety concerns associated with PTSD are the priority for this population.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0190_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is testing the extraocular movements in a client to assess for muscle weakness in the eyes. The nurse would implement which assessment technique to assess for muscle weakness in the eye?",
+   "options": [
+    "Test the corneal reflexes.",
+    "Test the six cardinal positions of gaze.",
+    "Test visual acuity, using a Snellen eye chart.",
+    "Test sensory function by asking the client to close the eyes and then lightly touching the forehead, cheeks, and chin."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Testing the six cardinal positions of gaze (diagnostic positions test) is done to assess for muscle weakness in the eyes. The client is asked to hold the head steady and then to follow movement of an object through the positions of gaze. The client should follow the object in a parallel manner with the two eyes. A Snellen eye chart assesses visual acuity and cranial nerve II (optic). Testing sensory function by having the client close the eyes and then lightly touching areas of the face and testing the corneal reflexes assess cranial nerve V (trigeminal).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0189_q01",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who does not speak English arrives at the triage desk in the emergency department and states to the nurse that an interpreter is needed. Which is the best action for the nurse to take?",
+   "options": [
+    "Have one of the client’s family members interpret.",
+    "Page an interpreter from the hospital’s interpreter services.",
+    "Have the triage receptionist who speaks the client’s language interpret.",
+    "Obtain a translation dictionary in the client’s language and attempt to triage the client."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The best action is to have a professional hospitalbased interpreter translate for the client. English-speaking family members may not appropriately understand what is asked of them and may paraphrase what the client is actually saying. Also, client confidentiality as well as accurate information may be compromised when a family member or a non– health care provider acts as interpreter.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 189,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.2"
+  },
+  {
+   "id": "saunders_p0320_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on a client who is at 38 weeks’ gestation and notes that the fetal heart rate (FHR) is 174 beats per minute. On the basis of this finding, what is the priority nursing action?",
+   "options": [
+    "Document the finding.",
+    "Notify the obstetrician (OB).",
+    "Check the mother’s heart rate.",
+    "Tell the client that the fetal heart rate is normal."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The FHR depends on gestational age and ranges from 160 to 170 beats per minute in the first trimester but slows with fetal growth to 110 to 160 beats per minute. If the FHR is less than 110 beats per minute or more than 160 beats per minute with the uterus at rest, the fetus may be in distress. Because the FHR is increased from the reference range, the nurse would notify the OB. Options 3 and 4 are inappropriate actions based on the information in the question. Although the nurse documents the findings, based on the information in the question, the OB needs to be notified.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "saunders_p0857_q11",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Prior to administering a client’s daily dose of digoxin to treat heart failure, the nurse reviews the client’s laboratory data and notes the following results: serum calcium, 9.8 mg/dL (2.45 mmol/L); serum magnesium, 1.0 mEq/L (0.4 mmol/L); serum potassium, 4.1 mEq/L (4.1 mmol/L); serum creatinine, 0.9 mg/dL (79.5 mcmol/L). Which result would alert the nurse that the client is at risk for digoxin toxicity?",
+   "options": [
+    "Serum calcium level",
+    "Serum potassium level",
+    "Serum creatinine level",
+    "Serum magnesium level"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "An increased risk of toxicity exists in clients with hypercalcemia, hypokalemia, hypomagnesemia, hypothyroidism, and impaired renal function. The calcium, creatinine, and potassium levels are all within normal limits. The normal range for magnesium is 1.8–2.6 mEq/L (0.74–1.07 mmol/L), and the results in the laboratory data are reflective of hypomagnesemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

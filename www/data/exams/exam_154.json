@@ -1,0 +1,480 @@
+{
+ "id": "exam_154",
+ "title": "Study PDF Practice Set 32",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0335_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Stroke emergency priorities",
+   "stem": "A client arrives with sudden left arm weakness and slurred speech. What is the first priority nursing action?",
+   "options": [
+    "Maintain a patent airway",
+    "Insert two large-bore IV lines",
+    "Determine the exact onset time of symptoms",
+    "Prepare the client for an immediate head CT scan"
+   ],
+   "rationale": "The first priority nursing action in any emergency is to maintain a patent airway. The CT scan, onset time, and IV lines are important but come after airway is secured.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 336
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0908_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Child Neglect Reporting",
+   "stem": "A nurse identifies a child neglect situation involving inadequate supervision. Which entity should the nurse report the situation to?",
+   "options": [
+    "The local school principal only",
+    "An appropriate government child protective service and/or law enforcement",
+    "The hospital billing department",
+    "The client's private health insurance company"
+   ],
+   "rationale": "The nurse or social services should report the situation to an appropriate government child protective service and/or law enforcement. The billing department, insurance company, and school principal are not the appropriate reporting entities for child neglect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 912
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "studypdf_guide_0209_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Diverticulitis",
+   "stem": "A client has acute diverticulitis. Which interventions should the nurse avoid? Select all that apply.",
+   "options": [
+    "Encouraging bed rest",
+    "Administering a laxative",
+    "Starting IV fluids as prescribed",
+    "Giving an enema",
+    "Assisting with lifting"
+   ],
+   "rationale": "Laxatives and enemas increase peristalsis, and lifting increases intra-abdominal pressure; all should be avoided during acute diverticulitis because they could lead to perforation or rupture. Bed rest and IV fluids are part of acute care and are not avoided.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 212
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:40:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0404_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Mature tracheostomy dislodgement",
+   "stem": "A mature tracheostomy is accidentally dislodged, and the nurse cannot immediately reinsert it. Which action best maintains the stoma opening?",
+   "options": [
+    "Use suctioning before securing the airway",
+    "Apply dry gauze and begin ventilations through the trachea",
+    "Insert a curved hemostat and maintain stoma patency",
+    "Deflate the stoma dressing and wait for reinsertion"
+   ],
+   "rationale": "For a mature tract, inserting a curved hemostat helps maintain stoma patency until a tube can be reinserted. Suctioning does not establish ventilation, and dry gauze is porous and may not seal the stoma for effective ventilation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 407
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0287_q4",
+   "type": "ordered_response",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Parkland formula",
+   "stem": "A client weighs 85 kg and has 40% partial-thickness burns. Arrange the Parkland calculation steps in the correct order.",
+   "options": [
+    "Convert 6,800 mL to 6.8 L",
+    "Divide 13,600 mL by 2 to obtain 6,800 mL",
+    "Calculate 13,600 mL as the 24-hour volume"
+   ],
+   "rationale": "The 24-hour amount is 4 mL times 85 kg times 40% TBSA, producing 13,600 mL. Half is delivered in the first eight hours, giving 6,800 mL, which converts to 6.8 L.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 292
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:31"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    1,
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "studypdf_guide_0736_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Child abuse disclosure",
+   "stem": "A nurse suspects child abuse and is speaking privately with the child. Which action is best?",
+   "options": [
+    "Tell the child how shocking the disclosure is.",
+    "Present leading questions to clarify the suspected abuser.",
+    "Ask the child to tell what happened in their own words.",
+    "Ask repeatedly for more details after the child pauses."
+   ],
+   "rationale": "Open-ended questions let the child disclose at a comfortable pace. Repeated probing, leading questions, and expressions of shock or disapproval can hinder disclosure or convey blame.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 736
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "studypdf_guide_0526_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Celiac Disease",
+   "stem": "A client newly diagnosed with celiac disease asks how long the gluten-free diet must be followed. What should the nurse teach?",
+   "options": [
+    "For one year after diagnosis.",
+    "For the rest of the client's life.",
+    "Until symptoms resolve.",
+    "Only during periods of intestinal inflammation."
+   ],
+   "rationale": "Celiac disease requires lifelong adherence to a gluten-free diet because even small amounts of gluten damage the intestinal villi. Temporary or symptom-based diets do not prevent ongoing injury or complications.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 526
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0380_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Respiratory failure",
+   "stem": "A nurse assesses a client with acute respiratory failure and hears no breath sounds on auscultation. The client can speak only one word before pausing to breathe. Which finding is the most concerning?",
+   "options": [
+    "Absence of wheezing with a silent chest",
+    "Basilar crackles with deep respirations",
+    "Wheezing throughout both lung fields",
+    "Productive cough with clear sputum"
+   ],
+   "rationale": "A silent chest with absent wheezing indicates severe hyperinflation and air trapping, which is an ominous sign. Single-word dyspnea also shows severe shortness of breath. Wheezing, productive cough, and crackles do not carry the same immediate danger of absent air movement.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 380
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:33"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0926_q3",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "LPN assignment",
+   "stem": "The charge nurse is assigning clients for the shift. Which client is the most appropriate assignment for a licensed practical nurse?",
+   "options": [
+    "A client requiring a first-time disease process teaching session",
+    "A client with complex care and new acute changes",
+    "A client who has not yet received an initial RN assessment",
+    "A stable client who requires routine wound care"
+   ],
+   "rationale": "The source directs the charge nurse to assign the most stable and predictable client to the LPN and describes wound care and routine medications as appropriate tasks. Complex care, initial assessment, and initial teaching require RN involvement.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 930
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:49"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "studypdf_guide_0404_q2",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Bronchoscopy post-procedure findings",
+   "stem": "A client returns after bronchoscopy with mild sedation and topical anesthesia. Which findings or statements should the nurse interpret as expected or consistent with this procedure? Select all that apply.",
+   "options": [
+    "Bright red bleeding may indicate hemorrhage",
+    "Blood-tinged sputum is common after the procedure",
+    "The client should receive oral fluids immediately",
+    "The gag reflex may remain absent for about two hours",
+    "Respirations of 10/min and saturation of 92% may occur",
+    "A headache is an expected complication"
+   ],
+   "rationale": "Delayed gag reflex and blood-tinged sputum can be expected after bronchoscopy, while bright red bleeding raises hemorrhage concern and slowed respirations with lower saturation can occur after mild sedation. Headache is not identified as a complication, and oral intake is not the safest interpretation before gag recovery.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 406
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "test_plan_topic": "7.5",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_guide_0515_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Toddler toilet-training readiness",
+   "stem": "A parent asks when to start toilet training for a fifteen-month-old who cannot walk independently or communicate the need to urinate. Which response is most appropriate?",
+   "options": [
+    "Provide no daytime toileting information until age five",
+    "Wait because voluntary sphincter control is not expected yet",
+    "Schedule toilet sitting until urination occurs",
+    "Begin now and leave the child on the toilet longer"
+   ],
+   "rationale": "The key is correct because voluntary sphincter control does not occur until eighteen to twenty-four months, and readiness is demonstrated through developmental milestones. Sitting the child on the toilet does not create sphincter control and may cause distress.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 515
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:51:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_guide_0873_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "albuterol side effects",
+   "stem": "A client receiving albuterol for asthma reports shakiness and a fast heartbeat. Which finding should the nurse recognize as an expected side effect of this medication?",
+   "options": [
+    "Increased peak expiratory flow.",
+    "Decreased respiratory rate.",
+    "Bronchospasm.",
+    "Tremor."
+   ],
+   "rationale": "Tremor is an expected side effect of albuterol due to sympathetic nervous system stimulation. Decreased respiratory rate and increased peak flow are therapeutic effects, while bronchospasm is not an expected side effect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 875
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0578_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Submersion injury",
+   "stem": "A child who was briefly submerged now has a markedly reduced respiratory rate and increased work of breathing. What is the priority response?",
+   "options": [
+    "Continue routine discharge preparation",
+    "Observe only for fever",
+    "Offer oral fluids without reassessment",
+    "Intervene immediately for possible respiratory fatigue"
+   ],
+   "rationale": "The key is immediate intervention because marked breathing changes may indicate respiratory fatigue and impending respiratory failure. Routine discharge or fever-focused observation is unsafe, and oral fluids do not address breathing compromise.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 578
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0364_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Postoperative wound drainage",
+   "stem": "A client after breast reconstruction has a change in wound drain fluid and amount after the first 24 hours. What is the nurse's priority action?",
+   "options": [
+    "Open the bulb to clear the tubing",
+    "Notify the health care provider",
+    "Record the drainage and reposition the client",
+    "Wait to see whether the amount changes again"
+   ],
+   "rationale": "The key is right because changing drain output after the initial period requires prompt HCP notification. Opening the bulb releases negative pressure and worsens fluid collection. Repositioning is unlikely to explain drainage maintained by negative pressure, and waiting or only documenting is not the priority.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 365
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_guide_0052_q1",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Ebola precautions",
+   "stem": "A client is admitted with suspected Ebola viral hemorrhagic fever. Which precaution category should the nurse implement in addition to standard precautions?",
+   "options": [
+    "Contact, droplet, and airborne precautions.",
+    "Protective environment precautions.",
+    "Contact precautions only.",
+    "Droplet precautions only."
+   ],
+   "rationale": "Ebola requires standard, contact, droplet, and airborne precautions because it is extremely contagious with high mortality. Contact or droplet precautions alone are insufficient, and a protective environment is for immunocompromised clients, not Ebola isolation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 52
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "2.9"
+  }
+ ]
+}

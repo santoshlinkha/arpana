@@ -1,0 +1,81 @@
+{
+ "id": "exam_122",
+ "title": "Web Practice Set 22",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_f0103f23ff9d54",
+   "type": "single_choice",
+   "stem": "A deficiency in Magnesium is most likely to result in:",
+   "options": [
+    "Weight gain",
+    "Excessive clotting",
+    "Hyperglycemia",
+    "Tremors and neuromuscular irritability"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Magnesium acts as a sedative at the neuromuscular junction. Deficiency leads to hyperexcitability, tremors, and arrhythmias.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:35",
+    "original_correct_text": "Tremors and neuromuscular irritability",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_62b0033de1bde8",
+   "type": "single_choice",
+   "stem": "A patient with osteomalacia (soft bones) should be advised to increase intake of fortified milk, fatty fish, and:",
+   "options": [
+    "Red meat",
+    "Vitamin C supplements",
+    "Whole grains",
+    "Sunlight exposure"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Osteomalacia is the adult form of Rickets, caused by Vitamin D deficiency. Sunlight allows the body to synthesize its own Vitamin D.",
+   "topic": "HOSA Nutrition: Application",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:36",
+    "original_correct_text": "Sunlight exposure",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  }
+ ]
+}

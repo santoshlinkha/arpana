@@ -1,0 +1,480 @@
+{
+ "id": "exam_134",
+ "title": "Study PDF Practice Set 12",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0951_q2",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Sepsis in older adults",
+   "stem": "A nurse receives a handoff report on four older adult clients. Which client should the nurse assess first?",
+   "options": [
+    "An older adult with altered mental status and hypothermia.",
+    "An older adult with chronic kidney disease, nausea, pruritus, and elevated creatinine.",
+    "An older adult with stable angina and orthostatic hypotension after nitroglycerin.",
+    "An older adult with fever and leukocytosis."
+   ],
+   "rationale": "Older adults often do not develop typical signs of infection such as fever or leukocytosis. Atypical indicators such as altered mental status and hypothermia must be reported immediately because early identification reduces mortality. Fever and leukocytosis are typical signs. Orthostatic hypotension after nitroglycerin is an expected adverse effect. Nausea, pruritus, and elevated creatinine are expected findings in chronic kidney disease.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 953
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0018_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Ear Irrigation",
+   "stem": "A client is receiving ear irrigation and suddenly reports severe pain with nausea. What is the nurse's priority action?",
+   "options": [
+    "Stop the irrigation immediately",
+    "Continue irrigation at a slower flow rate",
+    "Occlude the ear canal to improve solution flow",
+    "Direct the syringe tip toward the bottom of the ear canal"
+   ],
+   "rationale": "Severe pain with nausea during irrigation indicates possible tympanic membrane injury or increased pressure, so the nurse must stop immediately to prevent rupture. Continuing, redirecting toward the bottom, or occluding the canal could worsen pressure and damage.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 18
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0347_q2",
+   "type": "ordered_response",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Seizure phases",
+   "stem": "The nurse is reviewing the sequential phases of a seizure. Arrange the phases in the order used by the source.",
+   "options": [
+    "Aural phase",
+    "Postictal phase",
+    "Prodromal phase",
+    "Ictal phase"
+   ],
+   "rationale": "The source lists warning signs in the prodromal phase, sensory changes in the aural phase, active seizure activity in the ictal phase, and recovery with confusion in the postictal phase.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 351
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2,
+    0,
+    3,
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0561_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Dental avulsion reimplantation",
+   "stem": "A permanent tooth is found separated from the mouth after an injury. What should the nurse do first?",
+   "options": [
+    "Place the tooth in plain water",
+    "Wrap the tooth in sterile gauze",
+    "Scrub the tooth root",
+    "Gently rinse and reinsert the tooth"
+   ],
+   "rationale": "The priority is to rinse and reinsert the tooth while holding it until dental stabilization. Scrubbing damages the root; water and gauze can kill or dry the tooth.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 565
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0566_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Impetigo",
+   "stem": "A parent asks when their child with impetigo will no longer be contagious after starting antibiotic therapy. What is the nurse's best response?",
+   "options": [
+    "After 24-48 hours of antibiotic therapy",
+    "After all crusts have fallen off",
+    "After one week of treatment",
+    "Immediately after the first dose"
+   ],
+   "rationale": "The source states that when treated with antibiotic ointment and/or oral antibiotics, lesions are no longer contagious after 24-48 hours. The other options are not supported by the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 566
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0287_q3",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Hepatitis A prevention",
+   "stem": "A nurse is teaching a group of adults about preventing hepatitis A. Which instruction is most important?",
+   "options": [
+    "Avoid sharing personal items after diagnosis",
+    "Wear protective clothing around ticks",
+    "Use sunscreen during outdoor activity",
+    "Practice hand hygiene after toileting and before meals"
+   ],
+   "rationale": "Hand hygiene after toileting and before meals directly interrupts fecal-oral transmission, the most common route described for hepatitis A. Other listed items do not address the primary transmission route as effectively.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 288
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:31"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0672_q4",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "newborn hypoglycemia treatment",
+   "stem": "A newborn age twelve hours has a blood glucose of thirty-six mg/dL and is awake and alert with no symptoms. What is the initial nursing action?",
+   "options": [
+    "Begin immediate feeding with formula or breast milk.",
+    "Administer IV glucose immediately.",
+    "Give sterile water by bottle to raise blood glucose.",
+    "Observe for one hour without feeding."
+   ],
+   "rationale": "An asymptomatic newborn with low blood glucose should receive immediate feeding with formula or breast milk to raise and stabilize blood glucose. IV glucose is reserved for symptomatic newborns or levels that remain low after feeding. Sterile water is not appropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 674
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0438_q3",
+   "type": "ordered_response",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Renal physical examination sequence",
+   "stem": "Place the renal physical examination steps in the correct order.",
+   "options": [
+    "Auscultate the abdomen.",
+    "Inspect the abdomen and lower back.",
+    "Percuss and palpate for renal findings.",
+    "Empty the bladder.",
+    "Document the assessment findings."
+   ],
+   "rationale": "The bladder is emptied first, followed by inspection, auscultation, percussion and palpation, and documentation. Percussion and palpation occur after auscultation because they can increase bowel motility.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 438
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:35"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3,
+    1,
+    0,
+    2,
+    4
+   ],
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0063_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Tricyclic antidepressant overdose",
+   "stem": "A caregiver reports that a toddler has ingested amitriptyline. Which action should the nurse take first?",
+   "options": [
+    "Refer the toddler to the nearest emergency department",
+    "Advise the caregiver to monitor symptoms at home",
+    "Have the caregiver induce vomiting",
+    "Schedule outpatient ECG monitoring"
+   ],
+   "rationale": "Amitriptyline toxicity can cause rapid and delayed life-threatening cardiac or neurologic complications. The emergency department is equipped for monitoring and treatment. Home monitoring and outpatient care are unsafe, and induced vomiting is harmful.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 65
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0845_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Ziprasidone monitoring",
+   "stem": "A nurse is preparing to administer ziprasidone to a client with acute psychosis. Which action is most important to implement before the first dose?",
+   "options": [
+    "Obtain a baseline electrocardiogram and potassium level.",
+    "Teach the client about weight management.",
+    "Monitor the client for significant sedation.",
+    "Encourage the client to chew sugarless gum."
+   ],
+   "rationale": "Ziprasidone carries a risk for QT prolongation leading to torsade de pointes, so a baseline electrocardiogram and potassium are usually checked before administration. Chewing sugarless gum addresses hypersalivation, sedation is a common initial side effect that improves with tolerance, and weight management education is important but not the priority before the first dose.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 845
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0014_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Sleep hygiene",
+   "stem": "A client with insomnia reads in bed every night before sleeping and then has trouble falling asleep. Which teaching is best?",
+   "options": [
+    "Read in a different room, not in bed, before sleep",
+    "Drink coffee at bedtime to stay relaxed",
+    "Take a long afternoon nap to rest up for the night",
+    "Keep reading in bed so the body relaxes"
+   ],
+   "rationale": "Relaxed reading helps sleep but should happen in a different setting, not in bed, so the bed stays linked with sleep. Reading in bed, a long late nap, and bedtime caffeine all work against sleep.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 14
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:27:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.7"
+  },
+  {
+   "id": "studypdf_guide_0305_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Colles fracture neurovascular compromise",
+   "stem": "A client with a Colles' fracture has diminished capillary refill and decreased sensation in the fingers. What should the nurse anticipate?",
+   "options": [
+    "Encouraging immediate finger strengthening exercises.",
+    "Removing the splint to improve circulation.",
+    "Applying a warm compress to the wrist.",
+    "Urgent reduction of the fracture."
+   ],
+   "rationale": "Compromised neurovascular status indicates the need for urgent fracture reduction. Warm compresses, exercises, or removing the splint are not the indicated response.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 308
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:39"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0866_q3",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Terazosin administration",
+   "stem": "A client newly prescribed terazosin for benign prostatic hyperplasia asks when to take the dose. Which instruction reduces the risk of first-dose hypotension?",
+   "options": [
+    "Take the medication before physical activity",
+    "Take the medication immediately after standing up",
+    "Take the medication at bedtime",
+    "Take the medication in the morning with breakfast"
+   ],
+   "rationale": "Taking terazosin at bedtime helps avoid orthostatic hypotension, syncope, and falls, especially with the first dose or after a dose increase. Morning dosing, dosing before activity, or dosing after standing does not reduce this risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 870
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0680_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Immediate newborn care",
+   "stem": "A nurse is performing initial care for a newborn immediately after delivery. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Maintain temperature between ninety-seven point five and ninety-nine degrees Fahrenheit",
+    "Administer vitamin K intramuscularly in the vastus lateralis within six hours of birth",
+    "Use standard precautions such as gloves",
+    "Suction the nasal passages before the pharynx",
+    "Vigorously remove vernix caseosa during the initial bath"
+   ],
+   "rationale": "Standard precautions protect against maternal blood and bodily fluid. Suctioning the pharynx first prevents aspiration if the newborn gasps during nasal suctioning. Maintaining the stated temperature range reduces oxygen and calorie consumption. Vitamin K is given intramuscularly in the vastus lateralis within six hours of birth. Vernix protects the skin and should not be vigorously removed, and suctioning the nose first is not the correct sequence.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 683
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:34"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0335_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Thrombolytic eligibility",
+   "stem": "A client with stroke symptoms is being evaluated for thrombolytic therapy. Which finding must be confirmed before administering a thrombolytic medication?",
+   "options": [
+    "The client can swallow safely",
+    "The client has two large-bore IV lines",
+    "The stroke is ischemic",
+    "Symptom onset was within 4.5 hours"
+   ],
+   "rationale": "Thrombolytic medications are used only in ischemic strokes, so the head CT must be completed to confirm the type of stroke ischemic versus hemorrhagic. Giving a thrombolytic to a client with a hemorrhagic stroke could worsen bleeding. IV access and onset time are important but do not determine whether the medication is safe to give.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 336
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

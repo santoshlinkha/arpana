@@ -1,0 +1,412 @@
+{
+ "id": "exam_055",
+ "title": "Saunders Practice Set 55",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1050_q06",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "On review of the client’s record, the nurse notes that the admission was voluntary. Based on this information, the nurse plans care, anticipating which client behavior?",
+   "options": [
+    "Fearfulness regarding treatment measures",
+    "Anger and aggressiveness directed toward others",
+    "An understanding of the pathology and symptoms of the diagnosis",
+    "A willingness to participate in the planning of the care and treatment plan"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In general, clients seek voluntary admission. If a client seeks voluntary admission, the most likely expectation is that the client will participate in the treatment program since the client is actively seeking help. The remaining options are not characteristics of this type of admission. Fearfulness, anger, and aggressiveness are more characteristic of an involuntary admission. Voluntary admission does not guarantee that clients understand their mental health problems; it only indicates the client’s desire for help.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1050,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "saunders_p0752_q12",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has given instructions to a client with biliary disease who has just been prescribed cholestyramine. Which statement by the client indicates a need for further instruction?",
+   "options": [
+    "“I will continue to take vitamin supplements.”",
+    "“This medication will help lower my cholesterol.”",
+    "“This medication would only be taken with water.”",
+    "“A high-fiber diet is important while taking this medication.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cholestyramine is a bile acid sequestrant used to lower the cholesterol level, and treat biliary obstruction and pruritus associated with biliary disease. Client adherence to the medication regimen is a problem because of its taste and palatability. The use of flavored products or fruit juices can improve the taste. Some side effects of bile acid sequestrants include constipation and decreased vitamin absorption.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 752,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0835_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is reviewing an electrocardiogram rhythm strip. The P waves and QRS complexes are regular. The PR interval is 0.16 seconds, and QRS complexes measure 0.06 seconds. The overall heart rate is 64 beats per minute. Which action would the nurse take?",
+   "options": [
+    "Check vital signs.",
+    "Check laboratory test results.",
+    "Monitor for any rhythm change.",
+    "Notify the primary health care provider."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Normal sinus rhythm is defined as a regular rhythm, with an overall rate of 60 to 100 beats per minute. The PR and QRS measurements are normal, measuring between 0.12 and 0.20 seconds and 0.04 and 0.10 seconds, respectively. There are no irregularities in this rhythm currently, so there is no immediate need to check vital signs or laboratory results, or to notify the primary health care provider. Therefore, the nurse would continue to monitor the client for any rhythm change.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0337_q10",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is collecting data during an admission assessment of a client who is pregnant with twins. The client has a healthy 5-year-old child who was delivered at 38 weeks and tells the nurse that there is no history of any type of abortion or fetal demise. Using GTPAL, what would the nurse document in the client’s chart?",
+   "options": [
+    "G = 3, T = 2, P = 0, A = 0, L = 1",
+    "G = 2, T = 1, P = 0, A = 0, L = 1",
+    "G = 1, T = 1, P = 1, A = 0, L = 1",
+    "G = 2, T = 0, P = 0, A = 0, L = 1"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Pregnancy outcomes can be described with the acronym GTPAL. G is gravidity, the number of pregnancies; T is term births, the number born at term (longer than 37 weeks); P is preterm births, the number born before 37 weeks of gestation; A is abortions or miscarriages, the number of abortions or miscarriages (included in gravida if before 20 weeks of gestation; included in parity [number of births] if past 20 weeks of gestation); and L is the number of current living children. A person who is pregnant with twins and has a child has a gravida of 2. Because the child was delivered at 38 weeks, the number of term births is 1, and the number of preterm births is 0. The number of abortions is 0, and the number of living children is 1.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 337,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0552_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "A lumbar puncture is performed on a child suspected to have bacterial meningitis, and cerebrospinal fluid (CSF) is obtained for analysis. The nurse reviews the results of the CSF analysis and determines that which results would verify the diagnosis?",
+   "options": [
+    "Clear CSF, decreased pressure, and elevated protein level",
+    "Clear CSF, elevated protein, and decreased glucose levels",
+    "Cloudy CSF, elevated protein, and decreased glucose levels",
+    "Cloudy CSF, decreased protein, and decreased glucose levels"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Meningitis is an infectious process of the central nervous system caused by bacteria and viruses; it may be acquired as a primary disease or as a result of complications of neurosurgery, trauma, infection of the sinus or ears, or systemic infections. Meningitis is diagnosed by testing CSF obtained by lumbar puncture. In the case of bacterial meningitis, findings usually include an elevated pressure; turbid or cloudy CSF; and elevated leukocyte, elevated protein, and decreased glucose levels.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0737_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client has developed hepatitis A after eating contaminated oysters. The nurse assesses the client for which expected assessment finding?",
+   "options": [
+    "Malaise",
+    "Dark stools",
+    "Weight gain",
+    "Left upper quadrant discomfort"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hepatitis causes gastrointestinal symptoms such as anorexia, nausea, right upper quadrant discomfort, and weight loss. Fatigue and malaise are common. Stools will be light- or clay-colored if conjugated bilirubin is unable to flow out of the liver because of inflammation or obstruction of the bile ducts.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0927_q11",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client was working in the garden when insecticide accidentally sprayed into the right eye. The client calls the emergency department, frantic and screaming for help. The nurse would instruct the client to take which immediate action?",
+   "options": [
+    "Irrigate the eyes with water.",
+    "Come to the emergency department.",
+    "Call the primary health care provider (PHCP).",
+    "Irrigate the eyes with diluted hydrogen peroxide."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In this type of accident, the client is instructed to irrigate the eyes immediately with running water for at least 20 minutes, or until the emergency medical services personnel arrive. In the emergency department, the cleansing agent of choice is usually normal saline. Calling the PHCP or going to the emergency department delays necessary intervention. Hydrogen peroxide is never placed in the eyes.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0706_q11",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse provides instructions to a client who is taking levothyroxine. The nurse would tell the client to take the medication in which way?",
+   "options": [
+    "With food",
+    "At lunchtime",
+    "On an empty stomach",
+    "At bedtime with a snack"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Oral doses of levothyroxine need to be taken on an empty stomach to enhance absorption. Dosing would be done in the morning before breakfast.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0688_q20",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on a client with pheochromocytoma. Which assessment data would indicate a potential complication associated with this disorder?",
+   "options": [
+    "A urinary output of 50 mL/hr",
+    "A coagulation time of 5 minutes",
+    "A heart rate that is 90 beats per minute and irregular",
+    "A blood urea nitrogen level of 20 mg/dL (7.1 mmol/L)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Pheochromocytoma is a catecholamine-producing tumor usually found in the adrenal medulla, but extra-adrenal locations include the chest, bladder, abdomen, and brain; it is typically a benign tumor but can be malignant. Excessive amounts of epinephrine and norepinephrine are secreted. The complications associated with pheochromocytoma include hypertensive retinopathy and nephropathy, myocarditis, increased platelet aggregation, and stroke. Death can occur from shock, stroke, kidney failure, dysrhythmias, or dissecting aortic aneurysm. An irregular heart rate indicates the presence of a dysrhythmia. A coagulation time of 5 minutes is normal. A urinary output of 50 mL/hr is an adequate output. A blood urea nitrogen level of 20 mg/dL (7.1 mmol/L) is a normal finding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 688,
+    "question_number": 20
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0643_q12",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is instructing a client to perform a testicular self-examination (TSE). The nurse would provide the client with which information about the procedure?",
+   "options": [
+    "To examine the testicles while lying down",
+    "That the best time for the examination is after a shower",
+    "To gently feel the testicle with one finger to feel for a growth",
+    "That TSEs should be done at least every 6 months"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The TSE is recommended monthly after a warm bath or shower when the scrotal skin is relaxed. The client should stand to examine the testicles. Using both hands, with fingers under the scrotum and thumbs on top, the client needs to gently roll the testicles, feeling for any lumps.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.5"
+  },
+  {
+   "id": "saunders_p0644_q26",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is caring for a client after a mastectomy. Which nursing intervention would assist in preventing lymphedema of the affected arm?",
+   "options": [
+    "Placing cool compresses on the affected arm",
+    "Elevating the affected arm on a pillow above heart level",
+    "Avoiding arm exercises in the immediate postoperative period",
+    "Maintaining an intravenous site below the antecubital area on the affected side"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Following mastectomy, the arm needs to be elevated above the level of the heart. Simple arm exercises should be encouraged. No blood pressure readings, injections, intravenous lines, or blood draws would be performed on the affected arm. Cool compresses are not a suggested measure to prevent lymphedema from occurring.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 26
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p1028_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is diagnosed with scleroderma. Which intervention would the nurse anticipate to be prescribed?",
+   "options": [
+    "Maintain bed rest as much as possible.",
+    "Administer corticosteroids as prescribed for in- fiammation.",
+    "Advise the client to remain supine for 1 to 2 hours after meals.",
+    "Keep the room temperature warm during the day and cool at night."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Scleroderma is a chronic connective tissue disease similar to systemic lupus erythematosus. Corticosteroids may be prescribed to treat inflammation. Topical agents may provide some relief from joint pain. Activity is encouraged as tolerated, and the room temperature needs to be constant. Clients need to sit up for 1 to 2 hours after meals if esophageal involvement is present.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0642_q10",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with lung cancer and bone metastasis. What signs and symptoms would the nurse recognize as indications of a possible oncological emergency? Select all that apply.",
+   "options": [
+    "Facial edema in the morning",
+    "Weight loss of 20 lb (9 kg) in 1 month",
+    "Serum calcium level of 12 mg/dL (3.0 mmol/L)",
+    "Serum sodium level of 136 mg/dL (136 mmol/L)",
+    "Serum potassium level of 3.4 mg/dL (3.4 mmol/L)",
+    "Numbness and tingling of the lower extremities"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    5
+   ],
+   "rationale": "Oncological emergencies include sepsis, disseminated intravascular coagulation, syndrome of inappropriate antidiuretic hormone, spinal cord compression, hypercalcemia, superior vena cava syndrome, and tumor lysis syndrome. Blockage of blood flow to the venous system of the head resulting in facial edema is a sign of superior vena cava syndrome. A serum calcium level of 12 mg/dL (3.0 mmol/L) indicates hypercalcemia. Numbness and tingling of the lower extremities could be a sign of spinal cord compression. Mild hypokalemia and weight loss are not oncological emergencies. A sodium level of 136 mg/dL (136 mmol/L) is a normal level.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0359_q16",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Management of Care",
+   "stem": "An ultrasound is performed on a client at term gestation who is experiencing moderate vaginal bleeding. The results of the ultrasound indicate that abruptio placentae is present. On the basis of these findings, the nurse would prepare the client for which anticipated prescription?",
+   "options": [
+    "Delivery of the fetus",
+    "Strict monitoring of intake and output",
+    "Complete bed rest for the remainder of the pregnancy",
+    "The need for weekly monitoring of coagulation studies until the time of delivery"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Abruptio placentae is the premature separation of the placenta from the uterine wall after the 20th week of gestation and before the fetus is delivered. The goal of management in abruptio placentae is to control the hemorrhage and deliver the fetus as soon as possible. Delivery is the treatment of choice if the fetus is at term gestation or if the bleeding is moderate to severe and the client or fetus is in jeopardy. Because delivery of the fetus is necessary, options 2, 3, and 4 are incorrect regarding management of a client with abruptio placentae.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 359,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1102_q13",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A victim of a sexual assault is being seen in the crisis center. The client states, “I still feel as though the rape just happened yesterday,” even though it has been a few months since the incident. Which is the most appropriate nursing response?",
+   "options": [
+    "“You need to try to be realistic. The rape did not just occur.”",
+    "“It will take some time to get over these feelings about your rape.”",
+    "“Tell me more about the incident that causes you to feel as if the rape just occurred.”",
+    "“What do you think that you can do to alleviate some of your fears about being raped again?”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The correct option allows the client to express ideas and feelings more fully and portrays an unhurried, nonjudgmental, supportive attitude on the part of the nurse. Clients need to be reassured that their feelings are normal and that they may express their concerns freely in a safe, caring environment. Option 1 immediately blocks communication. Option 2 places the client’s feelings on hold. Option 4 places the problem-solving totally on the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  }
+ ]
+}

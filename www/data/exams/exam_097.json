@@ -1,0 +1,416 @@
+{
+ "id": "exam_097",
+ "title": "Saunders Practice Set 97",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0551_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The parents of a child recently diagnosed with cerebral palsy ask the nurse about the limitations of the disorder. The nurse responds by explaining that the limitations occur as a result of which pathophysiological process?",
+   "options": [
+    "An infectious disease of the central nervous system",
+    "An inflammation of the brain as a result of a viral illness",
+    "A chronic disability characterized by impaired muscle movement and posture",
+    "A congenital condition that results in moderate to severe intellectual disabilities"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cerebral palsy is a chronic disability characterized by impaired movement and posture resulting from an abnormality in the extrapyramidal or pyramidal motor system. Meningitis is an infectious process of the central nervous system. Encephalitis is an inflammation of the brain that occurs as a result of viral illness or central nervous system infection. Down’s syndrome is an example of a congenital condition that results in moderate to severe intellectual disabilities.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 551,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0320_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A couple comes to the family planning clinic and asks about sterilization procedures. Which question by the nurse would determine whether this method of family planning would be most appropriate?",
+   "options": [
+    "“Have you ever had surgery?”",
+    "“Do you plan to have any other children?”",
+    "“Do either of you have diabetes mellitus?”",
+    "“Do either of you have problems with high blood pressure?”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Sterilization is a method of contraception for couples who have completed their families. It should be considered a permanent end to fertility, because reversal surgery is not always successful. The nurse would ask the couple about their plans for having children in the future. Options 1, 3, and 4 are unrelated to this procedure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.7"
+  },
+  {
+   "id": "saunders_p0275_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The parent of an 8-year-old child tells the clinic nurse of a concern that the child seems to be more attentive to friends than anything else. Using Erikson’s psychosocial development theory, the nurse would plan to make which response?",
+   "options": [
+    "“You need to be concerned.”",
+    "“You need to monitor the child’s behavior closely.”",
+    "“At this age, children are developing their own personalities.”",
+    "“You need to provide more praise to the child to stop this behavior.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "According to Erikson, during school-age years (6 to 12 years of age), the child begins to move toward peers and friends and away from the parents for support. The child also begins to develop special interests that reflect their own developing personality instead of the parents’. Therefore, options 1, 2, and 4 are incorrect responses.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0391_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is planning care for a postpartum client who had a vaginal delivery 2 hours ago. The client required an episiotomy and has several hemorrhoids. What is the priority nursing consideration for this client?",
+   "options": [
+    "Client pain level",
+    "Inadequate urinary output",
+    "Client perception of body changes",
+    "Potential for imbalanced body fluid volume"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing consideration for a client who delivered 2 hours ago and who has an episiotomy and hemorrhoids is client pain level. Most clients have some degree of discomfort during the immediate postpartum period. There are no data in the question that indicate inadequate urinary output, the presence of client perception of body changes, and potential for imbalanced body fluid volume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0231_q02",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is teaching a client about coughing and deep-breathing techniques to prevent postoperative complications. Which statement is most appropriate for the nurse to make to the client at this time as it relates to these techniques?",
+   "options": [
+    "“Use of an incentive spirometer will help prevent pneumonia.”",
+    "“Close monitoring of your oxygen saturation will detect hypoxemia.”",
+    "“Administration of intravenous fluids will prevent or treat fluid imbalance.”",
+    "“Early ambulation and administration of blood thinners will prevent pulmonary embolism.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Postoperative respiratory problems are atelectasis, pneumonia, and pulmonary emboli. Pneumonia is the inflammation of lung tissue that causes productive cough, dyspnea, and lung crackles and can be caused by retained pulmonary secretions. Use of an incentive spirometer helps prevent pneumonia and atelectasis. Hypoxemia is an inadequate concentration of oxygen in arterial blood. While close monitoring of the oxygen saturation will help detect hypoxemia, monitoring is not directly related to coughing and deep-breathing techniques. Fluid imbalance can be a deficit or excess related to fluid loss or overload, and surgical clients are often given intravenous fluids to prevent a deficit; however, this is not related to coughing and deep breathing. Pulmonary embolus occurs as a result of a blockage of the pulmonary artery that disrupts blood flow to one or more lobes of the lung; this is usually due to clot formation. Early ambulation and administration of blood thinners help prevent this complication; however, it is not related to coughing and deep-breathing techniques.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0751_q11",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse determines that the client needs further instruction on cimetidine if which statements were made? Select all that apply.",
+   "options": [
+    "“I will take the cimetidine with my meals.”",
+    "“I’ll know the medication is working if my diarrhea stops.”",
+    "“My episodes of heartburn will decrease if the medication is effective.”",
+    "“Taking the cimetidine with an antacid will increase its effectiveness.”",
+    "“I will notify my doctor if I become depressed or anxious.”",
+    "“Some of my blood levels will need to be monitored closely since I also take warfarin for atrial fibrillation.”"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "Cimetidine, a histamine (H2)-receptor antagonist, helps alleviate the symptom of heartburn, not diarrhea. Because cimetidine crosses the blood–brain barrier, central nervous system side and adverse effects, such as mental confusion, agitation, depression, and anxiety, can occur. Food reduces the rate of absorption, so if cimetidine is taken with meals, absorption will be slowed. Antacids decrease the absorption of cimetidine and need to be taken at least 1 hour apart. If cimetidine is concomitantly administered with warfarin therapy, warfarin doses may need to be reduced, so prothrombin and international normalized ratio results must be followed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0264_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to irrigate a client’s sigmoid colostomy. The nurse would plan for which intervention to perform this procedure?",
+   "options": [
+    "Instilling 500 to 1000 mL of lukewarm tap water through the stoma",
+    "Advising the client to hold the breath if cramping occurs during instillation of the solution",
+    "Hanging the irrigation solution so that the bottom of the bag is 18 inches above the client’s torso",
+    "Inserting the irrigation tube with a small amount of force and a twisting motion into the stoma and unclamping the tubing to allow the solution to flow into the stoma"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Clients with sigmoid colostomies may require irrigation of the stoma to promote regular colon emptying. Irrigation is performed by instilling 500 to 1000 mL of lukewarm tap water through the stoma and then allowing the irrigation solution and stool to drain into a collection bag. The nurse hangs the irrigation solution so that the bottom of the bag is level with the client’s shoulder. The nurse inserts the irrigation tube without force into the stoma and unclamps the tubing to allow the solution to flow into the stoma. The nurse would clamp the tubing if cramping occurs and then resume the instillation as tolerated.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 264,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0422_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse notes hypotonia, irritability, and a poor sucking reflex in a full-term newborn on admission to the nursery. The nurse suspects fetal alcohol syndrome and is aware that which additional sign would be consistent with this syndrome?",
+   "options": [
+    "Length of 19 inches",
+    "Abnormal palmar creases",
+    "Birth weight of 6 lb, 14 oz (3120 g)",
+    "Head circumference appropriate for gestational age"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Fetal alcohol syndrome, a diagnostic category of fetal alcohol spectrum disorders (FASDs), is caused by birthing parent alcohol use during pregnancy. Features of newborns diagnosed with fetal alcohol syndrome include craniofacial abnormalities, intrauterine growth restriction, cardiac abnormalities, abnormal palmar creases, and respiratory distress. Options 1, 3, and 4 are normal assessment findings in the full-term newborn infant.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0926_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client arrives in the emergency department with a penetrating eye injury from wood chips that occurred while cutting wood. The nurse assesses the eye and notes a piece of wood protruding from the eye. What is the initial nursing action?",
+   "options": [
+    "Apply an eye patch.",
+    "Perform visual acuity tests.",
+    "Irrigate the eye with sterile saline.",
+    "Remove the piece of wood using a sterile eye clamp."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "If the eye injury is the result of a penetrating object, the object may be noted protruding from the eye. This object must never be removed except by the ophthalmologist, because it may be holding ocular structures in place. Application of an eye patch or irrigation of the eye may disrupt the foreign body and cause further tearing of the cornea.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0686_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "The nurse provides instructions to a client newly diagnosed with type 1 diabetes mellitus about measures to take if feeling sick to prevent diabetic ketoacidosis (DKA). The nurse recognizes accurate understanding of measures to prevent DKA when the client makes which statement?",
+   "options": [
+    "“I will stop taking my insulin if I’m too sick to eat.”",
+    "“I will decrease my insulin dose during times of illness.”",
+    "“I will adjust my insulin dose according to the level of glucose in my urine.”",
+    "“I will notify my primary health care provider (PHCP) if my blood glucose level is higher than 250 mg/dL (13.9 mmol/L).”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "During illness, the client with type 1 diabetes mellitus is at increased risk of diabetic ketoacidosis, due to hyperglycemia associated with the stress response and due to a typically decreased caloric intake. As part of sick day management, the client with diabetes should monitor blood glucose levels and should notify the PHCP if the level is higher than 250 mg/dL (13.9 mmol/L). Insulin should never be stopped. In fact, insulin may need to be increased during times of illness. Doses should not be adjusted without the PHCP’s advice and are usually adjusted on the basis of blood glucose levels, not urinary glucose readings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0153_q08",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is assessing a client who takes ibuprofen for pain. The nurse is gathering information on the client’s medication history and determines it is necessary to notify the primary health care provider (PHCP) if the client is also taking which medications? Select all that apply.",
+   "options": [
+    "Warfarin",
+    "Glimepiride",
+    "Amlodipine",
+    "Simvastatin",
+    "Atorvastatin"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "rationale": "Nonsteroidal antiinflammatory drugs (NSAIDs) can amplify the effects of anticoagulants; therefore, these medications should not be taken together. Hypoglycemia may result for the client taking ibuprofen if the client is concurrently taking an oral antidiabetic agent such as glimepiride; these medications should not be combined. A high risk of toxicity exists if the client is taking ibuprofen concurrently with a calcium channel blocker such as amlodipine; therefore, this combination should be avoided. There is no known interaction between ibuprofen and simvastatin or atorvastatin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0400_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client in a postpartum unit complains of sudden sharp chest pain and dyspnea. The nurse notes that the client is tachycardic and the respiratory rate is elevated. The nurse suspects a pulmonary embolism. Which would be the initial nursing action?",
+   "options": [
+    "Initiate an intravenous line.",
+    "Assess the client’s blood pressure.",
+    "Prepare to administer morphine sulfate.",
+    "Administer oxygen, 8 to 10 L/minute, by face mask."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "If pulmonary embolism is suspected, oxygen should be administered, 8 to 10 L/minute, by face mask. Oxygen is used to decrease hypoxia. The client also is kept on bed rest with the head of the bed slightly elevated to reduce dyspnea. Morphine sulfate may be prescribed for the client, but this would not be the initial nursing action. An intravenous line also will be required, and vital signs need to be monitored, but these actions would follow the administration of oxygen.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0540_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse reviews the record of a child who is suspected to have glomerulonephritis. Which statement that relates to this diagnosis would the nurse expect to hear from the child’s parents?",
+   "options": [
+    "“The pediatrician said the kidneys are working well.”",
+    "“I noticed the urine was the color of cola lately.”",
+    "“I’m so glad they didn’t find any protein in the urine.”",
+    "“The nurse who admitted my child said the blood pressure was low.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Glomerulonephritis refers to a group of kidney disorders characterized by inflammatory injury in the glomerulus. Gross hematuria, resulting in dark, smoky, cola-colored or brown-colored urine, is a classic symptom of glomerulonephritis. Blood urea nitrogen levels and serum creatinine levels may be elevated, indicating that kidney function is compromised. A mild to moderate elevation in protein in the urine is associated with glomerulonephritis. Hypertension is also common because of fluid volume overload secondary to the kidneys not working properly.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 540,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0263_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with Crohn’s disease has just had surgery to create an ileostomy. The nurse assesses the client in the postoperative period for which most frequent complication of this type of surgery?",
+   "options": [
+    "Folate deficiency",
+    "Malabsorption of fat",
+    "Intestinal obstruction",
+    "Fluid and electrolyte imbalance"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A frequent complication that occurs following ileostomy is fluid and electrolyte imbalance. The client requires constant monitoring of intake and output so that measures can be implemented to prevent this from occurring. Losses require replacement by intravenous infusion until the client can tolerate a diet orally. Intestinal obstruction is a less frequent complication. Fat malabsorption and folate deficiency are complications that could occur later in the postoperative period.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 263,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0643_q16",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing the perineal wound in a client who has returned from the operating room following an abdominal perineal resection and notes serosanguineous drainage from the wound. Which nursing action is most appropriate?",
+   "options": [
+    "Clamp the surgical drain.",
+    "Change the dressing as prescribed.",
+    "Notify the surgeon.",
+    "Remove and replace the perineal packing."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Immediately after surgery, profuse serosanguineous drainage from the perineal wound is expected. Therefore, the nurse would change the dressing as prescribed. A surgical drain would not be clamped, because this action will cause the accumulation of drainage within the tissue. The nurse does not need to notify the surgeon at this time. Drains and packing are removed gradually over a period of 5 to 7 days as prescribed. The nurse would not remove the perineal packing.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  }
+ ]
+}

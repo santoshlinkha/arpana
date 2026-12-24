@@ -1,0 +1,425 @@
+{
+ "id": "exam_017",
+ "title": "Saunders Practice Set 17",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0190_q10",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The clinic nurse prepares to perform a focused assessment on a client who is complaining of symptoms of a cold, a cough, and lung congestion. Which would the nurse include for this type of assessment? Select all that apply.",
+   "options": [
+    "Auscultating lung sounds",
+    "Obtaining the client’s temperature",
+    "Assessing the strength of peripheral pulses",
+    "Obtaining information about the client’s respirations",
+    "Performing a musculoskeletal and neurological examination",
+    "Asking the client about a family history of any illness or disease"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "A focused assessment focuses on a limited or shortterm problem, such as the client’s complaint. Because the client is complaining of symptoms of a cold, a cough, and lung congestion, the nurse would focus on the respiratory system and the presence of an infection. A complete assessment includes a complete health history and physical examination and forms a baseline database. Assessing the strength of peripheral pulses relates to a vascular assessment, which is unrelated to this client’s complaints. A musculoskeletal and neurological examination also is unrelated to this client’s complaints. However, strength of peripheral pulses and a musculoskeletal and neurological examination would be included in a complete assessment. Likewise, asking the client about a family history of any illness or disease would be included in a complete assessment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0084_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Management of Care",
+   "stem": "An older client is brought to the emergency department for treatment of a fractured arm. On physical assessment, the nurse notes old and new ecchymotic areas on the client’s chest and legs and asks the client how the bruises were sustained. The client, although reluctant, tells the nurse in confidence that a family member frequently hits the client if supper is not prepared on time when the family member arrives home from work. The nurse plans to make which most appropriate response?",
+   "options": [
+    "“Oh, really? I will discuss this situation with your family member.”",
+    "“Let’s talk about the ways you can manage your time to prevent this from happening.”",
+    "“Do you have any friends who can help you out until you resolve these important issues with your family member?”",
+    "“As a nurse, I am legally bound to report abuse. I will stay with you while you give the report and help find a safe place for you to stay.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse must report situations related to child or elder abuse, gunshot wounds and other criminal acts, and certain infectious diseases. Confidential issues are not to be discussed with nonmedical personnel or the client’s family or friends without the client’s permission. Clients need to be assured that information is kept confidential unless it places the nurse under a legal obligation. Options 1, 2, and 3 do not address the legal implications of the situation and do not ensure a safe environment for the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0644_q27",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is providing dietary teaching for a client with a diagnosis of chronic gastritis who is at risk for vitamin B12 deficiency. The nurse instructs the client to include which foods rich in vitamin B12 in the diet? Select all that apply.",
+   "options": [
+    "Meat",
+    "Corn",
+    "Liver",
+    "Apples",
+    "Bananas"
+   ],
+   "correct_indices": [
+    0,
+    2
+   ],
+   "rationale": "Chronic gastritis causes deterioration and atrophy of the lining of the stomach, leading to the loss of function of the parietal cells. The source of intrinsic factor is lost, which results in an inability to absorb vitamin B12, leading to development of pernicious anemia. Clients must increase their intake of vitamin B12 by increasing consumption of foods rich in this vitamin, such as meats and liver.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 27
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0562_q06",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is providing instructions to the parents of a child with scoliosis regarding the use of a brace. Which statement by the parents indicates a need for further instruction?",
+   "options": [
+    "“I will encourage my child to perform prescribed exercises.”",
+    "“I will have my child wear soft fabric clothing under the brace.”",
+    "“I need to apply lotion under the brace to prevent skin breakdown.”",
+    "“I need to avoid the use of powder because it will cake under the brace.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A brace may be prescribed to treat scoliosis. Braces are not curative but may slow the progression of the curvature to allow skeletal growth and maturity. The use of lotions or powders under a brace needs to be avoided because they can become sticky and cake under the brace, causing irritation. Options 1, 2, and 4 are appropriate interventions in the care of a child with a brace.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 562,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "saunders_p0751_q10",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with gastroesophageal reflux disease has a new prescription for metoclopramide. On review of the chart, the nurse identifies that this medication can be safely administered with which condition?",
+   "options": [
+    "Intestinal obstruction",
+    "Peptic ulcer with melena",
+    "Diverticulitis with perforation",
+    "Vomiting following cancer chemotherapy"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Metoclopramide is a gastrointestinal stimulant and antiemetic. Because it is a gastrointestinal stimulant, it is contraindicated with gastrointestinal obstruction, hemorrhage, or perforation. It is used in the treatment of vomiting after surgery, chemotherapy, or radiation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1073_q04",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "When planning the discharge of a client with chronic anxiety, which is the most appropriate maintenance goal?",
+   "options": [
+    "Suppressing feelings of anxiety",
+    "Identifying anxiety-producing situations",
+    "Continuing contact with a crisis counselor",
+    "Eliminating all anxiety from daily situations"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Recognizing situations that produce anxiety allows the client to prepare to cope with anxiety or avoid a specific stimulus. Counselors will not be available for all anxietyproducing situations, and this option does not encourage the development of internal strengths. Suppressing feelings will not resolve anxiety. Elimination of all anxiety from life is impossible.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.13"
+  },
+  {
+   "id": "saunders_p0153_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with atrial fibrillation who is receiving maintenance therapy of warfarin sodium has a prothrombin time (PT) of 35 seconds. On the basis of these laboratory values, the nurse anticipates which prescription?",
+   "options": [
+    "Adding a dose of heparin sodium",
+    "Holding the next dose of warfarin",
+    "Increasing the next dose of warfarin",
+    "Administering the next dose of warfarin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The normal PT is 11 to 12.5 seconds (conventional therapy and SI units). A therapeutic PT level is 1.5 to 2 times higher than the normal level. Because the value of 35 seconds is high, the nurse would anticipate that the client would not receive further doses at this time. Therefore, the prescriptions noted in the remaining options are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0751_q04",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with chronic pancreatitis has begun medication therapy with pancrelipase. The nurse evaluates that the medication is having the optimal intended benefit if which effect is observed?",
+   "options": [
+    "Weight loss",
+    "Relief of heartburn",
+    "Reduction of steatorrhea",
+    "Absence of abdominal pain"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Pancrelipase is a pancreatic enzyme used in clients with pancreatitis as a digestive aid. The medication would reduce the amount of fatty stools (steatorrhea). Another intended effect could be improved nutritional status. It is not used to treat abdominal pain or heartburn. Its use could result in weight gain but would not result in weight loss if it is aiding in digestion.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p1028_q11",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client arrives at the health care clinic and tells the nurse that they were just bitten by a tick and would like to be tested for Lyme disease. The client tells the nurse that the tick was removed and flushed down the toilet. Which actions are most appropriate? Select all that apply.",
+   "options": [
+    "Tell the client that testing is not necessary unless arthralgia develops.",
+    "Tell the client to avoid any woody, grassy areas that may contain ticks.",
+    "Instruct the client to immediately start to take the antibiotics that are prescribed.",
+    "Inform the client to plan to have a blood test 4 to 6 weeks after a bite to detect the presence of the disease.",
+    "Tell the client that if this happens again, to never remove the tick but to vigorously scrub the area with an antiseptic."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "A blood test is available to detect Lyme disease; however, the test is unreliable if performed before 4 to 6 weeks following the tick bite. Antibody formation takes place in the following manner: Immunoglobulin M is detected 3 to 4 weeks after Lyme disease onset, peaks at 6 to 8 weeks, and then gradually disappears; immunoglobulin G is detected 2 to 3 months after infection and may remain elevated for years. Areas that ticks inhabit need to be avoided. Ticks need to be removed with tweezers; then the area is washed with an antiseptic. Options 1 and 5 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "saunders_p0501_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is caring for a child after a tonsillectomy. The nurse monitors the child, knowing that which finding indicates the child is bleeding?",
+   "options": [
+    "Frequent swallowing",
+    "A decreased pulse rate",
+    "Complaints of discomfort",
+    "An elevation in blood pressure"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Frequent swallowing, restlessness, a fast and thready pulse, and vomiting bright red blood are signs of bleeding. An elevated blood pressure and complaints of discomfort are not indications of bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p1050_q04",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse would plan which goals for the termination stage of group development? Select all that apply.",
+   "options": [
+    "The group evaluates the experience.",
+    "The real work of the group is accomplished.",
+    "Group interaction involves superficial conversation.",
+    "Group members become acquainted with one another.",
+    "Some structuring of group norms, roles, and responsibilities takes place.",
+    "The group explores members’ feelings about the group and the impending separation."
+   ],
+   "correct_indices": [
+    0,
+    5
+   ],
+   "rationale": "The stages of group development include the initial stage, the working stage, and the termination stage. During the initial stage, the group members become acquainted with one another, and some structuring of group norms, roles, and responsibilities takes place. During the initial stage, group interaction involves superficial conversation. During the working stage, the real work of the group is accomplished. During the termination stage, the group evaluates the experience and explores members’ feelings about the group and the impending separation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1050,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "1.7"
+  },
+  {
+   "id": "saunders_p0596_q02",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client calls the emergency department after experiencing direct contact with poison ivy shrubs. The client tells the nurse that nothing is visible on the skin and asks what to do. The nurse would provide which response?",
+   "options": [
+    "“Come to the emergency department.”",
+    "“Apply calamine lotion immediately to the exposed skin areas.”",
+    "“Take a shower immediately, lathering and rinsing several times.”",
+    "“It is not necessary to do anything if you cannot see anything on your skin.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "When an individual comes in contact with a poison ivy plant, the sap from the plant forms an invisible film on the human skin. The client should be instructed to cleanse the area by showering immediately and to lather the skin several times and rinse each time in running water. Removing the poison ivy sap will decrease the likelihood of irritation. Calamine lotion may be one product recommended for use if dermatitis develops. The client does not need to be seen in the emergency department at this time.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0964_q05",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client who begins to experience seizure activity while in bed. Which actions would the nurse take? Select all that apply.",
+   "options": [
+    "Loosening restrictive clothing.",
+    "Restraining the client’s limbs.",
+    "Removing the pillow and raising padded side rails.",
+    "Positioning the client to the side, if possible, with the head flexed forward.",
+    "Keeping the curtain around the client and the room door open so that when help arrives, they can quickly enter to assist."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Nursing actions during a seizure include providing for privacy, loosening restrictive clothing, removing the pillow and raising padded side rails in the bed, and placing the client on one side with the head flexed forward, if possible, to allow the tongue to fall forward and facilitate drainage. The limbs are never restrained because the strong muscle contractions could cause the client harm. If the client is not in bed when seizure activity begins, the nurse lowers the client to the floor, if possible; protects the head from injury; and moves furniture that may injure the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0926_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an otoscopic examination on a client with mastoiditis. On examination of the tympanic membrane, which finding would the nurse expect to observe?",
+   "options": [
+    "A pink-colored tympanic membrane",
+    "A pearly colored tympanic membrane",
+    "A transparent and clear tympanic membrane",
+    "A red, dull, thick, and immobile tympanic membrane"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Otoscopic examination in a client with mastoiditis reveals a red, dull, thick, and immobile tympanic membrane, with or without perforation. Postauricular lymph nodes are tender and enlarged. Clients also have a low-grade fever, malaise, anorexia, swelling behind the ear, and pain with minimal movement of the head.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0903_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client who has a cold is seen in the emergency department with an inability to void. Because the client has a history of benign prostatic hyperplasia, the nurse determines that the client would be questioned about the use of which medication?",
+   "options": [
+    "Diuretics",
+    "Antibiotics",
+    "Antilipemics",
+    "Decongestants"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In the client with benign prostatic hyperplasia, episodes of urinary retention can be triggered by certain medications, such as decongestants, anticholinergics, and antidepressants. These medications lessen the voluntary ability to contract the bladder. The client would be questioned about the use of these medications and if experiencing urinary retention. Diuretics increase urine output. Antibiotics and antilipemics do not affect ability to urinate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 903,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

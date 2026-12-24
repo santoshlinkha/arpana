@@ -1,0 +1,411 @@
+{
+ "id": "exam_018",
+ "title": "Saunders Practice Set 18",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0451_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse analyzes the laboratory results of a child with hemophilia. The nurse understands that which result will most likely be abnormal in this child?",
+   "options": [
+    "Platelet count",
+    "Hematocrit level",
+    "Hemoglobin level",
+    "Partial thromboplastin time"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hemophilia refers to a group of bleeding disorders resulting from a deficiency of specific coagulation proteins. Results of tests that measure platelet function are normal; results of tests that measure clotting factor function may be abnormal. Abnormal laboratory results in hemophilia indicate a prolonged partial thromboplastin time. The platelet count, hemoglobin level, and hematocrit level are normal in hemophilia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 451,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0642_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client who is postoperative following a pelvic exenteration, and the surgeon changes the client’s diet from NPO (nothing by mouth) status to clear liquids. The nurse would check which priority item before administering the diet?",
+   "options": [
+    "Bowel sounds",
+    "Ability to ambulate",
+    "Incision appearance",
+    "Urine specific gravity"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The client is kept NPO until peristalsis returns, usually in 4 to 6 days. When signs of bowel function return, clear fluids are given to the client. If no distention occurs, the diet is advanced as tolerated. The most important assessment is to assess bowel sounds before feeding the client. Options 2, 3, and 4 are unrelated to the data in the question.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0069_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is caring for a client in the emergency department who presents with a complaint of fatigue and shortness of breath. Which physical assessment finding, if noted by the nurse, warrants a need for follow-up?",
+   "options": [
+    "Reddened sclera of the eyes",
+    "Dry flaking noted on the scalp",
+    "A reddish-purple mark on the neck",
+    "A scaly rash noted on the elbows and knees"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client in this question must be screened for abuse. Battered persons experience bruises, particularly around the eyes, red or purple marks on the neck, sprained or broken wrists, chronic fatigue, shortness of breath, muscle tension, involuntary shaking, changes in eating and sleeping, sexual dysfunction, and fertility issues. Mental health problems can also arise, including post-traumatic stress disorder, nightmares, anxiety, uncontrollable thoughts, depression, low self-esteem, and alcohol and drug abuse. Reddened sclera, a dry rash on the elbows, and flaking of the scalp do not pose an indication of abuse.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0358_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is assessing a pregnant client with type 1 diabetes mellitus about an understanding regarding changing insulin needs during pregnancy. The nurse determines that further teaching is needed if the client makes which statement?",
+   "options": [
+    "“I will need to increase my insulin dosage during the first 3 months of pregnancy.”",
+    "“My insulin dose will probably need to be increased during the second and third trimesters.”",
+    "“Episodes of hypoglycemia are more likely to occur during the first 3 months of pregnancy.”",
+    "“My insulin needs will return to prepregnant levels within 7 to 10 days after birth if I am bottlefeeding.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Insulin needs decrease in the first trimester of pregnancy because of increased insulin production by the pancreas and increased peripheral sensitivity to insulin. The statements in options 2, 3, and 4 are accurate and signify that the client understands control of the diabetes during pregnancy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0264_q07",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The surgeon asks the nurse to obtain a urinary catheter that will be used for continuous bladder irrigation. Which urinary catheter would the nurse obtain?",
+   "options": [
+    "A straight catheter",
+    "A Coudé tip catheter",
+    "A triple-lumen catheter",
+    "A double-lumen catheter"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Straight catheters are used for intermittent catheterization. Double-lumen catheters are used for indwelling urinary catheterization in which one lumen drains urine in the bladder and the other lumen is used to inflate and deflate the balloon. Triple-lumen catheters are used for continuous bladder irrigation or bladder medication instillation. One lumen is to inflate and deflate the balloon, another lumen is to drain urine and the irrigation solution, and the other lumen instills the irrigation solution into the bladder. A Coudé tip catheter is a catheter with a curved tip at the end that is used to advance the catheter past a hypertrophied prostate, in which using a standard catheter would be difficult. Therefore, option 3 is correct.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 264,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "saunders_p0104_q10",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The charge nurse is planning the assignment for the day. Which factors would the nurse remain mindful of when delegating tasks? Select all that apply.",
+   "options": [
+    "The acuity level of the clients",
+    "Specific requests from the staff",
+    "The clustering of the rooms on the unit",
+    "The number of anticipated client discharges",
+    "Client needs and workers’ needs and abilities"
+   ],
+   "correct_indices": [
+    0,
+    4
+   ],
+   "rationale": "There are guidelines that the nurse would use when delegating tasks. These include the following: ensure client safety; be aware of individual variations in work abilities; determine which tasks can be delegated and to whom; match the task to the delegatee on the basis of the nurse practice act and appropriate position descriptions; provide directions that are clear, concise, accurate, and complete; validate the delegatee’s understanding of the directions; communicate a feeling of confidence to the delegatee and provide feedback promptly after the task is performed; and maintain continuity of care as much as possible when assigning client care. Staff requests, convenience (as in clustering of client rooms), and anticipated changes in unit census are not specific guidelines to use when delegating tasks, but may be considered when making assignments.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 104,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0320_q08",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse would plan to make which statement to a pregnant client found to have a gynecoid pelvis?",
+   "options": [
+    "“Your type of pelvis has a narrow pubic arch.”",
+    "“Your type of pelvis is the most favorable for labor and birth.”",
+    "“Your type of pelvis is a wide pelvis, but it has a short diameter.”",
+    "“You will need a cesarean section because this type of pelvis is not favorable for a vaginal delivery.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A gynecoid pelvis is a normal pelvis and is the most favorable for successful labor and birth. An android pelvis would be unfavorable for labor because of the narrow pelvic planes. An anthropoid pelvis has an outlet that is adequate, with a normal or moderately narrow pubic arch. A platypelloid pelvis (flat pelvis) has a wide transverse diameter, but the anteroposterior diameter is short, making the outlet inadequate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 320,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0736_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client diagnosed with viral hepatitis is complaining of “no appetite” and “losing my taste for food.” What instruction would the nurse give the client to provide adequate nutrition?",
+   "options": [
+    "Select foods high in fat.",
+    "Increase intake of fluids, including juices.",
+    "Eat a good supper, when anorexia is less severe.",
+    "Eat less often, preferably only three large meals daily."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Although no special diet is required to treat viral hepatitis, it is generally recommended that clients consume a low-fat diet, as fat may be tolerated poorly because of decreased bile production. Small, frequent meals are preferable and may even prevent nausea. Frequently, appetite is better in the morning, so it is easier to eat a good breakfast. An adequate fluid intake of 2500 to 3000 mL/day that includes nutritional juices is also important.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p1102_q11",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is planning care for a client being admitted to the nursing unit who attempted suicide . Which priority nursing intervention would the nurse include in the plan of care?",
+   "options": [
+    "One-to-one suicide precautions",
+    "Suicide precautions with 30-minute checks",
+    "Checking the whereabouts of the client every 15 minutes",
+    "Asking the client to report suicidal thoughts immediately"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "One-to-one suicide precautions are required for a client who has attempted suicide. Options 2 and 3 may be appropriate, but not at the present time, considering the situation. Option 4 also may be an appropriate nursing intervention, but the priority is identified in the correct option. The best intervention for clients who may attempt to harm themselves is constant supervision so that the nurse may intervene as needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p1000_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting health screening for osteoporosis. Which client is at greatest risk of developing this problem?",
+   "options": [
+    "A 25-year-old client who runs",
+    "A 36-year-old client who has asthma",
+    "A 70-year-old client who consumes excess alcohol",
+    "A sedentary 65-year-old client who smokes cigarettes"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Risk factors for osteoporosis include gender, being postmenopausal, advanced age, a low-calcium diet, excessive alcohol intake, being sedentary, and smoking cigarettes. Longterm use of corticosteroids, anticonvulsants, and/or furosemide also increases the risk.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.5"
+  },
+  {
+   "id": "saunders_p0857_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The home health care nurse is visiting a client with coronary artery disease with elevated triglyceride levels and a serum cholesterol level of 398 mg/dL (10 mmol/L). The client is taking cholestyramine, and the nurse teaches the client about the medication. Which statement by the client indicates the need for further teaching?",
+   "options": [
+    "“Constipation and bloating might be a problem.”",
+    "“I’ll continue to watch my diet and reduce my fats.”",
+    "“Walking a mile each day will help the whole process.”",
+    "“I’ll continue my nicotinic acid from the health food store.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Nicotinic acid, even an over-the-counter form, needs to be avoided because it may lead to liver abnormalities. All lipid-lowering medications also can cause liver abnormalities, so a combination of nicotinic acid and cholestyramine resin needs to be avoided. Constipation and bloating are the two most common adverse effects. Walking and the reduction of fats in the diet are therapeutic measures to reduce cholesterol and triglyceride levels.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0309_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The home health nurse is visiting a client for the first time. While assessing the client’s medication history, it is noted that there are 19 prescriptions and several over-the-counter medications that the client has been taking. Which intervention would the nurse take first?",
+   "options": [
+    "Check for medication interactions.",
+    "Determine whether there are medication duplications.",
+    "Determine whether a family member supervises medication administration.",
+    "Call the prescribing primary health care provider (PHCP) and report polypharmacy."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Polypharmacy is a concern in the older client. Duplication of medications needs to be identified before medication interactions can be determined, because the nurse needs to know what the client is taking. Asking about medication administration supervision may be part of the assessment but is not a first action. The phone call to the PHCP is the intervention after all other information has been collected.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 309,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0835_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a history of type 2 diabetes is admitted to the hospital with chest pain and scheduled for a cardiac catheterization. Which medication would need to be withheld for 24 hours before the procedure and for 48 hours after the procedure?",
+   "options": [
+    "Glipizide",
+    "Metformin",
+    "Repaglinide",
+    "Regular insulin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Metformin needs to be withheld 24 hours before and for 48 hours after cardiac catheterization because of the injection of contrast medium during the procedure. If the contrast medium affects kidney function, with metformin in the system the client would be at increased risk for lactic acidosis. The medications in the remaining options do not need to be withheld before and after cardiac catheterization.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0085_q12",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse employed in a hospital is waiting to receive a report from the laboratory via the facsimile (fax) machine. The fax machine activates and the nurse expects the report, but instead receives a sexually oriented photograph. Which is the most appropriate initial nursing action?",
+   "options": [
+    "Call the police.",
+    "Cut up the photograph and throw it away.",
+    "Call the nursing supervisor and report the occurrence.",
+    "Call the laboratory, and ask for the name of the individual who sent the photograph."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Ensuring a safe workplace is a responsibility of an employing institution. Sexual harassment in the workplace is prohibited by state and federal laws. Sexually suggestive jokes, touching, pressuring a coworker for a date, and open displays of or transmission of sexually oriented photographs or posters are examples of conduct that could be considered sexual harassment by another worker and are abusive behavior. If the nurse believes that they are being subjected to unwelcome sexual conduct, these concerns need to be reported to the nursing supervisor immediately. Option 1 is unnecessary at this time. Options 2 and 4 are inappropriate initial actions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 85,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "1.8"
+  },
+  {
+   "id": "saunders_p0736_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client admitted to the hospital with a diagnosis of appendicitis who is scheduled for surgery in 2 hours. The client begins to complain of increased abdominal pain and begins to vomit. On assessment, the nurse notes that the abdomen is distended and bowel sounds are diminished. Which is the most appropriate nursing intervention?",
+   "options": [
+    "Notify the surgeon.",
+    "Administer the prescribed pain medication.",
+    "Call and ask the operating room team to perform surgery as soon as possible.",
+    "Reposition the client and apply a heating pad on the warm setting to the client’s abdomen."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "On the basis of the signs and symptoms presented in the question, the nurse would suspect peritonitis and notify the surgeon. Administering pain medication is not an appropriate intervention. Heat would never be applied to the abdomen of a client with suspected appendicitis because of the risk of rupture. Scheduling surgical time is not within the scope of nursing practice, although the surgeon probably would perform the surgery earlier than the prescheduled time.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.5"
+  }
+ ]
+}

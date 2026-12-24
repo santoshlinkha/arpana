@@ -1,0 +1,645 @@
+{
+ "title": "2026 NCLEX-RN Test Plan",
+ "effective": "April 2026",
+ "source": "https://www.nclex.com/files/2026_rn_test-plan.pdf",
+ "categories": [
+  {
+   "id": "Management of Care",
+   "name": "Management of Care",
+   "min": 15,
+   "max": 21,
+   "topics": [
+    {
+     "id": "1.1",
+     "name": "Advance Directives/Self-Determination/Life Planning",
+     "hint": "living wills, health care proxy, DNR wishes",
+     "questions": 9,
+     "posts": 5
+    },
+    {
+     "id": "1.2",
+     "name": "Advocacy",
+     "hint": "speaking up for the client, using interpreters and the chain of command",
+     "questions": 11,
+     "posts": 5
+    },
+    {
+     "id": "1.3",
+     "name": "Assignment, Delegation and Supervision",
+     "hint": "what an RN, LPN/VN or assistant may do; the rights of delegation",
+     "questions": 11,
+     "posts": 9
+    },
+    {
+     "id": "1.4",
+     "name": "Case Management",
+     "hint": "planning equipment, resources and discharge for one client",
+     "questions": 10,
+     "posts": 4
+    },
+    {
+     "id": "1.5",
+     "name": "Client Rights",
+     "hint": "refusing treatment, taking part in decisions",
+     "questions": 12,
+     "posts": 9
+    },
+    {
+     "id": "1.6",
+     "name": "Collaboration with Multidisciplinary Team",
+     "hint": "who to involve and what to tell them",
+     "questions": 10,
+     "posts": 3
+    },
+    {
+     "id": "1.7",
+     "name": "Concepts of Management",
+     "hint": "team roles, handling conflict",
+     "questions": 10,
+     "posts": 8
+    },
+    {
+     "id": "1.8",
+     "name": "Confidentiality/Information Security",
+     "hint": "privacy, social media, breaches",
+     "questions": 10,
+     "posts": 7
+    },
+    {
+     "id": "1.9",
+     "name": "Continuity of Care",
+     "hint": "handoff report, admission, transfer, discharge, charting terms",
+     "questions": 12,
+     "posts": 13
+    },
+    {
+     "id": "1.10",
+     "name": "Establishing Priorities",
+     "hint": "which of several clients to see first; triage of a group",
+     "questions": 28,
+     "posts": 9
+    },
+    {
+     "id": "1.11",
+     "name": "Ethical Practice",
+     "hint": "ethical dilemmas, code of ethics",
+     "questions": 10,
+     "posts": 3
+    },
+    {
+     "id": "1.12",
+     "name": "Informed Consent",
+     "hint": "who can consent, the nurse as witness",
+     "questions": 13,
+     "posts": 8
+    },
+    {
+     "id": "1.13",
+     "name": "Information Technology",
+     "hint": "handling orders, electronic records, evidence searches",
+     "questions": 13,
+     "posts": 29
+    },
+    {
+     "id": "1.14",
+     "name": "Legal Rights and Responsibilities",
+     "hint": "scope of practice, mandatory reporting, valuables",
+     "questions": 12,
+     "posts": 12
+    },
+    {
+     "id": "1.15",
+     "name": "Performance Improvement (Quality Improvement)",
+     "hint": "quality projects and audits",
+     "questions": 7,
+     "posts": 4
+    },
+    {
+     "id": "1.16",
+     "name": "Referrals",
+     "hint": "when to refer, community resources",
+     "questions": 11,
+     "posts": 4
+    }
+   ]
+  },
+  {
+   "id": "Safety and Infection Control",
+   "name": "Safety and Infection Prevention and Control",
+   "min": 10,
+   "max": 16,
+   "topics": [
+    {
+     "id": "2.1",
+     "name": "Accident/Error/Injury Prevention",
+     "hint": "falls, seizures, allergies, client identification, burns, child safety",
+     "questions": 29,
+     "posts": 19
+    },
+    {
+     "id": "2.2",
+     "name": "Emergency Response Plan",
+     "hint": "disasters, evacuation, mass casualty",
+     "questions": 7,
+     "posts": 6
+    },
+    {
+     "id": "2.3",
+     "name": "Ergonomic Principles",
+     "hint": "safe lifting and transfers, preventing strain",
+     "questions": 7,
+     "posts": 1
+    },
+    {
+     "id": "2.4",
+     "name": "Handling Hazardous and Infectious Materials",
+     "hint": "chemotherapy spills, radiation safety, biohazards, sharps",
+     "questions": 8,
+     "posts": 11
+    },
+    {
+     "id": "2.5",
+     "name": "Home Safety",
+     "hint": "hazards at home, oxygen at home",
+     "questions": 7,
+     "posts": 2
+    },
+    {
+     "id": "2.6",
+     "name": "Reporting of Incident/Event/Irregular Occurrence/Variance",
+     "hint": "errors, near misses, unsafe staff",
+     "questions": 7,
+     "posts": 1
+    },
+    {
+     "id": "2.7",
+     "name": "Safe Use of Equipment",
+     "hint": "checking and removing faulty equipment",
+     "questions": 7,
+     "posts": 3
+    },
+    {
+     "id": "2.8",
+     "name": "Security Plan",
+     "hint": "newborn security, violence, bomb threats",
+     "questions": 8,
+     "posts": 0
+    },
+    {
+     "id": "2.9",
+     "name": "Standard Precautions/Transmission-Based Precautions/Surgical Asepsis",
+     "hint": "hand hygiene, isolation, PPE, sterile field",
+     "questions": 36,
+     "posts": 26
+    },
+    {
+     "id": "2.10",
+     "name": "Use of Restraints/Safety Devices",
+     "hint": "least restrictive option, checks, orders",
+     "questions": 8,
+     "posts": 5
+    }
+   ]
+  },
+  {
+   "id": "Health Promotion and Maintenance",
+   "name": "Health Promotion and Maintenance",
+   "min": 6,
+   "max": 12,
+   "topics": [
+    {
+     "id": "3.1",
+     "name": "Aging Process",
+     "hint": "expected changes and care for each age group, infant to older adult",
+     "questions": 11,
+     "posts": 28
+    },
+    {
+     "id": "3.2",
+     "name": "Ante-/Intra-/Postpartum and Newborn Care",
+     "hint": "pregnancy, labor, after birth, newborn care",
+     "questions": 144,
+     "posts": 198
+    },
+    {
+     "id": "3.3",
+     "name": "Developmental Stages and Transitions",
+     "hint": "milestones, play, Erikson, parenting, retirement",
+     "questions": 27,
+     "posts": 26
+    },
+    {
+     "id": "3.4",
+     "name": "Health Promotion/Disease Prevention",
+     "hint": "immunizations, prevention teaching",
+     "questions": 24,
+     "posts": 68
+    },
+    {
+     "id": "3.5",
+     "name": "Health Screening",
+     "hint": "mammogram, blood pressure, vision, risk by history",
+     "questions": 8,
+     "posts": 13
+    },
+    {
+     "id": "3.6",
+     "name": "High-Risk Behaviors",
+     "hint": "smoking, unsafe sex, risky choices",
+     "questions": 8,
+     "posts": 0
+    },
+    {
+     "id": "3.7",
+     "name": "Lifestyle Choices",
+     "hint": "contraception, family planning, diet and exercise choices",
+     "questions": 7,
+     "posts": 5
+    },
+    {
+     "id": "3.8",
+     "name": "Self-Care",
+     "hint": "can the client manage at home",
+     "questions": 6,
+     "posts": 25
+    },
+    {
+     "id": "3.9",
+     "name": "Techniques of Physical Assessment",
+     "hint": "inspection, palpation, percussion, auscultation, normal findings",
+     "questions": 16,
+     "posts": 12
+    }
+   ]
+  },
+  {
+   "id": "Psychosocial Integrity",
+   "name": "Psychosocial Integrity",
+   "min": 6,
+   "max": 12,
+   "topics": [
+    {
+     "id": "4.1",
+     "name": "Abuse or Neglect",
+     "hint": "signs, safety, reporting",
+     "questions": 12,
+     "posts": 18
+    },
+    {
+     "id": "4.2",
+     "name": "Behavioral Interventions",
+     "hint": "limits, de-escalation, behavior plans",
+     "questions": 23,
+     "posts": 13
+    },
+    {
+     "id": "4.3",
+     "name": "Chemical and Other Dependencies/Substance Use Disorder",
+     "hint": "withdrawal, overdose, recovery",
+     "questions": 8,
+     "posts": 14
+    },
+    {
+     "id": "4.4",
+     "name": "Coping Mechanisms",
+     "hint": "defense mechanisms, adapting to illness",
+     "questions": 7,
+     "posts": 7
+    },
+    {
+     "id": "4.5",
+     "name": "Crisis Intervention",
+     "hint": "suicide risk, acute crisis",
+     "questions": 14,
+     "posts": 10
+    },
+    {
+     "id": "4.6",
+     "name": "Cultural Awareness/Cultural Influences on Health",
+     "hint": "beliefs, language, practices",
+     "questions": 11,
+     "posts": 7
+    },
+    {
+     "id": "4.7",
+     "name": "End-of-Life Care",
+     "hint": "hospice, dying client and family",
+     "questions": 7,
+     "posts": 4
+    },
+    {
+     "id": "4.8",
+     "name": "Family Dynamics",
+     "hint": "roles, parenting, family stress",
+     "questions": 0,
+     "posts": 1
+    },
+    {
+     "id": "4.9",
+     "name": "Grief and Loss",
+     "hint": "stages, support after a loss",
+     "questions": 8,
+     "posts": 4
+    },
+    {
+     "id": "4.10",
+     "name": "Mental Health Concepts",
+     "hint": "depression, bipolar, schizophrenia, anxiety, eating disorders, dementia",
+     "questions": 21,
+     "posts": 48
+    },
+    {
+     "id": "4.11",
+     "name": "Religious and Spiritual Influences on Health",
+     "hint": "faith needs, spiritual distress",
+     "questions": 6,
+     "posts": 0
+    },
+    {
+     "id": "4.12",
+     "name": "Sensory/Perceptual Alterations",
+     "hint": "hallucinations, delirium, vision or hearing loss",
+     "questions": 7,
+     "posts": 9
+    },
+    {
+     "id": "4.13",
+     "name": "Stress Management",
+     "hint": "stressors, relaxation",
+     "questions": 8,
+     "posts": 0
+    },
+    {
+     "id": "4.14",
+     "name": "Support Systems",
+     "hint": "family, caregivers, groups",
+     "questions": 7,
+     "posts": 1
+    },
+    {
+     "id": "4.15",
+     "name": "Therapeutic Communication",
+     "hint": "the best thing to say",
+     "questions": 26,
+     "posts": 15
+    },
+    {
+     "id": "4.16",
+     "name": "Therapeutic Environment",
+     "hint": "milieu, safe unit",
+     "questions": 7,
+     "posts": 1
+    }
+   ]
+  },
+  {
+   "id": "Basic Care and Comfort",
+   "name": "Basic Care and Comfort",
+   "min": 6,
+   "max": 12,
+   "topics": [
+    {
+     "id": "5.1",
+     "name": "Assistive Devices",
+     "hint": "walkers, canes, crutches, hearing aids, prostheses",
+     "questions": 7,
+     "posts": 11
+    },
+    {
+     "id": "5.2",
+     "name": "Elimination",
+     "hint": "catheter care, incontinence, constipation, irrigation",
+     "questions": 10,
+     "posts": 19
+    },
+    {
+     "id": "5.3",
+     "name": "Mobility/Immobility",
+     "hint": "positioning, traction, casts, pressure injury prevention, range of motion",
+     "questions": 18,
+     "posts": 25
+    },
+    {
+     "id": "5.4",
+     "name": "Nonpharmacological Comfort Interventions",
+     "hint": "heat, cold, massage, palliative comfort, complementary therapies",
+     "questions": 8,
+     "posts": 11
+    },
+    {
+     "id": "5.5",
+     "name": "Nutrition and Oral Hydration",
+     "hint": "therapeutic diets, tube feeding, intake and output",
+     "questions": 111,
+     "posts": 25
+    },
+    {
+     "id": "5.6",
+     "name": "Personal Hygiene",
+     "hint": "bathing, mouth care, foot care, postmortem care",
+     "questions": 8,
+     "posts": 10
+    },
+    {
+     "id": "5.7",
+     "name": "Rest and Sleep",
+     "hint": "sleep patterns and routines",
+     "questions": 8,
+     "posts": 2
+    }
+   ]
+  },
+  {
+   "id": "Pharmacological and Parenteral Therapies",
+   "name": "Pharmacological and Parenteral Therapies",
+   "min": 13,
+   "max": 19,
+   "topics": [
+    {
+     "id": "6.1",
+     "name": "Adverse Effects/Contraindications/Side Effects/Interactions",
+     "hint": "toxicity, allergy, what not to combine",
+     "questions": 178,
+     "posts": 169
+    },
+    {
+     "id": "6.2",
+     "name": "Blood and Blood Products",
+     "hint": "transfusion checks and reactions",
+     "questions": 10,
+     "posts": 16
+    },
+    {
+     "id": "6.3",
+     "name": "Central Venous Access Devices",
+     "hint": "ports, PICC, central lines",
+     "questions": 6,
+     "posts": 6
+    },
+    {
+     "id": "6.4",
+     "name": "Dosage Calculations",
+     "hint": "doses, drip rates, conversions",
+     "questions": 10,
+     "posts": 12
+    },
+    {
+     "id": "6.5",
+     "name": "Expected Actions/Outcomes",
+     "hint": "why a drug is given and whether it worked",
+     "questions": 32,
+     "posts": 41
+    },
+    {
+     "id": "6.6",
+     "name": "Medication Administration",
+     "hint": "rights, routes, technique, teaching, insulin mixing, high-risk drugs",
+     "questions": 101,
+     "posts": 120
+    },
+    {
+     "id": "6.7",
+     "name": "Parenteral/Intravenous Therapies",
+     "hint": "IV fluids, pumps, IV site problems",
+     "questions": 8,
+     "posts": 29
+    },
+    {
+     "id": "6.8",
+     "name": "Pharmacological Pain Management",
+     "hint": "opioids, PCA, pain drugs",
+     "questions": 8,
+     "posts": 9
+    },
+    {
+     "id": "6.9",
+     "name": "Total Parenteral Nutrition",
+     "hint": "TPN monitoring and care",
+     "questions": 7,
+     "posts": 7
+    }
+   ]
+  },
+  {
+   "id": "Reduction of Risk Potential",
+   "name": "Reduction of Risk Potential",
+   "min": 9,
+   "max": 15,
+   "topics": [
+    {
+     "id": "7.1",
+     "name": "Changes/Abnormalities in Vital Signs",
+     "hint": "trends and when to act",
+     "questions": 7,
+     "posts": 10
+    },
+    {
+     "id": "7.2",
+     "name": "Diagnostic Tests",
+     "hint": "ECG, imaging, scopes, fetal monitoring; before and after care",
+     "questions": 28,
+     "posts": 38
+    },
+    {
+     "id": "7.3",
+     "name": "Laboratory Values",
+     "hint": "normal and critical results, specimens",
+     "questions": 22,
+     "posts": 66
+    },
+    {
+     "id": "7.4",
+     "name": "Potential for Alterations in Body Systems",
+     "hint": "who is at risk: clots, aspiration, skin breakdown, bleeding",
+     "questions": 9,
+     "posts": 18
+    },
+    {
+     "id": "7.5",
+     "name": "Potential for Complications of Diagnostic Tests/Treatments/Procedures",
+     "hint": "problems after a test, tube, cast or dialysis access",
+     "questions": 30,
+     "posts": 11
+    },
+    {
+     "id": "7.6",
+     "name": "Potential for Complications from Surgical Procedures and Health Alterations",
+     "hint": "problems after surgery or from a disease",
+     "questions": 35,
+     "posts": 17
+    },
+    {
+     "id": "7.7",
+     "name": "System-Specific Assessments",
+     "hint": "focused checks: neuro, neurovascular, blood sugar, edema",
+     "questions": 19,
+     "posts": 71
+    },
+    {
+     "id": "7.8",
+     "name": "Therapeutic Procedures",
+     "hint": "before, during and after a procedure; sedation; teaching",
+     "questions": 18,
+     "posts": 22
+    }
+   ]
+  },
+  {
+   "id": "Physiological Adaptation",
+   "name": "Physiological Adaptation",
+   "min": 11,
+   "max": 17,
+   "topics": [
+    {
+     "id": "8.1",
+     "name": "Alterations in Body Systems",
+     "hint": "managing chest tubes, drains, wounds, ostomies, dialysis, ventilators, suctioning, phototherapy",
+     "questions": 38,
+     "posts": 94
+    },
+    {
+     "id": "8.2",
+     "name": "Fluid and Electrolyte Imbalances",
+     "hint": "dehydration, overload, sodium, potassium, calcium, acid-base",
+     "questions": 65,
+     "posts": 43
+    },
+    {
+     "id": "8.3",
+     "name": "Hemodynamics",
+     "hint": "shock, cardiac output, rhythms, pacemakers, arterial lines",
+     "questions": 18,
+     "posts": 7
+    },
+    {
+     "id": "8.4",
+     "name": "Illness Management",
+     "hint": "caring for and teaching about an acute or chronic illness",
+     "questions": 124,
+     "posts": 208
+    },
+    {
+     "id": "8.5",
+     "name": "Medical Emergencies",
+     "hint": "CPR, choking, anaphylaxis, dehiscence, urgent first action",
+     "questions": 76,
+     "posts": 65
+    },
+    {
+     "id": "8.6",
+     "name": "Pathophysiology",
+     "hint": "causes, signs and symptoms of a disease",
+     "questions": 284,
+     "posts": 450
+    },
+    {
+     "id": "8.7",
+     "name": "Unexpected Response to Therapies",
+     "hint": "treatment not going as expected, raised intracranial pressure, bleeding",
+     "questions": 8,
+     "posts": 3
+    }
+   ]
+  }
+ ]
+}

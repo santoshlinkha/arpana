@@ -1,0 +1,473 @@
+{
+ "id": "exam_155",
+ "title": "Study PDF Practice Set 33",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_book_0066_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Mandated reporting",
+   "stem": "A nurse identifies suspected domestic violence during a client interview and notices injuries. What is the nurse’s priority action?",
+   "options": [
+    "Report the suspected abuse.",
+    "Ask the client to solve the situation alone.",
+    "Delay action until the client agrees.",
+    "Photograph only the injuries."
+   ],
+   "rationale": "The nurse must act as a mandated reporter of domestic violence or abuse. Safety, dignity, and reporting are not optional steps; the other actions fail to protect or use required reporting.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 66
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "studypdf_guide_0035_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Preoperative responsibilities",
+   "stem": "A nurse is preparing a client for surgery. Which action is a nursing responsibility before the client goes to the operating room?",
+   "options": [
+    "Obtain informed consent from the client",
+    "Start an 18-gauge IV line for every client",
+    "Confirm that informed consent documents are signed and in the chart",
+    "Mark the surgical site with a permanent marker"
+   ],
+   "rationale": "The nurse confirms that informed consent has been obtained and that signed documents are in the chart; obtaining consent and marking the site are provider responsibilities, and an 18-gauge IV is preferred but not required if a functioning IV is already present.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 35
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "studypdf_guide_0755_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Panic Attack",
+   "stem": "A client in the emergency department is experiencing a panic attack. Which action is the priority for the nurse?",
+   "options": [
+    "Move the client to a busy area to provide distraction.",
+    "Encourage the client to discuss the cause of the panic.",
+    "Administer a prescribed benzodiazepine immediately.",
+    "Stay with the client to ensure safety and offer support."
+   ],
+   "rationale": "Staying with the client ensures safety and provides support during a panic attack. Administering medication requires a prescription and is not the first priority. Discussing the cause can increase anxiety during acute panic. A busy area increases stimulation and may worsen symptoms.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 755
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:52:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "studypdf_guide_0059_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Adverse events",
+   "stem": "A client develops a severe allergic reaction after receiving a medication that was not prescribed. The nurse recognizes this as which of the following?",
+   "options": [
+    "A sign of the client's underlying condition",
+    "An expected outcome of medication administration",
+    "A diagnostic error only",
+    "An adverse event caused by medical management"
+   ],
+   "rationale": "An adverse event is an injury caused by medical management rather than the client's underlying condition, so a reaction to an unprescribed medication fits this definition. It is not a sign of the underlying condition, not an expected outcome, and not limited to diagnostic errors.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 59
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0443_q3",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "retinal detachment postoperative teaching",
+   "stem": "A nurse is providing postoperative teaching to a client after retinal detachment repair. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Avoid straining",
+    "Maintain the position instructed by the surgeon",
+    "Read and write as usual to keep the eyes active",
+    "Avoid rubbing the eye",
+    "Report sudden flashes of light to the health care provider"
+   ],
+   "rationale": "Rubbing the eye and straining increase intraocular pressure and should be avoided. Sudden flashes of light may indicate detachment or infection and must be reported immediately. Appropriate positioning helps hold the retina in place if oil or gas was used. Reading and writing can cause rapid eye movements and increase detachment risk, so they should be avoided.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 445
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "studypdf_guide_0008_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Heat exhaustion",
+   "stem": "A client has heat exhaustion symptoms and is in a hot outdoor setting. What should the nurse do first?",
+   "options": [
+    "Continue exercise while offering water",
+    "Have the client drive away before symptoms improve",
+    "Apply alcohol to the skin",
+    "Move the client to a cooler place and provide an electrolyte-containing drink"
+   ],
+   "rationale": "Moving to cooler temperatures and providing hydration address the heat exposure and fluid loss. The client should not leave if symptoms persist, and alcohol can worsen heat exhaustion.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 13
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0633_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Labor transition",
+   "stem": "A client is in the late first stage of labor and reports intense rectal pressure and an urge to pass stool. Which finding is the most likely explanation?",
+   "options": [
+    "The placenta is beginning to separate.",
+    "The fetal head is descending in the pelvis.",
+    "Complete cervical dilation has already occurred.",
+    "The client is entering the latent phase."
+   ],
+   "rationale": "In late first-stage transition, fetal descent can create perineal or rectal pressure that feels like an urge to have a bowel movement. Complete dilation and placental separation are different findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 633
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0457_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Increased ICP environmental management",
+   "stem": "A client with increased intracranial pressure is in a noisy unit with multiple alarms and television noise. What is the priority nursing action?",
+   "options": [
+    "Perform all assessments in one cluster to save time",
+    "Turn off all client alarms permanently",
+    "Maintain a calm environment with minimal noise",
+    "Encourage family to visit in large groups"
+   ],
+   "rationale": "A calm environment with minimal noise reduces stimulation and oxygen metabolism in the brain, helping control ICP. Clustering interventions and excessive visitation increase stimulation and are not recommended.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 457
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:31"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0248_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Closed-wound drain care",
+   "stem": "A nurse is caring for a client with a closed bulb drain. The bulb is less than half full, but 4–12 hours have passed since the last emptying. Which action is appropriate?",
+   "options": [
+    "Leave the bulb until it is half full.",
+    "Remove the plug without cleaning the spout.",
+    "Press the bottom toward the top to reestablish suction.",
+    "Empty the bulb and maintain asepsis."
+   ],
+   "rationale": "The bulb should be emptied every 4–12 hours or when it reaches 1/2 to 2/3 full, with asepsis maintained. Waiting beyond the usual interval is not indicated, and the recommended method is to compress the sides. Alcohol cleansing and plug replacement restore negative pressure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 248
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0833_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "trigeminal neuralgia",
+   "stem": "A client with trigeminal neuralgia reports severe facial pain. Which action should the nurse include in the plan of care to prevent pain triggers?",
+   "options": [
+    "Apply warm compresses and rub the face in circular motions.",
+    "Perform a gentle facial massage to relax the muscles.",
+    "Wash the face with cotton pads and avoid rubbing.",
+    "Encourage chewing high-fiber foods on both sides of the mouth."
+   ],
+   "rationale": "Facial rubbing or massage can trigger pain in trigeminal neuralgia, so the nurse should use cotton pads to wash the face and avoid rubbing. Massage, chewing on both sides, and rubbing with compresses can stimulate the face and provoke pain.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 833
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:16"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0243_q2",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Ileostomy diet",
+   "stem": "A client with a new ileostomy asks what to eat at home. Which food is most appropriate to teach?",
+   "options": [
+    "Strawberries and raspberries with their seeds",
+    "Popcorn, because it is high in fiber and helps stool",
+    "Bananas and peeled, cooked potatoes",
+    "Celery and broccoli, since they are healthy stringy vegetables"
+   ],
+   "rationale": "After an ileostomy, pitted, peeled, or cooked fruits and vegetables such as bananas and potatoes are usually tolerated. Popcorn, stringy vegetables, and seeded berries are on the avoid list.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 245
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:28:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0443_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "kidney biopsy complications",
+   "stem": "A client is scheduled for a percutaneous kidney biopsy. Which complication should the nurse identify as the major risk after the procedure?",
+   "options": [
+    "Contrast-induced nephropathy",
+    "Infection at the biopsy site",
+    "Urinary retention",
+    "Bleeding from the biopsy site"
+   ],
+   "rationale": "The kidney is highly vascular, so bleeding from the biopsy site is the major complication after a percutaneous kidney biopsy. Infection, urinary retention, and contrast-induced nephropathy are not identified in the source as the major risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 443
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0615_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Signs of true labor",
+   "stem": "A client reports regular contractions. Which finding indicates true labor?",
+   "options": [
+    "Irregular tightenings felt only in the upper abdomen.",
+    "Contractions causing progressive cervical change over time.",
+    "Contractions that stop with rest and hydration.",
+    "Contractions that remain the same intensity for several hours."
+   ],
+   "rationale": "True labor is defined by contractions that cause progressive cervical change over time. Contractions that stop with rest, irregular upper abdominal tightenings, or unchanging intensity do not meet this definition.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 616
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0717_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Postpartum urinary retention",
+   "stem": "A client who had a cesarean delivery six hours ago has not voided since the indwelling urinary catheter was removed. What is the most appropriate nursing action?",
+   "options": [
+    "Reassess the client in one hour",
+    "Administer a diuretic medication",
+    "Perform in-and-out catheterization",
+    "Encourage the client to ambulate to the restroom"
+   ],
+   "rationale": "If the client has not voided within six to eight hours after delivery or removal of the indwelling urinary catheter, in-and-out catheterization may be indicated. Reassessing in an hour may increase the risk of postpartum hemorrhage because a full bladder can cause uterine atony.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 719
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0008_q3",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Postmortem care",
+   "stem": "After a client dies, the nurse is preparing the face for viewing. What should the nurse do with the dentures?",
+   "options": [
+    "Remove them and leave the mouth unsupported",
+    "Replace them only after rigor mortis sets in",
+    "Leave them in place or replace them if they were removed",
+    "Keep them outside the room with unused equipment"
+   ],
+   "rationale": "Dentures maintain the facial shape and should remain in place or be replaced when removed. Waiting until rigor mortis makes positioning more difficult.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 12
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "5.6"
+  }
+ ]
+}

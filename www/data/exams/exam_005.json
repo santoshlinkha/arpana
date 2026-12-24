@@ -1,0 +1,419 @@
+{
+ "id": "exam_005",
+ "title": "Saunders Practice Set 5",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0927_q19",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a hearing-impaired client. Which approach will facilitate communication?",
+   "options": [
+    "Speak loudly.",
+    "Speak frequently.",
+    "Speak at a normal volume.",
+    "Speak directly into the impaired ear."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Speaking in a normal tone to the client with impaired hearing and not shouting are important. The nurse would talk directly to the client while facing the client and speak clearly. If the client does not seem to understand what is said, the nurse would express it differently. Moving closer to the client and toward the better ear may facilitate communication, but the nurse would avoid talking directly into the impaired ear.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.12"
+  },
+  {
+   "id": "saunders_p0263_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with ulcerative colitis had a new colostomy created 2 days earlier and is beginning to pass malodorous flatus from the stoma. What is the correct interpretation by the nurse?",
+   "options": [
+    "This is a normal, expected event.",
+    "The client is experiencing early signs of ischemic bowel.",
+    "The client should not have the nasogastric tube removed.",
+    "This indicates inadequate preoperative bowel preparation."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "As peristalsis returns following creation of a colostomy, the client begins to pass malodorous flatus. This indicates returning bowel function and is an expected event. Within 72 hours of surgery, the client should begin passing stool via the colostomy. Options 2, 3, and 4 are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 263,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0391_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is planning care for a postpartum client who had a vaginal delivery 2 hours ago. The client required an episiotomy and has several hemorrhoids. What is the priority nursing consideration for this client?",
+   "options": [
+    "Client pain level",
+    "Inadequate urinary output",
+    "Client perception of body changes",
+    "Potential for imbalanced body fluid volume"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing consideration for a client who delivered 2 hours ago and who has an episiotomy and hemorrhoids is client pain level. Most clients have some degree of discomfort during the immediate postpartum period. There are no data in the question that indicate inadequate urinary output, the presence of client perception of body changes, and potential for imbalanced body fluid volume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0125_q13",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse caring for a client with heart failure who has been receiving intravenous (IV) diuretics suspects that the client is experiencing a fluid volume deficit. Which assessment finding would the nurse note in a client with this condition?",
+   "options": [
+    "Weight loss and poor skin turgor",
+    "Lung congestion and increased heart rate",
+    "Decreased hematocrit and increased urine output",
+    "Increased respirations and increased blood pressure"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A fluid volume deficit occurs when the fluid intake is insufficient to meet the fluid needs of the body. Assessment findings in a client with a fluid volume deficit include increased respirations and heart rate, decreased central venous pressure (CVP), weight loss, poor skin turgor, dry mucous membranes, decreased urine volume, increased specific gravity of the urine, increased hematocrit, and altered level of consciousness. Lung congestion, increased urinary output, and increased blood pressure are all associated with fluid volume excess.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0835_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client in sinus bradycardia, with a heart rate of 45 beats per minute and blood pressure of 82/60 mm Hg, reports dizziness. Which intervention would the nurse anticipate will be prescribed?",
+   "options": [
+    "Administer digoxin.",
+    "Defibrillate the client.",
+    "Continue to monitor the client.",
+    "Prepare for transcutaneous pacing."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Sinus bradycardia is noted with a heart rate of less than 60 beats per minute. This rhythm becomes a concern when the client becomes symptomatic. Hypotension and dizziness are signs of decreased cardiac output. Transcutaneous pacing provides a temporary measure to increase the heart rate and thus perfusion in the symptomatic client. Defibrillation is used for treatment of pulseless ventricular tachycardia and ventricular fibrillation. Digoxin will further decrease the client’s heart rate. Continuing to monitor the client delays necessary intervention.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0836_q18",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing the neurovascular status of a client who returned to the surgical nursing unit 4 hours ago after undergoing aortoiliac bypass graft. The affected leg is warm, and the nurse notes redness and edema. The pedal pulse is palpable. How would the nurse interpret the client’s neurovascular status?",
+   "options": [
+    "The neurovascular status is expected because of increased blood flow through the leg.",
+    "The neurovascular status is moderately impaired, and the surgeon needs to be called.",
+    "The neurovascular status is slightly deteriorating and needs to be monitored for another hour.",
+    "The neurovascular status shows adequate arterial flow, but venous complications are arising."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "An expected outcome of aortoiliac bypass graft surgery is warmth, redness, and edema in the surgical extremity because of increased blood flow. The remaining options are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 18
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p1073_q07",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted to a medical nursing unit with a diagnosis of acute blindness after being involved in a hit-and-run accident. When diagnostic testing cannot identify any organic reason why this client cannot see, a mental health consult is prescribed. The nurse plans care based on which mental health condition?",
+   "options": [
+    "Psychosis",
+    "Repression",
+    "Conversion disorder",
+    "Dissociative disorder"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A conversion disorder is the alteration or loss of a physical function that cannot be explained by any known pathophysiological mechanism. A conversion disorder is thought to be an expression of a psychological need or conflict. In this situation, the client witnessed an accident that was so psychologically painful that the client became blind. Psychosis is a state in which a person’s mental capacity to recognize reality, communicate, and relate to others is impaired, interfering with the person’s ability to deal with life’s demands. Repression is a coping mechanism in which unacceptable feelings are kept out of awareness. A dissociative disorder is a disturbance or alteration in the normally integrative functions of identity, memory, or consciousness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p1012_q08",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "In monitoring a client’s response to diseasemodifying antirheumatic drugs (DMARDs), which assessment findings would the nurse consider acceptable responses? Select all that apply.",
+   "options": [
+    "Control of symptoms during periods of emotional stress",
+    "Normal white blood cell, platelet, and neutrophil counts",
+    "Radiological findings that show no progression of joint degeneration",
+    "An increased range of motion in the affected joints 3 months into therapy",
+    "Inflammation and irritation at the injection site 3 days after the injection is given",
+    "A low-grade temperature on rising in the morning that remains throughout the day"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "Because emotional stress frequently exacerbates the symptoms of rheumatoid arthritis, the absence of symptoms is a positive finding. DMARDs are given to slow the progression of joint degeneration. In addition, an improvement in the range of motion after 3 months of therapy with normal blood work is a positive finding. Temperature elevation and inflammation and irritation at the medication injection site could indicate signs of infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0890_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client is admitted to the emergency department following a fall from a horse, and the primary health care provider (PHCP) prescribes insertion of a urinary catheter. While preparing for the procedure, the nurse notes blood at the urinary meatus. The nurse would take which action?",
+   "options": [
+    "Notify the PHCP before performing the catheterization.",
+    "Use a small-sized catheter and an anesthetic gel as a lubricant.",
+    "Administer parenteral pain medication before inserting the catheter.",
+    "Clean the meatus with soap and water before opening the catheterization kit."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The presence of blood at the urinary meatus may indicate urethral trauma or disruption. The nurse notifies the PHCP, knowing that the client would not be catheterized until the cause of the bleeding is determined by diagnostic testing. The other options include performing the catheterization procedure and therefore are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p1012_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is preparing discharge instructions for a client who sustained a skeletal muscle injury and is receiving baclofen. Which instruction would be included in the teaching plan?",
+   "options": [
+    "Restrict fluid intake.",
+    "Avoid the use of alcohol.",
+    "Stop the medication if diarrhea occurs.",
+    "Notify the primary health care provider (PHCP) if fatigue occurs."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Baclofen is a skeletal muscle relaxant. The client needs to be cautioned against the use of alcohol and other central nervous system depressants, because baclofen potentiates the depressant activity of these agents. Constipation, rather than diarrhea, is a side effect. Restriction of fluids is not necessary, but the client needs to be warned that urinary retention can occur. Fatigue is related to a central nervous system effect that is most intense during the early phase of therapy and diminishes with continued medication use. The client does not need to notify the PHCP about fatigue.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1074_q09",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "Which nursing interventions are appropriate for a hospitalized client with mania who is exhibiting manipulative behavior? Select all that apply.",
+   "options": [
+    "Communicate expected behaviors to the client.",
+    "Ensure that the client knows that they are not in charge of the nursing unit.",
+    "Assist the client in identifying ways of setting limits on personal behaviors.",
+    "Follow through about the consequences of behavior in a nonpunitive manner.",
+    "Enforce rules by informing the client that they will not be allowed to attend therapy groups.",
+    "Have the client state the consequences for behaving in ways that are viewed as unacceptable."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "rationale": "Interventions for dealing with the client exhibiting manipulative behavior include setting clear, consistent, and enforceable limits on manipulative behaviors; being clear with the client regarding the consequences of exceeding the limits set; following through with the consequences in a nonpunitive manner; and assisting the client in identifying a means of setting limits on personal behaviors. Ensuring that the client knows that they are not in charge of the nursing unit is inappropriate; power struggles need to be avoided. Enforcing rules by informing the client that they will not be allowed to attend therapy groups is a violation of a client’s rights.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0659_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Chemotherapy dosage is frequently based on total body surface area (BSA), so it is important for the nurse to perform which assessment before administering chemotherapy?",
+   "options": [
+    "Measure the client’s abdominal girth.",
+    "Calculate the client’s body mass index.",
+    "Measure the client’s current weight and height.",
+    "Ask the client to share current weight and height."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "To ensure that the client receives optimal doses of chemotherapy, dosing is usually based on the total BSA, which requires a current accurate height and weight for BSA calculation (before each medication administration). Asking the client about current height and weight may lead to inaccuracies in determining a true BSA and dosage. Calculating body mass index and measuring abdominal girth will not provide the data needed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 659,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "saunders_p0275_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The parent of an 8-year-old child tells the clinic nurse of a concern that the child seems to be more attentive to friends than anything else. Using Erikson’s psychosocial development theory, the nurse would plan to make which response?",
+   "options": [
+    "“You need to be concerned.”",
+    "“You need to monitor the child’s behavior closely.”",
+    "“At this age, children are developing their own personalities.”",
+    "“You need to provide more praise to the child to stop this behavior.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "According to Erikson, during school-age years (6 to 12 years of age), the child begins to move toward peers and friends and away from the parents for support. The child also begins to develop special interests that reflect their own developing personality instead of the parents’. Therefore, options 1, 2, and 4 are incorrect responses.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0686_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is admitted to a hospital with a diagnosis of diabetic ketoacidosis (DKA). The initial blood glucose level is 950 mg/dL (52.9 mmol/L). A continuous intravenous (IV) infusion of short-acting insulin is initiated, along with IV rehydration with normal saline. The serum glucose level is now decreased to 240 mg/dL (13.3 mmol/L). The nurse would next prepare to administer which medication?",
+   "options": [
+    "An ampule of 50% dextrose",
+    "NPH insulin subcutaneously",
+    "IV fluids containing dextrose",
+    "Phenytoin for the prevention of seizures"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Emergency management of DKA focuses on correcting fluid and electrolyte imbalances and normalizing the serum glucose level. If the corrections occur too quickly, serious consequences, including hypoglycemia and cerebral edema, can occur. During management of DKA, when the blood glucose level falls to 250 to 300 mg/dL (13.9 to 16.7 mmol/L), the IV infusion rate is reduced and a dextrose solution is added to maintain a blood glucose level of about 250 mg/dL (13.9 mmol/L), or until the client recovers from ketosis. Fifty percent dextrose is used to treat hypoglycemia. NPH insulin is not used to treat DKA. Phenytoin is not a usual treatment measure for DKA.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0892_q20",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The client newly diagnosed with chronic kidney disease recently has begun hemodialysis. Knowing that the client is at risk for disequilibrium syndrome, the nurse would assess the client during dialysis for which associated manifestations?",
+   "options": [
+    "Hypertension, tachycardia, and fever",
+    "Hypotension, bradycardia, and hypothermia",
+    "Restlessness, irritability, and generalized weakness",
+    "Headache, deteriorating level of consciousness, and twitching"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Disequilibrium syndrome is characterized by headache, mental confusion, decreasing level of consciousness, nausea, vomiting, twitching, and possible seizure activity. Disequilibrium syndrome is caused by rapid removal of solutes from the body during hemodialysis. At the same time, the blood–brain barrier interferes with the efficient removal of wastes from brain tissue. As a result, water goes into cerebral cells because of the osmotic gradient, causing increased intracranial pressure and onset of symptoms. The syndrome most often occurs in clients who are new to dialysis and is prevented by dialyzing for shorter times or at reduced blood flow rates. Tachycardia and fever are associated with infection. Generalized weakness is associated with low blood pressure and anemia. Restlessness and irritability are not associated with disequilibrium syndrome. The blood pressure may increase if increased intracranial pressure results. Bradycardia may or may not result and hypothermia is not associated with this syndrome.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 892,
+    "question_number": 20
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.7"
+  }
+ ]
+}

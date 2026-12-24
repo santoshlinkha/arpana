@@ -1,0 +1,487 @@
+{
+ "id": "exam_160",
+ "title": "Study PDF Practice Set 38",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0171_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "cardiac tamponade",
+   "stem": "A client develops hypotension with narrow pulse pressure, muffled heart sounds, and jugular vein distension after a pericardial procedure. Which condition should the nurse suspect?",
+   "options": [
+    "Cardiac tamponade",
+    "Acute pericarditis",
+    "Right-sided heart failure",
+    "Pulmonary edema"
+   ],
+   "rationale": "The client shows Beck triad, which includes hypotension with narrow pulse pressure, muffled heart sounds, and jugular vein distension. These findings indicate cardiac tamponade, a life-threatening obstructive shock requiring emergency pericardiocentesis. Acute pericarditis typically causes pain worsened by deep breathing or lying supine and a friction rub. Pulmonary edema presents with frothy blood-tinged sputum and crackles. Right-sided heart failure causes peripheral edema and jugular venous distension but not the full muffled heart sound triad.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 171
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0951_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Third-degree AV block",
+   "stem": "A nurse receives a hand-off report for four clients. Which client should the nurse assess first?",
+   "options": [
+    "A client with atrial fibrillation who is taking warfarin.",
+    "A client with chronic obstructive pulmonary disease and oxygen saturation ninety-one percent.",
+    "A client with severe postoperative pain requesting hydrocodone.",
+    "A client with third-degree atrioventricular block and bradycardia."
+   ],
+   "rationale": "Third-degree AV block blocks electrical conduction from the atria to the ventricles and can cause decreased cardiac output, hypotension, cardiogenic shock, and asystole, making this client the highest priority. Atrial fibrillation with warfarin is important but less immediately urgent. Chronic obstructive pulmonary disease with oxygen saturation ninety-one percent fits the accepted target range of eighty-eight to ninety-two percent. Severe postoperative pain should be treated promptly but does not outrank a potentially fatal conduction block.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 951
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:48"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0717_q3",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Somatic symptom disorder",
+   "stem": "A nurse is caring for a client with somatic symptom disorder. Which interventions should the nurse implement? Select all that apply.",
+   "options": [
+    "Limit time spent discussing physical symptoms",
+    "Dispute the validity of the client's symptoms",
+    "Administer analgesics as prescribed",
+    "Recommend an elimination diet to identify triggers",
+    "Redirect somatic complaints to unrelated, neutral topics"
+   ],
+   "rationale": "Redirecting complaints to neutral topics and limiting time spent discussing physical symptoms minimizes secondary gains. Administering analgesics as prescribed is appropriate because the symptoms are real. An elimination diet is inappropriate, and disputing the validity of symptoms may increase stress and exacerbate symptoms.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 722
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "studypdf_guide_0955_q4",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Neurologic Assessment",
+   "stem": "A nurse performs a basic neurologic assessment at the beginning of the shift. Which components should the nurse include? Select all that apply.",
+   "options": [
+    "Level of consciousness.",
+    "Mentation.",
+    "Speech.",
+    "Hand grasps.",
+    "Blood pressure.",
+    "Pupil size and response."
+   ],
+   "rationale": "A basic neurologic assessment includes pupil size and response, level of consciousness, mentation, speech, and hand grasps to obtain baseline data. Blood pressure is not listed as part of this basic neurologic assessment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 955
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "studypdf_guide_0878_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Anorexia Nervosa",
+   "stem": "A client with anorexia nervosa is receiving nutritional support. Which weekly weight-gain goal is appropriate?",
+   "options": [
+    "Five pounds per week",
+    "Seven pounds per week",
+    "One-half pound per week",
+    "Two to three pounds per week"
+   ],
+   "rationale": "The established weekly weight-gain goal is typically two to three pounds per week. The other options are not supported by the source and may be unsafe or inappropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 879
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0701_q0",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "cleft palate feeding",
+   "stem": "A nurse is teaching a caregiver how to feed an infant with a cleft palate. Which action should the nurse include in the teaching?",
+   "options": [
+    "Offer a standard nipple to encourage strong sucking",
+    "Hold the infant in an upright position during feedings",
+    "Feed the infant while lying flat to promote comfort",
+    "Limit feedings to ten minutes to prevent fatigue"
+   ],
+   "rationale": "Holding the infant upright promotes passage of formula into the stomach and decreases aspiration risk. Lying flat increases aspiration risk, a standard nipple requires suction the infant cannot create, and ten minutes is not the recommended slow feeding duration.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 701
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0191_q2",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Addison disease manifestations",
+   "stem": "A client is suspected of having Addison disease. Which manifestations should the nurse expect? Select all that apply.",
+   "options": [
+    "Bronze hyperpigmentation of sun-exposed skin",
+    "Orthostatic hypotension",
+    "Hypertension and bradycardia",
+    "Weight gain and edema",
+    "Salt cravings",
+    "Hyponatremia and hyperkalemia"
+   ],
+   "rationale": "Addison disease causes bronze hyperpigmentation from increased ACTH, orthostatic hypotension, hyponatremia, hyperkalemia, and salt cravings. Hypertension, bradycardia, weight gain, and edema are not typical manifestations.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 192
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:41:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0628_q4",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Uterine rupture",
+   "stem": "A client attempting vaginal birth after cesarean is in labor. Which findings indicate possible uterine rupture? Select all that apply.",
+   "options": [
+    "Abnormal fetal heart rate patterns",
+    "Constant abdominal pain",
+    "Increased fetal movement",
+    "Sudden cessation of uterine contractions",
+    "Loss of fetal station"
+   ],
+   "rationale": "Abnormal FHR patterns are usually the first sign of uterine rupture. Constant abdominal pain, loss of fetal station, and sudden cessation of contractions are also listed manifestations. Increased fetal movement is not mentioned as an indicator.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 631
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:49:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0325_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Volkmann contracture",
+   "stem": "A client has a distal humerus injury with a restrictive dressing and signs of compartment syndrome. What is the priority nursing action?",
+   "options": [
+    "Apply additional wrapping to reduce swelling",
+    "Delay action until a surgical consent is signed",
+    "Encourage repeated finger flexion and extension",
+    "Remove the restrictive dressing and notify the health care provider"
+   ],
+   "rationale": "Removing pressure and notifying the provider address the emergency promptly. The other actions delay needed pressure relief or could worsen tissue ischemia.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 328
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0920_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Workplace harassment",
+   "stem": "A nurse is being harassed by a healthcare provider. What should the nurse do first?",
+   "options": [
+    "Ignore the behavior to avoid conflict.",
+    "Tell the healthcare provider to stop.",
+    "Document the incident and store it outside the workplace.",
+    "Report the incident up the chain of command."
+   ],
+   "rationale": "The nurse should initially communicate assertively that the actions are to stop before documenting or reporting. Ignoring the situation may imply the nurse does not mind the provider's attention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 920
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:55:42"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "1.2"
+  },
+  {
+   "id": "studypdf_guide_0989_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "heart failure",
+   "stem": "A client with heart failure is experiencing dyspnea. What is the priority nursing action?",
+   "options": [
+    "Replace the heparin infusion container",
+    "Administer IV bumetanide or furosemide",
+    "Check the patient-controlled analgesia tubing",
+    "Administer the second unit of packed red blood cells"
+   ],
+   "rationale": "Improving gas exchange in the lungs is the priority because it directly addresses oxygenation and dyspnea. IV bumetanide or furosemide promotes diuresis and mobilizes excess fluid from the lungs and systemic circulation. Raising hemoglobin with blood is less urgent than improving lung gas exchange. A delay in analgesia does not threaten survival. Replacing an IV container when fifty milliliters remain is not the priority action.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 990
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0976_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Postsplenectomy infection",
+   "stem": "A client with a history of splenectomy reports headache and chills. How should the nurse respond?",
+   "options": [
+    "Take immediate action for possible infection.",
+    "Document these as expected findings.",
+    "Provide reassurance and routine follow-up.",
+    "Wait to respond unless a rash appears."
+   ],
+   "rationale": "Headache and chills may indicate infection after splenectomy, and rapid sepsis is a major concern. Waiting or documenting without action could allow serious deterioration. There is no source evidence that these findings are expected or harmless.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 979
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.4"
+  },
+  {
+   "id": "studypdf_guide_0063_q3",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Enteral feeding aspiration risk",
+   "stem": "A critically ill client receiving enteral feeding is at risk for aspiration. Which head position should the nurse maintain?",
+   "options": [
+    "Elevated at 30-45 degrees",
+    "Completely reversed",
+    "Forward-flexed and unsupported",
+    "Flat and level"
+   ],
+   "rationale": "An elevated head position reduces gastroesophageal reflux and aspiration during enteral feeding. Flat or unsupported positioning increases aspiration risk; the remaining option does not describe supported elevation.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 66
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.4"
+  },
+  {
+   "id": "studypdf_guide_0387_q1",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Allergy skin test preparation",
+   "stem": "A client is scheduled for allergy skin testing. Which actions should the nurse recommend? Select all that apply.",
+   "options": [
+    "Avoid antihistamines for up to 2 weeks before testing",
+    "Tell the health care provider about systemic corticosteroid use",
+    "Take an antihistamine the evening before testing",
+    "Resume antihistamines immediately after allergen placement",
+    "Skip the positive and negative control testing",
+    "Assume asthma corticosteroids do not affect testing"
+   ],
+   "rationale": "Antihistamines can block allergic histamine release and should be avoided before testing. Systemic corticosteroids may affect accuracy, so the provider should assess their use. Taking antihistamines or ignoring corticosteroid use and controls risks an inaccurate test.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 387
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:39"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1
+   ],
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "studypdf_guide_0640_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "nonstress test",
+   "stem": "The nurse reviews a nonstress test result that is reactive. What does this finding indicate about the fetus?",
+   "options": [
+    "Labor induction will be successful",
+    "The fetus is well oxygenated",
+    "Labor induction will fail",
+    "The fetus has respiratory distress"
+   ],
+   "rationale": "A reactive nonstress test indicates that the fetus is well oxygenated and establishes fetal well-being. It does not provide information about the likely success or failure of labor induction, so options about induction outcomes are incorrect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 641
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "7.2"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "active_bank": "RN_Practice_2026.json",
+  "path": "/data/learning/RN_Practice_2026.json",
+  "question_count": 85,
+  "case_count": 3,
+  "sha256": "2b4b71c03d22789e8df20fd44e508457cf33c605f46f605748ffd9b17a6fe0e8",
+  "review_status": "AI-assisted preliminary review; independent clinical review pending",
+  "legacy_manifest": "/data/archives/legacy-manifest.json"
+}

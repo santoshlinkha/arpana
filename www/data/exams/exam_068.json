@@ -1,0 +1,412 @@
+{
+ "id": "exam_068",
+ "title": "Saunders Practice Set 68",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0137_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse reviews the arterial blood gas results of a client and notes the following: pH 7.45, Paco2 of 30 mm Hg, and HCO3 of 20 mEq/L (20 mmol/L). The nurse analyzes these results as indicating which condition?",
+   "options": [
+    "Metabolic acidosis, compensated",
+    "Respiratory alkalosis, compensated",
+    "Metabolic alkalosis, uncompensated",
+    "Respiratory acidosis, uncompensated"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The normal pH is 7.35 to 7.45. In a respiratory condition, an opposite effect will be seen between the pH and the Paco2. In this situation, the pH is at the high end of the normal value and the Pco2 is low. In an alkalotic condition, the pH is elevated. Therefore, the values identified in the question indicate a respiratory alkalosis that is compensated by the kidneys through the renal excretion of bicarbonate. Because the pH has returned to a normal value, compensation has occurred.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0687_q15",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "A client with type 1 diabetes mellitus who takes NPH daily in the morning calls the nurse to report recurrent episodes of hypoglycemia with exercising. Which statement by the client indicates an adequate understanding of the peak action of NPH insulin and exercise?",
+   "options": [
+    "“I should not exercise since I am taking insulin.”",
+    "“The best time for me to exercise is after breakfast.”",
+    "“The best time for me to exercise is mid- to late afternoon.”",
+    "“NPH is a basal insulin, so I should exercise in the evening.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Exercise is an important part of diabetes management. It promotes weight loss, decreases insulin resistance, and helps control blood glucose levels. A hypoglycemic reaction may occur in response to increased exercise, so clients should exercise either an hour after mealtime or after consuming a 10- to 15-g carbohydrate snack, and they should check their blood glucose level before exercising. Option 1 is incorrect because clients with diabetes should exercise, though they should check with their primary health care provider before starting a new exercise program. Option 3 is incorrect; clients should avoid exercise during the peak time of insulin. NPH insulin peaks at 4 to 12 hours; therefore, afternoon exercise takes place during the peak of the medication. Option 4 is incorrect; NPH insulin is an intermediate-acting insulin, not a basal insulin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0124_q06",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with Crohn’s disease who has a calcium level of 8 mg/dL (2 mmol/L). Which patterns would the nurse watch for on the electrocardiogram? Select all that apply.",
+   "options": [
+    "Peaked T wave",
+    "Widened T wave",
+    "Prominent U wave",
+    "Prolonged QT interval",
+    "Prolonged ST segment"
+   ],
+   "correct_indices": [
+    3,
+    4
+   ],
+   "rationale": "A client with Crohn’s disease is at risk for hypocalcemia. The normal serum calcium level is 9 to 10.5 mg/dL (2.25 to 2.75 mmol/L). A serum calcium level lower than 9 mg/dL (2.25 mmol/L) indicates hypocalcemia. Electrocardiographic changes that occur in a client with hypocalcemia include a prolonged QT interval and prolonged ST segment. Peaked T waves occur with myocardial infarction. A shortened ST segment and a widened T wave occur with hypercalcemia. ST depression and prominent U waves occur with hypokalemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0309_q08",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on an older adult client. Which assessment data would indicate a potential complication associated with the skin?",
+   "options": [
+    "Crusting",
+    "Wrinkling",
+    "Deepening of expression lines",
+    "Thinning and loss of elasticity in the skin"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal physiological changes that occur in the skin of older adults include thinning of the skin, loss of elasticity, deepening of expression lines, and wrinkling. Crusting noted on the skin would indicate a potential complication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 309,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.1"
+  },
+  {
+   "id": "saunders_p0606_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Silver sulfadiazine is prescribed for a client with a partial-thickness burn, and the nurse provides teaching about the medication. Which statement made by the client indicates a need for further teaching about the treatments?",
+   "options": [
+    "“The medication is an antibacterial.”",
+    "“The medication will help heal the burn.”",
+    "“The medication should be applied directly to the wound.”",
+    "“The medication is likely to cause stinging every time it is applied.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Silver sulfadiazine is an antibacterial that has a broad spectrum of activity against gram-negative bacteria, gram-positive bacteria, and yeast. It is applied directly to the wound to assist in healing. It does not cause stinging when applied.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0308_q02",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for an older client in a long-term care facility. Which action does the nurse plan that will contribute to encouraging autonomy in the client?",
+   "options": [
+    "Planning meals",
+    "Decorating the room",
+    "Scheduling haircut appointments",
+    "Allowing the client to choose social activities"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Autonomy is the personal freedom to direct one’s own life as long as it does not impinge on the rights of others. An autonomous person is capable of rational thought. This individual can identify problems, search for alternatives, and select solutions that allow continued personal freedom as long as others and their rights and property are not harmed. Loss of autonomy, and therefore independence, is a real fear of older clients. The correct option is the only one that allows the client to be a decision maker.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 308,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "saunders_p0642_q05",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse would plan to implement which intervention in the care of a client experiencing neutropenia as a result of chemotherapy?",
+   "options": [
+    "Restrict all visitors.",
+    "Restrict fluid intake.",
+    "Teach the client and family about the need for hand hygiene.",
+    "Insert an indwelling urinary catheter to prevent skin breakdown."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In the neutropenic client, meticulous hand hygiene education is implemented for the client, family, visitors, and staff. Not all visitors are restricted, but the client is protected from persons with known infections. Fluids need to be encouraged. Invasive measures such as an indwelling urinary catheter need to be avoided to prevent infections.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0926_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is diagnosed with a problem involving the inner ear. Which is the most common client com - plaint associated with a problem involving this part of the ear?",
+   "options": [
+    "Pruritus",
+    "Tinnitus",
+    "Hearing loss",
+    "Burning in the ear"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Tinnitus is the most common complaint of clients with otological problems, especially problems involving the inner ear. Symptoms of tinnitus range from mild ringing in the ear, which can go unnoticed during the day, to a loud roaring in the ear, which can interfere with the client’s thinking process and attention span. Options 1, 3, and 4 are not associated specifically with problems of the inner ear.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0166_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse instructs a client with chronic kidney disease who is receiving hemodialysis about dietary modifications. The nurse determines that the client understands these dietary modifications if the client selects which items from the dietary menu?",
+   "options": [
+    "Cream of wheat, blueberries, coffee",
+    "Sausage and eggs, banana, orange juice",
+    "Bacon, cantaloupe melon, tomato juice",
+    "Cured pork, grits, strawberries, orange juice"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The diet for a client with chronic kidney disease who is receiving hemodialysis should include controlled amounts of sodium, phosphorus, calcium, potassium, and fluids, which is indicated in the correct option. The food items in the remaining options are high in sodium, phosphorus, or potassium.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 166,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0463_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A diagnosis of Hodgkin’s disease is suspected in a 12-year-old child. Several diagnostic studies are performed to determine the presence of this disease . Which diagnostic test result will confirm the diagnosis of Hodgkin’s disease?",
+   "options": [
+    "Elevated vanillylmandelic acid urinary levels",
+    "The presence of blast cells in the bone marrow",
+    "The presence of Epstein-Barr virus in the blood",
+    "The presence of Reed-Sternberg cells in the lymph nodes"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hodgkin’s disease (a type of lymphoma) is a malignancy of the lymph nodes. The presence of giant, multinucleated cells (Reed-Sternberg cells) is the classic characteristic of this disease. Elevated levels of vanillylmandelic acid in the urine may be found in children with neuroblastoma. The presence of blast cells in the bone marrow indicates leukemia. Epstein-Barr virus is associated with infectious mononucleosis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0927_q17",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is preparing to test the visual acuity of a client, using a Snellen chart. Which identifies the accurate procedure for this visual acuity test?",
+   "options": [
+    "The right eye is tested, followed by the left eye, and then both eyes are tested.",
+    "Both eyes are assessed together, followed by an assessment of the right eye and then the left eye.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the largest line on the chart.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the line that can be read 200 feet (60 meters) away by an individual with unimpaired vision."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Visual acuity is assessed in one eye at a time, and then in both eyes together, with the client comfortably standing or sitting. The right eye is tested with the left eye covered; then the left eye is tested with the right eye covered. Both eyes are then tested together. Visual acuity is measured with or without corrective lenses, and the client stands at a distance of 20 feet (6 meters) from the chart.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0644_q23",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "As part of chemotherapy education, the nurse teaches a client about the risk for bleeding and self-care during the period of greatest bone marrow suppression (the nadir). The nurse understands that further teaching is needed if the client makes which statement?",
+   "options": [
+    "“I should avoid blowing my nose.”",
+    "“I may need a platelet transfusion if my platelet count is too low.”",
+    "“I’m going to take aspirin for my headache as soon as I get home.”",
+    "“I will count the number of pads and tampons I use when menstruating.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "During the period of greatest bone marrow suppression (the nadir), the platelet count may be low, less than 20,000 cells mm3 (20.0 × 109/L). The correct option describes an incorrect statement by the client. Aspirin and nonsteroidal antiinflammatory drugs and products that contain aspirin need to be avoided because of their antiplatelet activity. Options 1, 2, and 4 are correct statements by the client to prevent and monitor bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 23
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0231_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is creating a plan of care for a client scheduled for surgery. The nurse would include which activity in the nursing care plan for the client on the day of surgery?",
+   "options": [
+    "Avoid oral hygiene and rinsing with mouthwash.",
+    "Verify that the client has not eaten for the last 24 hours.",
+    "Have the client void immediately before going into surgery.",
+    "Report immediately any slight increase in blood pressure or pulse."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse would assist the client to void immediately before surgery so that the bladder will be empty. Oral hygiene is allowed, but the client would not swallow any water. The client usually has a restriction of food and fluids for 6 to 8 hours (or longer as prescribed) before surgery instead of 24 hours. A slight increase in blood pressure and pulse is common during the preoperative period and is usually the result of anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0473_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A pediatrician prescribes an intravenous (IV) solution of 5% dextrose and half-normal saline (0.45%) with 40 mEq of potassium chloride for a child with hypotonic dehydration. The nurse performs which priority assessment before administering this IV prescription?",
+   "options": [
+    "Obtains a weight",
+    "Takes the temperature",
+    "Takes the blood pressure",
+    "Checks the amount of urine output"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "In hypotonic dehydration, electrolyte loss exceeds water loss. The priority assessment before administering potassium chloride intravenously would be to assess the status of the urine output. Potassium chloride would never be administered in the presence of oliguria or anuria. If the urine output is less than 1 to 2 mL/kg/hr, potassium chloride would not be administered. Although options 1, 2, and 3 are appropriate assessments for a child with dehydration, these assessments are not related specifically to the IV administration of potassium chloride.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0492_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse reviews the record of a newborn infant and notes that a diagnosis of esophageal atresia with tracheoesophageal fistula is suspected. The nurse expects to note which most likely sign of this condition documented in the record?",
+   "options": [
+    "Incessant crying",
+    "Coughing at nighttime",
+    "Choking with feedings",
+    "Severe projectile vomiting"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "In esophageal atresia and tracheoesophageal fistula, the esophagus terminates before it reaches the stomach, ending in a blind pouch, and a fistula is present that forms an unnatural connection with the trachea. Any child who exhibits the “3 Cs”—coughing and choking with feedings and unexplained cyanosis— would be suspected to have tracheoesophageal fistula. Options 1, 2, and 4 are not specifically associated with tracheoesophageal fistula.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

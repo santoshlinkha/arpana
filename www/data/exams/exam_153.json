@@ -1,0 +1,481 @@
+{
+ "id": "exam_153",
+ "title": "Study PDF Practice Set 31",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0526_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Lead Poisoning",
+   "stem": "A toddler has an elevated blood lead level. Which action is the priority intervention?",
+   "options": [
+    "Begin chelation therapy immediately.",
+    "Prevent continued lead exposure in the home.",
+    "Schedule a follow-up blood lead level in one month.",
+    "Teach the family to use hot tap water for cooking."
+   ],
+   "rationale": "Preventing continued exposure is the priority intervention for clients with elevated blood lead levels. Chelation is considered only if levels remain elevated, hot water increases lead dissolution from pipes, and follow-up labs do not address the immediate source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 526
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0965_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "OSA and sedation",
+   "stem": "A client with obstructive sleep apnea is scheduled for a procedure under general anesthesia. Which intervention is most important to reduce airway risk during sleep?",
+   "options": [
+    "Administer supplemental oxygen only when the client is awake",
+    "Maintain continuous positive airway pressure during sleep",
+    "Skip the CPAP because anesthesia will control breathing",
+    "Encourage the client to sleep in the supine position"
+   ],
+   "rationale": "Continuous positive airway pressure is very important for clients with obstructive sleep apnea, especially during sleep, because general anesthesia and sedating medications decrease pharyngeal muscle tone and increase airway closure. Oxygen alone does not prevent airway collapse, the supine position can worsen obstruction, and omitting CPAP removes airway support.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 965
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0554_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "DDH",
+   "stem": "When is nonsurgical treatment for developmental dysplasia of the hip most successful?",
+   "options": [
+    "During the first 6 months of life",
+    "During adolescence",
+    "After age 1 year",
+    "Only after surgery"
+   ],
+   "rationale": "Nonsurgical treatment methods such as a harness or cast are most successful when initiated during the first 6 months of life. After this time, surgery is frequently required, making the other options incorrect.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 557
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:13"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_guide_0640_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "magnesium sulfate monitoring",
+   "stem": "A client with preeclampsia is receiving magnesium sulfate. The nurse assesses deep tendon reflexes hourly. Which finding may indicate magnesium toxicity?",
+   "options": [
+    "Clonus",
+    "Hyperreflexia",
+    "Hyporeflexia",
+    "Increased deep tendon reflexes"
+   ],
+   "rationale": "Hyperreflexia or clonus may indicate impending seizure activity, whereas hyporeflexia may indicate magnesium toxicity. Therefore, hyporeflexia is the finding associated with toxicity.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 647
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_1005_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pulmonary embolism",
+   "stem": "A client with deep venous thrombosis reports new chest pain and cough. Which complication should the nurse suspect first?",
+   "options": [
+    "Anxiety",
+    "Myocardial infarction",
+    "Pneumonia",
+    "Pulmonary embolism"
+   ],
+   "rationale": "Chest pain and cough in a client with DVT are possible signs of pulmonary embolism, a life-threatening complication. The other options are less directly linked to DVT and do not match the listed PE signs as closely.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1005
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0465_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Mechanical ventilator alarms",
+   "stem": "A mechanically ventilated client triggers a high-pressure alarm. Which assessment is the nurse's priority?",
+   "options": [
+    "Turn off the alarm and continue routine monitoring",
+    "Assess for secretions, tube biting, or kinked tubing",
+    "Check for a tubing disconnect or cuff leak",
+    "Remove the endotracheal tube immediately"
+   ],
+   "rationale": "High-pressure alarms indicate increased resistance or decreased lung compliance. Secretions, biting the tube, and kinked tubing are source-listed causes; a disconnect or leak is associated with low pressure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 468
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "studypdf_guide_0823_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "nystatin therapy duration",
+   "stem": "A client using nystatin for oral thrush asks how long to continue the medication after symptoms disappear. What should the nurse tell the client?",
+   "options": [
+    "Take only until the bottle is empty, regardless of symptoms.",
+    "Continue for at least 48 hours after symptoms subside.",
+    "Continue for one week after symptoms subside.",
+    "Stop the medication as soon as symptoms disappear."
+   ],
+   "rationale": "The correct option reflects the source instruction to continue nystatin for at least 48 hours after symptoms subside to prevent recurrence. Stopping early increases the risk of the infection returning. The source does not support stopping immediately or continuing for one week.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 823
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:53:29"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0018_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Blind Client Care",
+   "stem": "The nurse is planning care for a client who is blind. Which action best promotes the client's independence and self-advocacy regarding room arrangement?",
+   "options": [
+    "Arrange the room based on standard hospital layout",
+    "Ask the client directly about the desired room arrangement",
+    "Speak slowly and slightly louder when giving directions",
+    "Ask the caregiver about the client's personal preferences"
+   ],
+   "rationale": "Asking the client directly promotes independence and self-advocacy, while asking the caregiver does not. Speaking slowly and louder is for hearing deficits, not blindness.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 18
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "studypdf_guide_0400_q5",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "BIPAP priority in COPD",
+   "stem": "A client with COPD has an elevated carbon dioxide level and shows lethargy and confusion. Which intervention is the nurse's priority?",
+   "options": [
+    "Increase the oxygen concentration",
+    "Initiate BIPAP therapy",
+    "Administer a nebulizer treatment",
+    "Give systemic steroids"
+   ],
+   "rationale": "Lethargy and confusion are late indicators of respiratory decline in a client with CO2 retention, so the priority is to initiate BIPAP to expel CO2 and provide positive pressure oxygen. Nebulizer treatments do not take priority when the client is deteriorating from CO2 retention. Steroids take hours to days to work and are not the priority. Increasing oxygen could worsen CO2 retention in this client.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 402
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0615_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Late decelerations",
+   "stem": "A client has recurrent late decelerations. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Give an IV bolus of isotonic fluid as needed.",
+    "Stop the oxytocin infusion.",
+    "Encourage the client to push with every contraction.",
+    "Reposition the client to a side-lying position.",
+    "Administer oxygen by face mask.",
+    "Apply fundal pressure during contractions."
+   ],
+   "rationale": "Late decelerations signal compromised fetal oxygenation. The nurse should stop oxytocin, reposition the client, administer oxygen by face mask, and give an IV bolus of isotonic fluid as needed. Fundal pressure and pushing with every contraction are not listed corrective actions and may worsen fetal status.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 625
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0506_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Fontanelle fusion",
+   "stem": "The nurse assesses a four-month-old infant. Which fontanelle is expected to be fused at this age?",
+   "options": [
+    "Both anterior and posterior fontanelles.",
+    "Anterior fontanelle only.",
+    "Neither fontanelle.",
+    "Posterior fontanelle only."
+   ],
+   "rationale": "The posterior fontanelle fuses by age two months, so it is fused at four months. The anterior fontanelle fuses by age eighteen months, so it remains open.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 506
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:59"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "studypdf_book_0017_q0",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "NCLEX study sequence",
+   "stem": "A nursing student is preparing for the NCLEX-RN examination using the Pyramid to Success. Which step should the student complete first?",
+   "options": [
+    "Start online review",
+    "Take practice questions",
+    "Build test-taking strategies",
+    "Complete content review"
+   ],
+   "rationale": "Test-taking strategies form the base of the Pyramid to Success and provide the foundation for understanding NCLEX questions, so this step comes before content review, practice questions, and online review.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 17
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.13",
+   "weak": true,
+   "cat_eligible": false
+  },
+  {
+   "id": "studypdf_book_0017_q3",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "NGN item formats",
+   "stem": "A nursing student is studying clinical judgment and test-taking strategies for the NCLEX-RN. Which items are included in this review approach? Select all that apply.",
+   "options": [
+    "Paper-based flashcards only",
+    "Alternate item formats",
+    "NGN stand-alone items",
+    "Unfolding case studies with NGN items",
+    "Traditional multiple-choice only"
+   ],
+   "rationale": "The strategies cover alternate item formats, NGN stand-alone items, and unfolding case studies with NGN items; traditional multiple-choice only and paper-based flashcards only are not the focus described.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 17
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:41"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "test_plan_topic": "1.13"
+  },
+  {
+   "id": "studypdf_guide_0035_q2",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Contact precautions",
+   "stem": "A nurse is caring for a client on contact precautions for MRSA. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Place the client in a private room if possible",
+    "Perform hand hygiene with alcohol-based rub after leaving the room",
+    "Wear an N95 respirator for all care",
+    "Use dedicated equipment for the client",
+    "Wear a gown when entering the room"
+   ],
+   "rationale": "Contact precautions require a gown, gloves, dedicated equipment, and a private room or cohorting; an N95 respirator is for airborne precautions, and soap and water is required after C. difficile care, though alcohol-based rub is acceptable for MRSA.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 36
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0664_q3",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Moro reflex",
+   "stem": "During examination, a newborn has an absent Moro reflex. What should the nurse do?",
+   "options": [
+    "Report the finding to the health care provider",
+    "Assume the reflex will not develop",
+    "Repeat the test after the newborn feeds",
+    "Document that this is always normal"
+   ],
+   "rationale": "An absent Moro reflex may indicate underdeveloped or damaged brain or spinal cord and should be reported. Waiting, assuming the absence is normal, or relying on feeding does not address the possible neurological concern.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 665
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "id": "exam_037",
+ "title": "Saunders Practice Set 37",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0422_q14",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Which statement reflects a new birthing parent’s understanding of the teaching about the prevention of newborn abduction?",
+   "options": [
+    "“I will place my baby’s crib close to the door.”",
+    "“Some health care personnel won’t have name badges.”",
+    "“It’s okay to allow the nurse assistant to carry my newborn to the nursery.”",
+    "“I will ask the nurse to attend to my infant if I am napping and my partner is not here.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Precautions to prevent infant abduction include placing a newborn’s crib away from the door, transporting a newborn only in the crib and never carrying the newborn, expecting health care personnel to wear identification that is easily visible at all times, and asking the nurse to attend to the newborn if the parent is napping and no family member is available to watch the newborn (the newborn is never left unattended). If the parent states that the nurse will be asked to watch the newborn while sleeping, this indicates an understanding of the teaching. Options 1, 2, and 3 are incorrect and indicate that the parent needs further teaching.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.8"
+  },
+  {
+   "id": "saunders_p0231_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "A preoperative client expresses anxiety to the nurse about upcoming surgery. Which response by the nurse is most likely to stimulate further discussion between the client and the nurse?",
+   "options": [
+    "“If it’s any help, everyone is nervous before surgery.”",
+    "“I will be happy to explain the entire surgical procedure to you.”",
+    "“Can you share with me what you’ve been told about your surgery?”",
+    "“Let me tell you about the care you’ll receive after surgery and the amount of pain you can anticipate.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Explanations would begin with the information that the client knows. By providing the client with individualized explanations of care and procedures, the nurse can assist the client in handling anxiety and fear for a smooth preoperative experience. Clients who are calm and emotionally prepared for surgery withstand anesthesia better and experience fewer postoperative complications. Option 1 does not focus on the client’s anxiety. Explaining the entire surgical procedure may increase the client’s anxiety. Option 4 avoids the client’s anxiety and is focused on postoperative care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0857_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Intravenous heparin therapy is prescribed for a client with atrial fibrillation. While implementing this prescription, the nurse ensures that which medication is available on the nursing unit?",
+   "options": [
+    "Vitamin K",
+    "Protamine sulfate",
+    "Potassium chloride",
+    "Aminocaproic acid"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The antidote to heparin is protamine sulfate; it needs to be readily available for use if excessive bleeding or hemorrhage occurs. Vitamin K is an antidote for warfarin sodium. Potassium chloride is administered for a potassium deficit. Aminocaproic acid is the antidote for thrombolytic therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0774_q16",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The community health nurse is conducting an educational session with community members regarding the signs and symptoms associated with tuberculosis. The nurse informs the participants that tuberculosis is considered as a diagnosis if which signs and symptoms are present? Select all that apply.",
+   "options": [
+    "Dyspnea",
+    "Headache",
+    "Night sweats",
+    "A bloody, productive cough",
+    "A cough with the expectoration of mucoid sputum"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "rationale": "Tuberculosis should be considered for any client with a persistent cough with mucoid sputum production, weight loss, anorexia, night sweats, hemoptysis, shortness of breath, fever, or chills. The client’s previous exposure to tuberculosis needs to also be assessed and correlated with the clinical manifestations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0979_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client is taking the prescribed dose of phenytoin to control seizures. Results of a phenytoin blood level study reveal a level of 35 mcg/mL. Which finding would be expected as a result of this laboratory result?",
+   "options": [
+    "Hypotension",
+    "Tachycardia",
+    "Slurred speech",
+    "No abnormal finding"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The therapeutic phenytoin level is 10 to 20 mcg/ mL. At a level higher than 20 mcg/mL, involuntary movements of the eyeballs (nystagmus) occur. At a level higher than 30 mcg/mL, ataxia and slurred speech occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0575_q07",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The home care nurse provides instructions regarding basic infection control to the parent of an infant with human immunodeficiency virus (HIV) infection. Which statement, if made by the parent, indicates the need for further instruction?",
+   "options": [
+    "“I will clean up any spills from the diaper with diluted alcohol.”",
+    "“I will wash baby bottles, nipples, and pacifiers in the dishwasher.”",
+    "“I will be sure to prepare foods that are high in calories and high in protein.”",
+    "“I will be sure to wash my hands carefully before and after caring for my infant.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "HIV is transmitted through blood, semen, vaginal secretions, and human milk. The birthing parent of an infant with HIV would be instructed to use a bleach solution for disinfecting contaminated objects or cleaning up spills from the child’s diaper. Alcohol would not be effective in destroying the virus. Options 2, 3, and 4 are accurate instructions related to basic infection control.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0400_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client in the fourth stage of labor and notes that the fundus is firm but that bleeding is excessive. Which would be the initial nursing action?",
+   "options": [
+    "Record the findings.",
+    "Massage the fundus.",
+    "Notify the obstetrician (OB).",
+    "Place the client in Trendelenburg’s position."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "If bleeding is excessive, the cause may be laceration of the cervix or birth canal. Massaging the fundus if it is firm would not assist in controlling the bleeding. Trendelenburg’s position needs to be avoided because it may interfere with cardiac and respiratory function. Although the nurse would record the findings, the initial nursing action would be to notify the OB.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1088_q03",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse determines that the spouse of an alcoholic client is benefiting from attending an Al-Anon group if the nurse hears the spouse make which statement?",
+   "options": [
+    "“I no longer feel that I deserve the beatings m y partner infiicts on me.”",
+    "“My attendance at the meetings has helped me to see that I provoke my partner’s violence.”",
+    "“I enjoy attending the meetings because they get me out of the house and away from my partner.”",
+    "“I can tolerate my partner’s destructive behaviors now that I know they are common among alcoholics.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Al-Anon support groups are a protected, supportive opportunity for spouses and significant others to learn what to expect and to obtain excellent pointers about successful behavioral changes. The correct option is the healthiest response because it exemplifies an understanding that the alcoholic partner is responsible for their own behavior and cannot be allowed to blame family members for loss of control. Option 2 is incorrect because the nonalcoholic partner should not feel responsible when the spouse loses control. Option 3 indicates that the group is viewed as an escape, not as a place to work on issues. Option 4 indicates that the nonalcoholic partner remains codependent.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0644_q25",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is diagnosed as having a intestinal tumor. The nurse would monitor the client for which complications of this type of tumor? Select all that apply.",
+   "options": [
+    "Flatulence",
+    "Peritonitis",
+    "Hemorrhage",
+    "Fistula formation",
+    "Bowel perforation",
+    "Lactose intolerance"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "rationale": "Complications of intestinal tumors include bowel perforation, which can result in hemorrhage and peritonitis. Other complications include bowel obstruction and fistula formation. Flatulence can occur but is not a complication; lactose intolerance also is not a complication of intestinal tumor.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 25
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1000_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is evaluating a client in skeletal traction. When evaluating the pin sites, the nurse would be most concerned with which finding?",
+   "options": [
+    "Redness around the pin sites",
+    "Pain on palpation at the pin sites",
+    "Thick, yellow drainage from the pin sites",
+    "Clear, watery drainage from the pin sites"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The nurse would monitor for signs of infection such as inflammation, purulent (thick white or yellow) drainage, and pain at the pin site. However, some degree of inflammation, pain at the pin site, and serous drainage would be expected; the nurse would correlate assessment findings with other clinical findings, such as fever, elevated white blood cell count, and changes in vital signs. Additionally, the nurse would compare any findings to baseline findings to determine if there were any changes.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0904_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse, who is administering bethanechol chloride, is monitoring for cholinergic overdose associated with the medication. The nurse would check the client for which sign of overdose?",
+   "options": [
+    "Dry skin",
+    "Dry mouth",
+    "Bradycardia",
+    "Signs of dehydration"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cholinergic overdose of bethanechol chloride produces manifestations of excessive muscarinic stimulation such as salivation, sweating, involuntary urination and defecation, bradycardia, and severe hypotension. Remember that the sympathetic nervous system speeds the heart rate and the cholinergic (parasympathetic) nervous system slows the heart rate. Treatment includes supportive measures and the administration of atropine sulfate (anticholinergic) subcutaneously or intravenously.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0738_q20",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with hiatal hernia chronically experiences heartburn following meals. The nurse would plan to teach the client to avoid which action because it is contraindicated with a hiatal hernia?",
+   "options": [
+    "Lying recumbent following meals",
+    "Consuming small, frequent bland meals",
+    "Taking H2-receptor antagonist medication",
+    "Raising the head of the bed on 6-inch (15 cm) blocks"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hiatal hernia is caused by a protrusion of a portion of the stomach above the diaphragm where the esophagus usually is positioned. The client usually experiences pain from reflux caused by ingestion of irritating foods, lying flat following meals or at night, and eating large or fatty meals. Relief is obtained with the intake of small, frequent, and bland meals; use of H2-receptor antagonists and antacids; and elevation of the thorax following meals and during sleep.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 20
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0835_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "A client is wearing a continuous cardiac monitor, which begins to sound its alarm. The nurse sees no electrocardiographic complexes on the screen. Which is the priority nursing action?",
+   "options": [
+    "Call a code.",
+    "Check the client’s status.",
+    "Call the primary health care provider.",
+    "Document the lack of complexes."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Sudden loss of electrocardiographic complexes indicates ventricular asystole or possibly electrode displacement. Accurate assessment of the client is necessary to determine the cause and identify the appropriate intervention. The remaining options are secondary to client assessment. Test-Taking Strategy: Note the strategic word, priority. Use the steps of the nursing process. Always assess the client directly before taking any action related to equipment. The correct option is the only one that addresses assessment. Reference: Lewis, S., Harding, M., Kwong, J., Roberts, D., Hagler, D., & Reinisch, C. (2020). Medical-surgical nursing: Assessment and management of clinical problems. (11th ed.). St. Louis: Elsevier. p. 669.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0400_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client in a postpartum unit complains of sudden sharp chest pain and dyspnea. The nurse notes that the client is tachycardic and the respiratory rate is elevated. The nurse suspects a pulmonary embolism. Which would be the initial nursing action?",
+   "options": [
+    "Initiate an intravenous line.",
+    "Assess the client’s blood pressure.",
+    "Prepare to administer morphine sulfate.",
+    "Administer oxygen, 8 to 10 L/minute, by face mask."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "If pulmonary embolism is suspected, oxygen should be administered, 8 to 10 L/minute, by face mask. Oxygen is used to decrease hypoxia. The client also is kept on bed rest with the head of the bed slightly elevated to reduce dyspnea. Morphine sulfate may be prescribed for the client, but this would not be the initial nursing action. An intravenous line also will be required, and vital signs need to be monitored, but these actions would follow the administration of oxygen.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0501_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is caring for a child after a tonsillectomy. The nurse monitors the child, knowing that which finding indicates the child is bleeding?",
+   "options": [
+    "Frequent swallowing",
+    "A decreased pulse rate",
+    "Complaints of discomfort",
+    "An elevation in blood pressure"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Frequent swallowing, restlessness, a fast and thready pulse, and vomiting bright red blood are signs of bleeding. An elevated blood pressure and complaints of discomfort are not indications of bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  }
+ ]
+}

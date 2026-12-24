@@ -1,0 +1,487 @@
+{
+ "id": "exam_123",
+ "title": "Study PDF Practice Set 1",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0311_q1",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Venous thromboembolism",
+   "stem": "Which findings may indicate deep vein thrombosis or pulmonary embolism after knee arthroplasty? Select all that apply.",
+   "options": [
+    "Shortness of breath",
+    "Pleuritic chest pain",
+    "New pain below the knee",
+    "New swelling",
+    "Tenderness below the knee",
+    "Morning stiffness lasting several hours"
+   ],
+   "rationale": "These options match the warning signs of deep vein thrombosis or pulmonary embolism listed in the source. Morning stiffness lasting several hours is a characteristic of rheumatoid arthritis, not a listed clot warning sign.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 312
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0549_q0",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "hemophilia medication safety",
+   "stem": "A school-age child with hemophilia asks the nurse which medication is safe to use for a headache. Which medication should the nurse recommend?",
+   "options": [
+    "Aspirin",
+    "Naproxen",
+    "Acetaminophen",
+    "Ibuprofen"
+   ],
+   "rationale": "Acetaminophen is recommended for pain relief because aspirin and NSAIDs increase bleeding risk in children with hemophilia. Aspirin, ibuprofen, and naproxen all have platelet inhibition properties and should be avoided.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 549
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0694_q3",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "SIDS prevention",
+   "stem": "A nurse is teaching parents of a one-month-old exclusively breastfed newborn about SIDS risk reduction. Which statement indicates understanding?",
+   "options": [
+    "We will place the baby on the stomach to sleep with a pacifier",
+    "We will use the pacifier only during the first week of life",
+    "We will give a pacifier at naptime and bedtime now that breastfeeding is going well",
+    "We will avoid pacifiers because they always cause early weaning"
+   ],
+   "rationale": "Pacifier use at naptime and bedtime is recommended once breastfeeding is well established, around one month, because it reduces SIDS risk. Infants should be placed on the back to sleep, and pacifier avoidance is not required solely due to possible breastfeeding effects.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 698
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0672_q3",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "congenital dermal melanocytosis",
+   "stem": "A newborn has bluish-gray discoloration over the lower back and buttocks. The nurse suspects congenital dermal melanocytosis. What is the priority nursing action?",
+   "options": [
+    "Apply a topical antibiotic ointment to the discolored areas.",
+    "Notify the health care provider immediately for possible abuse.",
+    "Prepare the parents for laser treatment to remove the spots.",
+    "Measure and document the area for future reference."
+   ],
+   "rationale": "Mongolian spots are benign but can resemble bruises, so measuring and documenting creates an accurate baseline. Immediate abuse reporting, antibiotics, and laser treatment are not indicated for this benign finding.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 674
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:12"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0230_q0",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Paracentesis hypovolemia",
+   "stem": "A client becomes light-headed and unsteady after a paracentesis. What is the nurse's best initial response?",
+   "options": [
+    "Assess vital signs and manifestations of hypovolemia",
+    "Begin immediate oral fluid replacement",
+    "Restrict all future urine output monitoring",
+    "Prepare the client for another paracentesis"
+   ],
+   "rationale": "The nurse should first validate symptoms and assess vital signs and hypovolemia manifestations. Oral fluids may be inappropriate before assessment, and repeat paracentesis is not an immediate response.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 230
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0970_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Respiratory vs hemodynamic priority",
+   "stem": "A nurse must prioritize four clients. Which client should be seen first?",
+   "options": [
+    "A child with status asthmaticus and impending respiratory deterioration.",
+    "A client with dehydration needing restoration of normal fluid balance.",
+    "A client who is stable after head trauma with no altered mental status.",
+    "A client with fatigue, abdominal pain, and blood glucose level of six hundred ninety milligrams per deciliter."
+   ],
+   "rationale": "Severe respiratory instability takes precedence over hemodynamic instability, so the child with status asthmaticus is seen first. The client with very high blood glucose can be seen after the child, while dehydration and stable head trauma are lower priorities.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 972
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_0999_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "bronchiolitis supportive care",
+   "stem": "A nurse is caring for an infant with bronchiolitis. Which interventions are appropriate? Select all that apply.",
+   "options": [
+    "Administer oxygen as prescribed",
+    "Give antibiotics routinely",
+    "Maintain adequate hydration",
+    "Encourage full-strength formula feedings only",
+    "Perform suctioning as needed"
+   ],
+   "rationale": "Supportive care for bronchiolitis includes suctioning, oxygen, and hydration. Antibiotics are not routinely given because bronchiolitis is most commonly viral. Full-strength formula feedings only is not specified; infants may have difficulty feeding and may need modified feeding support.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 999
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:05"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "studypdf_guide_0845_q2",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Serotonin syndrome prevention",
+   "stem": "A nurse is teaching a client who takes sertraline about herbal supplements. Which statement by the client indicates understanding of the teaching?",
+   "options": [
+    "I will avoid taking St John's wort while on this medication.",
+    "I will take St John's wort at a different time of day than sertraline.",
+    "I should start St John's wort if my mood does not improve in one week.",
+    "I can take St John's wort to boost the antidepressant effect."
+   ],
+   "rationale": "The nurse should teach the client not to take St John's wort concurrently with SSRIs to prevent serotonin syndrome. Taking St John's wort with sertraline may cause an excess of serotonin regardless of timing, and waiting one week does not eliminate the risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 848
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0609_q0",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Vaccination during pregnancy",
+   "stem": "An HIV-positive pregnant client asks about vaccinations. Which actions should the nurse recommend? Select all that apply.",
+   "options": [
+    "Avoid every vaccine",
+    "Administer measles-mumps-rubella",
+    "Give live vaccines during pregnancy",
+    "Give recommended inactivated vaccines",
+    "Provide intramuscular influenza",
+    "Provide tetanus-diphtheria-pertussis"
+   ],
+   "rationale": "Tetanus-diphtheria-pertussis and intramuscular influenza are recommended inactivated vaccines. Measles-mumps-rubella and other live vaccines are avoided during pregnancy. HIV-positive pregnant clients should still receive recommended inactivated vaccines rather than avoiding all vaccines.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 609
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3,
+    4,
+    5
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0400_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "chest tube complications",
+   "stem": "A client who had a chest tube inserted two hours ago reports sharp chest pain and difficulty breathing. The nurse notes decreased chest expansion on the affected side, absent breath sounds, tachypnea, tracheal deviation to the opposite side, and hyperresonance. Which complication should the nurse report immediately?",
+   "options": [
+    "Pulmonary edema",
+    "Hemothorax",
+    "Pneumothorax",
+    "Infection"
+   ],
+   "rationale": "The manifestations described—decreased chest expansion, absent or decreased breath sounds on the affected side, tachypnea, tracheal deviation to the opposite side, and hyperresonance—are classic signs of pneumothorax and require immediate reporting. Pulmonary edema typically presents with fine or coarse crackles and oxygenation issues rather than hyperresonance and tracheal deviation. Hemothorax involves blood accumulation and would not typically cause hyperresonance. Infection would present with fever and purulent drainage rather than these acute respiratory findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 400
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:45:24"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0320_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Mandibular fracture airway",
+   "stem": "A client with a mandibular fracture has teeth wired together and begins to choke on oral secretions. What is the nurse's first action?",
+   "options": [
+    "Call the health care provider",
+    "Elevate the head of the bed",
+    "Suction the oral or nasopharyngeal airway",
+    "Cut the wires immediately"
+   ],
+   "rationale": "The priority is to clear the airway immediately by suctioning oral or nasopharyngeal secretions. Cutting wires is not first unless it is a true emergency, calling the provider comes after airway intervention, and elevating the head of the bed is only preventive.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 322
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:43:45"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0980_q1",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "hernia",
+   "stem": "A client with an inguinal hernia reports severe pain and a bulge that cannot be pushed back. What is the priority action?",
+   "options": [
+    "Apply continuous pressure to reduce the bulge.",
+    "Notify the health care provider immediately for surgical evaluation.",
+    "Administer an antiemetic for nausea.",
+    "Encourage ambulation to relieve discomfort."
+   ],
+   "rationale": "A bulge that cannot be returned is incarcerated and may progress to strangulation, bowel ischemia, infection, and death, so immediate surgical evaluation is critical. Pressure should not be applied to an incarcerated hernia. Ambulation and antiemetics do not address the urgent risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 980
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:00:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0118_q1",
+   "type": "ordered_response",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Modified three-point gait",
+   "stem": "Place the steps for ascending stairs with crutches in the correct order.",
+   "options": [
+    "Place the unaffected leg onto the step",
+    "Assume the tripod position and place weight on the crutches",
+    "Transfer weight to the unaffected leg and raise the body",
+    "Advance the affected leg and crutches together",
+    "Realign the crutches with the unaffected leg"
+   ],
+   "rationale": "The ordered sequence starts with the tripod position, places the unaffected leg on the step, shifts weight, raises the body, then advances the affected leg and crutches.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 119
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:11"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    0,
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "5.1"
+  },
+  {
+   "id": "studypdf_guide_0278_q2",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Seizure safety in meningitis",
+   "stem": "A client with bacterial meningitis begins to have a seizure. Which action should the nurse avoid during the seizure?",
+   "options": [
+    "Positioning the client to protect the airway",
+    "Having oxygen and suction at the bedside",
+    "Keeping padded bed rails in place",
+    "Inserting a padded tongue blade into the mouth"
+   ],
+   "rationale": "Nothing should be inserted into the client's mouth during a seizure, including a padded tongue blade, because this can damage the teeth or oral mucosa. Seizure precautions such as padded rails and available oxygen and suction are appropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 280
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:15"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "studypdf_guide_0926_q2",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "delegating to UAP",
+   "stem": "A registered nurse is planning care for a stable client. Which tasks can the nurse safely assign to unlicensed assistive personnel? Select all that apply.",
+   "options": [
+    "Collect and document vital signs",
+    "Assist with bathing and toileting",
+    "Teach the client to change positions slowly",
+    "Report changes in level of consciousness",
+    "Perform the initial client assessment"
+   ],
+   "rationale": "UAP can assist with activities of daily living, collect vital signs, and report observable changes. Teaching position changes and completing the initial assessment require RN judgment and are not delegated to UAP.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 929
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:49"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "test_plan_topic": "1.3"
+  }
+ ]
+}

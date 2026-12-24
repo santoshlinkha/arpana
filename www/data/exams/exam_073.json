@@ -1,0 +1,412 @@
+{
+ "id": "exam_073",
+ "title": "Saunders Practice Set 73",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1051_q09",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "When a client is admitted to an inpatient mental health unit with the diagnosis of anorexia nervosa, a cognitive behavioral approach is used as part of the treatment plan. The nurse plans care based on which purpose of this approach?",
+   "options": [
+    "Providing a supportive environment",
+    "Examining intrapsychic confiicts and past issues",
+    "Emphasizing social interaction with clients who withdraw",
+    "Helping the client to examine dysfunctional thoughts and beliefs"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cognitive behavioral therapy is used to help the client identify and examine dysfunctional thoughts and to identify and examine values and beliefs that maintain these thoughts. The remaining options, while therapeutic in certain situations, are not the focus of cognitive behavioral therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0644_q28",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is instructing a client with iron-deficiency anemia regarding the administration of a liquid oral iron supplement. Which instruction would the nurse tell the client?",
+   "options": [
+    "Administer the iron at mealtimes.",
+    "Administer the iron through a straw.",
+    "Mix the iron with cereal to administer.",
+    "Add the iron to apple juice for easy administration."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In iron-deficiency anemia, iron stores are depleted, resulting in a decreased supply of iron for the manufacture of hemoglobin in red blood cells. An oral iron supplement needs to be administered through a straw or medicine dropper placed at the back of the mouth, because the iron stains the teeth. Clients need to be instructed to brush or wipe their teeth after administration. Iron is administered between meals, because absorption is decreased if there is food in the stomach. Iron requires an acid environment to facilitate its absorption in the duodenum. Iron is not mixed with liquids, cereal, or other food items.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 28
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0643_q15",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is teaching a client about the risk factors associated with colorectal cancer. The nurse determines that further teaching is necessary related to colorectal cancer if the client identifies which item as an associated risk factor?",
+   "options": [
+    "Age younger than 50 years",
+    "History of colorectal polyps",
+    "Family history of colorectal cancer",
+    "Chronic inflammatory bowel disease"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Colorectal cancer risk factors include age older than 50 years, a family history of the disease, colorectal polyps, and chronic inflammatory bowel disease.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0264_q07",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The surgeon asks the nurse to obtain a urinary catheter that will be used for continuous bladder irrigation. Which urinary catheter would the nurse obtain?",
+   "options": [
+    "A straight catheter",
+    "A Coudé tip catheter",
+    "A triple-lumen catheter",
+    "A double-lumen catheter"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Straight catheters are used for intermittent catheterization. Double-lumen catheters are used for indwelling urinary catheterization in which one lumen drains urine in the bladder and the other lumen is used to inflate and deflate the balloon. Triple-lumen catheters are used for continuous bladder irrigation or bladder medication instillation. One lumen is to inflate and deflate the balloon, another lumen is to drain urine and the irrigation solution, and the other lumen instills the irrigation solution into the bladder. A Coudé tip catheter is a catheter with a curved tip at the end that is used to advance the catheter past a hypertrophied prostate, in which using a standard catheter would be difficult. Therefore, option 3 is correct.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 264,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "saunders_p0069_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse planning care for a military veteran needs to prioritize nursing interventions targeted at managing which condition, if present, that commonly occurs in this population?",
+   "options": [
+    "Hypertension",
+    "Hyperlipidemia",
+    "Substance abuse disorder",
+    "Post-traumatic stress disorder"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Post-traumatic stress disorder (PTSD) is extremely common in this population. Identifying and treating mental health disorders assists in mitigating suicide risk. Treatment of comorbid conditions such as PTSD may also help to address any substance use disorder. Use of screening tools in identifying substance use disorder is helpful. Treatment of PTSD includes exposure therapy, psychotherapy, and family/group therapy. Hypertension and hyperlipidemia are important but are not the priority; the risk of suicide and other safety concerns associated with PTSD are the priority for this population.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0891_q17",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is instructing a client with diabetes mellitus about peritoneal dialysis. The nurse tells the client that it is important to maintain the prescribed dwell time for the dialysis because of the risk of which complication?",
+   "options": [
+    "Peritonitis",
+    "Hyperglycemia",
+    "Hyperphosphatemia",
+    "Disequilibrium syndrome"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "An extended dwell time increases the risk of hyperglycemia in the client with diabetes mellitus as a result of absorption of glucose from the dialysate and electrolyte changes. Diabetic clients may require extra insulin when receiving peritoneal dialysis. Peritonitis is a risk associated with breaks in aseptic technique. Hyperphosphatemia is a n electrolyte imbalance that occurs with renal dysfunction. Disequilibrium syndrome is a complication associated with hemodialysis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0643_q20",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with carcinoma of the lung develops syndrome of inappropriate antidiuretic hormone (SI- ADH) as a complication of the cancer. The nurse anticipates that the primary health care provider will request which prescriptions? Select all that apply.",
+   "options": [
+    "Radiation",
+    "Chemotherapy",
+    "Increased fluid intake",
+    "Decreased oral sodium intake",
+    "Serum sodium level determination",
+    "Medication that is antagonistic to antidiuretic hormone"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "rationale": "Cancer is a common cause of SIADH. In SIADH, excessive amounts of water are reabsorbed by the kidney and put into the systemic circulation. The increased water causes hyponatremia (decreased serum sodium levels) and some degree of fluid retention. The syndrome is managed by treating the condition and cause and usually includes fluid restriction, increased sodium intake, and medication with a mechanism of action that is antagonistic to antidiuretic hormone. Sodium levels are monitored closely because hypernatremia can develop suddenly as a result of treatment. The immediate institution of appropriate cancer therapy, usually radiation or chemotherapy, can cause tumor regression so that antidiuretic hormone synthesis and release processes return to normal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 20
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0979_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The client arrives at the emergency department, complaining of back spasms. The client states, “I have been taking 2 to 3 aspirin every 4 hours for the last week, and it hasn’t helped my back.” Since acetylsalicylic acid intoxication is suspected, the nurse would assess the client for which manifestation?",
+   "options": [
+    "Tinnitus",
+    "Diarrhea",
+    "Constipation",
+    "Photosensitivity"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Mild intoxication with acetylsalicylic acid is called salicylism and is experienced commonly when the daily dosage is higher than 4 g. Tinnitus (ringing in the ears) is the most frequent effect noted with intoxication. Hyperventilation may occur, because salicylate stimulates the respiratory center. Fever may result, because salicylate interferes with the metabolic pathways coupling oxygen consumption and heat production. Options 2, 3, and 4 are not associated specifically with toxicity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0688_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has just been admitted to the nursing unit following thyroidectomy. Which assessment is the priority for this client?",
+   "options": [
+    "Hoarseness",
+    "Hypocalcemia",
+    "Audible stridor",
+    "Edema at the surgical site"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Thyroidectomy is the removal of the thyroid gland, which is located in the anterior neck. It is very important to monitor airway status, as any swelling to the surgical site could cause respiratory distress. Although all of the options are important for the nurse to monitor, the priority nursing action is to monitor the airway.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 688,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0890_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client is admitted to the emergency department following a fall from a horse, and the primary health care provider (PHCP) prescribes insertion of a urinary catheter. While preparing for the procedure, the nurse notes blood at the urinary meatus. The nurse would take which action?",
+   "options": [
+    "Notify the PHCP before performing the catheterization.",
+    "Use a small-sized catheter and an anesthetic gel as a lubricant.",
+    "Administer parenteral pain medication before inserting the catheter.",
+    "Clean the meatus with soap and water before opening the catheterization kit."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The presence of blood at the urinary meatus may indicate urethral trauma or disruption. The nurse notifies the PHCP, knowing that the client would not be catheterized until the cause of the bleeding is determined by diagnostic testing. The other options include performing the catheterization procedure and therefore are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0737_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is providing discharge instructions to a client following gastrectomy and would instruct the client to take which measure to assist in preventing dumping syndrome?",
+   "options": [
+    "Ambulate following a meal.",
+    "Limit the fluids taken with meals.",
+    "Eat cakes and pastries only if they are homemade.",
+    "Eat three meals a day rather than small frequent meals."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Dumping syndrome is a term that refers to a constellation of vasomotor symptoms that occurs after eating, especially following a gastrojejunostomy (Billroth II procedure). Early manifestations usually occur within 30 minutes of eating and include vertigo, tachycardia, syncope, sweating, pallor, palpitations, and the desire to lie down. The nurse would instruct the client to decrease the amount of fluid taken at meals. Complex carbohydrate foods such as oatmeal and other whole-grain foods high in fiber will help to prevent dumping syndrome but high sugar foods, such as candy, table sugar, syrup, sodas and juices, cakes, and pastries need to be avoided whether they are homemade or store bought. The client needs to lie down for 15 to 30 minutes after eating to delay gastric emptying; ambulation will cause rapid gastric emptying.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0358_q12",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client in the first trimester of pregnancy arrives at a health care clinic and reports has been experiencing vaginal bleeding. A threatened abortion is suspected, and the nurse instructs the client regarding management of care. Which statement made by the client indicates a need for further instruction?",
+   "options": [
+    "“I will watch to see if I pass any tissue.”",
+    "“I will maintain strict bed rest throughout the remainder of the pregnancy.”",
+    "“I will count the number of perineal pads used on a daily basis and note the amount and color of blood on the pad.”",
+    "“I will avoid sexual intercourse until the bleeding has stopped and for 2 weeks following the last episode of bleeding.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Strict bed rest throughout the remainder of the pregnancy is not required for a threatened abortion. The client needs to watch for the evidence of the passage of tissue. The client is instructed to count the number of perineal pads used daily and to note the quantity and color of blood on the pad. The client is advised to curtail sexual activities until bleeding has ceased and for 2 weeks after the last evidence of bleeding or as recommended by the health care provider.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0736_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client diagnosed with viral hepatitis is complaining of “no appetite” and “losing my taste for food.” What instruction would the nurse give the client to provide adequate nutrition?",
+   "options": [
+    "Select foods high in fat.",
+    "Increase intake of fluids, including juices.",
+    "Eat a good supper, when anorexia is less severe.",
+    "Eat less often, preferably only three large meals daily."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Although no special diet is required to treat viral hepatitis, it is generally recommended that clients consume a low-fat diet, as fat may be tolerated poorly because of decreased bile production. Small, frequent meals are preferable and may even prevent nausea. Frequently, appetite is better in the morning, so it is easier to eat a good breakfast. An adequate fluid intake of 2500 to 3000 mL/day that includes nutritional juices is also important.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0153_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with atrial fibrillation who is receiving maintenance therapy of warfarin sodium has a prothrombin time (PT) of 35 seconds. On the basis of these laboratory values, the nurse anticipates which prescription?",
+   "options": [
+    "Adding a dose of heparin sodium",
+    "Holding the next dose of warfarin",
+    "Increasing the next dose of warfarin",
+    "Administering the next dose of warfarin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The normal PT is 11 to 12.5 seconds (conventional therapy and SI units). A therapeutic PT level is 1.5 to 2 times higher than the normal level. Because the value of 35 seconds is high, the nurse would anticipate that the client would not receive further doses at this time. Therefore, the prescriptions noted in the remaining options are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p1038_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "Amikacin is prescribed for a client with a bacterial infection. The nurse instructs the client to contact the primary health care provider (PHCP) immediately if which occurs?",
+   "options": [
+    "Nausea",
+    "Lethargy",
+    "Hearing loss",
+    "Muscle aches"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Amikacin is an aminoglycoside. Adverse effects of aminoglycosides include ototoxicity (hearing problems), confusion, disorientation, gastrointestinal irritation, palpitations, blood pressure changes, nephrotoxicity, and hypersensitivity. The nurse instructs the client to report hearing loss to the PHCP immediately. Lethargy and muscle aches are not associated with the use of this medication. It is not necessary to contact the PHCP immediately if nausea occurs. If nausea persists or results in vomiting, the PHCP would be notified.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1038,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

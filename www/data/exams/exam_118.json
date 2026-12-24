@@ -1,0 +1,549 @@
+{
+ "id": "exam_118",
+ "title": "Web Practice Set 18",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_e014d7f60e1988",
+   "type": "single_choice",
+   "stem": "The hormone insulin acts to lower blood glucose by stimulating:",
+   "options": [
+    "Cellular uptake of glucose",
+    "Gluconeogenesis",
+    "Glycogenolysis",
+    "Lipolysis"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Insulin facilitates the entry of glucose into cells (especially muscle and adipose tissue), lowering blood sugar levels.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:23",
+    "original_correct_text": "Cellular uptake of glucose",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "web_samkarya_dcb5f29deed110",
+   "type": "single_choice",
+   "stem": "In the stomach, the semi-liquid mass of partially digested food is known as:",
+   "options": [
+    "Bolus",
+    "Chyme",
+    "Bile",
+    "Feces"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Food chewed and mixed with saliva is a bolus; once mixed with gastric juices in the stomach, it becomes chyme.",
+   "topic": "HOSA Nutrition: Digestion, Absorption & Metabolism",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:24",
+    "original_correct_text": "Chyme",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_e4b5be4e9efcf0",
+   "type": "single_choice",
+   "stem": "Which compartment contains the majority of the body's total water?",
+   "options": [
+    "Intracellular fluid (ICF)",
+    "Intravascular fluid",
+    "Extracellular fluid (ECF)",
+    "Interstitial fluid"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "About two-thirds of the body's water is located inside cells (Intracellular fluid).",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:25",
+    "original_correct_text": "Intracellular fluid (ICF)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_34860213410081",
+   "type": "single_choice",
+   "stem": "A marathon runner collapses at the finish line. He is confused and has a seizure. His lab results show a Sodium level of 120 mEq/L. What is the most likely diagnosis?",
+   "options": [
+    "Hypernatremia",
+    "Hypercalcemia",
+    "Hypokalemia",
+    "Hyponatremia"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Sodium < 135 mEq/L is hyponatremia. In endurance athletes, this is often caused by over-hydration with hypotonic fluids (water) without replacing sodium.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:26",
+    "original_correct_text": "Hyponatremia",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_f16f11ed24f421",
+   "type": "single_choice",
+   "stem": "The primary cation in the intracellular fluid (ICF) is:",
+   "options": [
+    "Calcium",
+    "Chloride",
+    "Sodium",
+    "Potassium"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Potassium (K^+) is the major cation inside cells, while Sodium (Na^+) is the major cation outside cells.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:27",
+    "original_correct_text": "Potassium",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_2ef4fea3a15579",
+   "type": "single_choice",
+   "stem": "Which of the following is an early physical sign of dehydration?",
+   "options": [
+    "Edema",
+    "Bradycardia (slow heart rate)",
+    "Decreased skin turgor",
+    "Increased blood pressure"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Skin turgor refers to the skin's elasticity. When dehydrated, skin stays 'tented' when pinched.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:28",
+    "original_correct_text": "Decreased skin turgor",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_be80508490d6e9",
+   "type": "single_choice",
+   "stem": "A patient taking loop diuretics for heart failure is most at risk for developing which electrolyte imbalance?",
+   "options": [
+    "Hypernatremia",
+    "Hypercalcemia",
+    "Hypokalemia",
+    "Hyperkalemia"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Loop diuretics (like furosemide) increase urinary excretion of potassium, leading to hypokalemia if not supplemented.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:29",
+    "original_correct_text": "Hypokalemia",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_samkarya_7847289e0120d5",
+   "type": "single_choice",
+   "stem": "What is the primary mechanism of action for Oral Rehydration Salts (ORS) in treating diarrhea?",
+   "options": [
+    "Potassium directly blocks water loss",
+    "Chloride binds to toxins",
+    "Glucose enhances sodium and water absorption",
+    "Sodium absorption drives glucose absorption"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "ORS utilizes the sodium-glucose cotransporter (SGLT1). The presence of glucose significantly enhances the absorption of sodium and water in the small intestine.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:30",
+    "original_correct_text": "Glucose enhances sodium and water absorption",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "web_samkarya_ad423cf1a9ef79",
+   "type": "single_choice",
+   "stem": "Which hormone is secreted by the adrenal glands to increase sodium reabsorption by the kidneys?",
+   "options": [
+    "Aldosterone",
+    "Renin",
+    "Insulin",
+    "Antidiuretic Hormone (ADH)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Aldosterone acts on the distal tubules of the kidneys to conserve sodium (and water) and excrete potassium.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:31",
+    "original_correct_text": "Aldosterone",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_52100cbc12723a",
+   "type": "single_choice",
+   "stem": "Hypernatremia (high sodium levels) is typically associated with which condition?",
+   "options": [
+    "Addison's disease",
+    "Excessive water intake",
+    "SIADH (Syndrome of Inappropriate ADH)",
+    "Severe dehydration (water loss exceeding salt loss)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hypernatremia is a water deficit relative to sodium, often seen in severe dehydration where free water is lost (e.g., sweating, diabetes insipidus).",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:32",
+    "original_correct_text": "Severe dehydration (water loss exceeding salt loss)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_c91dc380e9f703",
+   "type": "single_choice",
+   "stem": "Which food source would be most appropriate to recommend to a patient with hypokalemia?",
+   "options": [
+    "Processed cheese",
+    "White bread",
+    "Canned soups",
+    "Baked potato with skin"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Potatoes (especially the skin), bananas, spinach, and avocados are naturally rich in potassium.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:33",
+    "original_correct_text": "Baked potato with skin",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_7afa9614c274d4",
+   "type": "single_choice",
+   "stem": "Antidiuretic hormone (ADH) regulates fluid balance by:",
+   "options": [
+    "Stimulating thirst",
+    "Promoting water reabsorption in the kidney collecting ducts",
+    "Increasing sodium excretion",
+    "Decreasing blood pressure"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "ADH (Vasopressin) increases the permeability of the kidney collecting ducts to water, allowing more water to be reabsorbed back into the blood.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:34",
+    "original_correct_text": "Promoting water reabsorption in the kidney collecting ducts",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_fde91c30eba12f",
+   "type": "single_choice",
+   "stem": "Edema is best described as:",
+   "options": [
+    "Low blood volume",
+    "Excess fluid inside the cells",
+    "Accumulation of fluid in the interstitial spaces",
+    "Excess sodium in the blood"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Edema is the swelling caused by excess fluid trapped in the body's tissues (interstitial spaces).",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:35",
+    "original_correct_text": "Accumulation of fluid in the interstitial spaces",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_a84bb3379f2460",
+   "type": "single_choice",
+   "stem": "A patient with uncontrolled diabetes mellitus presents with Kussmaul respirations (deep, rapid breathing). This is a compensatory mechanism for:",
+   "options": [
+    "Respiratory alkalosis",
+    "Respiratory acidosis",
+    "Metabolic acidosis",
+    "Metabolic alkalosis"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Diabetic Ketoacidosis (DKA) causes metabolic acidosis. The lungs compensate by blowing off CO_2 (acidic) through rapid breathing.",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:36",
+    "original_correct_text": "Metabolic acidosis",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_2648c97eca34b6",
+   "type": "single_choice",
+   "stem": "The movement of water across a semipermeable membrane from an area of low solute concentration to high solute concentration is called:",
+   "options": [
+    "Diffusion",
+    "Filtration",
+    "Active transport",
+    "Osmosis"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Osmosis is the specific term for the diffusion of water toward the area of higher solute concentration (higher osmotic pressure).",
+   "topic": "HOSA Nutrition: Water, Fluid Balance & Electrolytes",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/nutritionalPhysiology.json",
+    "title": "HOSA Nutrition — Nutritional Physiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/nutritionalPhysiology.json:37",
+    "original_correct_text": "Osmosis",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

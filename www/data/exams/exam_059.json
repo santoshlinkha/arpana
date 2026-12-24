@@ -1,0 +1,421 @@
+{
+ "id": "exam_059",
+ "title": "Saunders Practice Set 59",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0231_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has just reassessed the condition of a postoperative client who was admitted 1 hour ago to the surgical unit. The nurse plans to monitor which parameter most carefully during the next hour?",
+   "options": [
+    "Urinary output of 20 mL/hr",
+    "Temperature of 37.6° C (99.6° F)",
+    "Blood pressure of 100/70 mm Hg",
+    "Serous drainage on the surgical dressing"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Urine output would be maintained at a minimum of 30 mL/hr for an adult. An output of less than 30 mL for 2 consecutive hours needs to be reported to the surgeon. A temperature higher than 37.7° C (100° F) or lower than 36.1° C (97° F) and a falling systolic blood pressure, lower than 90 mm Hg, are usually considered reportable immediately. The client’s preoperative or baseline blood pressure is used to make informed postoperative comparisons. Moderate or light serous drainage from the surgical site is considered normal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 231,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0584_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Penicillin G procaine, 1,000,000 units IM (intramuscularly), is prescribed for an adolescent with an infection. The medication label reads “1,200,000 units per 2 mL.” The nurse has determined that the dose prescribed is safe. The nurse administers how many milliliters per dose to the adolescent? Round answer to the nearest tenth position.",
+   "options": [
+    "0.8 mL",
+    "1.2 mL",
+    "1.4 mL",
+    "1.7 mL"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Use the medication calculation formula. Formula: Desired Available × Volume = 1, 000, 000 1, 200, 000 × 2 mL = 1.66 = 1.7 mL per dose",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 584,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "saunders_p0941_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client was just admitted to the hospital to rule out a gastrointestinal (GI) bleed. The client has brought several bottles of medications prescribed by different specialists. During the admission assessment, the client states, “Lately, I have been hearing some noisy sounds in my ears, especially when I am alone.” Which medication would the nurse identify as the cause of the client’s complaint?",
+   "options": [
+    "Doxycycline",
+    "Atropine sulfate",
+    "Acetylsalicylic acid",
+    "Diltiazem hydrochloride"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Aspirin (acetylsalicylic acid) is contraindicated for GI bleeding and is potentially ototoxic. The client needs to be advised to notify the prescribing primary health care provider so that the medication can be discontinued and/or a substitute that is less toxic to the ear can be taken instead. Options 1, 2, and 4 do not have effects that are potentially associated with hearing difficulties.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 941,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0084_q07",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has made an error in documentation of the dose administered of an opioid pain medication in the client’s record. The nurse draws 1 mg from the vial and another registered nurse (RN) witnesses wasting of the remaining 1 mg. When scanning the medication, the nurse entered into the medication administration record (MAR) that 2 mg of hydromorphone was administered instead of the actual dose administered, which was 1 mg. The nurse would take which action(s) to correct the error in the MAR? Select all that apply.",
+   "options": [
+    "Complete and file an occurrence report.",
+    "Right-click on the entry and modify it to reflect the correct information.",
+    "Document the correct information and end with the nurse’s signature and title.",
+    "Obtain a cosignature from the RN who witnessed the waste of the remaining 1 mg.",
+    "Document in a nurse’s note in the client’s record detailing the corrected information."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "rationale": "Electronic health records (EHR) will have a timestamp that indicates an amendment has been entered. If the nurse makes an error in the MAR, the nurse would follow agency policies to correct the error. In the MAR, the nurse can click on the entry (usually right-click) and modify it to reflect the corrected information. Since this is an opioid medication, the nurse would obtain a cosignature from the RN who witnessed the wasting of the excess medication to validate that 1 mg, rather than 2 mg, was given. A nurse’s note needs to detail the event and the corrections made, and the nurse’s name and title will be stamped on the entry in the EHR. An occurrence report is not necessary in this situation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "1.13"
+  },
+  {
+   "id": "saunders_p0154_q10",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is caring for a client with a diagnosis of breast cancer who is immunosuppressed. The nurse would implement neutropenic precautions if the client’s white blood cell count was which value?",
+   "options": [
+    "2000 mm3 (2.0 × 109/L)",
+    "5800 mm3 (5.8 × 109/L)",
+    "8400 mm3 (8.4 × 109/L)",
+    "11,500 mm3 (11.5 × 109/L)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal WBC count ranges from 5000 to 10,000 mm3 (5 to 10 × 109/L). The client who has a decrease in the number of circulating WBCs is immunosuppressed. The nurse implements neutropenic precautions when the client’s values fall sufficiently below the normal level. The specific value for implementing neutropenic precautions usually is determined by agency policy. The remaining options are normal values.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 154,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p0979_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client in the emergency department who has been diagnosed with Bell’s palsy. The client has been taking acetaminophen, and acetaminophen overdose is suspected. Which antidote would the nurse prepare for administration if prescribed?",
+   "options": [
+    "Pentostatin",
+    "Auranofin",
+    "Fludarabine",
+    "Acetylcysteine"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The antidote for acetaminophen is acetylcysteine. The normal therapeutic serum level of acetaminophen is 10 to 20 mcg/mL. A toxic level is higher than 50 mcg/mL, and levels higher than 200 mcg/mL 4 hours after ingestion indicate that there is risk for liver damage. Auranofin is a gold preparation that may be used to treat rheumatoid arthritis. Pentostatin and fludarabine are antineoplastic agents.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0069_q07",
+   "type": "sata",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse working in a community outreach program for foster children plans care, knowing that which health conditions are common in this population? Select all that apply.",
+   "options": [
+    "Asthma",
+    "Claustrophobia",
+    "Sleep problems",
+    "Bipolar disorder",
+    "Aggressive behavior",
+    "Attention-deficit/hyperactivity disorder (ADHD)"
+   ],
+   "correct_indices": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "rationale": "Foster children are at risk for a variety of health conditions, including ADHD, aggressive behavior, anxiety disorder, bipolar disorder, depression, mood disorder, posttraumatic stress disorder, reactive detachment disorder, sleep problems, and personality disorder. Asthma and claustrophobia are not specifically associated with foster children.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0501_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "Antibiotics are prescribed for a child with otitis media who underwent a myringotomy with insertion of tympanostomy tubes. The nurse provides discharge instructions to the parents regarding the administration of the antibiotics. Which statement, if made by the parents, indicates understanding of the instructions provided?",
+   "options": [
+    "“Administer the antibiotics until they are gone.”",
+    "“Administer the antibiotics if the child has a fever.”",
+    "“Administer the antibiotics until the child feels better.”",
+    "“Begin to taper the antibiotics after 3 days of a full course.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A myringotomy is the insertion of tympanoplasty tubes into the middle ear to promote drainage of purulent middle ear fluid, equalize pressure, and keep the ear aerated. The nurse must instruct parents regarding the administration of antibiotics. Antibiotics need to be taken as prescribed, and the full course needs to be completed. Options 2, 3, and 4 are incorrect. Antibiotics are not tapered but are administered for the full course of therapy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0561_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A child who has undergone spinal fusion for scoliosis complains of abdominal discomfort and begins to have episodes of vomiting. On further assessment, the nurse notes abdominal distention. On the basis of these findings, the nurse would take which action?",
+   "options": [
+    "Administer an antiemetic.",
+    "Increase the intravenous fluids.",
+    "Place the child in a left lateral position.",
+    "Notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Scoliosis is a three-dimensional spinal deformity that usually involves lateral curvature, spinal rotation resulting in rib asymmetry, and hypokyphosis of the thorax. A complication after surgical treatment of scoliosis is superior mesenteric artery syndrome. This disorder is caused by mechanical changes in the position of the child’s abdominal contents, resulting from lengthening of the child’s body. The disorder results in a syndrome of emesis and abdominal distention similar to that which occurs with intestinal obstruction or paralytic ileus. Postoperative vomiting in children with body casts or children who have undergone spinal fusion warrants attention because of the possibility of superior mesenteric artery syndrome. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 561,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0359_q15",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The maternity nurse is preparing for the admission of a client in the third trimester of pregnancy who is experiencing vaginal bleeding and has a suspected diagnosis of placenta previa. The nurse reviews the primary health care provider’s prescriptions and would question which prescription?",
+   "options": [
+    "Prepare the client for an ultrasound.",
+    "Obtain equipment for a manual pelvic examination.",
+    "Prepare to draw a hemoglobin and hematocrit blood sample.",
+    "Obtain equipment for external electronic fetal heart rate monitoring."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Placenta previa is an improperly implanted placenta in the lower uterine segment near or over the internal cervical os. Manual pelvic examinations are contraindicated when vaginal bleeding is apparent until a diagnosis is made and placenta previa is ruled out. Digital examination of the cervix can lead to hemorrhage. A diagnosis of placenta previa is made by ultrasound. The hemoglobin and hematocrit levels are monitored, and external electronic fetal heart rate monitoring is initiated. Electronic fetal monitoring (external) is crucial in evaluating the status of the fetus, which is at risk for severe hypoxia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 359,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0444_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a child with burns during treatment. Which assessment provides the most accurate guide to determine the adequacy of fluid resuscitation?",
+   "options": [
+    "Skin turgor",
+    "Level of edema at burn site",
+    "Adequacy of capillary filling",
+    "Amount of fluid tolerated in 24 hours"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Parameters such as vital signs (especially heart rate), urinary output volume, adequacy of capillary filling, and state of sensorium determine adequacy of fluid resuscitation. Although options 1, 2, and 4 may provide some information related to fluid volume, in a burn injury, and from the options provided, adequacy of capillary filling is most accurate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 444,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p0383_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "The nurse in a labor room is preparing to care for a client with hypertonic uterine contractions. The nurse is told that the client is experiencing uncoordinated contractions that are erratic in their frequency, duration, and intensity. What is the priority nursing action?",
+   "options": [
+    "Provide pain relief measures.",
+    "Prepare the client for an amniotomy.",
+    "Promote ambulation every 30 minutes.",
+    "Monitor the oxytocin infusion closely."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Hypertonic uterine contractions are painful, occur frequently, and are uncoordinated. Management of hypertonic labor depends on the cause. Relief of pain is the primary intervention to promote a normal labor pattern. An amniotomy and oxytocin infusion are not treatment measures for hypertonic contractions; however, these treatments may be used in clients with hypotonic dysfunction. A client with hypertonic uterine contractions would not be encouraged to ambulate every 30 minutes but would be encouraged to rest.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0643_q16",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing the perineal wound in a client who has returned from the operating room following an abdominal perineal resection and notes serosanguineous drainage from the wound. Which nursing action is most appropriate?",
+   "options": [
+    "Clamp the surgical drain.",
+    "Change the dressing as prescribed.",
+    "Notify the surgeon.",
+    "Remove and replace the perineal packing."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Immediately after surgery, profuse serosanguineous drainage from the perineal wound is expected. Therefore, the nurse would change the dressing as prescribed. A surgical drain would not be clamped, because this action will cause the accumulation of drainage within the tissue. The nurse does not need to notify the surgeon at this time. Drains and packing are removed gradually over a period of 5 to 7 days as prescribed. The nurse would not remove the perineal packing.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0203_q09",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The emergency department (ED) nurse receives a telephone call and is informed that a tornado has hit a local residential area and that numerous casualties have occurred. The victims will be brought to the ED. The nurse would take which initial action?",
+   "options": [
+    "Prepare the triage rooms.",
+    "Activate the emergency response plan specific to the facility.",
+    "Obtain additional supplies from the central supply department.",
+    "Obtain additional nursing staff to assist in treating the casualties."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In an external disaster (a disaster that occurs outside of the institution or agency), many victims may be brought to the ED for treatment. The initial nursing action must be to activate the emergency response plan specific to the facility. Once the emergency response plan is activated, the actions in the other options will occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.2"
+  },
+  {
+   "id": "saunders_p0836_q11",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The client has developed atrial fibrillation, with a ventricular rate of 150 beats per minute. Which associated findings would the nurse anticipate in the assessment? Select all that apply.",
+   "options": [
+    "Syncope",
+    "Dizziness",
+    "Palpitations",
+    "Hypertension",
+    "Flat neck veins"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2
+   ],
+   "rationale": "The client with uncontrolled atrial fibrillation with a ventricular rate more than 100 beats per minute is at risk for low cardiac output because of loss of atrial kick. The nurse assesses the client for palpitations, chest pain or discomfort, hypotension, pulse deficit, fatigue, weakness, dizziness, syncope, shortness of breath, and distended neck veins. Hypertension and flat neck veins are not associated with the loss of cardiac output. Test-Taking Strategy: Focus on the subject, signs and/or symptoms associated with atrial fibrillation. Flat neck veins are normal or indicate hypovolemia, so this option can be eliminated. From the remaining options, think of the consequences of a falling cardiac output to direct you to the correct option. Reference: Ignatavicius, D., Workman, M., Rebar, C., & Heimgartner, N. (2021). Medical-surgical nursing: Concepts for interprofessional collaborative care. (10th ed.). St. Louis: Elsevier. pp. 652-653.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

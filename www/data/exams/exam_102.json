@@ -1,0 +1,497 @@
+{
+ "id": "exam_102",
+ "title": "Web Practice Set 2",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_nsnm_026",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient with Addison's disease who has been vomiting for two days and cannot take oral medications. The nurse notes blood pressure 88/56 mmHg, heart rate 118 bpm, and serum sodium 128 mEq/L. Which intervention should the nurse anticipate as the highest priority?",
+   "options": [
+    "Administer oral potassium replacement for anticipated hyperkalemia",
+    "Initiate a 1,500 mL daily fluid restriction for hyponatremia",
+    "Prepare to administer IV hydrocortisone and IV normal saline per order",
+    "Administer oral fludrocortisone and encourage oral fluid intake"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. This patient is in Addisonian crisis (acute adrenal insufficiency) – a life-threatening emergency characterized by hypotension, tachycardia, and hyponatremia precipitated by physiological stress (vomiting, infection). Treatment requires immediate IV hydrocortisone (glucocorticoid replacement) and large-volume IV normal saline to correct fluid and sodium deficits. Option D is incorrect because the patient cannot take oral medications and oral fludrocortisone is insufficient for acute crisis management. Option B is incorrect because fluid restriction is contraindicated – this patient needs aggressive volume resuscitation; the hyponatremia reflects sodium loss from aldosterone deficiency plus impaired free-water excretion from cortisol deficiency, and it corrects with saline and hydrocortisone. Option A is incorrect because oral potassium would worsen the hyperkalemia that often accompanies adrenal insufficiency (due to aldosterone deficiency), and the patient cannot take oral medications.",
+   "topic": "Web clinical practice: med-surg",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "26",
+    "original_correct_text": "Prepare to administer IV hydrocortisone and IV normal saline per order",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "web_nsnm_027",
+   "type": "single_choice",
+   "stem": "A nurse is performing a routine assessment on a patient post-op day 2 after abdominal surgery. The patient reports sudden onset of severe chest pain, shortness of breath, and has oxygen saturation of 88% on room air. The nurse suspects pulmonary embolism. Which action should the nurse take first?",
+   "options": [
+    "Obtain a 12-lead ECG and call the provider to order a CT pulmonary angiography",
+    "Ambulate the patient to assess exercise tolerance and rule out musculoskeletal pain",
+    "Apply supplemental oxygen, call for help, notify the provider, and prepare for anticoagulation",
+    "Administer oral aspirin 325 mg immediately for suspected thromboembolic event"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. When PE is suspected, the priority is to apply supplemental oxygen immediately (SpO2 88% requires O2 support), call for emergency assistance, notify the provider, and prepare for IV anticoagulation (heparin) per order and possible CT-PA for confirmation. The ABC framework drives the first action: airway and oxygenation first. Option A is incorrect because while ECG and imaging are diagnostic steps, addressing the immediate hypoxia by applying oxygen takes priority over ordering tests. Option B is grossly incorrect — ambulating a patient with suspected PE risks dislodging a clot and causing cardiovascular collapse. Option D is incorrect because aspirin is not an appropriate treatment for venous thromboembolism — anticoagulants (heparin) are indicated.",
+   "topic": "Web clinical practice: med-surg",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "27",
+    "original_correct_text": "Apply supplemental oxygen, call for help, notify the provider, and prepare for anticoagulation",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "web_nsnm_028",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient with heart failure who has been receiving furosemide (Lasix) 40 mg IV daily. Which assessment finding most indicates a therapeutic response to the medication?",
+   "options": [
+    "Heart rate decreased from 88 to 72 bpm",
+    "Urine output increased from 30 mL/hr to 85 mL/hr and bilateral crackles have diminished",
+    "Serum potassium decreased from 4.1 to 3.2 mEq/L",
+    "Blood pressure increased from 108/72 to 136/84 mmHg"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B is correct. Furosemide is a loop diuretic used in heart failure to reduce fluid overload. A therapeutic response is demonstrated by increased urine output (diuresis) and resolution of fluid overload signs such as pulmonary crackles, peripheral edema, and dyspnea. Option C is incorrect because decreased potassium (hypokalemia) is an adverse effect of furosemide, not a therapeutic response — it requires monitoring and possibly supplementation. Option D is incorrect because furosemide typically lowers blood pressure (by reducing preload), not raises it. An increased BP would be unexpected and unexplained by furosemide. Option A is incorrect because heart rate reduction is not a direct effect of furosemide; it is associated with beta-blockers and digoxin.",
+   "topic": "Web clinical practice: med-surg",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "28",
+    "original_correct_text": "Urine output increased from 30 mL/hr to 85 mL/hr and bilateral crackles have diminished",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "web_nsnm_029",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient with COPD experiencing an acute exacerbation. Arterial blood gas results show: pH 7.28, PaCO2 68 mmHg, PaO2 54 mmHg, HCO3 29 mEq/L. Which interpretation is correct?",
+   "options": [
+    "Respiratory alkalosis with metabolic acidosis",
+    "Respiratory acidosis with metabolic compensation",
+    "Metabolic acidosis with respiratory compensation",
+    "Metabolic alkalosis with respiratory compensation"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B is correct. Step-by-step ABG interpretation: pH 7.28 = acidosis (normal 7.35–7.45). PaCO2 68 mmHg = elevated (normal 35–45) = respiratory cause of acidosis. HCO3 29 mEq/L = elevated (normal 22–26) = kidneys retaining bicarbonate to buffer the acidosis = metabolic compensation. Conclusion: respiratory acidosis with metabolic (renal) compensation — consistent with COPD where CO2 retention (hypercapnia) is chronic. Option C is incorrect because the primary disturbance is respiratory (elevated CO2), not metabolic. Option A is incorrect because the pH is acidotic, not alkalotic, and CO2 is elevated, not decreased. Option D is incorrect because metabolic alkalosis would show elevated pH and elevated HCO3 as the primary disturbance, not acidosis with high CO2.",
+   "topic": "Web clinical practice: med-surg",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "29",
+    "original_correct_text": "Respiratory acidosis with metabolic compensation",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_nsnm_030",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient with a T4 spinal cord injury who suddenly develops a pounding headache (9/10), severe hypertension (BP 198/112 mmHg), diaphoresis above the level of injury, and facial flushing. Which action should the nurse take first?",
+   "options": [
+    "Administer the ordered PRN acetaminophen for headache",
+    "Place the patient in Trendelenburg position and call a rapid response",
+    "Sit the patient upright and identify and remove the triggering stimulus",
+    "Perform a head-to-toe neurological assessment to rule out stroke"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. This patient is experiencing autonomic dysreflexia — a life-threatening emergency in spinal cord injury at T6 or above. Triggers are usually noxious stimuli below the level of injury (most commonly a distended bladder or bowel). Immediate actions: (1) sit patient upright (lowers BP by orthostatic effect), (2) identify and eliminate the trigger (check Foley catheter for kinks, check for fecal impaction). These steps simultaneously lower BP and address the cause. Option A is incorrect because acetaminophen will not address the hypertensive emergency caused by dysreflexia. Option D is incorrect because while the BP is severe, addressing the cause of dysreflexia takes priority over a full neurological exam. Option B is critically incorrect because Trendelenburg position increases venous return and worsens the hypertension — it is contraindicated.",
+   "topic": "Web clinical practice: med-surg",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "30",
+    "original_correct_text": "Sit the patient upright and identify and remove the triggering stimulus",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "web_nsnm_031",
+   "type": "single_choice",
+   "stem": "A nurse is assessing a 4-month-old infant during a well-child visit. Which finding should the nurse report to the provider as a developmental red flag?",
+   "options": [
+    "The infant is not yet sitting independently",
+    "The infant has not smiled socially in response to a parent's face",
+    "The infant does not have a pincer grasp",
+    "The infant does not yet roll from back to front"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B is correct. Social smiling in response to a caregiver's face is a developmental milestone expected by 2 months of age. Absence of social smiling by 4 months is a red flag for social-emotional developmental delay and warrants provider referral. Option D is incorrect because rolling back-to-front typically develops between 4–6 months; absence at exactly 4 months is not yet concerning. Option A is incorrect because independent sitting develops between 6–9 months — it is not expected at 4 months. Option C is incorrect because pincer grasp (using thumb and forefinger to pick up small objects) develops around 9–12 months — it is not a 4-month milestone.",
+   "topic": "Web clinical practice: pediatrics",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "31",
+    "original_correct_text": "The infant has not smiled socially in response to a parent's face",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "web_nsnm_033",
+   "type": "single_choice",
+   "stem": "A nurse is administering acetaminophen to a 5-year-old child who weighs 20 kg. The recommended dose is 15 mg/kg. The available concentration is 160 mg/5 mL. How many mL should the nurse administer?",
+   "options": [
+    "7.5 mL",
+    "5.0 mL",
+    "12.5 mL",
+    "9.4 mL"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. Step 1: Calculate dose in mg: 15 mg/kg × 20 kg = 300 mg. Step 2: Calculate volume: (300 mg ÷ 160 mg) × 5 mL = 9.375 mL ≈ 9.4 mL. Option B (5 mL = 160 mg) is a single standard dose for a smaller child – this would underdose a 20 kg child. Option A (7.5 mL = 240 mg) does not match the calculation – this represents 12 mg/kg, below the ordered 15 mg/kg. Option C (12.5 mL = 400 mg) represents 20 mg/kg, which exceeds both the ordered dose and the usual pediatric single dose of 10 to 15 mg/kg.",
+   "topic": "Web clinical practice: pediatrics",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "33",
+    "original_correct_text": "9.4 mL",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "web_nsnm_034",
+   "type": "single_choice",
+   "stem": "A nurse is assessing a 2-year-old child admitted with suspected Kawasaki disease. Which cluster of findings is most consistent with this diagnosis?",
+   "options": [
+    "High fever, stiff neck, and a non-blanching purpuric rash",
+    "Fever for 3 days, diffuse petechiae, hepatomegaly, and lymphocytosis",
+    "Fever lasting 5 or more days, bilateral conjunctival injection, strawberry tongue, and cervical lymphadenopathy",
+    "Low-grade fever, migratory joint pain, subcutaneous nodules, and a cardiac murmur"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. Kawasaki disease (mucocutaneous lymph node syndrome) is diagnosed by fever lasting 5 or more days plus at least 4 of 5 criteria: (1) bilateral non-exudative conjunctival injection, (2) changes in lips/oral mucosa (strawberry tongue, cracked lips), (3) changes in extremities (erythema of palms/soles, desquamation), (4) polymorphous rash, (5) cervical lymphadenopathy (≥1.5 cm). Coronary artery aneurysm is the feared complication. Option B describes findings more consistent with viral illness or leukemia (petechiae + hepatomegaly). Option D describes acute rheumatic fever (Jones criteria: migratory arthritis, subcutaneous nodules, murmur). Option A describes bacterial meningitis (stiff neck, non-blanching purpuric rash — a medical emergency).",
+   "topic": "Web clinical practice: pediatrics",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "34",
+    "original_correct_text": "Fever lasting 5 or more days, bilateral conjunctival injection, strawberry tongue, and cervical lymphadenopathy",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_nsnm_035",
+   "type": "single_choice",
+   "stem": "A nurse is providing discharge education to the parents of a 6-week-old infant regarding safe sleep practices. Which statement by the parent indicates correct understanding?",
+   "options": [
+    "'We place her on her back to sleep in her own crib with no loose bedding or bumper pads.'",
+    "'We put a rolled towel in the crib to keep her head in a safe position.'",
+    "'We will place our baby on her side to sleep because she keeps rolling to her back.'",
+    "'We let her sleep in our bed so we can monitor her breathing throughout the night.'"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Option A is correct. AAP Safe Sleep guidelines (2022) recommend: back to sleep (supine position) for every sleep, in a separate sleep space (crib/bassinet) with a firm, flat surface, using a fitted sheet only — no loose bedding, bumpers, pillows, or toys. This reduces the risk of SIDS and sleep-related infant deaths. Option C is incorrect because side-sleeping is not recommended — the AAP recommends supine position until age 1. Option B is incorrect because rolled towels and positioners are loose objects in the sleep environment and increase suffocation risk. Option D is incorrect because bed-sharing (co-sleeping) in an adult bed significantly increases SIDS risk, especially in the first 4 months of life.",
+   "topic": "Web clinical practice: pediatrics",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "35",
+    "original_correct_text": "'We place her on her back to sleep in her own crib with no loose bedding or bumper pads.'",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_nsnm_036",
+   "type": "single_choice",
+   "stem": "A 10-year-old child is brought to the emergency department with sudden onset of severe scrotal pain, nausea, and vomiting that began 2 hours ago. On examination, the left testicle is elevated and the cremasteric reflex is absent. Which condition is most likely and what is the priority action?",
+   "options": [
+    "Testicular torsion – notify the provider immediately for emergency surgical consultation",
+    "Epididymitis – obtain a urine culture and begin oral antibiotics",
+    "Orchitis – apply ice packs to the scrotum and administer anti-inflammatory medication",
+    "Inguinal hernia – prepare the child for elective surgical repair"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Option A is correct. Testicular torsion is a urological emergency. Classic presentation: sudden severe testicular pain, high-riding testicle (pulled upward by the twisted, shortened spermatic cord), absent cremasteric reflex, and associated nausea/vomiting. The testicle can become ischemic within 4–6 hours of torsion. Salvage rates are about 90% or higher when surgical detorsion and orchiopexy happen within 6 hours of symptom onset and fall steeply after that. The nurse must immediately notify the provider and facilitate surgical consultation. Option B is incorrect because epididymitis causes gradual onset pain (not sudden), and the cremasteric reflex is typically preserved; antibiotics are not appropriate for torsion. Option D is incorrect because inguinal hernia presents with a bulge in the groin – not this acute pain pattern. Option C is incorrect because orchitis (viral, e.g., mumps) presents subacutely and is not an emergency requiring surgery.",
+   "topic": "Web clinical practice: pediatrics",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "36",
+    "original_correct_text": "Testicular torsion – notify the provider immediately for emergency surgical consultation",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_nsnm_037",
+   "type": "single_choice",
+   "stem": "A nurse is assessing a 7-month-old infant during a well-child visit. The nurse notes the anterior fontanelle is bulging at rest and the infant's head circumference has crossed two percentile lines upward since the last visit. Which condition should the nurse suspect and what is the priority action?",
+   "options": [
+    "Normal growth variant — reassure the parents and schedule a 9-month well visit",
+    "Macrocephaly — order a skull X-ray and schedule a repeat measurement in 1 month",
+    "Hydrocephalus — report findings to the provider immediately for urgent evaluation",
+    "Craniosynostosis — refer to a plastic surgery clinic within the next 3 months"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. A bulging anterior fontanelle combined with accelerated head circumference growth (crossing percentile lines) in an infant is a red flag for hydrocephalus — abnormal accumulation of CSF causing increased intracranial pressure. Additional signs include sunset sign (eyes deviate downward), irritability, and vomiting. This requires urgent pediatric neurology or neurosurgery evaluation. Option A is incorrect because bulging fontanelle and crossing head-circumference percentiles are not normal findings — they require urgent evaluation. Option D is incorrect because craniosynostosis causes premature fusion of skull sutures, resulting in restricted head growth (small or misshapen head) — it does not cause a bulging fontanelle or rapid head growth. Option B is incorrect because skull X-ray does not evaluate for hydrocephalus — head ultrasound or MRI/CT is used. Delaying a month is inappropriate for a potentially urgent finding.",
+   "topic": "Web clinical practice: pediatrics",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "37",
+    "original_correct_text": "Hydrocephalus — report findings to the provider immediately for urgent evaluation",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_nsnm_038",
+   "type": "single_choice",
+   "stem": "A nurse is teaching a parent about fever management for a 2-year-old child. Which statement by the parent indicates a need for further education?",
+   "options": [
+    "'I should never give ibuprofen to a child under 6 months of age.'",
+    "'I should give ibuprofen or acetaminophen based on my child's weight, not age.'",
+    "'I will use aspirin if my child develops a fever with a viral illness like the flu.'",
+    "'I should call the doctor if my child's fever is above 104°F (40°C) or the child seems very ill.'"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C indicates a need for further teaching. Aspirin (salicylates) must never be given to children or adolescents with viral illness (flu, chickenpox) due to the risk of Reye's syndrome — a rare but potentially fatal condition causing liver failure and encephalopathy. Acetaminophen or ibuprofen are the appropriate antipyretics for children. Option B is correct — pediatric dosing for antipyretics is weight-based, not age-based, to ensure accuracy. Option D is correct — fever above 104°F or a seriously ill-appearing child warrants medical evaluation. Option A is correct — ibuprofen is not approved for infants under 6 months due to limited safety data in this age group.",
+   "topic": "Web clinical practice: pediatrics",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "38",
+    "original_correct_text": "'I will use aspirin if my child develops a fever with a viral illness like the flu.'",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_nsnm_039",
+   "type": "single_choice",
+   "stem": "A nurse is preparing to administer the first dose of the MMR (measles, mumps, rubella) vaccine to a 12-month-old during a well-child visit. The parent reports the child had a severe anaphylactic reaction to eggs in the past. Which action is most appropriate?",
+   "options": [
+    "Skin test the child with the MMR vaccine before administration",
+    "Administer the MMR vaccine and observe the child in the office for at least 15 minutes after",
+    "Withhold the MMR vaccine because it is contraindicated in children with egg allergy",
+    "Administer half the dose now and the second half in 4 weeks to desensitize the child"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Option B is correct. Current ACIP and AAP guidance states that egg allergy — even severe anaphylactic egg allergy — is no longer a contraindication to the MMR vaccine. MMR is grown in chick embryo fibroblast tissue culture and contains only trace amounts of egg protein insufficient to trigger anaphylaxis in egg-allergic individuals. The MMR should be administered, followed by standard 15-minute observation. Option C is incorrect because this is the outdated practice; ACIP has updated guidelines reflecting safety of MMR in egg-allergic individuals. Option D is incorrect because split dosing of vaccines is not a standard or evidence-based practice for any childhood vaccine. Option A is incorrect because pre-vaccine skin testing with the MMR vaccine is not recommended or validated as a predictor of MMR reactions.",
+   "topic": "Web clinical practice: pediatrics",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "39",
+    "original_correct_text": "Administer the MMR vaccine and observe the child in the office for at least 15 minutes after",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_nsnm_040",
+   "type": "single_choice",
+   "stem": "A nurse is assessing a neonate 5 minutes after birth and assigns an APGAR score. The nurse observes: heart rate 98 bpm, weak cry, some flexion of extremities, grimace only with stimulation, and body pink with blue hands and feet. What is the APGAR score?",
+   "options": [
+    "6",
+    "8",
+    "7",
+    "5"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Option D is correct. Each APGAR component scores 0, 1, or 2. Appearance (color): body pink with blue extremities (acrocyanosis) = 1. Pulse (heart rate): 98 bpm is below 100 = 1. Grimace (reflex irritability): grimace only (not cry or cough) = 1. Activity (muscle tone): some flexion (not active motion) = 1. Respiration: weak cry (not strong cry) = 1. Total: 1+1+1+1+1 = 5. A score of 5 indicates moderate concern – the neonate requires continued close monitoring and supportive care, but is not in severe distress. Option A (6) is incorrect because each element scores 1 based on the findings described. Option C (7) is incorrect and would require at least two components scoring 2 each. Option B (8) is incorrect and would indicate a nearly normal neonate – inconsistent with the weak cry, poor tone, and bradycardia described.",
+   "topic": "Web clinical practice: pediatrics",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "40",
+    "original_correct_text": "5",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_nsnm_041",
+   "type": "single_choice",
+   "stem": "A nurse is caring for a patient at 38 weeks gestation who arrives in triage reporting decreased fetal movement for the past 24 hours. The patient states she counted only 3 fetal movements in 2 hours. Which action should the nurse take first?",
+   "options": [
+    "Perform a vaginal examination to assess for cervical dilation",
+    "Reassure the patient that 3 movements in 2 hours is within normal limits and discharge home",
+    "Apply the external fetal monitor immediately to assess fetal heart rate and reactivity",
+    "Have the patient drink a glass of orange juice and recount movements in 1 hour"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Option C is correct. Decreased fetal movement is a potentially serious symptom requiring immediate assessment. The priority is to apply electronic fetal monitoring (EFM) to evaluate the fetal heart rate pattern, assess for reactivity, and rule out fetal distress. A commonly used kick-count threshold is 10 movements within 2 hours (there is no single universal standard); 3 movements is well below it. Option B is incorrect because 3 movements in 2 hours falls below the 10-in-2-hours guideline and should not be dismissed without evaluation. Option A is incorrect because a vaginal exam is not the first priority – fetal status must be established first before any interventions. Option D is incorrect because there is no good evidence that maternal juice or glucose intake improves fetal assessment, and it delays the monitoring this patient needs now.",
+   "topic": "Web clinical practice: OB",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": true,
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://nursingschoolsnearme.com/tools/nclex-practice-quiz/",
+    "title": "NCLEX Practice Quiz",
+    "author": "Lindsay Smith, AGPCNP / NursingSchoolsNearMe.com",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "41",
+    "original_correct_text": "Apply the external fetal monitor immediately to assess fetal heart rate and reactivity",
+    "changes": "Plain-text app formatting, shuffled options and adjusted rationale letters; heuristic Client Needs and CJMM tags."
+   },
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

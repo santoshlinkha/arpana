@@ -1,0 +1,417 @@
+{
+ "id": "exam_066",
+ "title": "Saunders Practice Set 66",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0422_q12",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse creates a plan of care for a birthing parent with human immunodeficiency virus (HIV) infection and the newborn. The nurse would include which intervention in the plan of care?",
+   "options": [
+    "Monitoring the newborn’s vital signs routinely",
+    "Maintaining standard precautions at all times while caring for the newborn",
+    "Initiating referral to evaluate for blindness, deafness, learning problems, or behavioral problems",
+    "Instructing the breast-feeding/chest-feeding parent regarding the treatment of the nipples with nystatin ointment"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "An infant born to a birthing parent infected with HIV must be cared for with strict attention to standard precautions. This prevents the transmission of HIV from the newborn, if infected, to others and prevents transmission of other infectious agents to the possibly immunocompromised newborn. Options 1 and 3 are not associated specifically with the care of a potentially HIV-infected newborn. Parents infected with HIV should not feed their newborn human milk.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0606_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Silver sulfadiazine is prescribed for a client with a burn injury. Which laboratory finding requires the need for follow-up by the nurse?",
+   "options": [
+    "Glucose level of 99 mg/dL (5.65 mmol/L)",
+    "Platelet level of 300,000 mm3 (300 × 109/L)",
+    "Magnesium level of 1.5 mEq/L (0.75 mmol/L)",
+    "White blood cell count of 3000 mm3 (3.0 × 109/L)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Silver sulfadiazine is used for the treatment of burn injuries. Adverse effects of this medication include rash and itching, blue-green or gray skin discoloration, leukopenia, and interstitial nephritis. The nurse would monitor a complete blood count, particularly the white blood cells, frequently for the client taking this medication. If leukopenia develops, the primary health care provider is notified and the medication is usually discontinued. The white blood cell count noted in option 4 is indicative of leukopenia. The other laboratory values are not specific to this medication and are also within normal limits.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0904_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing discharge instructions to a client receiving trimethoprim-sulfamethoxazole. Which instruction would be included in the list?",
+   "options": [
+    "Advise that sunscreen is not needed.",
+    "Drink 8 to 10 glasses of water per day.",
+    "Decrease the dosage when symptoms are improving to prevent an allergic response.",
+    "If the urine turns dark brown, call the primary health care provider (PHCP) immediately."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Each dose of trimethoprim-sulfamethoxazole should be administered with a full glass of water, and the client would maintain a high fluid intake to avoid crystalluria. The medication is more soluble in alkaline urine. The client would not be instructed to taper or discontinue the dose. Clients would be advised to use sunscreen since the skin becomes sensitive to the sun. Some forms of trimethoprimsulfamethoxazole cause urine to turn dark brown or red. This does not indicate the need to notify the PHCP.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0552_q07",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse creates a plan of care for a child at risk for tonic-clonic seizures. In the plan of care, the nurse identifies seizure precautions and documents that which item(s) needs to be placed at the child’s bedside?",
+   "options": [
+    "Emergency cart",
+    "Tracheotomy set",
+    "Padded tongue blade",
+    "Suctioning equipment and oxygen"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A seizure results from excessive and unorganized neuronal discharges in the brain that activate associated motor and sensory organs. A type of generalized seizure is a tonicclonic seizure. This type of seizure causes rigidity of all body muscles, followed by intense jerking movements. Because increased oral secretions and apnea can occur during and after the seizure, oxygen and suctioning equipment are placed at the bedside. A tracheotomy is not performed during a seizure. No object, including a padded tongue blade, is placed into the child’s mouth during a seizure. An emergency cart would not be left at the bedside but would be available in the treatment room or nearby on the nursing unit.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0737_q08",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client suspected of having a duodenal ulcer has undergone esophagogastroduodenoscopy. The nurse would place highest priority on which item as part of the client’s care plan?",
+   "options": [
+    "Monitoring the temperature",
+    "Monitoring complaints of heartburn",
+    "Giving warm gargles for a sore throat",
+    "Assessing for the return of the gag reflex"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The nurse places highest priority on assessing for return of the gag reflex. This assessment addresses the client’s airway. The nurse also monitors the client’s vital signs and for a sudden increase in temperature, which could indicate perforation of the gastrointestinal tract. This complication would be accompanied by other signs as well, such as pain. Monitoring for sore throat and heartburn are also important; however, the client’s airway is the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p1000_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse witnessed a vehicle hit a pedestrian. The victim is dazed and tries to get up. A leg appears fractured. Which intervention would the nurse take?",
+   "options": [
+    "Try to reduce the fracture manually.",
+    "Assist the victim to get up and walk to the sidewalk.",
+    "Leave the victim for a few moments to call an ambulance.",
+    "Stay with the victim and encourage the victim to remain still."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "With a suspected fracture, the victim is not moved unless it is dangerous to remain in that spot. The nurse would remain with the victim and have someone else call for emergency help. A fracture is not reduced at the scene. Before the victim is moved, the site of fracture is immobilized to prevent further injury.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1000,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0751_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "An older client with peptic ulcer disease recently has been taking cimetidine. The nurse monitors the client for which most frequent central nervous system side effect of this medication?",
+   "options": [
+    "Tremors",
+    "Dizziness",
+    "Confusion",
+    "Hallucinations"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cimetidine is a histamine (H2)-receptor antagonist. Older clients are especially susceptible to central nervous system side effects of cimetidine. The most frequent of these is confusion. Less common central nervous system side effects include headache, dizziness, drowsiness, and hallucinations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0383_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse has created a plan of care for a client experiencing dystocia and includes several nursing actions in the plan of care. What is the priority nursing action?",
+   "options": [
+    "Providing comfort measures",
+    "Monitoring the fetal heart rate",
+    "Changing the client’s position frequently",
+    "Keeping the significant other informed of the progress of the labor"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Dystocia is difficult labor that is prolonged or more painful than expected. The priority is to monitor the fetal heart rate. Although providing comfort measures, changing the client’s position frequently, and keeping the significant other informed of the progress of the labor are components of the plan of care, the fetal status would be the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0264_q08",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A primary health care provider has ordered digital removal of stool for a constipated client. How would the nurse position the client for this procedure?",
+   "options": [
+    "Prone position",
+    "Lithotomy position",
+    "Left lateral side-lying position",
+    "Right lateral side-lying position"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "For digital removal of stool, the client would be placed in the left lateral side-lying position, as this position follows the anatomical curvature of the colon. Options 1, 2, and 4 are inappropriate positions for this procedure.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 264,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "saunders_p1192_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client is admitted to a hospital with a diagnosis of diabetic ketoacidosis (DKA). The initial blood glucose level is 950 mg/dL (52.9 mmol/L). A continuous intravenous (IV) infusion of short-acting insulin is initiated, along with IV rehydration with normal saline. The serum glucose level is now decreased to 240 mg/dL (13.37 mmol/L). The nurse would prepare to administer which medication next?",
+   "options": [
+    "An ampule of 50% dextrose",
+    "NPH insulin subcutaneously",
+    "IV fluids containing dextrose",
+    "Phenytoin for the prevention of seizures"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Emergency management of DKA focuses on correcting fluid and electrolyte imbalances and normalizing the serum glucose level. If the corrections occur too quickly, serious consequences, including hypoglycemia and cerebral edema, can occur. During management of DKA, when the blood glucose level falls to 250 to 300 mg/dL (13.9 to 16.7 mmol/L), the IV infusion rate is reduced and a dextrose solution is added to maintain a blood glucose level of about 250 mg/dL (13.9 mmol/L), or until the client recovers from ketosis. Fifty percent dextrose is used to treat hypoglycemia. NPH insulin is not used to treat DKA. Phenytoin is not a usual treatment measure for DKA.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "6.7"
+  },
+  {
+   "id": "saunders_p0926_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client arrives in the emergency department following an automobile crash. The client’s forehead hit the steering wheel, and a hyphema is diagnosed. The nurse would place the client in which position?",
+   "options": [
+    "Flat in bed",
+    "A semi-Fowler’s position",
+    "Lateral on the affected side",
+    "Lateral on the unaffected side"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A hyphema is the presence of blood in the anterior chamber. Hyphema is produced when a force is sufficient to break the integrity of the blood vessels in the eye and can be caused by direct injury, such as a penetrating injury from a BB or pellet, or indirectly, such as from striking the forehead on a steering wheel during an accident. The client is treated by bed rest in a semi-Fowler’s position to assist gravity in keeping the hyphema away from the optical center of the cornea.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0835_q03",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse in a medical unit is caring for a client with heart failure. The client suddenly develops extreme dyspnea, tachycardia, and lung crackles. The nurse immediately asks another nurse to contact the primary health care provider and prepares to implement which priority interventions? Select all that apply.",
+   "options": [
+    "Administering oxygen",
+    "Inserting a Foley catheter",
+    "Administering furosemide",
+    "Administering morphine sulfate intravenously",
+    "Transporting the client to the coronary care unit",
+    "Placing the client in a low-Fowler’s side-lying position"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rationale": "Extreme dyspnea, tachycardia, and lung crackles in a client with heart failure indicate pulmonary edema, a life-threatening event. In pulmonary edema, the left ventricle fails to eject sufficient blood, and pressure increases in the lungs because of the accumulated blood. Oxygen is always prescribed, and the client is placed in a high-Fowler’s position to ease the work of breathing. Furosemide, a rapid-acting diuretic, will eliminate accumulated fluid. A Foley catheter is inserted to measure output accurately. Intravenously administered morphine sulfate reduces venous return (preload), decreases anxiety, and also reduces the work of breathing. Transporting the client to the coronary care unit is not a priority intervention. In fact, this may not be necessary at all if the client’s response to treatment is successful.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "saunders_p0391_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to assess the uterine fundus of a client in the immediate postpartum period. After locating the fundus, the nurse notes that the uterus feels soft and boggy. Which nursing intervention is appropriate?",
+   "options": [
+    "Elevate the client’s legs.",
+    "Massage the fundus until it is firm.",
+    "Ask the client to turn on the left side.",
+    "Push on the uterus to assist in expressing clots."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "If the uterus is not contracted firmly, the initial intervention is to massage the fundus until it is firm and to express clots that may have accumulated in the uterus. Elevating the client’s legs and positioning the client on the side would not assist in managing uterine atony. Pushing on an uncontracted uterus can invert the uterus and cause massive hemorrhage.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0642_q10",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with lung cancer and bone metastasis. What signs and symptoms would the nurse recognize as indications of a possible oncological emergency? Select all that apply.",
+   "options": [
+    "Facial edema in the morning",
+    "Weight loss of 20 lb (9 kg) in 1 month",
+    "Serum calcium level of 12 mg/dL (3.0 mmol/L)",
+    "Serum sodium level of 136 mg/dL (136 mmol/L)",
+    "Serum potassium level of 3.4 mg/dL (3.4 mmol/L)",
+    "Numbness and tingling of the lower extremities"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    5
+   ],
+   "rationale": "Oncological emergencies include sepsis, disseminated intravascular coagulation, syndrome of inappropriate antidiuretic hormone, spinal cord compression, hypercalcemia, superior vena cava syndrome, and tumor lysis syndrome. Blockage of blood flow to the venous system of the head resulting in facial edema is a sign of superior vena cava syndrome. A serum calcium level of 12 mg/dL (3.0 mmol/L) indicates hypercalcemia. Numbness and tingling of the lower extremities could be a sign of spinal cord compression. Mild hypokalemia and weight loss are not oncological emergencies. A sodium level of 136 mg/dL (136 mmol/L) is a normal level.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0738_q25",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client for the early signs and symptoms of dumping syndrome. Which findings indicate this occurrence?",
+   "options": [
+    "Sweating and pallor",
+    "Bradycardia and indigestion",
+    "Double vision and chest pain",
+    "Abdominal cramping and pain"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Early manifestations of dumping syndrome occur 5 to 30 minutes after eating. Symptoms include vertigo, tachycardia, syncope, sweating, pallor, palpitations, and the desire to lie down.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 25
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

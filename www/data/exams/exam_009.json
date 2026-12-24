@@ -1,0 +1,418 @@
+{
+ "id": "exam_009",
+ "title": "Saunders Practice Set 9",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0751_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with gastritis who uses nonsteroidal antiinflammatory drugs (NSAIDs) has been taking misoprostol. The nurse determines that the misoprostol is having the intended therapeutic effect if which finding is noted?",
+   "options": [
+    "Resolved diarrhea",
+    "Relief of epigastric pain",
+    "Decreased platelet count",
+    "Decreased white blood cell count"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The client who uses NSAIDs is prone to gastric mucosal injury. Misoprostol is a gastric protectant and is given specifically to prevent this occurrence in clients taking NSAIDs frequently. Diarrhea can be a side effect of the medication but is not an intended effect. Options 3 and 4 are unrelated to the purpose of misoprostol.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0794_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has just administered the first dose of omalizumab to a client with asthma. Which statement by the client alerts the nurse of a lifethreatening effect?",
+   "options": [
+    "“I have a severe headache.”",
+    "“My feet are quite swollen.”",
+    "“I am nauseated and may vomit.”",
+    "“My lips and tongue are swollen.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Omalizumab is an antiinflammatory and monoclonal antibody used for long-term control of asthma. Anaphylactic reactions can occur with the administration of omalizumab. The nurse administering the medication would monitor for adverse reactions of the medication. Swelling of the lips and tongue are an indication of an anaphylaxis. The client statements in options 1, 2, and 3 are not indicative of an adverse reaction.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0773_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with a chest injury has suffered flail chest. The nurse assesses the client for which most distinctive sign of flail chest?",
+   "options": [
+    "Cyanosis",
+    "Hypotension",
+    "Paradoxical chest movement",
+    "Dyspnea, especially on exhalation"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Flail chest results from multiple rib fractures. This results in a “floating” section of ribs. Because this section is unattached to the rest of the bony rib cage, this segment results in paradoxical chest movement. This means that the force of inspiration pulls the fractured segment inward, while the rest of the chest expands. Similarly, during exhalation, the segment balloons outward while the rest of the chest moves inward. This is a characteristic sign of flail chest.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 773,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0904_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "Phenazopyridine is prescribed for a client with a urinary tract infection. The nurse evaluates that the medication is effective based on which observation?",
+   "options": [
+    "Urine is clear amber.",
+    "Urination is not painful.",
+    "Urge incontinence is not present.",
+    "A reddish-orange discoloration of the urine is present."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Phenazopyridine is a urinary analgesic. It is effective when it eliminates pain and burning with urination. I t does not eliminate the bacteria causing the infection, so i t would not make the urine clear amber. It does not treat urge incontinence. It will cause the client to have reddish-orange discoloration of urine, but this is a side effect of the medication, not the desired effect. Adult—IRenal and Urinary",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0575_q08",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Which home care instructions would the nurse provide to the parent of a child with acquired immunodeficiency syndrome (AIDS)? Select all that apply.",
+   "options": [
+    "Monitor the child’s weight.",
+    "Frequent handwashing is important.",
+    "The child needs to avoid exposure to other illnesses.",
+    "The child’s immunization schedule will need revision.",
+    "Clean up body fluid spills with bleach solution (10:1 ratio of water to bleach).",
+    "Fever, malaise, fatigue, weight loss, vomiting, and diarrhea are expected to occur and do not require special intervention."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "rationale": "AIDS is a disorder caused by human immunodeficiency virus (HIV) infection and is characterized by a generalized dysfunction of the immune system. Home care instructions include the following: frequent handwashing; monitoring for fever, malaise, fatigue, weight loss, vomiting, and diarrhea and notifying the pediatrician if these occur; monitoring for signs and symptoms of opportunistic infections; administering antiretroviral medications and other medications as prescribed; avoiding exposure to other illnesses; keeping immunizations up to date; monitoring weight and providing a high-calorie, high-protein diet; washing eating utensils in the dishwasher; and avoiding the sharing of eating utensils. Gloves are worn for care, especially when in contact with body fluids and changing diapers; diapers are changed frequently and away from food areas, and soiled disposable diapers are folded inward, closed with the tabs, and disposed of in a tightly covered plastic-lined container. Any body fluid spills are cleaned with a bleach solution (10:1 ratio of water to bleach).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0575_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A 6-year-old child with human immunodeficiency virus (HIV) infection has been admitted to the hospital for pain management. The child asks the nurse if the pain will ever go away. The nurse would make which best response to the child?",
+   "options": [
+    "“The pain will go away if you lie still and let the medicine work.”",
+    "“Try not to think about it. The more you think it hurts, the more it will hurt.”",
+    "“I know it must hurt, but if you tell me when it does, I will try to make it hurt a little less.”",
+    "“Every time it hurts, press on the call button and I will give you something to make the pain go all away.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The multiple complications associated with HIV are accompanied by a high level of pain. Aggressive pain management is essential for the child to have an acceptable quality of life. The nurse must acknowledge the child’s pain and let the child know that everything will be done to decrease the pain. Telling the child that movement or lack thereof would eliminate the pain is inaccurate. Allowing children to think that they can control pain simply by thinking or not thinking about it oversimplifies the pain cycle associated with HIV. Giving false hope by telling the child that the pain will be taken “all away” is neither truthful nor realistic.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0124_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is assessing a client with a lactose intolerance disorder for a suspected diagnosis of hypocalcemia. Which clinical manifestation would the nurse expect to note in the client?",
+   "options": [
+    "Twitching",
+    "Hypoactive bowel sounds",
+    "Negative Trousseau’s sign",
+    "Hypoactive deep tendon reflexes"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A client with lactose intolerance is at risk for developing hypocalcemia, because food products that contain calcium also contain lactose. The normal serum calcium level is 9 to 10.5 mg/dL (2.25 to 2.75 mmol/L). A serum calcium level lower than 9 mg/dL (2.25 mmol/L) indicates hypocalcemia. Signs of hypocalcemia include paresthesias followed by numbness, hyperactive deep tendon reflexes, and a positive Trousseau’s or Chvostek’s sign. Additional signs of hypocalcemia include increased neuromuscular excitability, muscle cramps, twitching, tetany, seizures, irritability, and anxiety. Gastrointestinal symptoms include increased gastric motility, hyperactive bowel sounds, abdominal cramping, and diarrhea.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 124,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0275_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A nursing student is preparing to present a clinical conference to peers regarding Freud’s psychosexual stages of development, specifically the anal stage . The student would plan to explain to the group that which characteristic relates to the anal stage?",
+   "options": [
+    "This stage is associated with toilet training.",
+    "This stage is characterized by oral gratification.",
+    "This stage is characterized by repression of sexuality.",
+    "This stage is associated with identification with the same-sex parent."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In general, toilet training occurs during the anal stage. According to Freud, the child gains pleasure from the elimination of feces and from their retention. Option 2 relates to the oral stage. Option 3 relates to the latency period. Option 4 relates to the phallic stage.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0552_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A child is diagnosed with Reye’s syndrome. The nurse creates a nursing care plan for the child and would include which intervention in the plan?",
+   "options": [
+    "Assessing hearing loss",
+    "Monitoring urine output",
+    "Changing body position every 2 hours",
+    "Providing a quiet atmosphere with dimmed lighting"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Reye’s syndrome is an acute encephalopathy that follows a viral illness and is characterized pathologically by cerebral edema and fatty changes in the liver. In Reye’s syndrome, supportive care is directed toward monitoring and managing cerebral edema. Decreasing stimuli in the envi - ronment by providing a quiet environment with dimme d lighting would decrease the stress on the cerebral tissue and neuron responses. Hearing and urine output are not affected. Changing the body position every 2 hours would not affect the cerebral edema directly. The child needs to be positioned with the head elevated to decrease the progression of the cerebral edema and promote drainage of cerebrospinal fluid.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0154_q13",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has a hemoglobin level of 10.8 g/dL (108 mmol/L). The nurse interprets that this result is most likely caused by which condition noted in the client’s history?",
+   "options": [
+    "Dehydration",
+    "Heart failure",
+    "Iron-deficiency anemia",
+    "Chronic obstructive pulmonary disease"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The normal hemoglobin level for an adult ranges from 12 to 18 g/dL (120 to 180 g/L). Iron-deficiency anemia can result in lower hemoglobin levels. Dehydration may increase the hemoglobin level by hemoconcentration. Heart failure and chronic obstructive pulmonary disease may increase the hemoglobin level as a result of the body’s need for more oxygen-carrying capacity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 154,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0891_q17",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is instructing a client with diabetes mellitus about peritoneal dialysis. The nurse tells the client that it is important to maintain the prescribed dwell time for the dialysis because of the risk of which complication?",
+   "options": [
+    "Peritonitis",
+    "Hyperglycemia",
+    "Hyperphosphatemia",
+    "Disequilibrium syndrome"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "An extended dwell time increases the risk of hyperglycemia in the client with diabetes mellitus as a result of absorption of glucose from the dialysate and electrolyte changes. Diabetic clients may require extra insulin when receiving peritoneal dialysis. Peritonitis is a risk associated with breaks in aseptic technique. Hyperphosphatemia is a n electrolyte imbalance that occurs with renal dysfunction. Disequilibrium syndrome is a complication associated with hemodialysis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0562_q10",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse prepares a list of home care instructions for the parents of a child who has a plaster cast applied to the left forearm. Which instructions would be included on the list? Select all that apply.",
+   "options": [
+    "Use the fingertips to lift the cast while it is drying.",
+    "Keep small toys and sharp objects away from the cast.",
+    "Use a padded ruler or another padded object to scratch the skin under the cast if it itches.",
+    "Place a heating pad on the lower end of the cast and over the fingers if the fingers feel cold.",
+    "Elevate the extremity on pillows for the first 24 to 48 hours after casting to prevent swelling.",
+    "Contact the primary health care provider (PHCP) if the child complains of numbness or tingling in the extremity."
+   ],
+   "correct_indices": [
+    1,
+    4,
+    5
+   ],
+   "rationale": "While the cast is drying, the palms of the hands are used to lift the cast. If the fingertips are used, indentations in the cast could occur and cause constant pressure on the underlying skin. Small toys and sharp objects are kept away from the cast, and no objects (including padded objects) are placed inside the cast because of the risk of altered skin integrity. The extremity is elevated to prevent swelling, and the PHCP is notified immediately if any signs of neurovascular impairment develop. A heating pad is not applied to the cast or fingers. Cold fingers could indicate neurovascular impairment, and the PHCP would be notified.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 562,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "saunders_p1051_q14",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "What is the most appropriate nursing action to help manage a manic client who is monopolizing a group therapy session?",
+   "options": [
+    "Ask the client to leave the group for this session only.",
+    "Refer the client to another group that includes other manic clients.",
+    "Tell the client to stop monopolizing in a firm but compassionate manner.",
+    "Thank the client for the input, but inform the client that others now need a chance to contribute."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "If a client is monopolizing the group, the nurse must be direct and decisive. The best action is to thank the client and suggest that the client stop talking and try listening to others. Although telling the client to stop monopolizing in a firm but compassionate manner may be a direct response, the correct option is more specific and provides direction for the client. The remaining options are inappropriate because they are not directed toward helping the client in a therapeutic manner.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0738_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse provides instructions to a client about measures to treat irritable bowel syndrome (IBS). Which statement by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to limit my intake of dietary fiber.”",
+    "“I need to drink plenty, at least 8 to 10 cups daily.”",
+    "“I need to eat regular meals and chew my food well.”",
+    "“I will take the prescribed medications because they will regulate my bowel patterns.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "IBS is a functional gastrointestinal disorder that causes chronic or recurrent diarrhea, constipation, and/or abdominal pain and bloating. Dietary fiber and bulk help produce bulky, soft stools and establish regular bowel elimination habits. Therefore, the client would consume a highfiber diet. Eating regular meals, drinking 8 to 10 cups of liquid a day, and chewing food slowly help promote normal bowel function. Medication therapy depends on the main symptoms of IBS. Bulk-forming laxatives or antidiarrheal agents or other agents may be prescribed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0904_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse receives a call from a client concerned about eliminating brown-colored urine after taking nitrofurantoin for a urinary tract infection. The nurse would make which appropriate response?",
+   "options": [
+    "“Continue taking the medication; the brown urine occurs and is not harmful.”",
+    "“Take magnesium hydroxide with your medication to lighten the urine color.”",
+    "“Discontinue taking the medication, and make an appointment for a urine culture.”",
+    "“Decrease your medication to half the dose, because your urine is too concentrated.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Nitrofurantoin imparts a harmless brown color to the urine, and the medication should not be discontinued until the prescribed dose is completed. Magnesium hydroxide will not affect urine color. In addition, antacids need to be avoided because they interfere with medication effectiveness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  }
+ ]
+}

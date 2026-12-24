@@ -1,0 +1,489 @@
+{
+ "id": "exam_146",
+ "title": "Study PDF Practice Set 24",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0578_q4",
+   "type": "ordered_response",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Metered-dose inhaler spacer",
+   "stem": "Arrange the steps for using a metered-dose inhaler with a spacer in the correct order.",
+   "options": [
+    "Deliver one puff into the spacer",
+    "Shake the inhaler and attach the spacer",
+    "Place the lips tightly around the mouthpiece",
+    "Exhale completely",
+    "Rinse the mouth with water and spit it out",
+    "Take a slow, deep breath and hold it"
+   ],
+   "rationale": "The correct sequence follows preparation, complete exhalation, a tight seal, medication delivery, effective inhalation, and mouth rinsing. Changing the sequence can reduce medication distribution or leave medication in the oral mucosa.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 581
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:30"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3,
+    2,
+    0,
+    5,
+    4
+   ],
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0901_q4",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Borderline personality disorder",
+   "stem": "A client with borderline personality disorder makes a new self-injurious gesture. What should the nurse do first?",
+   "options": [
+    "Assume it is benign because previous gestures were not fatal",
+    "Evaluate whether the action involved suicidal intent",
+    "Dismiss the behavior until the client explains the trigger",
+    "Delay assessment until after the client stops yelling"
+   ],
+   "rationale": "Every suicidal behavior requires serious evaluation of the current action and intent. Previous gestures do not make a new behavior benign, and delay or dismissal may overlook risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 906
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:07"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "studypdf_guide_0914_q3",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Medical interpreter use",
+   "stem": "A client who speaks a different language is scheduled for a procedure and needs informed consent. Which actions are appropriate regarding the medical interpreter? Select all that apply.",
+   "options": [
+    "Document the interpreter's name and contact information",
+    "Ask a family member to interpret routinely",
+    "Allow the interpreter to explain the procedure in their own words",
+    "Use a trained medical interpreter",
+    "Ensure the interpreter does not add personal advice"
+   ],
+   "rationale": "A trained medical interpreter should be used, the interpreter should not add personal advice beyond what the provider said, and the interpreter's name and contact information should be documented. Family members should not be used routinely unless the situation is urgent and no other interpreter is available, and the interpreter should not editorialize or explain the procedure in their own words.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 917
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:56:32"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "test_plan_topic": "1.12"
+  },
+  {
+   "id": "studypdf_guide_0415_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Asthma",
+   "stem": "A nurse is assessing a client with asthma who is having an exacerbation. Which finding requires immediate intervention?",
+   "options": [
+    "Use of accessory respiratory muscles",
+    "Tachypnea",
+    "Absent breath sounds",
+    "High-pitched expiratory wheezing"
+   ],
+   "rationale": "Absent breath sounds indicate closure of bronchioles and severe airway narrowing, which is a medical emergency requiring immediate intervention. Wheezing, accessory muscle use, and tachypnea are expected manifestations of an asthma exacerbation but do not by themselves indicate complete airway closure.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 415
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0554_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "tonsillectomy",
+   "stem": "A client is recovering from a tonsillectomy. Which observation should the nurse report immediately to the health care provider?",
+   "options": [
+    "Low-grade fever below 101 F",
+    "Ear pain when swallowing",
+    "White fluid-filled exudate in the throat",
+    "Frequent increased swallowing"
+   ],
+   "rationale": "Frequent increased swallowing may indicate postoperative bleeding, which is a primary concern after tonsillectomy because the surgical site is not easily visualized. Low-grade fever below 101 F, ear pain when swallowing, and white fluid-filled exudate are expected postoperative findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 554
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:13"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_guide_1017_q1",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Priapism",
+   "stem": "A nurse receives four telephone calls from clients. Which client should the nurse call back first?",
+   "options": [
+    "A client with prostate cancer who needs increased pain medication.",
+    "A client with prostatic hyperplasia who needs assessment.",
+    "A client with a prolonged, painful erection lasting more than two hours.",
+    "A client with a urinary tract infection who needs antibiotics."
+   ],
+   "rationale": "Priapism is a prolonged, painful erection lasting more than two hours caused by trapped blood in the penile vasculature. It is a medical emergency that can lead to erectile tissue hypoxia, necrosis, and permanent erectile dysfunction, so this call must be returned first. The other clients need care but are not the most emergent.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1018
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:02:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "1.10"
+  },
+  {
+   "id": "studypdf_guide_1011_q1",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Heatstroke recognition and treatment",
+   "stem": "A client may have heatstroke after prolonged exertion in high heat. Which findings and actions should the nurse expect? Select all that apply.",
+   "options": [
+    "Rapid cooling interventions",
+    "Temperature of 104 F or greater",
+    "Immediate fluid restriction",
+    "Confusion or lethargy",
+    "Administration of antipyretics",
+    "Hot, dry skin"
+   ],
+   "rationale": "Hot, dry skin, severe temperature elevation, and altered mental status support heatstroke. Stabilizing ABCs and rapid cooling are appropriate. Antipyretics do not work because this is not inflammatory fever, and fluid restriction worsens the problem.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 1016
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:06"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0549_q2",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "pediatric UTI prevention teaching",
+   "stem": "The nurse is teaching parents of a young girl how to prevent urinary tract infections. Which instructions should the nurse include? Select all that apply.",
+   "options": [
+    "Dress the child in tight nylon underwear",
+    "Wipe from front to back after toileting",
+    "Encourage voiding as soon as the urge is felt",
+    "Use scented bubble bath daily",
+    "Encourage drinking plenty of fluids"
+   ],
+   "rationale": "Wiping front to back minimizes bacteria entering the urethra from the perianal area. Plenty of fluids and voiding when the urge is felt flush bacteria out and prevent urinary stasis. Scented bubble baths irritate the urethra, and tight nylon underwear seals in moisture and promotes bacterial growth.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 550
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0415_q1",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Tonsillectomy",
+   "stem": "A client is two days postoperative after a tonsillectomy. Which finding should the nurse recognize as a possible sign of postoperative bleeding?",
+   "options": [
+    "Low-grade fever",
+    "Objectionable mouth odor",
+    "Frequent swallowing",
+    "Slight ear pain"
+   ],
+   "rationale": "Frequent or continuous swallowing and cough from trickling blood are manifestations of postoperative bleeding after tonsillectomy. Low-grade fever, objectionable mouth odor, and slight ear pain are common findings during the first five to ten days and are not primary bleeding indicators.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 416
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:28"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "studypdf_guide_0002_q1",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Aspiration prevention",
+   "stem": "A client with dysphagia is receiving mashed potatoes. The nurse should intervene if which change has been made?",
+   "options": [
+    "Milk is added until the consistency becomes too thin.",
+    "The client remains upright during the meal.",
+    "Food is placed on the stronger side of the mouth.",
+    "The potatoes are mechanically altered."
+   ],
+   "rationale": "Adding milk can make mashed potatoes too thin and increase aspiration risk. Mechanical modification, upright positioning, and placement on the stronger side are described strategies that can reduce risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 2
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:50:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "studypdf_guide_0183_q2",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Diabetes insipidus",
+   "stem": "A client has intense thirst and passes large amounts of dilute urine after a head injury. Which finding supports diabetes insipidus?",
+   "options": [
+    "Low urine output with fluid retention",
+    "High urine output with dilute urine",
+    "Low urine output with low serum sodium",
+    "Elevated blood glucose with concentrated urine"
+   ],
+   "rationale": "Diabetes insipidus is characterized by polyuria and polydipsia, with low urine specific gravity from dilute urine. It is not associated with high or low blood glucose, unlike diabetes mellitus.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 189
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:54:18"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0965_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "IV morphine monitoring",
+   "stem": "A nurse administers IV morphine to a client. When should the nurse plan to monitor respiratory status most closely based on the medication's peak effect?",
+   "options": [
+    "Twenty minutes after administration",
+    "Three hours after administration",
+    "Immediately after administration",
+    "Six hours after administration"
+   ],
+   "rationale": "IV morphine peaks in twenty minutes, so respiratory status should be monitored closely around that time and throughout the three to four hour duration. Immediate monitoring does not align with the peak, three hours is near the end of the duration, and six hours exceeds the stated duration.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 965
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.8"
+  },
+  {
+   "id": "studypdf_guide_0243_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Bowel sounds after surgery",
+   "stem": "A client had abdominal surgery this morning. The nurse listens for a few seconds in one quadrant and hears no bowel sounds. What is the best next action?",
+   "options": [
+    "Give the client a laxative right away",
+    "Document absent bowel sounds and notify the provider immediately",
+    "Begin the diet without further assessment",
+    "Listen longer in each quadrant before deciding sounds are absent"
+   ],
+   "rationale": "Bowel sounds are only considered absent after listening for 2-5 minutes in each quadrant. A brief listen is not enough, and a laxative or diet without assessment skips the step the nurse needs.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 243
+   },
+   "generated_by": {
+    "writer": "Claude Haiku",
+    "model": "haiku",
+    "at": "2026-12-24T05:28:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0889_q3",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Delusions Nursing Intervention",
+   "stem": "A client with schizophrenia states, The government is sending messages through the television to control my thoughts. Which nursing response is most appropriate?",
+   "options": [
+    "Tell me more about the messages you are hearing from the television.",
+    "That is not true; the television cannot send messages to your brain.",
+    "I understand you believe that, but let us focus on what is happening here and now.",
+    "You should stop watching television until these thoughts go away."
+   ],
+   "rationale": "The nurse should not argue or challenge the delusion but should reinforce reality and redirect the client to real events in the present. Telling the client it is not true challenges the belief. Asking for more details about the delusion delves into the delusional belief system. Advising the client to stop watching television reinforces the delusion.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 891
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:14"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "studypdf_guide_0989_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "postpartum psychosis",
+   "stem": "A nurse is assessing a client two weeks postpartum for signs of postpartum psychosis. Select all that apply.",
+   "options": [
+    "Paranoia",
+    "Severe mood changes",
+    "Mild fatigue",
+    "Feelings that someone will harm the baby",
+    "Hallucinations",
+    "Delusions"
+   ],
+   "rationale": "Postpartum psychosis signs within two weeks after birth include hallucinations, delusions, paranoia, severe mood changes, delirium, and feelings that someone will harm the baby. Mild fatigue is common with a new baby and is not a sign of psychosis.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 992
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

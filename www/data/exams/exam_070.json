@@ -1,0 +1,424 @@
+{
+ "id": "exam_070",
+ "title": "Saunders Practice Set 70",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p1074_q11",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is preparing a client with schizophrenia and a history of command hallucinations for discharge by providing instructions on interventions for managing hallucinations and anxiety. Which statement in response to these instructions suggests to the nurse that the client has a need for additional information?",
+   "options": [
+    "“My medications will help my anxious feelings.”",
+    "“I’ll go to support group and talk about what I am feeling.”",
+    "“When I have command hallucinations, I’ll call a friend for help.”",
+    "“I need to get enough sleep and eat well to help prevent feeling anxious.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The risk for impulsive and aggressive behavior may increase if a client is receiving command hallucinations to harm self or others. If the client is experiencing a hallucination, the nurse or health care counselor, not a friend, would be contacted to discuss whether the client has intentions for self-harm or to hurt others. Talking about auditory hallucinations can interfere with subvocal muscular activity associated with a hallucination. The client statements in the remaining options will aid in wellness but are not specific interventions for hallucinations, if they occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.12"
+  },
+  {
+   "id": "saunders_p0660_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is providing medication instructions to a client with breast cancer who is receiving cyclophosphamide. The nurse would tell the client to take which action?",
+   "options": [
+    "Take the medication with food.",
+    "Increase fluid intake to 2000 to 3000 mL daily.",
+    "Decrease sodium intake while taking the medication.",
+    "Increase potassium intake while taking the medication."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Hemorrhagic cystitis is an adverse effect that can occur with the use of cyclophosphamide. The client needs to be instructed to drink copious amounts of fluid during the administration of this medication. Clients also need to monitor urine output for hematuria. The medication needs to be taken on an empty stomach unless gastrointestinal upset occurs. Hyperkalemia can result from the use of the medication; therefore, the client would not be told to increase potassium intake. The client would not be instructed to alter sodium intake.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0336_q04",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A rubella titer result of a 1-day postpartum client is less than 1:8, and a rubella virus vaccine is prescribed to be administered before discharge. The nurse provides which information to the client about the vaccine? Select all that apply.",
+   "options": [
+    "Breast/chest-feeding needs to be stopped for 3 months.",
+    "Pregnancy needs to be avoided for 1 to 3 months.",
+    "The vaccine is administered by the subcutaneous route.",
+    "Exposure to immunosuppressed individuals needs to be avoided.",
+    "A hypersensitivity reaction can occur if the client has an allergy to eggs.",
+    "The area of the injection needs to be covered with a sterile gauze for 1 week."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "rationale": "Rubella vaccine is administered to those who have not had rubella or who are not serologically immune. The vaccine may be administered in the immediate postpartum period to prevent the possibility of contracting rubella in future pregnancies. The live attenuated rubella virus is not communicable in breast milk; Breast/chest-feeding does not need to be stopped. The client is counseled not to become pregnant for 1 to 3 months after immunization or as specified by the obstetrician because of a possible risk to a fetus from the live virus vaccine; the client must be using effective birth control at the time of the immunization. The client needs to avoid contact with immunosuppressed individuals because of their low immunity toward live viruses and because the virus is shed in the urine and other body fluids. The vaccine is administered by the subcutaneous route. A hypersensitivity reaction can occur if the client has an allergy to eggs because the vaccine is made from duck eggs. There is no useful or necessary reason for covering the area of the injection with a sterile gauze.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 336,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0517_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The clinic nurse is providing instructions to the parent of a child with cystic fibrosis regarding the immunization schedule for the child. Which statement would the nurse make to the parent?",
+   "options": [
+    "“The immunization schedule will need to be altered.”",
+    "“The child should not receive any hepatitis vaccines.”",
+    "“The child will receive all of the immunizations except for the polio series.”",
+    "“The child will receive the recommended basic series of immunizations along with a yearly influenza vaccination.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cystic fibrosis is a chronic multisystem disorder (autosomal recessive trait disorder) characterized by exocrine gland dysfunction. The mucus produced by the exocrine glands is abnormally thick, tenacious, and copious, causing obstruction of the small passageways of the affected organs, particularly in the respiratory, gastrointestinal, and reproductive systems. Adequately protecting children with cystic fibrosis from communicable diseases by immunization is essential. In addition to the basic series of immunizations, a yearly influenza immunization is recommended for children with cystic fibrosis. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "saunders_p0904_q07",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse, who is administering bethanechol chloride, is monitoring for cholinergic overdose associated with the medication. The nurse would check the client for which sign of overdose?",
+   "options": [
+    "Dry skin",
+    "Dry mouth",
+    "Bradycardia",
+    "Signs of dehydration"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cholinergic overdose of bethanechol chloride produces manifestations of excessive muscarinic stimulation such as salivation, sweating, involuntary urination and defecation, bradycardia, and severe hypotension. Remember that the sympathetic nervous system speeds the heart rate and the cholinergic (parasympathetic) nervous system slows the heart rate. Treatment includes supportive measures and the administration of atropine sulfate (anticholinergic) subcutaneously or intravenously.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1119_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client receiving tricyclic antidepressants arrives at the mental health clinic. Which observation would indicate that the client is following the medication plan correctly?",
+   "options": [
+    "Client reports not going to work for the past week.",
+    "Client complains of not being able to “do anything” anymore.",
+    "Client arrives at the clinic neat and appropriate in appearance.",
+    "Client reports sleeping 12 hours per night and 3 to 4 hours during the day."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Depressed individuals sleep for long periods, are unable to go to work, and feel as if they cannot “do anything.” When these clients have had some therapeutic effect from their medication, they report resolution of many of these complaints and exhibit an improvement in their appearance. Options 1, 2, and 4 identify continued depression.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1119,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p1001_q17",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is caring for a client who has had spinal fusion, with insertion of hardware. The nurse would be most concerned with which assessment finding?",
+   "options": [
+    "Temperature of 101.6° F (38.7° C) orally",
+    "Complaints of discomfort during repositioning",
+    "Old bloody drainage outlined on the surgical dressing",
+    "Discomfort during coughing and deep-breathing exercises"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The nursing assessment conducted after spinal surgery is similar to that done after other surgical procedures. For this specific type of surgery, the nurse assesses the neurovascular status of the lower extremities, watches for signs and symptoms of infection, and inspects the surgical site for evidence of cerebrospinal fluid leakage (drainage is clear and tests positive for glucose). A mild temperature is expected after insertion of hardware, but a temperature of 101.6° F (38.7° C) should be reported.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0391_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is planning care for a postpartum client who had a vaginal delivery 2 hours ago. The client required an episiotomy and has several hemorrhoids. What is the priority nursing consideration for this client?",
+   "options": [
+    "Client pain level",
+    "Inadequate urinary output",
+    "Client perception of body changes",
+    "Potential for imbalanced body fluid volume"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The priority nursing consideration for a client who delivered 2 hours ago and who has an episiotomy and hemorrhoids is client pain level. Most clients have some degree of discomfort during the immediate postpartum period. There are no data in the question that indicate inadequate urinary output, the presence of client perception of body changes, and potential for imbalanced body fluid volume.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1050_q03",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client experiencing disturbed thought processes believes that the food is being poisoned. Which communication technique would the nurse use to encourage the client to eat?",
+   "options": [
+    "Using open-ended questions and silence",
+    "Sharing personal preference regarding food choices",
+    "Documenting reasons why the client does not want to eat",
+    "Offering opinions about the necessity of adequate nutrition"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Open-ended questions and silence are strategies used to encourage clients to discuss their problems. Sharing personal food preferences is not a client-centered intervention. The remaining options are not helpful to the client because they do not encourage the client to express feelings. The nurse would not offer opinions and should encourage the client to identify the reasons for the behavior.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1050,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0584_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Penicillin G procaine, 1,000,000 units IM (intramuscularly), is prescribed for an adolescent with an infection. The medication label reads “1,200,000 units per 2 mL.” The nurse has determined that the dose prescribed is safe. The nurse administers how many milliliters per dose to the adolescent? Round answer to the nearest tenth position.",
+   "options": [
+    "0.8 mL",
+    "1.2 mL",
+    "1.4 mL",
+    "1.7 mL"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Use the medication calculation formula. Formula: Desired Available × Volume = 1, 000, 000 1, 200, 000 × 2 mL = 1.66 = 1.7 mL per dose",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 584,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.4"
+  },
+  {
+   "id": "saunders_p0905_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with chronic kidney disease is receiving epoetin alfa. Which laboratory result would indicate a therapeutic effect of the medication?",
+   "options": [
+    "Hematocrit of 33% (0.33)",
+    "Platelet count of 400,000 mm3 (400 × 109/L)",
+    "White blood cell count of 6000 mm3 (6.0 × 109/L)",
+    "Blood urea nitrogen level of 15 mg/dL (5.4 mmol/L)"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Epoetin alfa is synthetic erythropoietin, which the kidneys produce to stimulate red blood cell production in the bone marrow. It is used to treat anemia associated with chronic kidney disease. The normal hematocrit level ranges from 37% to 52% (0.37 to 0.52). Therapeutic effect is seen when the hematocrit reaches between 30% and 33% (0.30 and 0.33). The normal platelet count is 150,000 to 400,000 mm3 (150 to 400 × 109/L). The normal blood urea nitrogen level is 10 to 20 mg/dL (3.6 to 7.1 mmol/L). The normal white blood cell count is 5000 to 10,000 mm3 (5 to 10 × 109/L). Platelet production, white blood cell production, and blood urea nitrogen do not respond to erythropoietin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 905,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0737_q06",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A client has just had a hemorrhoidectomy. Which nursing interventions are appropriate for this client? Select all that apply.",
+   "options": [
+    "Administer stool softeners as prescribed.",
+    "Instruct the client to limit fluid intake to avoid urinary retention.",
+    "Encourage a high-fiber diet to promote bowel movements without straining.",
+    "Apply cold packs to the anal-rectal area over the dressing until the packing is removed.",
+    "Help the client to a Fowler’s position to place pressure on the rectal area and decrease bleeding."
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Nursing interventions after a hemorrhoidectomy are aimed at management of pain and avoidance of bleeding and incision rupture. Stool softeners and a high-fiber diet will help the client avoid straining, thereby reducing the chances of rupturing the incision. An ice pack will increase comfort and decrease bleeding. Options 2 and 5 are incorrect interventions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "5.2"
+  },
+  {
+   "id": "saunders_p0246_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to provide wound care to a client with a stage 1 pressure injury. Which dressing would the nurse expect to be prescribed in the treatment of this wound?",
+   "options": [
+    "Hydrogel dressing",
+    "Transparent dressing",
+    "Antimicrobial dressing",
+    "Calcium alginate dressing"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A stage 1 pressure injury is characterized by intact skin with nonblanchable erythema. Dressings used to manage a stage1 pressure injury include transparent dressings, hydrocolloid dressings, or no dressing and leaving the wound open to air. The wound should resolve without epidermal loss over a period of 7 to 14 days. Hydrogel dressings are used to maintain a moist environment for wound healing. Calcium alginate is absorbent and is used in stage 4 wounds or those with deeper tissue injury. Antimicrobial dressings are used for pressure injuries that are infected.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 246,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0687_q16",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is completing an assessment on a client who is being admitted for a diagnostic workup for primary hyperparathyroidism. Which client complaints would be characteristic of this disorder? Select all that apply.",
+   "options": [
+    "Polyuria",
+    "Headache",
+    "Bone pain",
+    "Nervousness",
+    "Weight gain"
+   ],
+   "correct_indices": [
+    0,
+    2
+   ],
+   "rationale": "The role of parathyroid hormone (PTH) in the body is to maintain serum calcium homeostasis. In hyperparathyroidism, PTH levels are high, which causes bone resorption (calcium is pulled from the bones). Hypercalcemia occurs with hyperparathyroidism. Elevated serum calcium levels produce osmotic diuresis and thus polyuria. This diuresis leads to dehydration (weight loss rather than weight gain). Loss of calcium from the bones causes bone pain. Options 2, 4, and 5 are not associated with hyperparathyroidism. Some gastrointestinal symptoms include anorexia, nausea, vomiting, and constipation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0660_q11",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring the intravenous (IV) infusion of an antineoplastic medication. During the infusion, the client complains of pain at the insertion site. On inspection of the site, the nurse notes redness and swelling and that the infusion of the medication has slowed in rate. The nurse suspects extravasation and would take which actions? Select all that apply.",
+   "options": [
+    "Stop the infusion.",
+    "Prepare to apply ice or heat to the site.",
+    "Restart the IV at a distal part of the same vein.",
+    "Notify the primary health care provider (PHCP).",
+    "Prepare to administer a prescribed antidote into the site.",
+    "Increase the flow rate of the solution to flush the skin and subcutaneous tissue."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "rationale": "Redness and swelling and a slowed infusion indicate signs of extravasation. If the nurse suspects extravasation during the IV administration of an antineoplastic medication, the infusion is stopped and the PHCP is notified. Ice or heat may be prescribed for application to the site, and an antidote may be prescribed to be administered into the site. Increasing the flow rate can increase damage to the tissues. Restarting an IV in the same vein can increase damage to the site and vein.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.5"
+  }
+ ]
+}

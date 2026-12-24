@@ -1,0 +1,416 @@
+{
+ "id": "exam_001",
+ "title": "Saunders Practice Set 1",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0246_q02",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse has given the client instructions about crutch safety. Which statements indicate that the client understands the instructions? Select all that apply.",
+   "options": [
+    "“I should not use someone else’s crutches.”",
+    "“I need to remove any scatter rugs at home.”",
+    "“I can use crutch tips even when they are wet.”",
+    "“I need to have spare crutches and tips available.”",
+    "“When I’m using the crutches, my arms need to be completely straight.”"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "The client should use only crutches measured for the client. When assessing for home safety, the nurse ensures that the client knows to remove any scatter rugs and does not walk on highly waxed floors. The tips need to be inspected for wear, and spare crutches and tips need to be available if needed. Crutch tips should remain dry. If crutch tips get wet, the client needs to dry them with a cloth or paper towel. When walking with crutches, both elbows need to be flexed not more than 30 degrees when the palms are on the handle.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 246,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "5.1"
+  },
+  {
+   "id": "saunders_p0606_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The clinic nurse is performing an admission assessment on a client and notes that the client is taking azelaic acid to treat acne. The nurse determines that which client complaint may be associated with the use of this medication?",
+   "options": [
+    "Itching",
+    "Euphoria",
+    "Drowsiness",
+    "Frequent urination"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Azelaic acid is a topical medication used to treat mild to moderate acne. Adverse effects include burning, itching, stinging, redness of the skin, and hypopigmentation of the skin in clients with a dark complexion. The effects noted in the other options are not specifically associated with this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0421_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is assessing a newborn after circumcision and notes that the circumcised area is red with a small amount of bloody drainage. Which nursing action is most appropriate?",
+   "options": [
+    "Apply gentle pressure.",
+    "Reinforce the dressing.",
+    "Document the findings.",
+    "Contact the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The penis is normally red during the healing process after circumcision. A yellow exudate may be noted in 24 hours, and this is part of normal healing. The nurse would expect that the area would be red with a small amount of bloody drainage. Only if the bleeding were excessive would the nurse apply gentle pressure with a sterile gauze. If bleeding cannot be controlled, the blood vessel may need to be ligated, and the nurse would notify the PHCP. Because the findings identified in the question are normal, the nurse would document the assessment findings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 421,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0190_q08",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client suspected of having meningitis for meningeal irritation and elicits a positive Brudzinski’s sign. Which finding did the nurse observe?",
+   "options": [
+    "The client rigidly extends the arms with pronated forearms and plantar flexion of the feet.",
+    "The client flexes a leg at the hip and knee and reports pain in the vertebral column when the leg is extended.",
+    "The client passively flexes the hip and knee in response to neck flexion and reports pain in the vertebral column.",
+    "The client’s upper arms are flexed and held tightly to the sides of the body and the legs are extended and internally rotated."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Brudzinski’s sign is tested with the client in the supine position. The nurse flexes the client’s head (gently moves the head to the chest), and there should be no reports of pain or resistance to the neck flexion. A positive Brudzinski’s sign is observed if the client passively flexes the hip and knee in response to neck flexion and reports pain in the vertebral column. Kernig’s sign also tests for meningeal irritation and is positive when the client flexes the legs at the hip and knee and complains of pain along the vertebral column when the leg is extended. Decorticate posturing is abnormal flexion and is noted when the client’s upper arms are flexed and held tightly to the sides of the body and the legs are extended and internally rotated. Decerebrate posturing is abnormal extension and occurs when the arms are fully extended, forearms pronated, wrists and fingers flexed, jaws clenched, neck extended, and feet plantar-flexed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0927_q17",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is preparing to test the visual acuity of a client, using a Snellen chart. Which identifies the accurate procedure for this visual acuity test?",
+   "options": [
+    "The right eye is tested, followed by the left eye, and then both eyes are tested.",
+    "Both eyes are assessed together, followed by an assessment of the right eye and then the left eye.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the largest line on the chart.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the line that can be read 200 feet (60 meters) away by an individual with unimpaired vision."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Visual acuity is assessed in one eye at a time, and then in both eyes together, with the client comfortably standing or sitting. The right eye is tested with the left eye covered; then the left eye is tested with the right eye covered. Both eyes are then tested together. Visual acuity is measured with or without corrective lenses, and the client stands at a distance of 20 feet (6 meters) from the chart.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0643_q13",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is conducting a history and monitoring laboratory values on a client with multiple myeloma. What assessment findings would the nurse expect to note? Select all that apply.",
+   "options": [
+    "Pathological fracture",
+    "Urinalysis positive for Bence Jones protein",
+    "Hemoglobin level of 15.5 g/dL (155 mmol/L)",
+    "Calcium level of 9.0 mg/dL (2.25 mmol/L)",
+    "Serum creatinine level of 2.0 mg/dL (176.6 mcmol/L)"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "Multiple myeloma is a B cell neoplastic condition characterized by abnormal malignant proliferation of plasma cells and the accumulation of mature plasma cells in the bone marrow. The client with multiple myeloma may experience pathological fractures, hypercalcemia, anemia, recurrent infections, and renal failure. In addition, Bence Jones proteinuria is a finding. A serum calcium level of 9.0 mg/dL (2.25 mmol/L) and a hemoglobin level of 15.5 g/dL (155 mmol/L) are normal values. A serum creatinine level of 2.0 mg/dL (176.6 mcmol/L) is elevated, indicating a renal problem.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0422_q09",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is creating a plan of care for a newborn diagnosed with fetal alcohol syndrome. The nurse would include which priority intervention in the plan of care?",
+   "options": [
+    "Allow the newborn to establish own sleep-rest pattern.",
+    "Maintain the newborn in a brightly lighted area of the nursery.",
+    "Encourage frequent handling of the newborn by staff and parents.",
+    "Monitor the newborn’s response to feedings and weight gain pattern."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Fetal alcohol syndrome, a diagnostic category delineated under fetal alcohol spectrum disorders (FASDs), is caused by birthing parent alcohol use during pregnancy. A primary nursing goal for the newborn diagnosed with fetal alcohol syndrome is to establish nutritional balance after birth. These newborns may exhibit hyperirritability, vomiting, diarrhea, or an uncoordinated sucking and swallowing ability. A quiet environment with minimal stimuli and handling would help establish appropriate sleep-rest cycles in the newborn as well. Options 1, 2, and 3 are inappropriate interventions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0391_q05",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is providing postpartum instructions to a client who will be breast-feeding/chest-feeding the newborn. The nurse determines that the client has understood the instructions if the client makes which statements? Select all that apply.",
+   "options": [
+    "“I need to wear a bra that provides support.”",
+    "“Drinking alcohol can affect my milk supply.”",
+    "“I will start my estrogen birth control pills again as soon as I get home.”",
+    "“I know if my breasts/chest get engorged, I will limit my breast-feeding/chest-feeding and supplement the baby.”",
+    "“I plan on having bottled water available in the refrigerator so I can get additional fluids easily.”"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "The postpartum client needs to wear a bra that is well fitted and supportive. Common causes of decreased milk supply include formula use; inadequate rest or diet; smoking by the birthing parent or others in the home; and use of alcohol or medications. Breast-feeding/chest-feeding clients need to increase their daily fluid intake; having bottled water available indicates that the postpartum client understands the importance of increasing fluids. If engorgement occurs, the client should not limit breast-feeding/chest-feeding but should breast-feed/chestfeed frequently. Oral contraceptives containing estrogen are not recommended for breast-feeding/chest-feeding parents.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 391,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0552_q05",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is reviewing the record of a child with increased intracranial pressure from a head injury and notes that the child has exhibited signs of decerebrate posturing. On assessment of the child, the nurse expects to note which characteristic of this type of posturing?",
+   "options": [
+    "Flaccid paralysis of all extremities",
+    "Adduction of the arms at the shoulders",
+    "Rigid extension and pronation of the arms and legs",
+    "Abnormal flexion of the upper extremities and extension and adduction of the lower extremities"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Decerebrate (extension) posturing is characterized by the rigid extension and pronation of the arms and legs. Option 1 is incorrect. Options 2 and 4 describe decorticate (flexion) posturing.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 552,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0561_q02",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A child is placed in skeletal traction for treatment of a fractured femur. The nurse creates a plan of care and would include which intervention?",
+   "options": [
+    "Ensure that all ropes are outside the pulleys.",
+    "Ensure that the weights are resting lightly on the floor.",
+    "Restrict diversional and play activities until the child is out of traction.",
+    "Check the primary health care provider’s (PHCP’s) prescriptions for the amount of weight to be applied."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "When a child is in traction, the nurse would check the PHCP’s prescription to verify the prescribed amount of traction weight. The nurse would maintain the correct amount of weight as prescribed, ensure that the weights hang freely, check the ropes for fraying and ensure that they are on the pulleys appropriately, monitor the neurovascular status of the involved extremity, and monitor for signs and symptoms of complications of immobilization. The nurse would provide therapeutic and diversional play activities for the child.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 561,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "saunders_p0501_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is caring for a child after a tonsillectomy. The nurse monitors the child, knowing that which finding indicates the child is bleeding?",
+   "options": [
+    "Frequent swallowing",
+    "A decreased pulse rate",
+    "Complaints of discomfort",
+    "An elevation in blood pressure"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Frequent swallowing, restlessness, a fast and thready pulse, and vomiting bright red blood are signs of bleeding. An elevated blood pressure and complaints of discomfort are not indications of bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0686_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Management of Care",
+   "stem": "The nurse provides instructions to a client newly diagnosed with type 1 diabetes mellitus about measures to take if feeling sick to prevent diabetic ketoacidosis (DKA). The nurse recognizes accurate understanding of measures to prevent DKA when the client makes which statement?",
+   "options": [
+    "“I will stop taking my insulin if I’m too sick to eat.”",
+    "“I will decrease my insulin dose during times of illness.”",
+    "“I will adjust my insulin dose according to the level of glucose in my urine.”",
+    "“I will notify my primary health care provider (PHCP) if my blood glucose level is higher than 250 mg/dL (13.9 mmol/L).”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "During illness, the client with type 1 diabetes mellitus is at increased risk of diabetic ketoacidosis, due to hyperglycemia associated with the stress response and due to a typically decreased caloric intake. As part of sick day management, the client with diabetes should monitor blood glucose levels and should notify the PHCP if the level is higher than 250 mg/dL (13.9 mmol/L). Insulin should never be stopped. In fact, insulin may need to be increased during times of illness. Doses should not be adjusted without the PHCP’s advice and are usually adjusted on the basis of blood glucose levels, not urinary glucose readings.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0794_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client begins therapy with theophylline. The nurse plans to teach the client to limit the intake of which items while taking this medication?",
+   "options": [
+    "Coffee, cola, and chocolate",
+    "Oysters, lobster, and shrimp",
+    "Melons, oranges, and pineapple",
+    "Cottage cheese, cream cheese, and dairy creamers"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Theophylline is a methylxanthine bronchodilator. The nurse teaches the client to limit the intake of xanthinecontaining foods while taking this medication. These foods include coffee, cola, and chocolate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0793_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client has been taking isoniazid for 2 months. The client complains to the nurse about numbness, paresthesias, and tingling in the extremities. The nurse interprets that the client is experiencing which problem?",
+   "options": [
+    "Hypercalcemia",
+    "Peripheral neuritis",
+    "Small blood vessel spasm",
+    "Impaired peripheral circulation"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Isoniazid is an antitubercular medication. A common side effect of isoniazid is peripheral neuritis, manifested by numbness, tingling, and paresthesias in the extremities. This can be minimized with pyridoxine (vitamin B6) intake. Options 1, 3, and 4 are not associated with the information in the question.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0686_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with diabetes mellitus demonstrates acute anxiety when admitted to the hospital for the treatment of hyperglycemia. What is the appropriate intervention to decrease the client’s anxiety?",
+   "options": [
+    "Administer a sedative.",
+    "Convey empathy, trust, and respect toward the client.",
+    "Ignore the signs and symptoms of anxiety, anticipating that they will soon disappear.",
+    "Make sure that the client is familiar with the correct medical terms to promote understanding of what is happening."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Anxiety is a subjective feeling of apprehension, uneasiness, or dread. The appropriate intervention is to address the client’s feelings related to the anxiety. Administering a sedative is not the most appropriate intervention and does not address the source of the client’s anxiety. The nurse should not ignore the client’s anxious feelings. Anxiety needs to be managed before meaningful client education can occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  }
+ ]
+}

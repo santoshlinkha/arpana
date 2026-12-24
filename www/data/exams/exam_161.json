@@ -1,0 +1,484 @@
+{
+ "id": "exam_161",
+ "title": "Study PDF Practice Set 39",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0628_q5",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Oxytocin administration",
+   "stem": "A client is receiving oxytocin for labor induction. Which action is required for safe administration of this high-alert medication?",
+   "options": [
+    "Use an electronic infusion pump",
+    "Give through a primary line only",
+    "Titrate according to cervical dilation",
+    "Administer by IV push as needed"
+   ],
+   "rationale": "Oxytocin must be administered via an electronic infusion pump to decrease medication errors, provide accurate dosing, and prevent maternal hypotension from rapid bolus. It should not be given by IV push, titrated by cervical dilation, or limited to a primary line only.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 629
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:49:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0601_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "toxoplasmosis prevention",
+   "stem": "A nurse teaches a pregnant client how to reduce toxoplasmosis exposure. Select all that apply.",
+   "options": [
+    "Wash all fruits and vegetables thoroughly",
+    "Eat undercooked meat for protein",
+    "Avoid soil-contaminated produce",
+    "Wear gloves while gardening",
+    "Change the cat litter box daily without gloves"
+   ],
+   "rationale": "Gardening precautions and thorough produce washing decrease exposure risk. Avoiding soil-contaminated produce also helps. Undercooked meat and unprotected litter box handling can transmit Toxoplasma gondii and should be avoided.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 603
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:48:50"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0649_q0",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Hepatitis B prevention",
+   "stem": "A newborn is born to a mother with hepatitis B. Which action is most important to prevent maternal-to-newborn transmission after birth?",
+   "options": [
+    "Delay immunoprophylaxis until the newborn is 24 hours old",
+    "Give only the hepatitis B vaccine series",
+    "Withhold breastfeeding indefinitely",
+    "Administer hepatitis B vaccine and HBIG within 12 hours of birth"
+   ],
+   "rationale": "Starting the hepatitis B vaccine series and HBIG within 12 hours of birth is the key intervention to prevent transmission. Delaying prophylaxis increases risk, breastfeeding is not withheld when nipples are intact, and vaccine alone is not the complete recommended regimen.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 649
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:50:21"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0118_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Anaphylactic response",
+   "stem": "A child develops anaphylactic symptoms on the playground. What should the nurse do first?",
+   "options": [
+    "Administer the EpiPen through clothing in the mid-outer thigh",
+    "Call emergency care before administering the EpiPen",
+    "Remove the clothing and inject into the upper arm",
+    "Wait for the child to lose consciousness"
+   ],
+   "rationale": "The key is immediate administration through clothing in the mid-outer thigh. Delays or injection into the upper arm do not follow the emergency guidance and can allow airway deterioration.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 120
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:53:11"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0127_q4",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "ETT suctioning documentation",
+   "stem": "After completing endotracheal tube suctioning, what should the nurse do?",
+   "options": [
+    "Document the procedure when complete.",
+    "Only document if the client desaturates.",
+    "Skip documentation if suctioning was repeated.",
+    "Wait for the next shift to document."
+   ],
+   "rationale": "The procedure should be documented when complete to maintain accurate records and communicate client status. Delaying or omitting documentation is inappropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 127
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:38:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "1.9"
+  },
+  {
+   "id": "studypdf_guide_0894_q1",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "codependent behavior",
+   "stem": "A family member consistently makes excuses for a partner's substance use and prevents the partner from experiencing consequences. Which behavior does this illustrate?",
+   "options": [
+    "Codependent behavior",
+    "Assertive boundary setting",
+    "Promoting personal responsibility",
+    "Encouraging treatment adherence"
+   ],
+   "rationale": "Making excuses for the addict's habit and not allowing the addict to suffer consequences are listed as hallmarks of codependency. The other choices describe healthy or unrelated responses.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 894
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "4.3"
+  },
+  {
+   "id": "studypdf_guide_0965_q4",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "acute hypocalcemia manifestations",
+   "stem": "A client develops acute hypocalcemia after thyroidectomy. Which findings should the nurse expect? Select all that apply.",
+   "options": [
+    "Laryngeal stridor",
+    "Cardiac dysrhythmias",
+    "Tetany",
+    "Seizures",
+    "Hypertension"
+   ],
+   "rationale": "Acute hypocalcemia can cause tetany, laryngeal stridor, seizures, and cardiac dysrhythmias. Hypertension is not listed as a manifestation of acute hypocalcemia in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 966
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:08"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0883_q0",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Command auditory hallucinations",
+   "stem": "A client states that a voice is commanding the client to harm someone else. Which nursing action is priority?",
+   "options": [
+    "Distract the client without asking about the voices.",
+    "Explore what the voice is instructing the client to do.",
+    "Tell the client that the voice cannot possibly be real.",
+    "Immediately focus discussion on the client's childhood."
+   ],
+   "rationale": "Exploring the command identifies possible self-directed or other-directed injury. Arguing rejects the client's perception and does not establish the content or risk. Distraction or an unrelated discussion omits the immediate safety assessment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 883
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:58:52"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "studypdf_guide_0311_q2",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "topic": "Residual limb infection",
+   "stem": "While inspecting a client's residual limb, the nurse finds redness. Which action is most appropriate?",
+   "options": [
+    "Clean it with soap and warm water",
+    "Soak the limb in warm water",
+    "Cover it and avoid further inspection",
+    "Apply lotion to the area"
+   ],
+   "rationale": "Daily washing with soap and water is the specified residual limb care. Lotion is a potential irritant unless prescribed, soaking is not instructed, and covering the area would prevent continued assessment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 312
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:55:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "test_plan_topic": "5.1"
+  },
+  {
+   "id": "studypdf_guide_0171_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "pulmonary edema manifestations",
+   "stem": "A nurse assesses a client with acute left ventricular failure. Which findings indicate pulmonary edema? Select all that apply.",
+   "options": [
+    "Orthopnea",
+    "Warm dry skin",
+    "Frothy blood-tinged sputum",
+    "Bradycardia",
+    "Crackles on auscultation"
+   ],
+   "rationale": "Pulmonary edema causes fluid to move into the pulmonary interstitium and alveoli, leading to orthopnea, frothy blood-tinged sputum, and crackles. Warm dry skin and bradycardia are not listed manifestations of pulmonary edema.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 174
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:01"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    4
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0465_q4",
+   "type": "ordered_response",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Defibrillation sequence",
+   "stem": "A client is in ventricular fibrillation and the defibrillator is ready to be used. Place the defibrillation actions in the correct order.",
+   "options": [
+    "Immediately resume chest compressions",
+    "Ensure the area is clear and no one is touching the client",
+    "Charge the defibrillator while chest compressions continue",
+    "Place defibrillator pads on the client's chest",
+    "Turn on the defibrillator",
+    "Deliver the shock"
+   ],
+   "rationale": "The sequence begins with activating and positioning the defibrillator, charging while compressions continue, clearing the area, delivering the shock, and restarting compressions immediately.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 470
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:26"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    4,
+    3,
+    2,
+    1,
+    5,
+    0
+   ],
+   "test_plan_topic": "8.5"
+  },
+  {
+   "id": "studypdf_guide_0253_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "lymph node assessment",
+   "stem": "During a routine assessment, the nurse palpates several lymph nodes. Which characteristic indicates an abnormal finding that requires further evaluation?",
+   "options": [
+    "Superficial and small",
+    "Hard and fixed",
+    "Mobile and nontender",
+    "0.5 cm and firm"
+   ],
+   "rationale": "A lymph node that is hard or fixed is considered abnormal and could indicate malignancy, whereas a small, mobile, firm, nontender node may be normal. Further evaluation such as biopsy is warranted for abnormal findings.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 253
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "studypdf_guide_0042_q4",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Leave Against Medical Advice",
+   "stem": "A client leaves against medical advice after the IV catheter is removed. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Force the client to sign the refusal form before leaving.",
+    "Notify the health care provider immediately.",
+    "Document the integrity of the IV catheter.",
+    "Document the fluid infused and site appearance.",
+    "Call security to detain the client."
+   ],
+   "rationale": "The nurse should notify the HCP immediately and document fluid infused, site appearance, and catheter integrity. A competent client cannot be forced to sign or detained by security, as that could constitute false imprisonment.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 43
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:11"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "test_plan_topic": "1.5"
+  },
+  {
+   "id": "studypdf_book_0209_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Intradermal injection angle",
+   "stem": "A nurse is preparing an intradermal injection for a client. Which insertion angle is appropriate?",
+   "options": [
+    "A 5-to-15-degree angle",
+    "A 180-degree angle",
+    "A 45-degree angle",
+    "A 90-degree angle"
+   ],
+   "rationale": "The source specifies a 5-to-15-degree angle for intradermal injection. The other angles are for other injection methods described in the source and are not the intradermal standard.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-01.pdf",
+    "pdf_page": 210
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T05:00:56"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "studypdf_guide_0443_q4",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "post-kidney biopsy monitoring",
+   "stem": "After a percutaneous kidney biopsy, how often should the nurse monitor the client's vital signs during the first hour?",
+   "options": [
+    "Every 60 minutes",
+    "Every 5 minutes",
+    "Every 15 minutes",
+    "Every 30 minutes"
+   ],
+   "rationale": "Vital signs are checked at least every 15 minutes for the first hour because tachycardia, tachypnea, and hypotension can indicate blood loss. Longer intervals would not detect bleeding quickly enough.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 443
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:46:27"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "7.2"
+  }
+ ]
+}

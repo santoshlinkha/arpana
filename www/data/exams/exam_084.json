@@ -1,0 +1,410 @@
+{
+ "id": "exam_084",
+ "title": "Saunders Practice Set 84",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0737_q09",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "The nurse has taught the client with suspected gallbladder disease about an upcoming endoscopic retrograde cholangiopancreatography (ERCP) procedure. The nurse determines that the client needs further information if the client makes which statement?",
+   "options": [
+    "“I know I must sign the consent form.”",
+    "“I hope the throat spray keeps me from gagging.”",
+    "“I’m glad I don’t have to lie still for this procedure.”",
+    "“I’m glad some intravenous medication will be given to relax me.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client does have to lie still for ERCP, which takes about 1 hour to perform. The client also has to sign a consent form. Intravenous sedation is given to relax the client, and an anesthetic spray is used to help keep the client from gagging as the endoscope is passed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0736_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client diagnosed with viral hepatitis is complaining of “no appetite” and “losing my taste for food.” What instruction would the nurse give the client to provide adequate nutrition?",
+   "options": [
+    "Select foods high in fat.",
+    "Increase intake of fluids, including juices.",
+    "Eat a good supper, when anorexia is less severe.",
+    "Eat less often, preferably only three large meals daily."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Although no special diet is required to treat viral hepatitis, it is generally recommended that clients consume a low-fat diet, as fat may be tolerated poorly because of decreased bile production. Small, frequent meals are preferable and may even prevent nausea. Frequently, appetite is better in the morning, so it is easier to eat a good breakfast. An adequate fluid intake of 2500 to 3000 mL/day that includes nutritional juices is also important.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0890_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client has a tentative diagnosis of urethritis. The nurse would assess the client for which manifestation of the disorder?",
+   "options": [
+    "Hematuria and pyuria",
+    "Dysuria and proteinuria",
+    "Hematuria and urgency",
+    "Dysuria and penile discharge"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Urethritis often results from chlamydial infection and is characterized by dysuria, which is accompanied by a clear to mucopurulent discharge. Because this disorder often coexists with gonorrhea, diagnostic tests are done for both and include culture and rapid assays. Hematuria is not associated with urethritis. Proteinuria is associated with kidney dysfunction.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0153_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client is receiving a continuous intravenous infusion of heparin sodium to treat deep vein thrombosis. The client’s activated partial thromboplastin time (aPTT) is 65 seconds. The nurse anticipates that which action is needed?",
+   "options": [
+    "Discontinuing the heparin infusion",
+    "Increasing the rate of the heparin infusion",
+    "Decreasing the rate of the heparin infusion",
+    "Leaving the rate of the heparin infusion as is"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The normal aPTT varies between 30 and 40 seconds (30 and 40 seconds), depending on the type of activator used in testing. The therapeutic dose of heparin for treatment of deep vein thrombosis is to keep the aPTT between 1.5 times (45 to 60) and 2.5 times (75 to 100) normal. This means that the client’s value should not be less than 45 seconds or greater than 100 seconds. Thus, the client’s aPTT is within the therapeutic range and the dose should remain unchanged.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1073_q07",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted to a medical nursing unit with a diagnosis of acute blindness after being involved in a hit-and-run accident. When diagnostic testing cannot identify any organic reason why this client cannot see, a mental health consult is prescribed. The nurse plans care based on which mental health condition?",
+   "options": [
+    "Psychosis",
+    "Repression",
+    "Conversion disorder",
+    "Dissociative disorder"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A conversion disorder is the alteration or loss of a physical function that cannot be explained by any known pathophysiological mechanism. A conversion disorder is thought to be an expression of a psychological need or conflict. In this situation, the client witnessed an accident that was so psychologically painful that the client became blind. Psychosis is a state in which a person’s mental capacity to recognize reality, communicate, and relate to others is impaired, interfering with the person’s ability to deal with life’s demands. Repression is a coping mechanism in which unacceptable feelings are kept out of awareness. A dissociative disorder is a disturbance or alteration in the normally integrative functions of identity, memory, or consciousness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0751_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with a peptic ulcer is diagnosed with a Helicobacter pylori infection. The nurse is teaching the client about the medications prescribed, including clarithromycin, esomeprazole, and amoxicillin. Which statement by the client indicates the best understanding of the medication regimen?",
+   "options": [
+    "“My ulcer will heal because these medications will kill the bacteria.”",
+    "“These medications are taken only when I have pain from my ulcer.”",
+    "“The medications will kill the bacteria and stop the acid production.”",
+    "“These medications will coat the ulcer and decrease the acid production in my stomach.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Triple therapy for H. pylori infection usually includes two antibacterial medications and a proton pump inhibitor. Clarithromycin and amoxicillin are antibacterials. Esomeprazole is a proton pump inhibitor. These medications will kill the bacteria and decrease acid production.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 751,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p1037_q03",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Ketoconazole is prescribed for a client with a diagnosis of candidiasis. Which interventions would the nurse include when administering this medication? Select all that apply.",
+   "options": [
+    "Restrict fluid intake.",
+    "Monitor liver function studies.",
+    "Instruct the client to avoid alcohol.",
+    "Administer the medication with an antacid.",
+    "Instruct the client to avoid exposure to the sun.",
+    "Administer the medication on an empty stomach."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Ketoconazole is an antifungal medication. There is no reason for the client to restrict fluid intake; in fact, this could be harmful to the client. The medication is hepatotoxic, and the nurse monitors liver function. It is administered with food (not on an empty stomach), and antacids are avoided for 2 hours after taking the medication to ensure absorption. The client is also instructed to avoid alcohol. In addition, the client is instructed to avoid exposure to the sun, because the medication increases photosensitivity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1037,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1074_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse observes that a client is pacing, agitated, and presenting aggressive gestures. The client’s speech pattern is rapid, and affect is belligerent. Based on these observations, which is the nurse’s immediate priority of care?",
+   "options": [
+    "Provide safety for the client and other clients on the unit.",
+    "Provide the clients on the unit with a sense of comfort and safety.",
+    "Assist the staff in caring for the client in a controlled environment.",
+    "Offer the client a less stimulating area in which to calm down and gain control."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Safety of the client and other clients is the immediate priority. The correct option is the only one that addresses the safety needs of the client as well as those of the other clients.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.16"
+  },
+  {
+   "id": "saunders_p0642_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client who is postoperative following a pelvic exenteration, and the surgeon changes the client’s diet from NPO (nothing by mouth) status to clear liquids. The nurse would check which priority item before administering the diet?",
+   "options": [
+    "Bowel sounds",
+    "Ability to ambulate",
+    "Incision appearance",
+    "Urine specific gravity"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The client is kept NPO until peristalsis returns, usually in 4 to 6 days. When signs of bowel function return, clear fluids are given to the client. If no distention occurs, the diet is advanced as tolerated. The most important assessment is to assess bowel sounds before feeding the client. Options 2, 3, and 4 are unrelated to the data in the question.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p1102_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A moderately depressed client who was hospitalized 2 days ago suddenly begins smiling and reporting that the crisis is over. The client says to the nurse, “I’m finally cured.” Based on the client’s behavior and statement, which intervention would the nurse include in the plan?",
+   "options": [
+    "Suggesting a reduction of medication",
+    "Allowing increased “in-room” activities",
+    "Increasing the level of suicide precautions",
+    "Allowing the client off-unit privileges as needed"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A client who is moderately depressed and has been in the hospital only 2 days is unlikely to have such a dramatic cure. When clients suddenly exhibit a lift in depression, it is likely that they may have made the decision to harm themselves. Suicide precautions are necessary to keep such clients safe. The remaining options are therefore incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p0492_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse admits a child to the hospital with a diagnosis of pyloric stenosis. On assessment, which data would the nurse expect to obtain when asking the parent about the child’s symptoms?",
+   "options": [
+    "Watery diarrhea",
+    "Projectile vomiting",
+    "Increased urine output",
+    "Vomiting large amounts of bile"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "In pyloric stenosis, hypertrophy of the circular muscles of the pylorus causes narrowing of the pyloric canal between the stomach and the duodenum. Clinical manifestations of pyloric stenosis include projectile vomiting, irritability, hunger and crying, constipation, and signs of dehydration, including a decrease in urine output.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0400_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is providing instructions about measures to prevent postpartum mastitis to a client who is breast-feeding/chest-feeding the newborn. Which client statement would indicate a need for further instruction?",
+   "options": [
+    "“I need to breast-feed/chest-feed every 2 to 3 hours.”",
+    "“I need to change the breast/chest pads frequently.”",
+    "“I need to wash my hands well before breastfeeding/chest-feeding.”",
+    "“I need to wash my nipples daily with soap and water.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Mastitis is inflammation of the breast/chest as a result of infection. It generally is caused by an organism that enters through an injured area of the nipples, such as a crack or blister. Measures to prevent the development of mastitis include changing nursing pads when they are wet and avoiding continuous pressure on the breasts/chest. Soap is drying and could lead to cracking of the nipples, and the client needs to be instructed to avoid using soap on the nipples. The client is taught about the importance of handwashing and the need to breast/chest-feed every 2 to 3 hours.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 400,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0517_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A 10-year-old child with asthma is treated for acute exacerbation in the emergency department. The nurse caring for the child would monitor for which sign, knowing that it indicates a worsening of the condition?",
+   "options": [
+    "Warm, dry skin",
+    "Decreased wheezing",
+    "Pulse rate of 90 beats per minute",
+    "Respirations of 18 breaths per minute"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Asthma is a chronic inflammatory disease of the airways. Decreased wheezing in a child with asthma may be interpreted incorrectly as a positive sign when it may actually signal an inability to move air. A “silent chest” is an ominous sign during an asthma episode. With treatment, increased wheezing actually may signal that the child’s condition is improving. Warm, dry skin indicates an improvement in the child’s condition, because the child is normally diaphoretic during exacerbation. The normal pulse rate in a 10-year-old is 70 to 110 beats per minute. The normal respiratory rate in a 10-year-old is 16 to 20 breaths per minute.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0687_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing a plan of care for a client with diabetes mellitus who has hyperglycemia. The nurse places priority on which client problem?",
+   "options": [
+    "Lack of knowledge",
+    "Inadequate fluid volume",
+    "Compromised family coping",
+    "Inadequate consumption of nutrients"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "An increased blood glucose level will cause the kidneys to excrete the glucose in the urine. This glucose is accompanied by fluids and electrolytes, causing an osmotic diuresis leading to dehydration. This fluid loss must be replaced when it becomes severe. Options 1, 3, and 4 are not related specifically to the information in the question.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0965_q14",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has a neurological deficit involving the limbic system. On assessment, which finding is specific to this type of deficit?",
+   "options": [
+    "Is disoriented to person, place, and time",
+    "Affect is flat, with periods of emotional lability.",
+    "Cannot recall what was eaten for breakfast today",
+    "Demonstrates inability to add and subtract; does not know who is the president of the United States"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The limbic system is responsible for feelings (affect) and emotions. Calculation ability and knowledge of current events relate to function of the frontal lobe. The cerebral hemispheres, with specific regional functions, control orientation. Recall of recent events is controlled by the hippocampus.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

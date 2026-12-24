@@ -1,0 +1,416 @@
+{
+ "id": "exam_089",
+ "title": "Saunders Practice Set 89",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0103_q06",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse manager has implemented a change in the method of the nursing delivery system from functional to team nursing. An assistive personnel (AP) is resistant to the change and is not taking an active part in facilitating the process of change. Which is the best approach in dealing with the AP?",
+   "options": [
+    "Ignore the resistance.",
+    "Exert coercion on the AP.",
+    "Provide a positive reward system for the AP.",
+    "Confront the AP to encourage verbalization of feelings regarding the change."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Confrontation is an important strategy to meet resistance head-on. Face-to-face meetings to confront the issue at hand will allow verbalization of feelings, identification of problems and issues, and development of strategies to solve the problem. Option 1 will not address the problem. Option 2 may produce additional resistance. Option 3 may provide a temporary solution to the resistance but will not address the concern specifically.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 103,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "1.7"
+  },
+  {
+   "id": "saunders_p1073_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "A client is unwilling to go to church because the ex-spouse goes there and the client feels that the ex-spouse will laugh at the client. Because of this hypersensitivity to a reaction from the spouse, the client remains homebound. The home care nurse develops a plan of care that addresses which personality disorder?",
+   "options": [
+    "Avoidant",
+    "Borderline",
+    "Schizotypal",
+    "Obsessive-compulsive"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The avoidant personality disorder is characterized by social withdrawal and extreme sensitivity to potential rejection. The person retreats to social isolation. Borderline personality disorder is characterized by unstable mood and selfimage and impulsive and unpredictable behavior. Schizotypal personality disorder is characterized by the display of abnormal thoughts, perceptions, speech, and behaviors. Obsessivecompulsive personality disorder is characterized by perfectionism, the need to control others, and a devotion to work.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0738_q23",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with severe Crohn’s disease has just had surgery to create an ileostomy. The nurse assesses the client in the immediate postoperative period for which most frequent complication of this type of surgery?",
+   "options": [
+    "Folate deficiency",
+    "Malabsorption of fat",
+    "Intestinal obstruction",
+    "Fluid and electrolyte imbalance"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A frequent complication that occurs following ileostomy is fluid and electrolyte imbalance. The client requires constant monitoring of intake and output to prevent this from occurring. Losses require replacement by intravenous infusion until the client can tolerate a diet orally. Intestinal obstruction is a less frequent complication. Fat malabsorption and folate deficiency are complications that could occur later in the postoperative period.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 23
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0926_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an admission assessment on a client with a diagnosis of detached retina. Which sign or symptom is associated with this eye problem?",
+   "options": [
+    "Total loss of vision",
+    "Pain in the affected eye",
+    "A yellow discoloration of the sclera",
+    "A sense of a curtain falling across the field of vision"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A characteristic manifestation of retinal detachment described by the client is the feeling that a shadow or curtain is falling across the field of vision. No pain is associated with detachment of the retina. Options 1 and 3 are not characteristics of this problem. A retinal detachment is an ophthalmic emergency, and even more so if visual acuity is still normal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0203_q01",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is preparing to initiate an intrav enous (IV) line containing potassium chloride using an IV infusion pump. While preparing to plug the pump cord into the wall, the nurse finds that no outlet is available in the wall socket. The nurse would take which action?",
+   "options": [
+    "Initiate the IV line without the use of a pump.",
+    "Contact the electrical maintenance department for assistance.",
+    "Plug in the pump cord in the available plug above the room sink.",
+    "Use an extension cord from the nurses’ lounge for the pump plug."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Electrical equipment must be maintained in good working order and needs to be grounded; otherwise, it presents an electrical hazard. An IV line that contains potassium chloride would be administered by an infusion pump. The nurse needs to use hospital resources for assistance. A regular extension cord would not be used because it poses a risk for fire. Use of electrical appliances near a sink also presents a hazard.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.7"
+  },
+  {
+   "id": "saunders_p0069_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is caring for a client in the emergency department who presents with a complaint of fatigue and shortness of breath. Which physical assessment finding, if noted by the nurse, warrants a need for follow-up?",
+   "options": [
+    "Reddened sclera of the eyes",
+    "Dry flaking noted on the scalp",
+    "A reddish-purple mark on the neck",
+    "A scaly rash noted on the elbows and knees"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client in this question must be screened for abuse. Battered persons experience bruises, particularly around the eyes, red or purple marks on the neck, sprained or broken wrists, chronic fatigue, shortness of breath, muscle tension, involuntary shaking, changes in eating and sleeping, sexual dysfunction, and fertility issues. Mental health problems can also arise, including post-traumatic stress disorder, nightmares, anxiety, uncontrollable thoughts, depression, low self-esteem, and alcohol and drug abuse. Reddened sclera, a dry rash on the elbows, and flaking of the scalp do not pose an indication of abuse.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 69,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "7.7"
+  },
+  {
+   "id": "saunders_p1038_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client who is human immunodeficiency virus seropositive has been taking stavudine. The nurse would monitor which most closely while the client is taking this medication?",
+   "options": [
+    "Gait",
+    "Appetite",
+    "Level of consciousness",
+    "Gastrointestinal function"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Stavudine is an antiretroviral used to manage human immunodeficiency virus infection in clients who do not respond to or who cannot tolerate conventional therapy. The medication can cause peripheral neuropathy, and the nurse would monitor the client’s gait closely and ask the client about paresthesia. Options 2, 3, and 4 are unrelated to this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1038,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0562_q10",
+   "type": "sata",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse prepares a list of home care instructions for the parents of a child who has a plaster cast applied to the left forearm. Which instructions would be included on the list? Select all that apply.",
+   "options": [
+    "Use the fingertips to lift the cast while it is drying.",
+    "Keep small toys and sharp objects away from the cast.",
+    "Use a padded ruler or another padded object to scratch the skin under the cast if it itches.",
+    "Place a heating pad on the lower end of the cast and over the fingers if the fingers feel cold.",
+    "Elevate the extremity on pillows for the first 24 to 48 hours after casting to prevent swelling.",
+    "Contact the primary health care provider (PHCP) if the child complains of numbness or tingling in the extremity."
+   ],
+   "correct_indices": [
+    1,
+    4,
+    5
+   ],
+   "rationale": "While the cast is drying, the palms of the hands are used to lift the cast. If the fingertips are used, indentations in the cast could occur and cause constant pressure on the underlying skin. Small toys and sharp objects are kept away from the cast, and no objects (including padded objects) are placed inside the cast because of the risk of altered skin integrity. The extremity is elevated to prevent swelling, and the PHCP is notified immediately if any signs of neurovascular impairment develop. A heating pad is not applied to the cast or fingers. Cold fingers could indicate neurovascular impairment, and the PHCP would be notified.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 562,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.3"
+  },
+  {
+   "id": "saunders_p0083_q04",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "recognize_cues",
+   "topic": "Management of Care",
+   "stem": "The nurse arrives at work and is told to report (float) to the intensive care unit (ICU) for the day because the ICU is understaffed and needs additional nurses to care for the clients. The nurse has never worked in the ICU. The nurse would take which best action?",
+   "options": [
+    "Refuse to float to the ICU based on lack of unit orientation.",
+    "Clarify the ICU client assignment with the team leader to ensure that it is a safe assignment.",
+    "Ask the nursing supervisor to review the hospital policy on floating.",
+    "Submit a written protest to nursing administration, and then call the hospital lawyer."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Floating is an acceptable practice used by hospitals to solve understaffing problems. Legally, the nurse cannot refuse to float unless a union contract guarantees that nurses can work only in a specified area or the nurse can prove the lack of knowledge for the performance of assigned tasks. When encountering this situation, the nurse would set priorities and identify potential areas of harm to the client. That is why clarifying the client assignment with the team leader to ensure that it is a safe one is the best option. The nursing supervisor is called if the nurse is expected to perform tasks that they cannot safely perform. Submitting a written protest and calling the hospital lawyer are premature actions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 83,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0596_q02",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client calls the emergency department after experiencing direct contact with poison ivy shrubs. The client tells the nurse that nothing is visible on the skin and asks what to do. The nurse would provide which response?",
+   "options": [
+    "“Come to the emergency department.”",
+    "“Apply calamine lotion immediately to the exposed skin areas.”",
+    "“Take a shower immediately, lathering and rinsing several times.”",
+    "“It is not necessary to do anything if you cannot see anything on your skin.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "When an individual comes in contact with a poison ivy plant, the sap from the plant forms an invisible film on the human skin. The client should be instructed to cleanse the area by showering immediately and to lather the skin several times and rinse each time in running water. Removing the poison ivy sap will decrease the likelihood of irritation. Calamine lotion may be one product recommended for use if dermatitis develops. The client does not need to be seen in the emergency department at this time.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 596,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0296_q05",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a 3-month-old infant for signs of increased intracranial pressure. On palpation of the fontanels, the nurse notes that the anterior fontanel is soft and flat. On the basis of this finding, which nursing action is most appropriate?",
+   "options": [
+    "Increase oral fluids.",
+    "Document the finding.",
+    "Notify the pediatrician.",
+    "Elevate the head of the bed to 90 degrees."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The anterior fontanel is diamond-shaped and located on the top of the head. The fontanel should be soft and flat in a normal infant, and it normally closes by 12 to 18 months of age. The nurse would document the finding because it is normal. There is no useful reason to increase oral fluids, notify the pediatrician, or elevate the head of the bed to 90 degrees.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p1028_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client presents at the primary health care provider’s office with complaints of a ringlike rash on the upper leg. Which question would the nurse ask first?",
+   "options": [
+    "“Do you have any cats in your home?”",
+    "“Have you been camping in the last month?”",
+    "“Have you or close contacts had any flulike symptoms within the last few weeks?”",
+    "“Have you been in physical contact with anyone who has the same type of rash?”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The nurse would ask questions to assist in identifying a cause of Lyme disease, which is a multisystem infection that results from a bite by a tick carried by several species of deer. The rash from a tick bite can be a ringlike rash occurring 3 to 4 weeks after a bite and is commonly seen on the groin, buttocks, axillae, trunk, and upper arms or legs. Option 1 is referring to toxoplasmosis, which is caused by the inhalation of cysts from contaminated cat feces. Lyme disease cannot be transmitted from one person to another.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1073_q01",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client says to the nurse, “The federal guards were sent to kill me.” Which is the best response by the nurse to the client’s concern?",
+   "options": [
+    "“I don’t believe this is true.”",
+    "“The guards are not out to kill you.”",
+    "“Do you feel afraid that people are trying to hurt you?”",
+    "“What makes you think the guards were sent to hurt you?”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "It is most therapeutic for the nurse to empathize with the client’s experience. The remaining options lack this connection with the client. Disagreeing with delusions may make the client more defensive, and the client may cling to the delusions even more. Encouraging discussion regarding the delusion is inappropriate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0561_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "A child who has undergone spinal fusion for scoliosis complains of abdominal discomfort and begins to have episodes of vomiting. On further assessment, the nurse notes abdominal distention. On the basis of these findings, the nurse would take which action?",
+   "options": [
+    "Administer an antiemetic.",
+    "Increase the intravenous fluids.",
+    "Place the child in a left lateral position.",
+    "Notify the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Scoliosis is a three-dimensional spinal deformity that usually involves lateral curvature, spinal rotation resulting in rib asymmetry, and hypokyphosis of the thorax. A complication after surgical treatment of scoliosis is superior mesenteric artery syndrome. This disorder is caused by mechanical changes in the position of the child’s abdominal contents, resulting from lengthening of the child’s body. The disorder results in a syndrome of emesis and abdominal distention similar to that which occurs with intestinal obstruction or paralytic ileus. Postoperative vomiting in children with body casts or children who have undergone spinal fusion warrants attention because of the possibility of superior mesenteric artery syndrome. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 561,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p1001_q14",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A client with diabetes mellitus has had a right below-knee amputation. Given the client’s history of diabetes mellitus, which complication is the client at most risk for after surgery?",
+   "options": [
+    "Hemorrhage",
+    "Edema of the residual limb",
+    "Slight redness of the incision",
+    "Separation of the wound edges"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients with diabetes mellitus are more prone to wound infection, wound separation, and delayed wound healing because of the disease. Postoperative hemorrhage and edema of the residual limb are complications in the immediate postoperative period that apply to any client with an amputation. Slight redness of the incision is considered normal, as long as the incision is dry and intact.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1001,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.6"
+  }
+ ]
+}

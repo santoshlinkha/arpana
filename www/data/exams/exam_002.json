@@ -1,0 +1,414 @@
+{
+ "id": "exam_002",
+ "title": "Saunders Practice Set 2",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0890_q04",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse discusses plans for future treatment options with a client with symptomatic polycystic kidney disease. Which treatment(s) would be included in this discussion? Select all that apply.",
+   "options": [
+    "Hemodialysis",
+    "Peritoneal dialysis",
+    "Kidney transplant",
+    "Bilateral nephrectomy",
+    "Intense immunosuppression therapy"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Polycystic kidney disease is a genetic familial disease in which the kidneys enlarge with cysts that rupture and scar the kidney, eventually resulting in end-stage renal disease. Treatment options include hemodialysis or kidney transplant. Clients usually undergo bilateral nephrectomy to remove the large, painful, cyst-filled kidneys. Peritoneal dialysis is not a treatment option due to the cysts. The condition does not respond to immunosuppression.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 890,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0891_q12",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "A hemodialysis client with a left arm fistula is a t risk for arterial steal syndrome. The nurse would assess for which manifestations of this complication?",
+   "options": [
+    "Warmth, redness, and pain in the left hand",
+    "Ecchymosis and audible bruit over the fistula",
+    "Edema and reddish discoloration of the left arm",
+    "Pallor, diminished pulse, and pain in the left hand"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Steal syndrome results from vascular insufficiency after creation of a fistula. The client exhibits pallor and a diminished pulse distal to the fistula. The client also complains of pain distal to the fistula, caused by tissue ischemia. Warmth and redness probably would characterize a problem with infection. Ecchymosis and a bruit are normal findings for a fistula.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 891,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "saunders_p0374_q04",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client arrives at a birthing center in active labor . After examination, it is determined that the client’s membranes are still intact and the client is at a −2 station. The primary health care provider prepares to perform an amniotomy. What will the nurse relay to the client as the most likely outcomes of the amniotomy? Select all that apply.",
+   "options": [
+    "Less pressure on the cervix",
+    "Decreased number of contractions",
+    "Increased efficiency of contractions",
+    "The need for increased maternal blood pressure monitoring",
+    "The need for frequent fetal heart rate monitoring to detect the presence of a prolapsed cord"
+   ],
+   "correct_indices": [
+    2,
+    4
+   ],
+   "rationale": "Amniotomy (artificial rupture of the membranes) can be used to induce labor when the condition of the cervix is favorable (ripe) or to augment labor if the progress begins to slow. Rupturing of the membranes allows the fetal head to contact the cervix more directly and may increase the efficiency of contractions. Increased monitoring of maternal blood pressure is unnecessary after this procedure. The fetal heart rate needs to be monitored frequently, as there is an increased likelihood of a prolapsed cord with ruptured membranes and a high presenting part.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 374,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0737_q09",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "The nurse has taught the client with suspected gallbladder disease about an upcoming endoscopic retrograde cholangiopancreatography (ERCP) procedure. The nurse determines that the client needs further information if the client makes which statement?",
+   "options": [
+    "“I know I must sign the consent form.”",
+    "“I hope the throat spray keeps me from gagging.”",
+    "“I’m glad I don’t have to lie still for this procedure.”",
+    "“I’m glad some intravenous medication will be given to relax me.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client does have to lie still for ERCP, which takes about 1 hour to perform. The client also has to sign a consent form. Intravenous sedation is given to relax the client, and an anesthetic spray is used to help keep the client from gagging as the endoscope is passed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 737,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0517_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A 10-year-old child with asthma is treated for acute exacerbation in the emergency department. The nurse caring for the child would monitor for which sign, knowing that it indicates a worsening of the condition?",
+   "options": [
+    "Warm, dry skin",
+    "Decreased wheezing",
+    "Pulse rate of 90 beats per minute",
+    "Respirations of 18 breaths per minute"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Asthma is a chronic inflammatory disease of the airways. Decreased wheezing in a child with asthma may be interpreted incorrectly as a positive sign when it may actually signal an inability to move air. A “silent chest” is an ominous sign during an asthma episode. With treatment, increased wheezing actually may signal that the child’s condition is improving. Warm, dry skin indicates an improvement in the child’s condition, because the child is normally diaphoretic during exacerbation. The normal pulse rate in a 10-year-old is 70 to 110 beats per minute. The normal respiratory rate in a 10-year-old is 16 to 20 breaths per minute.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0561_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The parents of a child with juvenile idiopathic arthritis call the clinic nurse because the child is experiencing a painful exacerbation of the disease. The parents ask the nurse if the child can perform rangeof-motion exercises at this time. The nurse would make which response?",
+   "options": [
+    "“Avoid all exercise during painful periods.”",
+    "“Range-of-motion exercises must be performed every day.”",
+    "“Have the child perform simple isometric exercises during this time.”",
+    "“Administer additional pain medication before performing range-of-motion exercises.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Juvenile idiopathic arthritis is an autoimmune inflammatory disease affecting the joints and other tissues, such as articular cartilage. During painful episodes of juvenile idiopathic arthritis, hot or cold packs and splinting and positioning the affected joint in a neutral position help reduce the pain. Although resting the extremity is appropriate, beginning simple isometric or tensing exercises as soon as the child is able is important. These exercises do not involve joint movement.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 561,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0125_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse reviews a client’s laboratory report and notes that the client’s serum phosphorus (phosphate) level is 1.8 mg/dL (0.58 mmol/L). Which condition most likely caused this serum phosphorus level?",
+   "options": [
+    "Malnutrition",
+    "Renal insufficiency",
+    "Hypoparathyroidism",
+    "Tumor lysis syndrome"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum phosphorus (phosphate) level is 3.0 to 4.5 mg/dL (0.97 to 1.45 mmol/L). The client is experiencing hypophosphatemia. Causative factors relate to malnutrition or starvation and the use of aluminum hydroxide–based or magnesium-based antacids. Renal insufficiency, hypoparathyroidism, and tumor lysis syndrome are causative factors of hyperphosphatemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0434_q01",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client who is receiving oxytocin to induce labor. Which assessment findings would cause the nurse to immediately discontinue the oxytocin infusion? Select all that apply.",
+   "options": [
+    "Fatigue",
+    "Drowsiness",
+    "Uterine hyperstimulation",
+    "Late decelerations of the fetal heart rate",
+    "Early decelerations of the fetal heart rate"
+   ],
+   "correct_indices": [
+    2,
+    3
+   ],
+   "rationale": "Oxytocin stimulates uterine contractions and is a pharmacological method to induce labor. Late decelerations, a nonreassuring fetal heart rate pattern, are an ominous sign, indicating fetal distress. Oxytocin infusion must be stopped when any signs of uterine hyperstimulation, late decelerations, or other adverse effects occur. Some obstetricians prescribe the administration of oxytocin in 10-minute pulsed infusions rather than as a continuous infusion. This pulsed method, which is more like endogenous secretion of oxytocin, is reported to be effective for labor induction and requires significantly less oxytocin use. Drowsiness and fatigue may be caused by the labor experience. Early decelerations of the fetal heart rate are a reassuring sign and do not indicate fetal distress.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 434,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0166_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse instructs a client with chronic kidney disease who is receiving hemodialysis about dietary modifications. The nurse determines that the client understands these dietary modifications if the client selects which items from the dietary menu?",
+   "options": [
+    "Cream of wheat, blueberries, coffee",
+    "Sausage and eggs, banana, orange juice",
+    "Bacon, cantaloupe melon, tomato juice",
+    "Cured pork, grits, strawberries, orange juice"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The diet for a client with chronic kidney disease who is receiving hemodialysis should include controlled amounts of sodium, phosphorus, calcium, potassium, and fluids, which is indicated in the correct option. The food items in the remaining options are high in sodium, phosphorus, or potassium.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 166,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0068_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is completing the admission assessment of a client who is intellectually disabled. Which part of the client encounter may require more time to complete?",
+   "options": [
+    "The history",
+    "The physical assessment",
+    "The nursing plan of care",
+    "The medication reconciliation"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Intellectually disabled clients tend to have difficulty trying to remember their medical history. It may be necessary for the nurse to take more time to ask questions in a variety of different ways when collecting the history data. The physical assessment, nursing plan of care, and medication reconciliation portions, although they rely on the history, take less time because they require less client questioning.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 68,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p1088_q08",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is assessing a client who was admitted 24 hours ago for a fractured humerus. Which findings would alert the nurse to the potential for alcohol withdrawal delirium?",
+   "options": [
+    "Hypotension, ataxia, hunger",
+    "Stupor, lethargy, muscular rigidity",
+    "Hypotension, coarse hand tremors, lethargy",
+    "Hypertension, changes in level of consciousness, hallucinations"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Symptoms associated with alcohol withdrawal delirium typically include hypertension, tachycardia, nausea and vomiting, tremors (especially in the hand), sweating, anxiety, agitation, tactile disturbances, hallucinations such as auditory or visual disturbances, headache, and disorientation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.3"
+  },
+  {
+   "id": "saunders_p1012_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is analyzing the laboratory studies on a client receiving dantrolene to treat muscle spasms from an injury. Which laboratory test would identify an adverse effect associated with the administration of this medication?",
+   "options": [
+    "Platelet count",
+    "Creatinine level",
+    "Liver function tests",
+    "Blood urea nitrogen level"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Dose-related liver damage is the most serious adverse effect of dantrolene. To reduce the risk of liver damage, liver function tests should be performed before treatment and throughout the treatment interval. Dantrolene is administered at the lowest effective dosage for the shortest time necessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0190_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse notes documentation that a client is exhibiting Cheyne-Stokes respirations. On assessment of the client, the nurse would expect to note which finding?",
+   "options": [
+    "Rhythmic respirations with periods of apnea",
+    "Regular rapid and deep, sustained respirations",
+    "Totally irregular respiration in rhythm and depth",
+    "Irregular respirations with pauses at the end of inspiration and expiration"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Cheyne-Stokes respirations are rhythmic respirations with periods of apnea and can indicate a metabolic dysfunction in the cerebral hemisphere or basal ganglia. Neurogenic hyperventilation is a regular rapid and deep, sustained respiration that can indicate a dysfunction in the low midbrain and middle pons. Ataxic respirations are totally irregular in rhythm and depth and indicate a dysfunction in the medulla. Apneustic respirations are irregular respirations with pauses at the end of inspiration and expiration and can indicate a dysfunction in the middle or caudal pons.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0422_q13",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is planning care for the newborn of a birthing parent with diabetes mellitus. What is the priority nursing consideration for this newborn?",
+   "options": [
+    "Developmental delays because of excessive size",
+    "Maintaining safety because of low blood glucose levels",
+    "Choking because of impaired suck and swallow reflexes",
+    "Elevated body temperature because of excess fat and glycogen"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The newborn of a diabetic birthing parent is at risk for hypoglycemia, so maintaining safety because of low blood glucose levels would be a priority. The newborn would also be at risk for hyperbilirubinemia, respiratory distress, hypocalcemia, and congenital anomalies. Developmental delays, choking, and an elevated body temperature are not expected problems.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0793_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client has a prescription to take guaifenesin. The nurse determines that the client understands the proper administration of this medication if the client states that they will perform which action?",
+   "options": [
+    "Take an extra dose if fever develops",
+    "Take the medication with meals only",
+    "Increase water intake when taking the medication",
+    "Decrease the amount of daily fluid intake"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Guaifenesin is an expectorant and needs to be taken with a full glass of water to decrease the viscosity of secretions. Extra doses would not be taken. The client would contact the primary health care provider if the cough lasts longer than 1 week or is accompanied by fever, rash, sore throat, or persistent headache. Fluids are needed to decrease the viscosity of secretions. The medication does not have to be taken with meals.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  }
+ ]
+}

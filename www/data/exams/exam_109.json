@@ -1,0 +1,548 @@
+{
+ "id": "exam_109",
+ "title": "Web Practice Set 9",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_d555855d3380f1",
+   "type": "single_choice",
+   "stem": "Which of the following describes the correct emergency treatment for a patient exhibiting signs of anaphylaxis (swelling of throat, difficulty breathing)?",
+   "options": [
+    "Administer epinephrine (EpiPen) immediately",
+    "Administer oral antihistamines and wait 30 minutes",
+    "Offer small sips of water to clear the throat",
+    "Induce vomiting immediately"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Anaphylaxis is a life-threatening medical emergency requiring immediate administration of epinephrine to reverse airway constriction and hypotension.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:8",
+    "original_correct_text": "Administer epinephrine (EpiPen) immediately",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "web_samkarya_76e7a38f8e359b",
+   "type": "single_choice",
+   "stem": "Which population is at the highest risk for severe complications from Listeria monocytogenes, and which food should they avoid?",
+   "options": [
+    "Toddlers; apple juice",
+    "Adolescents; peanut butter",
+    "Athletes; protein shakes",
+    "Pregnant women; unheated deli meats and soft cheeses"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Listeria can cross the placenta and cause miscarriage or stillbirth. Pregnant women are advised to avoid soft cheeses (brie, feta) and cold deli meats unless heated to steaming.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:9",
+    "original_correct_text": "Pregnant women; unheated deli meats and soft cheeses",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_3da65ad7886056",
+   "type": "single_choice",
+   "stem": "Ground beef poses a unique risk for *E. coli* O157:H7 compared to whole steaks because:",
+   "options": [
+    "Ground beef has a lower water content",
+    "Ground beef is harvested from a different animal",
+    "Surface bacteria are mixed into the center of the meat during grinding",
+    "Whole steaks are cooked to higher temperatures"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Bacteria live on the surface of meat. Grinding distributes surface bacteria throughout the interior, necessitating a higher cooking temperature (155°F) compared to whole cuts (145°F).",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:10",
+    "original_correct_text": "Surface bacteria are mixed into the center of the meat during grinding",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_00b3c24ebc155d",
+   "type": "single_choice",
+   "stem": "Which enzyme is deficient in a patient with lactose intolerance?",
+   "options": [
+    "Lactase",
+    "Pepsin",
+    "Lipase",
+    "Amylase"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Lactose intolerance is caused by a deficiency in lactase, the enzyme required to break down lactose (milk sugar) in the small intestine.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:11",
+    "original_correct_text": "Lactase",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_97b31d803e86d9",
+   "type": "single_choice",
+   "stem": "The minimal internal safe cooking temperature for ground beef is:",
+   "options": [
+    "155°F",
+    "135°F",
+    "145°F",
+    "165°F"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Ground meats (beef, pork) must be cooked to 155°F (for 17 seconds) to ensure safety. Poultry is 165°F; whole cuts are 145°F.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:12",
+    "original_correct_text": "155°F",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "web_samkarya_8c6c2738f5e273",
+   "type": "single_choice",
+   "stem": "Hemorrhagic colitis and Hemolytic Uremic Syndrome (HUS) are severe complications associated with which foodborne pathogen?",
+   "options": [
+    "Norovirus",
+    "Salmonella typhi",
+    "Clostridium perfringens",
+    "E. coli O157:H7"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Shiga toxin-producing E. coli (STEC), such as O157:H7, can cause bloody diarrhea (hemorrhagic colitis) and kidney failure (HUS), particularly in children.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:13",
+    "original_correct_text": "E. coli O157:H7",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_d1690a7ee31c91",
+   "type": "single_choice",
+   "stem": "Which of the following is the safest method for thawing a frozen turkey?",
+   "options": [
+    "Thawing in the refrigerator on the bottom shelf",
+    "Using a hair dryer",
+    "Submerging it in warm water",
+    "Leaving it on the kitchen counter overnight"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Thawing in the refrigerator keeps the bird out of the Danger Zone (40°F-140°F). Thawing on the counter allows dormant bacteria to multiply rapidly as the outer layers warm up.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:14",
+    "original_correct_text": "Thawing in the refrigerator on the bottom shelf",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "web_samkarya_f0b2576ef7ba16",
+   "type": "single_choice",
+   "stem": "A food worker diagnosed with Hepatitis A or Norovirus must be:",
+   "options": [
+    "Restricted to washing dishes only",
+    "Excluded from the food operation until medically cleared",
+    "Allowed to work if they wear double gloves",
+    "Allowed to work if asymptomatic for 12 hours"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Hepatitis A and Norovirus are highly contagious and spread via the fecal-oral route. Infected workers must be excluded from the operation to prevent an outbreak.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:15",
+    "original_correct_text": "Excluded from the food operation until medically cleared",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "web_samkarya_a53e72bfa2868e",
+   "type": "single_choice",
+   "stem": "Cross-contamination refers to:",
+   "options": [
+    "Cleaning surfaces with soap but not sanitizer",
+    "The transfer of pathogens from one food/surface to another",
+    "Storing food in the refrigerator for too long",
+    "Cooking different foods at different temperatures"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Cross-contamination occurs when pathogens are transferred from raw food (like chicken) to ready-to-eat food (like lettuce) via hands, cutting boards, or utensils.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:16",
+    "original_correct_text": "The transfer of pathogens from one food/surface to another",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "web_samkarya_20fef3cbff4633",
+   "type": "single_choice",
+   "stem": "Which of the following foods is one of the Big 9 major food allergens regulated in the US?",
+   "options": [
+    "Strawberries",
+    "Chocolate",
+    "Corn",
+    "Soy"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The major allergens are Milk, Eggs, Fish, Shellfish, Tree Nuts, Peanuts, Wheat, Soy, and Sesame. Corn and strawberries are not classified as major allergens under current US labeling laws.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:17",
+    "original_correct_text": "Soy",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "web_samkarya_8a504d141b9a80",
+   "type": "single_choice",
+   "stem": "Infants under one year of age should not be fed honey because of the risk of:",
+   "options": [
+    "Infant botulism",
+    "Anaphylaxis",
+    "Choking",
+    "Salmonellosis"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Honey can contain Clostridium botulinum spores. While harmless to adults/older children, an infant's digestive system allows the spores to grow and produce toxins.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:18",
+    "original_correct_text": "Infant botulism",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "web_samkarya_5b943f75e2b801",
+   "type": "single_choice",
+   "stem": "When properly washing hands, the total time spent should be at least 20 seconds, with vigorous scrubbing taking up at least:",
+   "options": [
+    "10-15 seconds",
+    "30 seconds",
+    "60 seconds",
+    "5 seconds"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Proper handwashing involves wetting hands, applying soap, and scrubbing for 10-15 seconds, followed by rinsing and drying, for a total process of ~20 seconds.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:19",
+    "original_correct_text": "10-15 seconds",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "web_samkarya_023c0e627d912a",
+   "type": "single_choice",
+   "stem": "What is the primary danger of leaving cooked rice at room temperature for an extended period?",
+   "options": [
+    "Chemical oxidation",
+    "Formation of mold",
+    "Growth of *Bacillus cereus*",
+    "Growth of *Salmonella*"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Cooked rice is prone to *Bacillus cereus*, a spore-forming bacterium that survives cooking. If left at room temp, spores germinate and produce a toxin causing 'Fried Rice Syndrome'.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:20",
+    "original_correct_text": "Growth of *Bacillus cereus*",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_ffd8fcd640a589",
+   "type": "single_choice",
+   "stem": "In a clinical setting, a 'gluten-free' label guarantees that the food contains less than which concentration of gluten?",
+   "options": [
+    "Zero detected gluten",
+    "5 grams per serving",
+    "20 parts per million (ppm)",
+    "100 parts per million (ppm)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "FDA regulations allow the 'gluten-free' label on foods with less than 20 ppm of gluten, the level consistently shown to be safe for most people with Celiac disease.",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:21",
+    "original_correct_text": "20 parts per million (ppm)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_97a3daf482b0ba",
+   "type": "single_choice",
+   "stem": "Which of the following symptoms is unique to Botulism compared to other common foodborne illnesses?",
+   "options": [
+    "Projectile vomiting",
+    "Bloody diarrhea",
+    "Double vision and difficulty swallowing",
+    "High fever and chills"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Botulism neurotoxins cause descending paralysis, starting with cranial nerves. Early symptoms include diplopia (double vision), dysphagia (difficulty swallowing), and ptosis (drooping eyelids).",
+   "topic": "HOSA Nutrition: Food-related Illnesses, Intolerances & Allergies",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/dietaryEpidemiology.json",
+    "title": "HOSA Nutrition — Dietary Epidemiology",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/dietaryEpidemiology.json:22",
+    "original_correct_text": "Double vision and difficulty swallowing",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

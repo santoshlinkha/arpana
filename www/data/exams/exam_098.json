@@ -1,0 +1,426 @@
+{
+ "id": "exam_098",
+ "title": "Saunders Practice Set 98",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0275_q07",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse educator is preparing to conduct a teaching session about school-age children regarding the theories of growth and development and plans to discuss Kohlberg’s theory of moral development. What information would the nurse include in the session? Select all that apply.",
+   "options": [
+    "Individuals move through all six stages in a sequential fashion.",
+    "Moral development progresses in relationship to cognitive development.",
+    "A person’s ability to make moral judgments develops over a period of time.",
+    "The theory provides a framework for understanding how individuals determine a moral code to guide their behavior.",
+    "In stage 1 (punishment-obedience orientation), children are expected to reason as mature members of society.",
+    "In stage 2 (instrumental-relativist orientation), the child conforms to rules to obtain rewards or have favors returned."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "rationale": "Kohlberg’s theory states that individuals move through stages of development in a sequential fashion but that not everyone reaches stages 5 and 6 in their development of personal morality. The theory provides a framework for understanding how individuals determine a moral code to guide their behavior. It states that moral development progresses in relationship to cognitive development and that a person’s ability to make moral judgments develops over a period of time. In stage 1, ages 2 to 3 years (punishmentobedience orientation), children cannot reason as mature members of society. In stage 2, ages 4 to 7 years (instrumentalrelativist orientation), the child conforms to rules to obtain rewards or have favors returned.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0964_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse has instructed the family of a client with a stroke (brain attack) who has homonymous hemianopsia about measures to help the client overcome the deficit. Which statement suggests that the family understands the measures to use when caring for the client?",
+   "options": [
+    "“We need to discourage wearing eyeglasses.”",
+    "“We need to place objects in the impaired field of vision.”",
+    "“We need to approach from the impaired field of vision.”",
+    "“We need to encourage head turning to scan the lost visual field.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Homonymous hemianopsia is loss of half of the visual field. The client with homonymous hemianopsia needs to have objects placed in the intact field of vision, and the nurse also would approach the client from the intact side. The nurse instructs the client to scan the environment to overcome the visual deficit and does client teaching from within the intact field of vision. The nurse encourages the use of personal eyeglasses, if they are available.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 964,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0492_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The clinic nurse reviews the record of an infant and notes that the primary health care provider (PHCP) has documented a diagnosis of suspected Hirschsprung’s disease. The nurse reviews the assessment findings documented in the record, knowing that which sign most likely led the parent to seek health care for the infant?",
+   "options": [
+    "Diarrhea",
+    "Projectile vomiting",
+    "Regurgitation of feedings",
+    "Foul-smelling ribbon-like stools"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hirschsprung’s disease is a congenital anomaly also known as congenital aganglionosis or aganglionic megacolon. It occurs as the result of an absence of ganglion cells in the rectum and other areas of the affected intestine. Chronic constipation beginning in the first month of life and resulting in pellet-like or ribbon-like stools that are foul-smelling is a clinical manifestation of this disorder. Delayed passage or absence of meconium stool in the neonatal period is also a sign. Bowel obstruction, especially in the neonatal period; abdominal pain and distention; and failure to thrive are also clinical manifestations. Options 1, 2, and 3 are not associated specifically with this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0501_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The day care nurse is observing a 2-year-old child and suspects that the child may have strabismus. Which observation made by the nurse indicates the presence of this condition?",
+   "options": [
+    "The child has difficulty hearing.",
+    "The child consistently tilts the head to see.",
+    "The child does not respond when spoken to.",
+    "The child consistently turns the head to hear."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Strabismus is a condition in which the eyes are not aligned because of lack of coordination of the extraocular muscles. The nurse may suspect strabismus in a child when the child complains of frequent headaches, squints, or tilts the head to see. Other manifestations include crossed eyes, closing one eye to see, diplopia, photophobia, loss of binocular vision, or impairment of depth perception. Options 1, 3, and 4 are not indicative of this condition.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1073_q07",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted to a medical nursing unit with a diagnosis of acute blindness after being involved in a hit-and-run accident. When diagnostic testing cannot identify any organic reason why this client cannot see, a mental health consult is prescribed. The nurse plans care based on which mental health condition?",
+   "options": [
+    "Psychosis",
+    "Repression",
+    "Conversion disorder",
+    "Dissociative disorder"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A conversion disorder is the alteration or loss of a physical function that cannot be explained by any known pathophysiological mechanism. A conversion disorder is thought to be an expression of a psychological need or conflict. In this situation, the client witnessed an accident that was so psychologically painful that the client became blind. Psychosis is a state in which a person’s mental capacity to recognize reality, communicate, and relate to others is impaired, interfering with the person’s ability to deal with life’s demands. Repression is a coping mechanism in which unacceptable feelings are kept out of awareness. A dissociative disorder is a disturbance or alteration in the normally integrative functions of identity, memory, or consciousness.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0359_q16",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Management of Care",
+   "stem": "An ultrasound is performed on a client at term gestation who is experiencing moderate vaginal bleeding. The results of the ultrasound indicate that abruptio placentae is present. On the basis of these findings, the nurse would prepare the client for which anticipated prescription?",
+   "options": [
+    "Delivery of the fetus",
+    "Strict monitoring of intake and output",
+    "Complete bed rest for the remainder of the pregnancy",
+    "The need for weekly monitoring of coagulation studies until the time of delivery"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Abruptio placentae is the premature separation of the placenta from the uterine wall after the 20th week of gestation and before the fetus is delivered. The goal of management in abruptio placentae is to control the hemorrhage and deliver the fetus as soon as possible. Delivery is the treatment of choice if the fetus is at term gestation or if the bleeding is moderate to severe and the client or fetus is in jeopardy. Because delivery of the fetus is necessary, options 2, 3, and 4 are incorrect regarding management of a client with abruptio placentae.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 359,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0435_q10",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client in preterm labor who is receiving intravenous magnesium sulfate. The nurse would monitor for which adverse effects of this medication? Select all that apply.",
+   "options": [
+    "Flushing",
+    "Hypertension",
+    "Increased urine output",
+    "Depressed respirations",
+    "Extreme muscle weakness",
+    "Hyperactive deep tendon reflexes"
+   ],
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "Magnesium sulfate is a central nervous system depressant and relaxes smooth muscle, including the uterus. It is used to halt preterm labor contractions and is used for preeclamptic clients to prevent seizures. Adverse effects include flushing, depressed respirations, depressed deep tendon reflexes, hypotension, extreme muscle weakness, decreased urine output, pulmonary edema, and elevated serum magnesium levels.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0738_q24",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse provides instructions to a client about measures to treat irritable bowel syndrome (IBS). Which statement by the client indicates a need for further teaching?",
+   "options": [
+    "“I need to limit my intake of dietary fiber.”",
+    "“I need to drink plenty, at least 8 to 10 cups daily.”",
+    "“I need to eat regular meals and chew my food well.”",
+    "“I will take the prescribed medications because they will regulate my bowel patterns.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "IBS is a functional gastrointestinal disorder that causes chronic or recurrent diarrhea, constipation, and/or abdominal pain and bloating. Dietary fiber and bulk help produce bulky, soft stools and establish regular bowel elimination habits. Therefore, the client would consume a highfiber diet. Eating regular meals, drinking 8 to 10 cups of liquid a day, and chewing food slowly help promote normal bowel function. Medication therapy depends on the main symptoms of IBS. Bulk-forming laxatives or antidiarrheal agents or other agents may be prescribed.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 24
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0375_q08",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is caring for a client in labor and is monitoring the fetal heart rate patterns. The nurse notes the presence of episodic accelerations on the electronic fetal monitor tracing. Which action is most appropriate?",
+   "options": [
+    "Notify the primary health care provider of the findings.",
+    "Reposition the client and check the monitor for changes in the fetal tracing.",
+    "Take the client’s vital signs and tell the client that bed rest is required to conserve oxygen.",
+    "Document the findings and tell the client that the pattern on the monitor indicates fetal well-being."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Accelerations are transient increases in the fetal heart rate that often accompany contractions or are caused by fetal movement. Episodic accelerations are thought to be a sign of fetal well-being and adequate oxygen reserve. Options 1, 2, and 3 are inaccurate nursing actions and are unnecessary.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0774_q17",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse performs an admission assessment on a client with a diagnosis of tuberculosis. The nurse would check the results of which diagnostic test that will confirm this diagnosis?",
+   "options": [
+    "Chest x-ray",
+    "Bronchoscopy",
+    "Sputum culture",
+    "Tuberculin skin test"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Tuberculosis is definitively diagnosed through culture and isolation of Mycobacterium tuberculosis. A presumptive diagnosis is made based on a tuberculin skin test, a sputum smear that is positive for acid-fast bacteria, a chest x-ray, and histological evidence of granulomatous disease on biopsy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0493_q10",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "Which interventions would the nurse include when creating a care plan for a child with hepatitis? Select all that apply.",
+   "options": [
+    "Providing a low-fat, well-balanced diet",
+    "Teaching the child effective handwashing techniques",
+    "Scheduling playtime in the playroom with other children",
+    "Notifying the primary health care provider (PHCP) if jaundice is present",
+    "Instructing the parents to avoid administering medications unless prescribed",
+    "Arranging for indefinite homeschooling because the child will not be able to return to school"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "Hepatitis is an acute or chronic inflammation of the liver that may be caused by a virus, a medication reaction, or another disease process. Because hepatitis can be viral, standard precautions need to be instituted in the hospital. The child would be discouraged from sharing toys, so playtime in the playroom with other children is not part of the plan of care. The child will be allowed to return to school 1 week after the onset of jaundice, so indefinite homeschooling would not need to be arranged. Jaundice is an expected finding with hepatitis and would not warrant notification of the PHCP. Provision of a low-fat, well-balanced diet is recommended. Parents are cautioned about administering any medication to the child, because normal doses of many medications may become dangerous, owing to the liver’s inability to detoxify and excrete them. Handwashing is the most effective measure for control of hepatitis in any setting, and effective handwashing can prevent the immunocompromised child from contracting an opportunistic type of infection.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 493,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0940_q03",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse prepares a client for ear irrigation as prescribed by the primary health care provider. Which action would the nurse take when performing the procedure?",
+   "options": [
+    "Warm the irrigating solution to 98.6° F (37.0° C).",
+    "Position the client with the affected side up following the irrigation.",
+    "Direct a slow, steady stream of irrigation solution toward the eardrum.",
+    "Assist the client to turn their head so that the ear to be irrigated is facing upward."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Before ear irrigation, the nurse would inspect the tympanic membrane to ensure that it is intact. The irrigating solution needs to be warmed to 98.6° F (37.0° C), because a solution temperature that is not close to the client’s body temperature will cause ear injury, nausea, and vertigo. The nurse would check the temperature of the solution on the inner forearm. The affected side needs to be down following the irrigation to assist in drainage of the fluid. When irrigating, a direct and slow steady stream of irrigation solution is directed toward the wall of the canal, not toward the eardrum. The client is positioned sitting, facing forward with the head in a natural position; if the ear is faced upward, the nurse would not be able to visualize the canal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 940,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.8"
+  },
+  {
+   "id": "saunders_p0263_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is providing care for a client with ulcerative colitis who underwent the creation of a transverse colostomy. Which observation requires immediate notification of the surgeon?",
+   "options": [
+    "Stoma is beefy red and shiny.",
+    "Stoma has a purple discoloration.",
+    "Skin excoriation is noted around the stoma.",
+    "Semiformed stool is noted in the ostomy pouch."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Ischemia of the stoma would be associated with a dusky or bluish or purple color. A beefy red and shiny stoma is normal and expected. Skin excoriation needs to be addressed and treated but does not require as immediate attention as purple discoloration of the stoma. Semiformed stool is a normal finding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 263,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.1"
+  },
+  {
+   "id": "saunders_p0738_q15",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is reviewing the prescription for a client admitted to the hospital with a diagnosis of acute pancreatitis. Which interventions would the nurse expect to be prescribed for the client? Select all that apply.",
+   "options": [
+    "Maintain NPO (nothing by mouth) status.",
+    "Encourage coughing and deep breathing.",
+    "Give small, frequent high-calorie feedings.",
+    "Maintain the client in a supine and flat position.",
+    "Give hydromorphone intravenously as prescribed for pain.",
+    "Maintain intravenous fluids at 10 mL/hr to keep the vein open."
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "The client with acute pancreatitis normally is placed on NPO status to rest the pancreas and suppress gastrointestinal secretions, so adequate intravenous hydration is necessary. Because abdominal pain is a prominent symptom of pancreatitis, pain medications such as hydromorphone are prescribed. Some clients experience lessened pain by assuming positions that flex the trunk, with the knees drawn up to the chest. A side-lying position with the head elevated 45 degrees decreases tension on the abdomen and may help ease the pain. The client is susceptible to respiratory infections because the retroperitoneal fluid raises the diaphragm, which causes the client to take shallow, guarded abdominal breaths. Therefore, measures such as turning, coughing, and deep breathing are instituted.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 738,
+    "question_number": 15
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0492_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is caring for a newborn with a suspected diagnosis of imperforate anus. The nurse monitors the infant, knowing that which is a clinical manifestation associated with this disorder?",
+   "options": [
+    "Bile-stained fecal emesis",
+    "The passage of currant jelly–like stools",
+    "Failure to pass meconium stool in the first 24 hours after birth",
+    "Sausage-shaped mass palpated in the upper right abdominal quadrant"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Imperforate anus is the incomplete development or absence of the anus in its normal position in the perineum. During the newborn assessment, this defect would be identified easily on sight. However, a rectal thermometer or tube may be necessary to determine patency if meconium is not passed in the first 24 hours after birth. Other assessment findings include absence or stenosis of the anal rectal canal, presence of an anal membrane, and an external fistula to the perineum. Options 1, 2, and 4 are findings noted in intussusception.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  }
+ ]
+}

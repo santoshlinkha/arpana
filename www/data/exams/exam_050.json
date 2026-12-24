@@ -1,0 +1,423 @@
+{
+ "id": "exam_050",
+ "title": "Saunders Practice Set 50",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0736_q04",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client diagnosed with viral hepatitis is complaining of “no appetite” and “losing my taste for food.” What instruction would the nurse give the client to provide adequate nutrition?",
+   "options": [
+    "Select foods high in fat.",
+    "Increase intake of fluids, including juices.",
+    "Eat a good supper, when anorexia is less severe.",
+    "Eat less often, preferably only three large meals daily."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Although no special diet is required to treat viral hepatitis, it is generally recommended that clients consume a low-fat diet, as fat may be tolerated poorly because of decreased bile production. Small, frequent meals are preferable and may even prevent nausea. Frequently, appetite is better in the morning, so it is easier to eat a good breakfast. An adequate fluid intake of 2500 to 3000 mL/day that includes nutritional juices is also important.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p1192_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is assessing a client with multiple trauma who is at risk for developing acute respiratory distress syndrome. The nurse would assess for which earliest sign of acute respiratory distress syndrome?",
+   "options": [
+    "Bilateral wheezing",
+    "Inspiratory crackles",
+    "Intercostal retractions",
+    "Increased respiratory rate"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The earliest detectable sign of acute respiratory distress syndrome is an increased respiratory rate, which can begin from 1 to 96 hours after the initial insult to the body. This is followed by increasing dyspnea, air hunger, retraction of accessory muscles, and cyanosis. Breath sounds may be clear or consist of fine inspiratory crackles or diffuse coarse crackles.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1192_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client with a head injury for signs of increased intracranial pressure. The nurse would note which trend in vital signs if the intracranial pressure is rising?",
+   "options": [
+    "Increasing temperature, increasing pulse, increasing respirations, decreasing blood pressure",
+    "Increasing temperature, decreasing pulse, decreasing respirations, increasing blood pressure",
+    "Decreasing temperature, decreasing pulse, increasing respirations, decreasing blood pressure",
+    "Decreasing temperature, increasing pulse, decreasing respirations, increasing blood pressure"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A change in vital signs may be a late sign of increased intracranial pressure. Trends include increasing temperature and blood pressure and decreasing pulse and respirations. Respiratory irregularities also may occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0642_q03",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "generate_solutions",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "When caring for a client with cervical cancer who has an internal radiation implant, the nurse would observe which principles? Select all that apply.",
+   "options": [
+    "Limiting the time with the client to 1 hour per shift.",
+    "Keeping pregnant persons out of the client’s room.",
+    "Placing the client in a private room with a private bath.",
+    "Wearing a lead shield when providing direct client care.",
+    "Removing the dosimeter film badge when entering the client’s room.",
+    "Allowing individuals younger than 16 years old in the room as long as they are 6 feet away from the client."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    3
+   ],
+   "rationale": "The time that the nurse spends in the room of a client with an internal radiation implant is 30 minutes per shift. The client must be placed in a private room with a private bath. Lead shielding can be used to reduce the transmission of radiation. The dosimeter film badge must be worn when in the client’s room. Children younger than 16 years of age and pregnant individuals are not allowed in the client’s room.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 642,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "2.4"
+  },
+  {
+   "id": "saunders_p0686_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with diabetes mellitus demonstrates acute anxiety when admitted to the hospital for the treatment of hyperglycemia. What is the appropriate intervention to decrease the client’s anxiety?",
+   "options": [
+    "Administer a sedative.",
+    "Convey empathy, trust, and respect toward the client.",
+    "Ignore the signs and symptoms of anxiety, anticipating that they will soon disappear.",
+    "Make sure that the client is familiar with the correct medical terms to promote understanding of what is happening."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Anxiety is a subjective feeling of apprehension, uneasiness, or dread. The appropriate intervention is to address the client’s feelings related to the anxiety. Administering a sedative is not the most appropriate intervention and does not address the source of the client’s anxiety. The nurse should not ignore the client’s anxious feelings. Anxiety needs to be managed before meaningful client education can occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p0644_q22",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse manager is teaching the nursing staff about signs and symptoms related to hypercalcemia in a client with metastatic prostate cancer and tells the staff that which is a late sign or symptom of this oncological emergency?",
+   "options": [
+    "Headache",
+    "Dysphagia",
+    "Constipation",
+    "Electrocardiographic changes"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hypercalcemia is a manifestation of bone metastasis in late-stage cancer. Headache and dysphagia are not associated with hypercalcemia. Constipation may occur early in the process. Electrocardiogram changes include shortened ST segment and a widened T wave.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 22
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0435_q10",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client in preterm labor who is receiving intravenous magnesium sulfate. The nurse would monitor for which adverse effects of this medication? Select all that apply.",
+   "options": [
+    "Flushing",
+    "Hypertension",
+    "Increased urine output",
+    "Depressed respirations",
+    "Extreme muscle weakness",
+    "Hyperactive deep tendon reflexes"
+   ],
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "Magnesium sulfate is a central nervous system depressant and relaxes smooth muscle, including the uterus. It is used to halt preterm labor contractions and is used for preeclamptic clients to prevent seizures. Adverse effects include flushing, depressed respirations, depressed deep tendon reflexes, hypotension, extreme muscle weakness, decreased urine output, pulmonary edema, and elevated serum magnesium levels.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0203_q08",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A parent calls a neighbor who is a nurse and tells the nurse that their 3-year-old child has just ingested liquid furniture polish. The nurse would direct the parent to take which immediate action?",
+   "options": [
+    "Induce vomiting.",
+    "Call an ambulance.",
+    "Call the Poison Control Center.",
+    "Bring the child to the emergency department."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "If a poisoning occurs, the Poison Control Center needs to be contacted immediately. Vomiting would not be induced if the victim is unconscious or if the substance ingested is a strong corrosive or petroleum product. Bringing the child to the emergency department or calling an ambulance would not be the initial action because this would delay treatment. The Poison Control Center may advise the parent to bring the child to the emergency department; if this is the case, the parent needs to call an ambulance.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.1"
+  },
+  {
+   "id": "saunders_p0574_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse provides home care instructions to the parent of a child with acquired immunodeficiency syndrome (AIDS). Which statement by the parent indicates the need for further teaching?",
+   "options": [
+    "“I will wash my hands frequently.”",
+    "“I will keep my child’s immunizations up to date.”",
+    "“I will avoid direct unprotected contact with my child’s body fluids.”",
+    "“I can send my child to day care with a fever as long as it is a low-grade fever.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "AIDS is a disorder caused by human immunodeficiency virus (HIV) and characterized by generalized dysfunction of the immune system. A child with AIDS who is sick or has a fever needs to be kept home and not brought to a day care center. Options 1, 2, and 3 are correct statements and would be actions a caregiver needs to take when the child has AIDS.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 574,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0904_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "Nitrofurantoin is prescribed for a client with a urinary tract infection. The client contacts the nurse and reports a cough, chills, fever, and difficulty breathing. The nurse would make which interpretation about the client’s complaints?",
+   "options": [
+    "The client may have contracted the flu.",
+    "The client is experiencing anaphylaxis.",
+    "The client is experiencing expected effects of the medication.",
+    "The client is experiencing a pulmonary reaction requiring cessation of the medication."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Nitrofurantoin can induce two kinds of pulmonary reactions: acute and subacute. Acute reactions, which are most common, manifest with dyspnea, chest pain, chills, fever, cough, and alveolar infiltrates. These symptoms resolve 2 to 4 days after discontinuing the medication. Acute pulmonary responses are thought to be hypersensitivity reactions. Subacute reactions are rare and occur during prolonged treatment. Symptoms (e.g., dyspnea, cough, malaise) usually regress over weeks to months following nitrofurantoin withdrawal. However, in some clients, permanent lung damage may occur. The remaining options are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 904,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0104_q10",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The charge nurse is planning the assignment for the day. Which factors would the nurse remain mindful of when delegating tasks? Select all that apply.",
+   "options": [
+    "The acuity level of the clients",
+    "Specific requests from the staff",
+    "The clustering of the rooms on the unit",
+    "The number of anticipated client discharges",
+    "Client needs and workers’ needs and abilities"
+   ],
+   "correct_indices": [
+    0,
+    4
+   ],
+   "rationale": "There are guidelines that the nurse would use when delegating tasks. These include the following: ensure client safety; be aware of individual variations in work abilities; determine which tasks can be delegated and to whom; match the task to the delegatee on the basis of the nurse practice act and appropriate position descriptions; provide directions that are clear, concise, accurate, and complete; validate the delegatee’s understanding of the directions; communicate a feeling of confidence to the delegatee and provide feedback promptly after the task is performed; and maintain continuity of care as much as possible when assigning client care. Staff requests, convenience (as in clustering of client rooms), and anticipated changes in unit census are not specific guidelines to use when delegating tasks, but may be considered when making assignments.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 104,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0167_q08",
+   "type": "single_choice",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is recovering from abdominal surgery and has a large abdominal wound. The nurse would encourage the client to eat which food item that is naturally high in vitamin C to promote wound healing?",
+   "options": [
+    "Milk",
+    "Oranges",
+    "Bananas",
+    "Chicken"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Citrus fruits and juices are especially high in vitamin C. Bananas are high in potassium. Meats and dairy products are two food groups that are high in the B vitamins.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 167,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "saunders_p0445_q08",
+   "type": "sata",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse caring for a child who sustained a burn injury plans care based on which pediatric considerations associated with this injury? Select all that apply.",
+   "options": [
+    "Scarring is less severe in a child than in an adult.",
+    "A delay in growth may occur after a burn injury.",
+    "An immature immune system presents an increased risk of infection for infants and young children.",
+    "Fluid resuscitation is unnecessary unless the burned area is more than 25% of the total body surface area.",
+    "The lower proportion of body fluid to body mass in a child increases the risk of cardiovascular problems.",
+    "Infants and young children are at increased risk for protein and calorie deficiency, because they have smaller muscle mass and less body fat than adults."
+   ],
+   "correct_indices": [
+    1,
+    2,
+    5
+   ],
+   "rationale": "Pediatric considerations in the care of a burn victim include the following: Scarring is more severe in a child than in an adult. A delay in growth may occur after a burn injury. An immature immune system presents an increased risk of infection for infants and young children. The higher proportion of body fluid to body mass in a child increases the risk of cardiovascular problems. Burns involving more than 10% of total body surface area require some form of fluid resuscitation. Infants and young children are at increased risk for protein and calorie deficiencies because they have smaller muscle mass and less body fat than adults.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 445,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0203_q07",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse enters a client’s room and finds that the wastebasket is on fire. The nurse immediately assists the client out of the room. What is the next nursing action?",
+   "options": [
+    "Call for help.",
+    "Extinguish the fire.",
+    "Activate the fire alarm.",
+    "Confine the fire by closing the room door."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The order of priority in the event of a fire is to rescue the clients who are in immediate danger. The next step is to activate the fire alarm. The fire then is confined by closing all doors and, finally, the fire is extinguished.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 203,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "2.2"
+  },
+  {
+   "id": "saunders_p0892_q19",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is admitted to the hospital with a diagnosis of benign prostatic hyperplasia, and a transurethral resection of the prostate is performed. Four hours after surgery, the nurse takes the client’s vital signs and empties the urinary drainage bag. Which assessment finding indicates the need to notify the primary health care provider (PHCP)?",
+   "options": [
+    "Red, bloody urine",
+    "Pain rated as 2 on a 0 to 10 pain scale",
+    "Urinary output of 200 mL higher than intake",
+    "Blood pressure, 100/50 mm Hg; pulse, 130 beats per minute"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Frank bleeding (arterial or venous) may occur during the first day after surgery. Some hematuria is usual for several days after surgery. A urinary output of 200 mL more than intake is adequate. A client pain rating of 2 on a 0 to 10 scale indicates adequate pain control. A rapid pulse with a low blood pressure is a potential sign of excessive blood loss. The PHCP needs to be notified.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 892,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  }
+ ]
+}

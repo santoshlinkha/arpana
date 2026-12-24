@@ -1,0 +1,485 @@
+{
+ "id": "exam_149",
+ "title": "Study PDF Practice Set 27",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "copilot_from_user_study_pdf",
+ "review_status": "ai_generated_unreviewed",
+ "questions": [
+  {
+   "id": "studypdf_guide_0096_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "blood transfusion compatibility",
+   "stem": "A client with Rh-positive blood requires a transfusion. Which blood type is safe for this client to receive?",
+   "options": [
+    "Rh-negative with Rh-positive plasma",
+    "Rh-positive only",
+    "Rh-positive or Rh-negative",
+    "Rh-negative only"
+   ],
+   "rationale": "An Rh-positive client can safely receive Rh-positive or Rh-negative blood. Rh-negative only or Rh-positive only are incomplete because both are compatible. Rh-negative with Rh-positive plasma is not addressed as a safe combination in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 97
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:37:51"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.2"
+  },
+  {
+   "id": "studypdf_guide_0131_q2",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "recognize_cues",
+   "topic": "Liver biopsy post-procedure",
+   "stem": "After a liver biopsy, which assessment finding is an early sign of hemorrhage?",
+   "options": [
+    "Hypotension",
+    "Increased urine output",
+    "Decreased temperature",
+    "Rising pulse and respirations"
+   ],
+   "rationale": "The source identifies rising pulse and respirations as the early signs of hemorrhage after a liver biopsy, with hypotension occurring later. Early detection allows for prompt intervention.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 132
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:39:03"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "7.5"
+  },
+  {
+   "id": "studypdf_guide_0707_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Trisomy 18 prognosis",
+   "stem": "A nurse is caring for a newborn diagnosed with trisomy 18. The parents ask about the expected survival. Which statement by the nurse is accurate based on the condition?",
+   "options": [
+    "Most affected newborns survive to their first birthday.",
+    "All newborns with trisomy 18 live beyond the first week.",
+    "Most fetuses with trisomy 18 survive birth and go home.",
+    "Half of newborns who survive birth die in the first week of life."
+   ],
+   "rationale": "The correct answer is supported by the fact that half of newborns who survive birth die in the first week and most do not reach the first birthday. The other options overstate survival and contradict the poor prognosis associated with trisomy 18.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 707
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:47"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0701_q3",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "cold stress manifestations",
+   "stem": "A nurse is monitoring a preterm newborn for cold stress. Which findings should the nurse expect? Select all that apply.",
+   "options": [
+    "Bradycardia",
+    "High gastric residuals",
+    "Strong suck and cry",
+    "Tachypnea early",
+    "Increased muscle tone",
+    "Lethargy"
+   ],
+   "rationale": "Cold stress can cause bradycardia, early tachypnea, lethargy, and high gastric residuals. Increased muscle tone and a strong suck are not expected; hypotonia and weak suck are more likely.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 705
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    1,
+    3,
+    5
+   ],
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0018_q3",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "recognize_cues",
+   "topic": "Home Oxygen Safety",
+   "stem": "The nurse is teaching a client about home oxygen safety. Which precautions should the client follow? Select all that apply.",
+   "options": [
+    "Use a water-soluble lubricant instead of Vaseline",
+    "Wear synthetic fabrics to reduce static electricity",
+    "Use cotton blankets and wear cotton fabrics",
+    "Keep oxygen canisters at least 5-10 feet away from open flames",
+    "Store oxygen canisters next to a lighted fireplace for warmth",
+    "Use Vaseline on the lips to prevent dryness"
+   ],
+   "rationale": "Vaseline is oil-based and flammable, so a water-soluble lubricant should be used. Oxygen canisters must be kept away from open flames. Cotton fabrics reduce static electricity risk. Synthetic fabrics and storing oxygen near fireplaces increase fire risk.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 19
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:34:00"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "test_plan_topic": "2.5"
+  },
+  {
+   "id": "studypdf_guide_0294_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Hyperkalemia in burns",
+   "stem": "A client with burn injuries develops cellular damage. Which electrolyte imbalance results from the release of potassium from damaged cells?",
+   "options": [
+    "Hypomagnesemia",
+    "Hyponatremia",
+    "Hyperkalemia",
+    "Hypercalcemia"
+   ],
+   "rationale": "Potassium is released when cellular damage occurs, resulting in hyperkalemia. Hyponatremia occurs as sodium is lost via fluid shifts and insensible losses. Hypercalcemia and hypomagnesemia are not identified as resulting from cellular damage in this context.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 297
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:42:44"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    2
+   ],
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "studypdf_guide_0491_q3",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "first dental visit",
+   "stem": "A nurse is discussing the timing and purpose of a child's first dental visit. Select all that apply.",
+   "options": [
+    "Provide anticipatory guidance about dental hygiene and diet.",
+    "Wait until all primary teeth have erupted before the first visit.",
+    "Schedule the first dental visit within six months of first tooth eruption.",
+    "Assess the child's risk for dental disease during the first visit.",
+    "Schedule the first dental visit by the child's first birthday."
+   ],
+   "rationale": "The source recommends the first dental visit within six months of first tooth eruption or by the first birthday and lists assessing dental disease risk and providing anticipatory guidance about hygiene and diet as purposes. Waiting for all primary teeth is not supported.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 494
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:47:09"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0845_q1",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "MAOI dietary restrictions",
+   "stem": "A nurse is teaching a client who is starting a monoamine oxidase inhibitor about dietary restrictions. Which food should the nurse instruct the client to avoid?",
+   "options": [
+    "Boiled chicken breast",
+    "Aged cheese",
+    "Fresh apples",
+    "White rice"
+   ],
+   "rationale": "Clients taking MAOIs need to avoid tyramine-containing foods such as cheese due to risk of hypertensive crisis. Fresh apples, white rice, and boiled chicken breast are not listed as tyramine-containing foods to avoid in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 846
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0701_q1",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "phototherapy eye protection",
+   "stem": "A newborn is receiving phototherapy for hyperbilirubinemia. Which intervention is essential to protect the newborn?",
+   "options": [
+    "Give plain water between feedings to prevent dehydration",
+    "Cover the newborn's eyes with patches or guards",
+    "Remove the newborn from the lights between feedings",
+    "Apply lotion to the newborn's skin before placing under the lights"
+   ],
+   "rationale": "Eye patches or guards prevent retinal damage or cataracts during phototherapy. Lotions can absorb heat and cause burns, removing the newborn reduces treatment effect, and water is not recommended for hydration.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 701
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:51:10"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "studypdf_guide_0425_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Dialysis disequilibrium syndrome",
+   "stem": "A client becomes restless and confused during initial hemodialysis. Nausea and vomiting develop shortly afterward. What is the nurse's priority action?",
+   "options": [
+    "Give an antihypertensive",
+    "Increase the dialysis rate",
+    "Administer an antiemetic",
+    "Contact the health care provider immediately"
+   ],
+   "rationale": "Restlessness, confusion, nausea, and vomiting are characteristic neurologic manifestations that raise concern for dialysis disequilibrium syndrome. The health care provider should be contacted immediately. Antihypertensives and antiemetics treat associated issues but are not the priority, and increasing dialysis would worsen solute removal.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 425
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:56:25"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    3
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.7"
+  },
+  {
+   "id": "studypdf_guide_0543_q2",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Strep pharyngitis",
+   "stem": "A parent asks when a child with streptococcal pharyngitis may return to daycare. Which response is correct?",
+   "options": [
+    "After twenty-four hours of antibiotics and when afebrile",
+    "Once the throat culture results are available",
+    "Immediately after the first antibiotic dose",
+    "After symptoms improve but before finishing antibiotics"
+   ],
+   "rationale": "Children may return to school or daycare after completing twenty-four hours of antibiotics and being afebrile. The full antibiotic course must be completed to prevent reinfection and complications. Returning after only one dose or before finishing antibiotics risks spreading infection and complications.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 544
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:33:58"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "studypdf_guide_0537_q1",
+   "type": "sata",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Varicella isolation and treatment",
+   "stem": "A hospitalized child has chickenpox and is immunocompromised. Which interventions should the nurse implement? Select all that apply.",
+   "options": [
+    "Make antihistamines the first priority",
+    "Place the child in a negative airflow room",
+    "Administer a live varicella vaccine",
+    "Anticipate antiviral therapy until lesions are crusted",
+    "Delay all treatment until the rash disappears",
+    "Use contact and airborne precautions"
+   ],
+   "rationale": "Contact and airborne precautions limit spread, negative airflow contains airborne virus, and antiviral therapy is aggressive therapy for immunocompromised clients until crusting. Live vaccines are unsafe here, antihistamines are supportive rather than the first priority, and waiting is inappropriate.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 538
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:57:20"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1,
+    3,
+    5
+   ],
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "studypdf_guide_0845_q4",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Hypertensive crisis symptoms",
+   "stem": "A nurse is assessing a client who recently started a monoamine oxidase inhibitor. Which finding should the nurse recognize as a possible sign of hypertensive crisis?",
+   "options": [
+    "Dry cough",
+    "Severe headache",
+    "Increased appetite",
+    "Joint stiffness"
+   ],
+   "rationale": "Without a washout period, the client could experience hypertensive crisis, which includes signs such as blurred vision, dizziness, severe headache, and shortness of breath. Dry cough, joint stiffness, and increased appetite are not listed as signs of hypertensive crisis in the source.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 849
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T05:54:04"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "studypdf_guide_0994_q0",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Septic arthritis",
+   "stem": "A client develops fever, hip pain, and limited hip movement after an injection. Which action should the nurse anticipate as most urgent?",
+   "options": [
+    "Teach forward sitting and nasal pinching",
+    "Obtain cultures and prepare for antibiotics and joint debridement",
+    "Treat the findings as anticipated bronchitis",
+    "Reassure the client that urinary frequency is unrelated"
+   ],
+   "rationale": "The key is right because fever and localized hip findings may indicate septic arthritis, and a septic hip is a surgical emergency requiring culture, antibiotics, and debridement. Bronchitis, epistaxis, and urinary tract findings do not address this likely emergency.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 994
+   },
+   "generated_by": {
+    "writer": "GitHub Copilot",
+    "model": "auto",
+    "at": "2026-12-24T04:59:54"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    1
+   ],
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "studypdf_guide_0989_q4",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "post-thyroidectomy airway",
+   "stem": "A client returns from the postoperative recovery unit after a thyroidectomy. Which finding requires the most immediate nursing intervention?",
+   "options": [
+    "Swelling of the neck and increased pain",
+    "Slight hoarseness",
+    "Low-grade fever",
+    "Mild incisional discomfort"
+   ],
+   "rationale": "Swelling of the neck and increased pain after a thyroidectomy may indicate hematoma formation or increased tissue inflammation, which can interfere with airway patency. This is a high-priority airway issue. Mild incisional discomfort, low-grade fever, and slight hoarseness do not represent an immediate threat to the airway.",
+   "source": {
+    "kind": "study_pdf",
+    "file": "study-pdf-02.pdf",
+    "pdf_page": 989
+   },
+   "generated_by": {
+    "writer": "Nemotron",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "at": "2026-12-24T06:01:53"
+   },
+   "review_status": "ai_generated_unreviewed",
+   "correct_indices": [
+    0
+   ],
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.5"
+  }
+ ]
+}

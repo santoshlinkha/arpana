@@ -1,0 +1,548 @@
+{
+ "id": "exam_120",
+ "title": "Web Practice Set 20",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_7a92cefcb97ed0",
+   "type": "single_choice",
+   "stem": "Which vitamin is known chemically as ascorbic acid and is essential for collagen synthesis?",
+   "options": [
+    "Vitamin C",
+    "Vitamin B1",
+    "Vitamin E",
+    "Vitamin B12"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Vitamin C is also known as ascorbic acid. It is a cofactor for enzymes that hydroxylate proline and lysine in collagen synthesis.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:5",
+    "original_correct_text": "Vitamin C",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_70884140d8d67c",
+   "type": "single_choice",
+   "stem": "Gingivitis, petechiae (small blood spots), and delayed wound healing are classic signs of Scurvy. This results from a severe lack of:",
+   "options": [
+    "Vitamin K",
+    "Riboflavin",
+    "Vitamin C",
+    "Thiamine"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Scurvy is the clinical manifestation of severe Vitamin C deficiency, leading to the breakdown of collagen-rich tissues.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:6",
+    "original_correct_text": "Vitamin C",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_0ab2240ce167d2",
+   "type": "single_choice",
+   "stem": "A patient on long-term antibiotic therapy may develop a deficiency in this vitamin because it is partially synthesized by intestinal bacteria. Its primary role is in blood clotting.",
+   "options": [
+    "Vitamin E",
+    "Vitamin K",
+    "Vitamin A",
+    "Vitamin D"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vitamin K is essential for the synthesis of clotting factors II, VII, IX, and X. It is produced by gut flora, which can be disrupted by antibiotics.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:7",
+    "original_correct_text": "Vitamin K",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_96ec8096252792",
+   "type": "single_choice",
+   "stem": "Which B-vitamin is correctly matched with its chemical name?",
+   "options": [
+    "Vitamin B2 - Thiamine",
+    "Vitamin B3 - Niacin",
+    "Vitamin B12 - Folate",
+    "Vitamin B1 - Riboflavin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The correct pairings are: B1 (Thiamine), B2 (Riboflavin), B3 (Niacin), and B12 (Cobalamin).",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:8",
+    "original_correct_text": "Vitamin B3 - Niacin",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_596f068c7d8151",
+   "type": "single_choice",
+   "stem": "A deficiency in Thiamine (Vitamin B1) is associated with which condition, characterized by nerve damage and muscle wasting?",
+   "options": [
+    "Pellagra",
+    "Beriberi",
+    "Pernicious Anemia",
+    "Scurvy"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Beriberi is caused by thiamine deficiency. 'Dry' beriberi affects the nervous system, while 'wet' beriberi affects the cardiovascular system.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:9",
+    "original_correct_text": "Beriberi",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_bfecaeded9d9b3",
+   "type": "single_choice",
+   "stem": "Which nutrient is critical for women of childbearing age to prevent neural tube defects (like spina bifida) in the developing fetus?",
+   "options": [
+    "Vitamin A",
+    "Calcium",
+    "Folate (Vitamin B9)",
+    "Iron"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Adequate Folate intake before and during early pregnancy is crucial for proper closure of the neural tube.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:10",
+    "original_correct_text": "Folate (Vitamin B9)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "web_samkarya_4c39b49d68e41a",
+   "type": "single_choice",
+   "stem": "Strict vegans are most at risk for developing a deficiency in which vitamin, as it is found naturally only in animal products?",
+   "options": [
+    "Vitamin C",
+    "Vitamin B12",
+    "Vitamin E",
+    "Folate"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vitamin B12 (Cobalamin) is found almost exclusively in animal foods. Vegans typically require supplementation or fortified foods.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:11",
+    "original_correct_text": "Vitamin B12",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_df72c4a8d5ab40",
+   "type": "single_choice",
+   "stem": "The deficiency disease Pellagra is characterized by the \"4 Ds\": Dermatitis, Diarrhea, Dementia, and Death. It is caused by a lack of:",
+   "options": [
+    "Pantothenic Acid (Vitamin B5)",
+    "Riboflavin (Vitamin B2)",
+    "Niacin (Vitamin B3)",
+    "Thiamine (Vitamin B1)"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Pellagra is a systemic disease resulting from a deficiency in Niacin (Vitamin B3).",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:12",
+    "original_correct_text": "Niacin (Vitamin B3)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_8a9b1610262300",
+   "type": "single_choice",
+   "stem": "Which mineral is the most abundant in the human body, with 99% of it stored in bones and teeth?",
+   "options": [
+    "Calcium",
+    "Phosphorus",
+    "Magnesium",
+    "Potassium"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Calcium is the most abundant mineral, essential for bone structure, muscle contraction, and nerve transmission.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:13",
+    "original_correct_text": "Calcium",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_62a418564a9cfb",
+   "type": "single_choice",
+   "stem": "A condition characterized by an enlargement of the thyroid gland, known as a goiter, is primarily caused by a deficiency in:",
+   "options": [
+    "Iron",
+    "Zinc",
+    "Selenium",
+    "Iodine"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The thyroid gland requires iodine to synthesize thyroid hormones. Deficiency causes the gland to enlarge in an attempt to capture more iodine.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:14",
+    "original_correct_text": "Iodine",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_04d912ee9872c3",
+   "type": "single_choice",
+   "stem": "Which trace mineral is a critical component of hemoglobin, the protein responsible for transporting oxygen in the blood?",
+   "options": [
+    "Iron",
+    "Magnesium",
+    "Zinc",
+    "Copper"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Iron is the central component of the heme group in hemoglobin, allowing it to bind oxygen.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:15",
+    "original_correct_text": "Iron",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_d3b04a94f17df3",
+   "type": "single_choice",
+   "stem": "A patient is taking Warfarin (Coumadin), a blood thinner. Which vitamin intake should be kept consistent to avoid interfering with the medication's efficacy?",
+   "options": [
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K",
+    "Vitamin B12"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Warfarin works by inhibiting Vitamin K-dependent clotting factors. Sudden changes in dietary Vitamin K (e.g., leafy greens) can alter the drug's effect.",
+   "topic": "HOSA Nutrition: Application",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:16",
+    "original_correct_text": "Vitamin K",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_samkarya_a424c577fa0208",
+   "type": "single_choice",
+   "stem": "To maximize the absorption of non-heme iron (from plant sources), a dietitian should recommend consuming it alongside foods rich in:",
+   "options": [
+    "Calcium",
+    "Vitamin C",
+    "Phytates",
+    "Vitamin E"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Vitamin C (ascorbic acid) enhances non-heme iron absorption by reducing iron from the ferric (Fe^{3+}) to the ferrous (Fe^{2+}) state, which is more soluble.",
+   "topic": "HOSA Nutrition: Application",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "generate_solutions",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:17",
+    "original_correct_text": "Vitamin C",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_c586a09cde6887",
+   "type": "single_choice",
+   "stem": "Wilson's disease is a genetic disorder resulting in the accumulation of which mineral in vital organs like the liver and brain?",
+   "options": [
+    "Copper",
+    "Iron",
+    "Zinc",
+    "Magnesium"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Wilson's disease causes the body to retain copper, leading to toxicity. Zinc is often used in treatment to block copper absorption.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:18",
+    "original_correct_text": "Copper",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_4835d5a1d4ef6d",
+   "type": "single_choice",
+   "stem": "Which electrolyte is the primary intracellular cation and plays a key role in maintaining fluid balance and nerve impulse transmission?",
+   "options": [
+    "Calcium",
+    "Potassium",
+    "Sodium",
+    "Chloride"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Potassium (K^+) is the major cation inside cells, while Sodium (Na^+) is the major cation in extracellular fluid.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:19",
+    "original_correct_text": "Potassium",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  }
+ ]
+}

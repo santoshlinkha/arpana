@@ -1,0 +1,549 @@
+{
+ "id": "exam_121",
+ "title": "Web Practice Set 21",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_samkarya_2a38052e765209",
+   "type": "single_choice",
+   "stem": "Pernicious anemia is a specific type of anemia caused by the body's inability to absorb Vitamin B12 due to a lack of:",
+   "options": [
+    "Pepsin",
+    "Insulin",
+    "Intrinsic factor",
+    "Hydrochloric acid"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Intrinsic factor, a protein secreted by the stomach, is required for Vitamin B12 absorption in the ileum. Pernicious anemia is an autoimmune attack on parietal cells that produce intrinsic factor.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:20",
+    "original_correct_text": "Intrinsic factor",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_d6b966b36d2b79",
+   "type": "single_choice",
+   "stem": "Excessive intake of this fat-soluble vitamin is teratogenic (causes birth defects) and can lead to liver toxicity.",
+   "options": [
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin B12",
+    "Vitamin A"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Vitamin A (specifically preformed retinoids) can be toxic in high doses, causing birth defects and liver damage. Beta-carotene (precursor) is generally safer.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:21",
+    "original_correct_text": "Vitamin A",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "web_samkarya_c973ebb9bf225f",
+   "type": "single_choice",
+   "stem": "Hypokalemia (low levels of this mineral) can cause life-threatening cardiac arrhythmias and muscle cramps.",
+   "options": [
+    "Zinc",
+    "Sodium",
+    "Iron",
+    "Potassium"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Potassium is critical for cardiac muscle repolarization. Hypokalemia can disrupt heart rhythm.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:22",
+    "original_correct_text": "Potassium",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "web_samkarya_9c5f167adc98c7",
+   "type": "single_choice",
+   "stem": "Which mineral is a component of more than 300 enzyme systems, including those involved in protein synthesis and DNA production, and is crucial for wound healing?",
+   "options": [
+    "Iodine",
+    "Zinc",
+    "Sodium",
+    "Calcium"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Zinc is a cofactor for many enzymes and is notably involved in tissue repair, immune function, and DNA synthesis.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:23",
+    "original_correct_text": "Zinc",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_fd7b05096386ae",
+   "type": "single_choice",
+   "stem": "A patient with chronic alcoholism is admitted with confusion, ataxia, and ophthalmoplegia (Wernicke-Korsakoff syndrome). Which vitamin should be administered immediately?",
+   "options": [
+    "Vitamin B12",
+    "Vitamin C",
+    "Vitamin B6 (Pyridoxine)",
+    "Vitamin B1 (Thiamine)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Alcohol inhibits thiamine absorption and utilization. Wernicke-Korsakoff syndrome is an acute thiamine deficiency requiring immediate IV thiamine.",
+   "topic": "HOSA Nutrition: Application",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:24",
+    "original_correct_text": "Vitamin B1 (Thiamine)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "web_samkarya_a6707a82623456",
+   "type": "single_choice",
+   "stem": "Which vitamin functions primarily as an antioxidant, protecting cell membranes from oxidative damage?",
+   "options": [
+    "Vitamin E",
+    "Vitamin K",
+    "Vitamin B1",
+    "Vitamin D"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Vitamin E (tocopherol) is a major lipid-soluble antioxidant that protects cell membranes (polyunsaturated fatty acids) from oxidation.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:25",
+    "original_correct_text": "Vitamin E",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_5643b83a7bd36a",
+   "type": "single_choice",
+   "stem": "Fluoride is commonly added to water supplies to perform which function?",
+   "options": [
+    "Enhance water absorption",
+    "Prevent thyroid disease",
+    "Improve cognitive development",
+    "Strengthen tooth enamel and prevent caries"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Fluoride is incorporated into hydroxyapatite crystals in teeth, making them more resistant to acid attack and preventing dental cavities.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:26",
+    "original_correct_text": "Strengthen tooth enamel and prevent caries",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_da3616672fd928",
+   "type": "single_choice",
+   "stem": "Cheilosis (cracks at the corners of the mouth) and glossitis (inflamed tongue) are classic signs of a deficiency in:",
+   "options": [
+    "Vitamin E",
+    "Vitamin B2 (Riboflavin)",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Riboflavin (B2) deficiency (ariboflavinosis) manifests as lesions on the lips (cheilosis), mouth angles (stomatitis), and tongue (glossitis).",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:27",
+    "original_correct_text": "Vitamin B2 (Riboflavin)",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_281f8872e288cd",
+   "type": "single_choice",
+   "stem": "A client asks about sources of Vitamin A. Which of the following foods contains the highest amount of preformed Vitamin A (retinol)?",
+   "options": [
+    "Sweet Potatoes",
+    "Spinach",
+    "Beef Liver",
+    "Carrots"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Preformed Vitamin A (retinol) is found in animal products like liver. Plant sources like carrots contain provitamin A carotenoids, which must be converted by the body.",
+   "topic": "HOSA Nutrition: Application",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "prioritize_hypotheses",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:28",
+    "original_correct_text": "Beef Liver",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_734b52f3a0d9a8",
+   "type": "single_choice",
+   "stem": "Tetany, a condition characterized by muscle spasms and cramps, is a primary sign of deficiency in which mineral?",
+   "options": [
+    "Selenium",
+    "Iron",
+    "Iodine",
+    "Calcium"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hypocalcemia (low calcium) increases neuromuscular excitability, leading to tetany (spasms like Trousseau's or Chvostek's signs).",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:29",
+    "original_correct_text": "Calcium",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_90b9982066ef5c",
+   "type": "single_choice",
+   "stem": "Biotin (Vitamin B7) deficiency is rare but can be induced by the excessive consumption of raw:",
+   "options": [
+    "Spinach",
+    "Fish",
+    "Egg whites",
+    "Milk"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Raw egg whites contain avidin, a protein that binds strongly to biotin and prevents its absorption. Cooking denatures avidin.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:30",
+    "original_correct_text": "Egg whites",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_15f60493964174",
+   "type": "single_choice",
+   "stem": "The DASH diet (Dietary Approaches to Stop Hypertension) emphasizes increasing potassium and magnesium while decreasing:",
+   "options": [
+    "Calcium",
+    "Vitamin C",
+    "Sodium",
+    "Fiber"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Excess sodium intake is a major risk factor for hypertension. The DASH diet focuses on lowering sodium to reduce blood pressure.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:31",
+    "original_correct_text": "Sodium",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  },
+  {
+   "id": "web_samkarya_21ddf9f69b0d1c",
+   "type": "single_choice",
+   "stem": "Hemolytic anemia in premature infants can be caused by a deficiency in this vitamin, which protects red blood cell membranes.",
+   "options": [
+    "Vitamin D",
+    "Vitamin E",
+    "Vitamin A",
+    "Vitamin C"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Premature infants have low Vitamin E stores. Deficiency makes red blood cell membranes susceptible to oxidative hemolysis.",
+   "topic": "HOSA Nutrition: Vitamins",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:32",
+    "original_correct_text": "Vitamin E",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_558de39d188b2e",
+   "type": "single_choice",
+   "stem": "Koilonychia (spoon-shaped nails) is a specific clinical sign associated with chronic deficiency of:",
+   "options": [
+    "Magnesium",
+    "Zinc",
+    "Iron",
+    "Calcium"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Koilonychia is a classic sign of iron deficiency anemia.",
+   "topic": "HOSA Nutrition: Minerals",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:33",
+    "original_correct_text": "Iron",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "web_samkarya_252166f9aceda3",
+   "type": "single_choice",
+   "stem": "Which cooking method typically results in the greatest loss of water-soluble vitamins (Vitamin C and B-complex)?",
+   "options": [
+    "Stir-frying",
+    "Boiling",
+    "Microwaving",
+    "Steaming"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Boiling causes water-soluble vitamins to leach out of vegetables into the water, which is often discarded. Steaming or microwaving preserves more nutrients.",
+   "topic": "HOSA Nutrition: Application",
+   "nclex_category": "Basic Care and Comfort",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_explanation",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/usa/hosa/hosa_nutrition/vitamins%26Minerals.json",
+    "title": "HOSA Nutrition — Vitamins and Minerals",
+    "author": "Samkarya",
+    "license": "ExamOven Non-Commercial License 1.0 (ENCOSL)",
+    "license_url": "https://github.com/Samkarya/online-exam-questions/blob/76ed877975ad6618fdae520a3d75fce9819e3e9c/LICENSE",
+    "original_question": "usa/hosa/hosa_nutrition/vitamins&Minerals.json:34",
+    "original_correct_text": "Boiling",
+    "revision": "76ed877975ad6618fdae520a3d75fce9819e3e9c",
+    "changes": "Adapted source JSON to app format; normalized basic Markdown, shuffled options and remapped rationale labels. Placed under Health Promotion and Maintenance for library filtering only. HOSA material is not NCLEX-authored; this knowledge check is excluded from CAT and awaits educator review."
+   },
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "5.5"
+  }
+ ]
+}

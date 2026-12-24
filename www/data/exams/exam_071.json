@@ -1,0 +1,422 @@
+{
+ "id": "exam_071",
+ "title": "Saunders Practice Set 71",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0643_q13",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is conducting a history and monitoring laboratory values on a client with multiple myeloma. What assessment findings would the nurse expect to note? Select all that apply.",
+   "options": [
+    "Pathological fracture",
+    "Urinalysis positive for Bence Jones protein",
+    "Hemoglobin level of 15.5 g/dL (155 mmol/L)",
+    "Calcium level of 9.0 mg/dL (2.25 mmol/L)",
+    "Serum creatinine level of 2.0 mg/dL (176.6 mcmol/L)"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "Multiple myeloma is a B cell neoplastic condition characterized by abnormal malignant proliferation of plasma cells and the accumulation of mature plasma cells in the bone marrow. The client with multiple myeloma may experience pathological fractures, hypercalcemia, anemia, recurrent infections, and renal failure. In addition, Bence Jones proteinuria is a finding. A serum calcium level of 9.0 mg/dL (2.25 mmol/L) and a hemoglobin level of 15.5 g/dL (155 mmol/L) are normal values. A serum creatinine level of 2.0 mg/dL (176.6 mcmol/L) is elevated, indicating a renal problem.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 643,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0463_q08",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A 6-year-old child with leukemia is hospitalized and is receiving combination chemotherapy. Laboratory results indicate that the child is neutropenic, and protective isolation procedures are initiated. The grandparent of the child visits and brings a fresh bouquet of flowers picked from the garden and asks the nurse for a vase for the flowers. Which response would the nurse provide to the grandparent?",
+   "options": [
+    "“I have a vase in the utility room, and I will get it for you.”",
+    "“I will get the vase and wash it well before you put the flowers in it.”",
+    "“The flowers from your garden are beautiful, but cannot be placed in the child’s room at this time.”",
+    "“When you bring the flowers into the room, place them on the bedside stand as far away from the child as possible.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Leukemia is a malignant increase in the number of leukocytes, usually at an immature stage, in the bone marrow. It affects the bone marrow, causing anemia from decreased erythrocytes, infection from neutropenia, and bleeding from decreased platelet production (thrombocytopenia). For a hospitalized neutropenic child, flowers or plants would not be kept in the room, because standing water and damp soil harbor Aspergillus and Pseudomonas aeruginosa, to which the child is susceptible. In addition, fresh fruits and vegetables harbor molds and need to be avoided until the white blood cell count increases.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  },
+  {
+   "id": "saunders_p0857_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The home health care nurse is visiting a client with coronary artery disease with elevated triglyceride levels and a serum cholesterol level of 398 mg/dL (10 mmol/L). The client is taking cholestyramine, and the nurse teaches the client about the medication. Which statement by the client indicates the need for further teaching?",
+   "options": [
+    "“Constipation and bloating might be a problem.”",
+    "“I’ll continue to watch my diet and reduce my fats.”",
+    "“Walking a mile each day will help the whole process.”",
+    "“I’ll continue my nicotinic acid from the health food store.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Nicotinic acid, even an over-the-counter form, needs to be avoided because it may lead to liver abnormalities. All lipid-lowering medications also can cause liver abnormalities, so a combination of nicotinic acid and cholestyramine resin needs to be avoided. Constipation and bloating are the two most common adverse effects. Walking and the reduction of fats in the diet are therapeutic measures to reduce cholesterol and triglyceride levels.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p1051_q12",
+   "type": "sata",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The nurse calls security and has physical restraints applied to a client who was admitted voluntarily when the client becomes verbally abusive, demanding to be discharged from the hospital. Which represent s the possible legal ramifications for the nurse associated with these interventions? Select all that apply.",
+   "options": [
+    "Libel",
+    "Battery",
+    "Assault",
+    "Slander",
+    "False imprisonment"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "False imprisonment is an act with the intent to confine a person to a specific area. The nurse can be charged with false imprisonment if the nurse prohibits a client from leaving the hospital if the client has been admitted voluntarily and if no agency or legal policies exist for detaining the client. Assault and battery are related to the act of restraining the client in a situation that did not meet criteria for such an intervention. Libel and slander are not applicable here since the nurse did not write or verbally make untrue statements about the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.14"
+  },
+  {
+   "id": "saunders_p0137_q05",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with diabetic ketoacidosis and documents that the client is experiencing Kussmaul’s respirations. Which patterns did the nurse observe? Select all that apply.",
+   "options": [
+    "Respirations that are shallow",
+    "Respirations that are increased in rate",
+    "Respirations that are abnormally slow",
+    "Respirations that are abnormally deep",
+    "Respirations that cease for several seconds"
+   ],
+   "correct_indices": [
+    1,
+    3
+   ],
+   "rationale": "Kussmaul’s respirations are abnormally deep and increased in rate. These occur as a result of the compensatory action by the lungs. In bradypnea, respirations are regular but abnormally slow. Apnea is described as respirations that cease for several seconds.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0068_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is completing the admission assessment of a client who is intellectually disabled. Which part of the client encounter may require more time to complete?",
+   "options": [
+    "The history",
+    "The physical assessment",
+    "The nursing plan of care",
+    "The medication reconciliation"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Intellectually disabled clients tend to have difficulty trying to remember their medical history. It may be necessary for the nurse to take more time to ask questions in a variety of different ways when collecting the history data. The physical assessment, nursing plan of care, and medication reconciliation portions, although they rely on the history, take less time because they require less client questioning.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 68,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0836_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client’s cardiac rhythm suddenly changes on the monitor. There are no P waves; instead, there are fibrillatory waves before each QRS complex. How would the nurse interpret the rhythm?",
+   "options": [
+    "Atrial fibrillation",
+    "Sinus tachycardia",
+    "Ventricular fibrillation",
+    "Ventricular tachycardia"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Atrial fibrillation is characterized by a loss of P waves and fibrillatory waves before each QRS complex. The atria quiver, which can lead to thrombus formation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p1073_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is conducting a group therapy session. During the session, a client diagnosed with mania consistently disrupts the group’s interactions. Which intervention would the nurse initially implement?",
+   "options": [
+    "Setting limits on the client’s behavior",
+    "Asking the client to leave the group session",
+    "Asking another nurse to escort the client out of the group session",
+    "Telling the client that they will not be able to attend any future group sessions"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Manic clients may be talkative and can dominate group meetings or therapy sessions by their excessive talking. If this occurs, the nurse initially would set limits on the client’s behavior. Initially, asking the client to leave the session or asking another person to escort the client out of the session is inappropriate. This may agitate the client and escalate the client’s behavior further. Barring the client from group sessions is also an inappropriate action because it violates the client’s right to receive treatment and is a threatening action.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0125_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse reviews a client’s laboratory report and notes that the client’s serum phosphorus (phosphate) level is 1.8 mg/dL (0.58 mmol/L). Which condition most likely caused this serum phosphorus level?",
+   "options": [
+    "Malnutrition",
+    "Renal insufficiency",
+    "Hypoparathyroidism",
+    "Tumor lysis syndrome"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum phosphorus (phosphate) level is 3.0 to 4.5 mg/dL (0.97 to 1.45 mmol/L). The client is experiencing hypophosphatemia. Causative factors relate to malnutrition or starvation and the use of aluminum hydroxide–based or magnesium-based antacids. Renal insufficiency, hypoparathyroidism, and tumor lysis syndrome are causative factors of hyperphosphatemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0275_q02",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is preparing to provide instructions to new parents regarding the psychosocial development of the newborn infant. Using Erikson’s psychosocial development theory, the nurse would instruct the parents to take which measure?",
+   "options": [
+    "Allow the newborn infant to signal a need.",
+    "Anticipate all needs of the newborn infant.",
+    "Attend to the newborn infant immediately when crying.",
+    "Avoid the newborn infant during the first 10 minutes of crying."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "According to Erikson, the caregiver should not try to anticipate the newborn infant’s needs at all times but needs to allow the newborn infant to signal needs. If a newborn infant is not allowed to signal a need, the newborn will not learn how to control the environment. Erikson believed that a delayed or prolonged response to a newborn infant’s signal would inhibit the development of trust and lead to mistrust of others.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 275,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p0686_q04",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse teaches a client with diabetes mellitus about differentiating between hypoglycemia and ketoacidosis. The client demonstrates an understanding of the teaching by stating that a form of glucose needs to be taken if which symptoms develop? Select all that apply.",
+   "options": [
+    "Polyuria",
+    "Shakiness",
+    "Palpitations",
+    "Blurred vision",
+    "Light-headedness",
+    "Fruity breath odor"
+   ],
+   "correct_indices": [
+    1,
+    2,
+    4
+   ],
+   "rationale": "Shakiness, palpitations, and light-headedness are signs/symptoms of hypoglycemia and would indicate the need for food or glucose. Polyuria, blurred vision, and a fruity breath odor are manifestations of hyperglycemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0422_q07",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is assessing a newborn who was born to a birthing parent who is addicted to drugs. Which findings would the nurse expect to note during the assessment of this newborn? Select all that apply.",
+   "options": [
+    "Lethargy",
+    "Sleepiness",
+    "Irritability",
+    "Constant crying",
+    "Difficult to comfort",
+    "Cuddles when being held"
+   ],
+   "correct_indices": [
+    2,
+    3,
+    4
+   ],
+   "rationale": "A newborn of a birthing parent who uses drugs is irritable. The infant is overloaded easily by sensory stimu lation. The infant may cry incessantly and be difficult to console. The infant would hyperextend and posture rather than cuddle when being held. This infant is not lethargic or sleepy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1012_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Colchicine is prescribed for a client with a diagnosis of gout. The nurse reviews the client’s record, knowing that this medication would be used with caution in which disorder?",
+   "options": [
+    "Myxedema",
+    "Kidney disease",
+    "Hypothyroidism",
+    "Diabetes mellitus"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Colchicine is used with caution in older clients, debilitated clients, and clients with cardiac, kidney, or gastrointestinal disease. The disorders in options 1, 3, and 4 are not concerns with administration of this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1012,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1088_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with anorexia nervosa is a member of a predischarge support group. The client verbalizes an interest in buying new clothes, but expresses that money is limited. Group members have brought some used clothes to the client to replace the client’s old clothes. The client believes that the new clothes are much too tight and has reduced personal caloric intake to 800 calories daily. How would the nurse evaluate this behavior?",
+   "options": [
+    "Normal behavior",
+    "Evidence of the client’s disturbed body image",
+    "Regression as the client is moving toward the community",
+    "Indicative of the client’s ambivalence about hospital discharge"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Disturbed body image is a concern with clients with anorexia nervosa. Although the client may struggle with ambivalence and show regressed behavior, the client’s coping pattern relates to the basic issue of disturbed body image. The nurse should address this need in the support group.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0463_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse analyzes the laboratory values of a child with leukemia who is receiving chemotherapy. The nurse notes that the platelet count is 19,500 mm3 (19.5 × 109/L). On the basis of this laboratory result, which intervention would the nurse include in the plan of care?",
+   "options": [
+    "Initiate bleeding precautions.",
+    "Monitor closely for signs of infection.",
+    "Monitor the temperature every 4 hours.",
+    "Initiate protective isolation precautions."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Leukemia is a malignant increase in the number of leukocytes, usually at an immature stage, in the bone marrow. It affects the bone marrow, causing anemia from decreased erythrocytes, infection from neutropenia, and bleeding from decreased platelet production (thrombocytopenia). If a child has a low platelet count, usually less than 50,000 mm3 (50.0 × 109/L), bleeding precautions need to be initiated because of the increased risk of bleeding or hemorrhage. Precautions include limiting activity that could result in head injury, using soft toothbrushes, checking urine and stools for blood, and administering stool softeners to prevent straining with constipation. In addition, suppositories, enemas, and rectal temperatures are avoided. Options 2, 3, and 4 are related to the prevention of infection rather than bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.3"
+  }
+ ]
+}

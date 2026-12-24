@@ -1,0 +1,415 @@
+{
+ "id": "exam_054",
+ "title": "Saunders Practice Set 54",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0492_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The clinic nurse reviews the record of an infant and notes that the primary health care provider (PHCP) has documented a diagnosis of suspected Hirschsprung’s disease. The nurse reviews the assessment findings documented in the record, knowing that which sign most likely led the parent to seek health care for the infant?",
+   "options": [
+    "Diarrhea",
+    "Projectile vomiting",
+    "Regurgitation of feedings",
+    "Foul-smelling ribbon-like stools"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hirschsprung’s disease is a congenital anomaly also known as congenital aganglionosis or aganglionic megacolon. It occurs as the result of an absence of ganglion cells in the rectum and other areas of the affected intestine. Chronic constipation beginning in the first month of life and resulting in pellet-like or ribbon-like stools that are foul-smelling is a clinical manifestation of this disorder. Delayed passage or absence of meconium stool in the neonatal period is also a sign. Bowel obstruction, especially in the neonatal period; abdominal pain and distention; and failure to thrive are also clinical manifestations. Options 1, 2, and 3 are not associated specifically with this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0575_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "A 6-year-old child with human immunodeficiency virus (HIV) infection has been admitted to the hospital for pain management. The child asks the nurse if the pain will ever go away. The nurse would make which best response to the child?",
+   "options": [
+    "“The pain will go away if you lie still and let the medicine work.”",
+    "“Try not to think about it. The more you think it hurts, the more it will hurt.”",
+    "“I know it must hurt, but if you tell me when it does, I will try to make it hurt a little less.”",
+    "“Every time it hurts, press on the call button and I will give you something to make the pain go all away.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The multiple complications associated with HIV are accompanied by a high level of pain. Aggressive pain management is essential for the child to have an acceptable quality of life. The nurse must acknowledge the child’s pain and let the child know that everything will be done to decrease the pain. Telling the child that movement or lack thereof would eliminate the pain is inaccurate. Allowing children to think that they can control pain simply by thinking or not thinking about it oversimplifies the pain cycle associated with HIV. Giving false hope by telling the child that the pain will be taken “all away” is neither truthful nor realistic.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 575,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "4.15"
+  },
+  {
+   "id": "saunders_p1028_q14",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on a client who has been diagnosed with an allergy to latex. In determining the client’s risk factors, the nurse would question the client about an allergy to which food item?",
+   "options": [
+    "Eggs",
+    "Milk",
+    "Yogurt",
+    "Bananas"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Individuals who are allergic to kiwis, bananas, pineapples, tropical fruits, grapes, avocados, potatoes, hazelnuts, or water chestnuts are at risk for developing a latex allergy. This is thought to be the result of a possible crossreaction between the food and the latex allergen. Options 1, 2, and 3 are unrelated to latex allergy.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1028,
+    "question_number": 14
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1051_q11",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse employed in a mental health clinic is greeted by a neighbor in a local grocery store. The neighbor says to the nurse, “How is Carol doing? Carol is my best friend and is seen at your clinic every week.” Which is the most appropriate nursing response?",
+   "options": [
+    "“I cannot discuss any client situation with you.”",
+    "“If you want to know about Carol, you need to ask Carol yourself.”",
+    "“Only because you’re worried about a friend, I’ll tell you that Carol is improving.”",
+    "“Being a friend, you know that Carol is having a difficult time and deserves privacy.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The nurse is required to maintain confidentiality regarding the client and the client’s care. Confidentiality is basic to the therapeutic relationship and is a client’s right. The most appropriate response to the neighbor is the statement of that responsibility in a direct, but polite manner. A blunt statement that does not acknowledge why the nurse cannot reveal client information may be taken as disrespectful and uncaring. The remaining options identify statements that do not maintain client confidentiality.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1051,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Psychosocial Integrity",
+   "test_plan_topic": "1.8"
+  },
+  {
+   "id": "saunders_p0190_q10",
+   "type": "sata",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The clinic nurse prepares to perform a focused assessment on a client who is complaining of symptoms of a cold, a cough, and lung congestion. Which would the nurse include for this type of assessment? Select all that apply.",
+   "options": [
+    "Auscultating lung sounds",
+    "Obtaining the client’s temperature",
+    "Assessing the strength of peripheral pulses",
+    "Obtaining information about the client’s respirations",
+    "Performing a musculoskeletal and neurological examination",
+    "Asking the client about a family history of any illness or disease"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    3
+   ],
+   "rationale": "A focused assessment focuses on a limited or shortterm problem, such as the client’s complaint. Because the client is complaining of symptoms of a cold, a cough, and lung congestion, the nurse would focus on the respiratory system and the presence of an infection. A complete assessment includes a complete health history and physical examination and forms a baseline database. Assessing the strength of peripheral pulses relates to a vascular assessment, which is unrelated to this client’s complaints. A musculoskeletal and neurological examination also is unrelated to this client’s complaints. However, strength of peripheral pulses and a musculoskeletal and neurological examination would be included in a complete assessment. Likewise, asking the client about a family history of any illness or disease would be included in a complete assessment.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 190,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0462_q01",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a child for bleeding after surgery for removal of a brain tumor. The nurse checks the head dressing for the presence of blood and notes a colorless drainage on the back of the dressing. Which action would the nurse perform immediately?",
+   "options": [
+    "Notify the surgeon.",
+    "Reinforce the dressing.",
+    "Document the findings and continue to monitor.",
+    "Circle the area of drainage and continue to monitor."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Colorless drainage on the dressing in a child after craniotomy indicates the presence of cerebrospinal fluid and needs to be reported to the surgeon immediately. Options 2, 3, and 4 are not the immediate nursing action because they do not address the need for immediate intervention to prevent complications.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 462,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0084_q11",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse calls the primary health care provider (PHCP) regarding a new medication prescription because the dosage prescribed is higher than the recommended dosage. The nurse is unable to locate the PHCP, and the medication is due to be administered. Which action would the nurse take?",
+   "options": [
+    "Contact the nursing supervisor.",
+    "Administer the dose prescribed.",
+    "Hold the medication until the PHCP can be contacted.",
+    "Administer the recommended dose until the PHCP can be located."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "If the PHCP writes a prescription that requires clarification, the nurse’s responsibility is to contact the PHCP. If there is no resolution regarding the prescription because the PHCP cannot be located or because the prescription remains as it was written after talking with the PHCP, the nurse would contact the nurse manager or nursing supervisor for further clarification as to what the next step needs to be. Under no circumstances would the nurse proceed to carry out the prescription until obtaining clarification.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 84,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "1.14"
+  },
+  {
+   "id": "saunders_p0309_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is providing an educational session to new employees, and the topic is abuse of the older client. The nurse helps the employees identify which client as most typically a victim of abuse?",
+   "options": [
+    "A person who has moderate hypertension",
+    "A person who has newly diagnosed cataracts",
+    "A person who has advanced Parkinson’s disease",
+    "A person who has early diagnosed Lyme disease"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Elder abuse includes physical, sexual, or psychological abuse; misuse of property; and violation of rights. The typical abuse victim is a person of advanced age with few social contacts and at least one physical or mental impairment that limits her ability to perform activities of daily living. In addition, the client usually lives alone or with the abuser and depends on the abuser for care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 309,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.1"
+  },
+  {
+   "id": "saunders_p0435_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is preparing to administer exogenous surfactant to a premature infant who has respiratory distress syndrome. The nurse prepares to administer the medication by which route?",
+   "options": [
+    "Intradermal",
+    "Intratracheal",
+    "Subcutaneous",
+    "Intramuscular"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Respiratory distress syndrome is a serious lung disorder caused by immaturity and the inability to produce surfactant, resulting in hypoxia and acidosis. It is common in premature infants and may be due to lung immaturity as a result of surfactant deficiency. The mainstay of treatment is the administration of exogenous surfactant, which is administered by the intratracheal route. Options 1, 3, and 4 are not routes of administration for this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0473_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A school-age child with type 1 diabetes mellitus has soccer practice, and the school nurse provides instructions regarding how to prevent hypoglycemia during practice. Which would the school nurse tell the child to do?",
+   "options": [
+    "Eat twice the amount normally eaten at lunchtime.",
+    "Take half the amount of prescribed insulin on practice days.",
+    "Take the prescribed insulin at noontime rather than in the morning.",
+    "Eat a small box of raisins or drink a cup of orange juice before soccer practice."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Hypoglycemia is a blood glucose level of less than 70 mg/dL (4 mmol/L) and results from too much insulin, not enough food, or excessive activity. An extra snack of 15 to 30 g of carbohydrates eaten before activities such as soccer practice would prevent hypoglycemia. A small box of raisins or a cup of orange juice provides 15 to 30 g of carbohydrates. The child or parents would not be instructed to adjust the amount or time of insulin administration. Meal amounts would not be doubled.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 473,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0422_q09",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is creating a plan of care for a newborn diagnosed with fetal alcohol syndrome. The nurse would include which priority intervention in the plan of care?",
+   "options": [
+    "Allow the newborn to establish own sleep-rest pattern.",
+    "Maintain the newborn in a brightly lighted area of the nursery.",
+    "Encourage frequent handling of the newborn by staff and parents.",
+    "Monitor the newborn’s response to feedings and weight gain pattern."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Fetal alcohol syndrome, a diagnostic category delineated under fetal alcohol spectrum disorders (FASDs), is caused by birthing parent alcohol use during pregnancy. A primary nursing goal for the newborn diagnosed with fetal alcohol syndrome is to establish nutritional balance after birth. These newborns may exhibit hyperirritability, vomiting, diarrhea, or an uncoordinated sucking and swallowing ability. A quiet environment with minimal stimuli and handling would help establish appropriate sleep-rest cycles in the newborn as well. Options 1, 2, and 3 are inappropriate interventions.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 422,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0501_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is caring for a child after a tonsillectomy. The nurse monitors the child, knowing that which finding indicates the child is bleeding?",
+   "options": [
+    "Frequent swallowing",
+    "A decreased pulse rate",
+    "Complaints of discomfort",
+    "An elevation in blood pressure"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Frequent swallowing, restlessness, a fast and thready pulse, and vomiting bright red blood are signs of bleeding. An elevated blood pressure and complaints of discomfort are not indications of bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0856_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client who is receiving digoxin daily has a serum potassium level of 3 mEq/L (3 mmol/L) and reports anorexia. The cardiologist prescribes a serum digoxin level to be done. Which level would the nurse recognize as being outside of the therapeutic range?",
+   "options": [
+    "0.5 ng/mL (0.63 nmol/L)",
+    "0.8 ng/mL (1.02 nmol/L)",
+    "0.9 ng/mL (1.14 nmol/L)",
+    "2.2 ng/mL (2.8 nmol/L)"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The optimal therapeutic range for digoxin is 0.5 to 2.0 ng/mL (0.63 to 2.56 nmol/L). If the client is experiencing symptoms such as anorexia and is experiencing hypokalemia as evidenced by a low potassium level, digoxin toxicity is a concern. Therefore, option 4 is correct because it is outside of the therapeutic level and elevated.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 856,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0979_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The client arrives at the emergency department, complaining of back spasms. The client states, “I have been taking 2 to 3 aspirin every 4 hours for the last week, and it hasn’t helped my back.” Since acetylsalicylic acid intoxication is suspected, the nurse would assess the client for which manifestation?",
+   "options": [
+    "Tinnitus",
+    "Diarrhea",
+    "Constipation",
+    "Photosensitivity"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Mild intoxication with acetylsalicylic acid is called salicylism and is experienced commonly when the daily dosage is higher than 4 g. Tinnitus (ringing in the ears) is the most frequent effect noted with intoxication. Hyperventilation may occur, because salicylate stimulates the respiratory center. Fever may result, because salicylate interferes with the metabolic pathways coupling oxygen consumption and heat production. Options 2, 3, and 4 are not associated specifically with toxicity.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 979,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p1073_q01",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client says to the nurse, “The federal guards were sent to kill me.” Which is the best response by the nurse to the client’s concern?",
+   "options": [
+    "“I don’t believe this is true.”",
+    "“The guards are not out to kill you.”",
+    "“Do you feel afraid that people are trying to hurt you?”",
+    "“What makes you think the guards were sent to hurt you?”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "It is most therapeutic for the nurse to empathize with the client’s experience. The remaining options lack this connection with the client. Disagreeing with delusions may make the client more defensive, and the client may cling to the delusions even more. Encouraging discussion regarding the delusion is inappropriate.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.15"
+  }
+ ]
+}

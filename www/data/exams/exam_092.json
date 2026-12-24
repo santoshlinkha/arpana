@@ -1,0 +1,413 @@
+{
+ "id": "exam_092",
+ "title": "Saunders Practice Set 92",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0501_q06",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "After a tonsillectomy, the nurse reviews the surgeon’s postoperative prescriptions. Which prescription would the nurse question?",
+   "options": [
+    "Monitor for bleeding.",
+    "Suction every 2 hours.",
+    "Give no milk or milk products.",
+    "Give clear, cool liquids when awake and alert."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. After tonsillectomy, suction equipment needs to be available, but suctioning is not performed unless there is an airway obstruction because of the risk of trauma to the surgical site. Monitoring for bleeding is an important nursing intervention after any type of surgery. Milk and milk products are avoided initially because they coat the throat, cause the child to clear the throat, and increase the risk of bleeding. Clear, cool liquids are encouraged.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0445_q06",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A topical corticosteroid is prescribed by the pediatrician for a child with contact dermatitis (eczema). Which instruction would the nurse give the parent about applying the cream?",
+   "options": [
+    "Apply the cream over the entire body.",
+    "Apply a thick layer of cream to affected areas only.",
+    "Avoid cleansing the area before application of the cream.",
+    "Apply a thin layer of cream and rub it into the area thoroughly."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Contact dermatitis is a superficial inflammatory process involving primarily the epidermis. A topical corticosteroid may be prescribed and would be applied sparingly (thin layer) and rubbed into the area thoroughly. The affected area would be cleaned gently before application. A topical corticosteroid would not be applied over extensive areas. Systemic absorption is more likely to occur with extensive application.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 445,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0965_q13",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with Guillain-Barré syndrome has ascending paralysis and is intubated and receiving mechanical ventilation. Which strategy would the nurse incorporate in the plan of care to help the client cope with this illness?",
+   "options": [
+    "Giving client full control over care decisions and restricting visitors",
+    "Providing positive feedback and encouraging active range of motion",
+    "Providing information, giving positive feedback, and encouraging relaxation",
+    "Providing intravenously administered sedatives, reducing distractions, and limiting visitors"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The client with Guillain-Barré syndrome experiences fear and anxiety from the ascending paralysis and sudden onset of the disorder. The nurse can alleviate these fears by providing accurate information about the client’s condition, giving expert care and positive feedback to the client, and encouraging relaxation and distraction. The family can become involved with selected care activities and provide diversion for the client as well.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.4"
+  },
+  {
+   "id": "saunders_p0531_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The clinic nurse reviews the record of a child just seen by the pediatrician and diagnosed with suspected aortic stenosis. The nurse expects to note documentation of which clinical manifestation specifically found in this disorder?",
+   "options": [
+    "Pallor",
+    "Hyperactivity",
+    "Activity intolerance",
+    "Gastrointestinal disturbances"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Aortic stenosis is a narrowing or stricture of the aortic valve, causing resistance to blood flow in the left ventricle, decreased cardiac output, left ventricular hypertrophy, and pulmonary vascular congestion. A child with aortic stenosis shows signs of activity intolerance, chest pain, and dizziness when standing for long periods. Pallor may be noted, but it is not specific to this type of disorder alone. Options 2 and 4 are not related to this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 531,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0574_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "An infant of a birth parent infected with human immunodeficiency virus (HIV) is seen in the clinic each month and is being monitored for symptoms indicative of HIV infection. With knowledge of the most common opportunistic infection of children infected with HIV, the nurse assesses the infant for which sign?",
+   "options": [
+    "Cough",
+    "Liver failure",
+    "Watery stool",
+    "Nuchal rigidity"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Acquired immunodeficiency syndrome (AIDS) is a disorder caused by HIV and characterized by generalized dysfunction of the immune system. The most common opportunistic infection of children infected with HIV is Pneumocystis jiroveci pneumonia, which occurs most frequently between the ages of 3 and 6 months, when HIV status may be indeterminate. Cough is a common sign of this opportunistic infection. Cytomegalovirus infection is also characteristic of HIV infection; however, it is not the most common opportunistic infection. Liver failure is a common sign of this complication. Although gastrointestinal disturbances and neurological abnormalities may occur in a child with HIV infection, options 3 and 4 are not specific opportunistic infections noted in the HIV-infected child. Watery stool is noted with gastroenteritis, and nuchal rigidity is seen in meningitis.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 574,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0501_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is caring for a child after a tonsillectomy. The nurse monitors the child, knowing that which finding indicates the child is bleeding?",
+   "options": [
+    "Frequent swallowing",
+    "A decreased pulse rate",
+    "Complaints of discomfort",
+    "An elevation in blood pressure"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A tonsillectomy is the surgical removal of the tonsils. Frequent swallowing, restlessness, a fast and thready pulse, and vomiting bright red blood are signs of bleeding. An elevated blood pressure and complaints of discomfort are not indications of bleeding.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 501,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0687_q19",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client who was diagnosed with type 1 diabetes mellitus and is being treated with NPH and regular insulin. Which manifestations would alert the nurse to the presence of a possible hypoglycemic reaction? Select all that apply.",
+   "options": [
+    "Tremors",
+    "Anorexia",
+    "Irritability",
+    "Nervousness",
+    "Hot, dry skin",
+    "Muscle cramps"
+   ],
+   "correct_indices": [
+    0,
+    2,
+    3
+   ],
+   "rationale": "Decreased blood glucose levels produce autonomic nervous system symptoms, which are manifested classically as nervousness, irritability, and tremors. Option 5 is more likely to occur with hyperglycemia. Options 2 and 6 are unrelated to the manifestations of hypoglycemia. In hypoglycemia, usually the client feels hunger.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 19
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0835_q02",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client in sinus bradycardia, with a heart rate of 45 beats per minute and blood pressure of 82/60 mm Hg, reports dizziness. Which intervention would the nurse anticipate will be prescribed?",
+   "options": [
+    "Administer digoxin.",
+    "Defibrillate the client.",
+    "Continue to monitor the client.",
+    "Prepare for transcutaneous pacing."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Sinus bradycardia is noted with a heart rate of less than 60 beats per minute. This rhythm becomes a concern when the client becomes symptomatic. Hypotension and dizziness are signs of decreased cardiac output. Transcutaneous pacing provides a temporary measure to increase the heart rate and thus perfusion in the symptomatic client. Defibrillation is used for treatment of pulseless ventricular tachycardia and ventricular fibrillation. Digoxin will further decrease the client’s heart rate. Continuing to monitor the client delays necessary intervention.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0836_q17",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "A client’s electrocardiogram strip shows atrial and ventricular rates of 110 beats per minute. The PR interval is 0.14 seconds, the QRS complex measures 0.08 seconds, and the PP and RR intervals are regular. How would the nurse interpret this rhythm?",
+   "options": [
+    "Sinus tachycardia",
+    "Sinus bradycardia",
+    "Sinus dysrhythmia",
+    "Normal sinus rhythm"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Sinus tachycardia has the characteristics of normal sinus rhythm, including a regular PP interval and normalwidth PR and QRS intervals; however, the rate is the differentiating factor. In sinus tachycardia, the atrial and ventricular rates are greater than 100 beats per minute.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 836,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0375_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The nurse is monitoring a client in active labor and notes that the client is having contractions every 3 minutes that last 45 seconds. The nurse notes that the fetal heart rate between contractions is 100 beats per minute. Which nursing action is most appropriate?",
+   "options": [
+    "Notify the primary health care provider (PHCP).",
+    "Continue to monitor the fetal heart rate.",
+    "Encourage the client to continue pushing with each contraction.",
+    "Instruct the client’s coach to continue to encourage breathing techniques."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "A normal fetal heart rate is 110 to 160 beats per minute, and the fetal heart rate should be within this range between contractions. Fetal bradycardia between contractions may indicate the need for immediate medical management, and the PHCP needs to be notified. Options 2, 3, and 4 are inappropriate nursing actions in this situation and delay necessary intervention.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 375,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p1074_q13",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client diagnosed with paranoid personality disorder who is experiencing disturbed thought processes. In formulating a nursing plan of care, which best intervention would the nurse include?",
+   "options": [
+    "Increase socialization of the client with peers.",
+    "Avoid using a whisper voice in front of the client.",
+    "Begin to educate the client about social supports in the community.",
+    "Have the client sign a release of information to appropriate parties for assessment purposes."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Disturbed thought process related to paranoid personality disorder is the client’s problem, and the plan of care must address this problem. The client is distrustful and suspicious of others. The members of the health care team need to establish a rapport and trust with the client. Laughing or whispering in front of the client would be counterproductive. The remaining options ask the client to trust on a multitude of levels. These options are actions that are too intrusive for a client with this disorder.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "4.10"
+  },
+  {
+   "id": "saunders_p0576_q12",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is assessing a child admitted with a diagnosis of rheumatic fever. Which significant question would the nurse ask the child’s parent during the assessment?",
+   "options": [
+    "“Has your child had difficulty urinating?”",
+    "“Has your child been exposed to anyone with chicken pox?”",
+    "“Has any family member had a sore throat within the past few weeks?”",
+    "“Has any family member had a gastrointestinal disorder in the past few weeks?”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Rheumatic fever characteristically presents 2 to 6 weeks after an untreated or partially treated group A betahemolytic streptococcal infection of the respiratory tract. Initially the nurse determines whether any family member has had a sore throat or unexplained fever within the past few weeks. The remaining options are unrelated to the assessment findings of rheumatic fever.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 576,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0856_q04",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client is being treated with procainamide for a cardiac dysrhythmia. Following intravenous administration of the medication, the client complains of dizziness. Which intervention would the nurse implement first?",
+   "options": [
+    "Obtain a 12-lead electrocardiogram.",
+    "Check the client’s fingerstick blood glucose level.",
+    "Auscultate the client’s apical pulse and blood pressure.",
+    "Measure the QRS interval duration on the rhythm strip."
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Signs of toxicity from procainamide include confusion, dizziness, drowsiness, decreased urination, nausea, vomiting, and tachydysrhythmias. If the client complains of dizziness, the nurse would assess the vital signs first. Although measuring the QRS duration on the rhythm strip and obtaining a 12-lead electrocardiogram may be interventions, these would be done after the vital signs are taken. Dizziness directly following the procainamide indicates that the medication was the likely cause and needs to be addressed before assessing for other possible causes such as hypoglycemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 856,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "7.1"
+  },
+  {
+   "id": "saunders_p0659_q03",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with acute myelocytic leukemia is being treated with busulfan. Which laboratory value would the nurse specifically monitor during treatment with this medication?",
+   "options": [
+    "Clotting time",
+    "Uric acid level",
+    "Potassium level",
+    "Blood glucose level"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Busulfan can cause an increase in the uric acid level. Hyperuricemia can produce uric acid nephropathy, renal stones, and acute kidney injury. Options 1, 3, and 4 are not specifically related to this medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 659,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0383_q07",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Fetal distress is occurring with a laboring client. As the nurse prepares the client for a cesarean birth, what is the most important nursing action?",
+   "options": [
+    "Slow the intravenous flow rate.",
+    "Continue the oxytocin drip if infusing.",
+    "Place the client in a high Fowler’s position.",
+    "Administer oxygen, 8 to 10 L/minute, via face mask."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Oxygen is administered, 8 to 10 L/minute, via face mask to optimize oxygenation of the circulating blood . Option 1 is incorrect, because the intravenous infusion needs to be increased (per primary health care provider prescription) to increase the maternal blood volume. Option 2 is incorrect, because oxytocin stimulation of the uterus is discontinue d if fetal heart rate patterns change for any reason. Option 3 is incorrect because the client is placed in the lateral position with the legs raised to increase maternal blood volume and improve fetal perfusion.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

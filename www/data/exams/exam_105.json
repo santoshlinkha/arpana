@@ -1,0 +1,503 @@
+{
+ "id": "exam_105",
+ "title": "Web Practice Set 5",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "attributed_open_web",
+ "questions": [
+  {
+   "id": "web_openrn_7c35f80dd4b11b",
+   "type": "single_choice",
+   "stem": "True or false: Barbiturates must be used cautiously because of the risk of CNS depression",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: True. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: CNS Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/8-12-learning-activities/#h5p-27",
+    "title": "Open RN Nursing Pharmacology 2e — 8.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-27:1",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_cb4c0791fc1425",
+   "type": "single_choice",
+   "stem": "Which of the following medications is used to treat attention deficit hyperactivity disorder?",
+   "options": [
+    "Lorazepam",
+    "Phenobarbital",
+    "Methylphenidate",
+    "Amitripyline hydrochloride"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Source answer key: Methylphenidate. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: CNS Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/8-12-learning-activities/#h5p-27",
+    "title": "Open RN Nursing Pharmacology 2e — 8.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-27:2",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_d3bfd57ddca59f",
+   "type": "single_choice",
+   "stem": "True or false: Tricyclic antidepressants are a firs generation antidepressant that are commonly used to treat depression and insomnia, but contraindicated for the treatment of neuropathic pain.",
+   "options": [
+    "False",
+    "True"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: False. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: CNS Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/8-12-learning-activities/#h5p-27",
+    "title": "Open RN Nursing Pharmacology 2e — 8.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-27:3",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_03811fb1f8f38a",
+   "type": "single_choice",
+   "stem": "True or false: Patients utilizing selective serotonin reuptake inhibitors (SSRIs) should receive taper dosing in progression to medication discontinuation.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: True. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: CNS Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/8-12-learning-activities/#h5p-27",
+    "title": "Open RN Nursing Pharmacology 2e — 8.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-27:5",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.6",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_8c8b1794008f7d",
+   "type": "single_choice",
+   "stem": "True or false: Administration and dosing of lithium is closely monitored through serum blood levels.",
+   "options": [
+    "False",
+    "True"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: True. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: CNS Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/8-12-learning-activities/#h5p-27",
+    "title": "Open RN Nursing Pharmacology 2e — 8.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-27:6",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_778240ae587371",
+   "type": "single_choice",
+   "stem": "Lithium toxicity occurs when serum blood levels occur at doses near:",
+   "options": [
+    "0.7 mEq/L",
+    "1.0 mEq/L",
+    "0.3 mEq/L",
+    "1.5 mEq/L"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Source answer key: 1.5 mEq/L. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: CNS Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/8-12-learning-activities/#h5p-27",
+    "title": "Open RN Nursing Pharmacology 2e — 8.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-27:7",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_27bf432b29a500",
+   "type": "single_choice",
+   "stem": "Cushing's Syndrome may occur as a side effect of which of the following medications?",
+   "options": [
+    "Prednisone",
+    "Levothyroxine",
+    "Calcitonin",
+    "Lantus"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: Prednisone. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Endocrine Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/9-6-learning-activities/#h5p-29",
+    "title": "Open RN Nursing Pharmacology 2e — 9.7 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-29:1",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_b9eaba858aa7bc",
+   "type": "single_choice",
+   "stem": "True or false: Use of methylprenisolone IV may result in the suppression of blood glucose.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: False. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Endocrine Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/9-6-learning-activities/#h5p-29",
+    "title": "Open RN Nursing Pharmacology 2e — 9.7 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-29:2",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_5e5271a446955b",
+   "type": "single_choice",
+   "stem": "True or false: Patients receiving mineralcorticoid therapy (such as fludrocortisone) should be monitored for excessive diuresis with sodium and water loss.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: False. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Endocrine Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/9-6-learning-activities/#h5p-29",
+    "title": "Open RN Nursing Pharmacology 2e — 9.7 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-29:3",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_15cc0d3324db97",
+   "type": "single_choice",
+   "stem": "Type 1 diabetes is an autoimmune disease that impacts which type of cells within the pancreas?",
+   "options": [
+    "PP",
+    "Beta",
+    "Delta",
+    "Alpha"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: Beta. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Endocrine Quiz",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/9-6-learning-activities/#h5p-29",
+    "title": "Open RN Nursing Pharmacology 2e — 9.7 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-29:5",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.6",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_b925a1a086c5fd",
+   "type": "single_choice",
+   "stem": "True or false: People with Type 1 diabetes can manage their disease with diet and exercise.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: False. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Endocrine Quiz",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/9-6-learning-activities/#h5p-29",
+    "title": "Open RN Nursing Pharmacology 2e — 9.7 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-29:6",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.4",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_3ddca03281073f",
+   "type": "single_choice",
+   "stem": "The use of insulin products can cause an electrolyte shift resulting in which of the following imbalances?",
+   "options": [
+    "Hyperkalemia",
+    "Hyponatremia",
+    "Hypokalemia",
+    "Hypernatremia"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Source answer key: Hypokalemia. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Endocrine Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/9-6-learning-activities/#h5p-29",
+    "title": "Open RN Nursing Pharmacology 2e — 9.7 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-29:7",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.1",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_c1c163b709040e",
+   "type": "single_choice",
+   "stem": "True or false: Long acting insulins have a relatively constant concentration, and no pronounced peak, in comparison to intermediate acting insulins.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: True. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Endocrine Quiz",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/9-6-learning-activities/#h5p-29",
+    "title": "Open RN Nursing Pharmacology 2e — 9.7 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-29:10",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "test_plan_topic": "6.5",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_1c100d49976837",
+   "type": "single_choice",
+   "stem": "True or false: Fibromyalgia pain is typically isolated to one distinct area of the body.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Source answer key: False. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Analgesic & MS Disease Process Quiz",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/10-11-learning-activities/#h5p-33",
+    "title": "Open RN Nursing Pharmacology 2e — 10.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-33:2",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.6",
+   "weak": true
+  },
+  {
+   "id": "web_openrn_6b090ef4aaef96",
+   "type": "single_choice",
+   "stem": "True or false: Gout pain is often characterized with symptom flares or exacerbations.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Source answer key: True. This activity supplies an answer key without a detailed explanation; review the linked Open RN chapter.",
+   "topic": "Open RN Pharmacology: Analgesic & MS Disease Process Quiz",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "cat_eligible": false,
+   "is_knowledge_check": true,
+   "rationale_kind": "source_key_only",
+   "review_status": "source_key_imported_clinical_review_pending",
+   "source": {
+    "kind": "open_web",
+    "url": "https://pressbooks.ccconline.org/accnursingpharmacology/chapter/10-11-learning-activities/#h5p-33",
+    "title": "Open RN Nursing Pharmacology 2e — 10.12 Learning Activities",
+    "author": "WisTech Open / Open Resources for Nursing; editors Kimberly Ernstmeyer and Elizabeth Christman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "original_question": "cid-33:3",
+    "changes": "Adapted H5P keyed text to app format; shuffled options; knowledge checks excluded from CAT. No clinical explanation invented."
+   },
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.6",
+   "weak": true
+  }
+ ]
+}

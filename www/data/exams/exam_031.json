@@ -1,0 +1,408 @@
+{
+ "id": "exam_031",
+ "title": "Saunders Practice Set 31",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0104_q09",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "generate_solutions",
+   "topic": "Management of Care",
+   "stem": "The nurse employed in a long-term care facility is planning assignments for the clients on a nursing unit. The nurse needs to assign four clients and has a licensed practical nurse and three assistive personnel (APs) on a nursing team. Which client would the nurse most appropriately assign to the licensed practical nurse?",
+   "options": [
+    "A client who requires a bed bath",
+    "An older client requiring frequent ambulation",
+    "A client who requires hourly measurement of vital signs",
+    "A client requiring abdominal wound irrigations and dressing changes every 3 hours"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "When delegating nursing assignments, the nurse needs to consider the skills and educational level of the nursing staff. Giving a bed bath, assisting with frequent ambulation, and taking vital signs can be assigned most appropriately to an AP. The licensed practical nurse is skilled in wound irrigations and dressing changes and most appropriately would be assigned to the client who needs this care.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 104,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.3"
+  },
+  {
+   "id": "saunders_p0644_q21",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is monitoring a client for signs and symptoms related to superior vena cava syndrome. Which is an early sign of this oncological emergency?",
+   "options": [
+    "Cyanosis",
+    "Arm edema",
+    "Periorbital edema",
+    "Mental status changes"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Superior vena cava syndrome occurs when the superior vena cava is compressed or obstructed by tumor growth. Early signs and symptoms generally occur in the morning and include edema of the face, especially around the eyes, and client complaints of tightness of a shirt or blouse collar. As the compression worsens, the client experiences edema of the hands and arms. Cyanosis and mental status changes are late signs.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 644,
+    "question_number": 21
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Reduction of Risk Potential",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0835_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has frequent bursts of ventricular tachycardia on the cardiac monitor. Which factor is highest priority with regard to this dysrhythmia?",
+   "options": [
+    "It can develop into ventricular fibrillation at any time.",
+    "It is almost impossible to convert to a normal rhythm.",
+    "It is uncomfortable for the client, giving a sense of impending doom.",
+    "It produces a high cardiac output with cerebral and myocardial ischemia."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Ventricular tachycardia is a life-threatening dysrhythmia that results from an irritable ectopic focus that takes over as the pacemaker for the heart. Ventricular tachycardia can deteriorate into ventricular fibrillation with cardiac arrest at any time. Clients frequently experience a feeling of impending doom. The low cardiac output that results can lead quickly to cerebral and myocardial ischemia. Ventricular tachycardia is treated with antidysrhythmic medications, cardioversion (if the client is awake), or defibrillation (loss of consciousness).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0926_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an assessment on a client with a suspected diagnosis of cataract. Which clinical manifestation would the nurse expect to note in the early stages of cataract formation?",
+   "options": [
+    "Diplopia",
+    "Eye pain",
+    "Floating spots",
+    "Blurred vision"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A gradual, painless blurring of central vision is the chief clinical manifestation of a cataract. Early symptoms include slightly blurred vision and a decrease in color perception. Options 1, 2, and 3 are not characteristics of a cataract.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0137_q04",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client having respiratory distress related to an anxiety attack. Recent arterial blood gas (ABG) values are pH = 7.53, Pao2 = 72 mm Hg, Paco2 = 32 mm Hg, and HCO3 = 28 mEq/L (28 mmol/L). Which conclusion about the client would the nurse make?",
+   "options": [
+    "The client has acidotic blood.",
+    "The client is probably overreacting.",
+    "The client is fluid volume overloaded.",
+    "The client is probably hyperventilating."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The ABG values are abnormal, which supports a physiological problem. The ABGs indicate respiratory alkalosis, not acidosis, as a result of hyperventilating. Concluding that the client is overreacting is an inaccurate analysis. No conclusion can be made about a client’s fluid volume status from the information provided.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 137,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.2"
+  },
+  {
+   "id": "saunders_p0793_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Zafirlukast is prescribed for a client with bronchial asthma. Which laboratory test does the nurse expect to be prescribed before the administration of this medication?",
+   "options": [
+    "Platelet count",
+    "Neutrophil count",
+    "Liver function tests",
+    "Complete blood count"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Zafirlukast is a leukotriene receptor antagonist used in the prophylaxis and long-term treatment of bronchial asthma. Zafirlukast is used with caution in clients with impaired hepatic function. Liver function laboratory tests need to be performed to obtain a baseline, and the levels need to be monitored during administration of the medication. It is not necessary to perform the other laboratory tests before administration of the medication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 793,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0125_q10",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse reviews a client’s laboratory report and notes that the client’s serum phosphorus (phosphate) level is 1.8 mg/dL (0.58 mmol/L). Which condition most likely caused this serum phosphorus level?",
+   "options": [
+    "Malnutrition",
+    "Renal insufficiency",
+    "Hypoparathyroidism",
+    "Tumor lysis syndrome"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The normal serum phosphorus (phosphate) level is 3.0 to 4.5 mg/dL (0.97 to 1.45 mmol/L). The client is experiencing hypophosphatemia. Causative factors relate to malnutrition or starvation and the use of aluminum hydroxide–based or magnesium-based antacids. Renal insufficiency, hypoparathyroidism, and tumor lysis syndrome are causative factors of hyperphosphatemia.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 125,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p1074_q11",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is preparing a client with schizophrenia and a history of command hallucinations for discharge by providing instructions on interventions for managing hallucinations and anxiety. Which statement in response to these instructions suggests to the nurse that the client has a need for additional information?",
+   "options": [
+    "“My medications will help my anxious feelings.”",
+    "“I’ll go to support group and talk about what I am feeling.”",
+    "“When I have command hallucinations, I’ll call a friend for help.”",
+    "“I need to get enough sleep and eat well to help prevent feeling anxious.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "The risk for impulsive and aggressive behavior may increase if a client is receiving command hallucinations to harm self or others. If the client is experiencing a hallucination, the nurse or health care counselor, not a friend, would be contacted to discuss whether the client has intentions for self-harm or to hurt others. Talking about auditory hallucinations can interfere with subvocal muscular activity associated with a hallucination. The client statements in the remaining options will aid in wellness but are not specific interventions for hallucinations, if they occur.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1074,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.12"
+  },
+  {
+   "id": "saunders_p0435_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Methylergonovine is prescribed for a client with postpartum hemorrhage. Before administering the medication, the nurse would contact the obstetrician who prescribed the medication if which condition is documented in the client’s medical history?",
+   "options": [
+    "Hypotension",
+    "Hypothyroidism",
+    "Diabetes mellitus",
+    "Peripheral vascular disease"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Methylergonovine is an ergot alkaloid used to treat postpartum hemorrhage. Ergot alkaloids are contraindicated in clients with significant cardiovascular disease, peripheral vascular disease, hypertension, preeclampsia, or eclampsia. These conditions are worsened by the vasoconstrictive effects of the ergot alkaloids. Options 1, 2, and 3 are not contraindications related to the use of ergot alkaloids.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 435,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0857_q16",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse provides instructions to the client about nicotinic acid prescribed for hyperlipidemia. Which statement by the client indicates understanding of the instructions?",
+   "options": [
+    "“The medication needs to be taken with meals to decrease flushing.”",
+    "“I don’t need to stop drinking alcohol when taking nicotinic acid.”",
+    "“Clay-colored stools are a common side effect and are not a concern.”",
+    "“Ibuprofen taken 30 minutes before the nicotinic acid may decrease the flushing.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Flushing is an adverse effect of this medication. Aspirin or a nonsteroidal antiinflammatory drug, as prescribed, can be taken 30 minutes prior to taking the medication to decrease flushing. Alcohol consumption needs to be avoided because it will enhance this effect. The medication needs to be taken with meals to decrease gastrointestinal upset; however, taking the medication with meals has no effect on the flushing. Clay-colored stools are a sign of hepatic dysfunction and need to be reported to the primary health care provider (PHCP) immediately.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 857,
+    "question_number": 16
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0686_q02",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "An external insulin pump is prescribed for a client with diabetes mellitus. When the client asks the nurse about the functioning of the pump, the nurse bases the response on which information about the pump?",
+   "options": [
+    "It is timed to release programmed doses of either short-duration or NPH insulin into the bloodstream at specific intervals.",
+    "It continuously infuses small amounts of NPH insulin into the bloodstream while regularly monitoring blood glucose levels.",
+    "It is surgically attached to the pancreas and infuses regular insulin into the pancreas. This releases insulin into the bloodstream.",
+    "It administers a small continuous dose of shortduration insulin subcutaneously. The client can self-administer an additional bolus dose from the pump before each meal."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "An insulin pump provides a small continuous dose of short-duration (rapid- or short-acting) insulin subcutaneously throughout the day and night. The client can selfadminister an additional bolus dose from the pump before each meal as needed. Short-duration insulin is used in an insulin pump. An external pump is not attached surgically to the pancreas.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 686,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0492_q06",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is caring for a newborn with a suspected diagnosis of imperforate anus. The nurse monitors the infant, knowing that which is a clinical manifestation associated with this disorder?",
+   "options": [
+    "Bile-stained fecal emesis",
+    "The passage of currant jelly–like stools",
+    "Failure to pass meconium stool in the first 24 hours after birth",
+    "Sausage-shaped mass palpated in the upper right abdominal quadrant"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Imperforate anus is the incomplete development or absence of the anus in its normal position in the perineum. During the newborn assessment, this defect would be identified easily on sight. However, a rectal thermometer or tube may be necessary to determine patency if meconium is not passed in the first 24 hours after birth. Other assessment findings include absence or stenosis of the anal rectal canal, presence of an anal membrane, and an external fistula to the perineum. Options 1, 2, and 4 are findings noted in intussusception.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 492,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Health Promotion and Maintenance",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0358_q12",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client in the first trimester of pregnancy arrives at a health care clinic and reports has been experiencing vaginal bleeding. A threatened abortion is suspected, and the nurse instructs the client regarding management of care. Which statement made by the client indicates a need for further instruction?",
+   "options": [
+    "“I will watch to see if I pass any tissue.”",
+    "“I will maintain strict bed rest throughout the remainder of the pregnancy.”",
+    "“I will count the number of perineal pads used on a daily basis and note the amount and color of blood on the pad.”",
+    "“I will avoid sexual intercourse until the bleeding has stopped and for 2 weeks following the last episode of bleeding.”"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Strict bed rest throughout the remainder of the pregnancy is not required for a threatened abortion. The client needs to watch for the evidence of the passage of tissue. The client is instructed to count the number of perineal pads used daily and to note the quantity and color of blood on the pad. The client is advised to curtail sexual activities until bleeding has ceased and for 2 weeks after the last evidence of bleeding or as recommended by the health care provider.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 358,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0706_q10",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "analyze_cues",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is monitoring a client receiving levothyroxine sodium for hypothyroidism. Which findings indicate the presence of a side effect associated with this medication? Select all that apply.",
+   "options": [
+    "Insomnia",
+    "Weight loss",
+    "Bradycardia",
+    "Constipation",
+    "Mild heat intolerance"
+   ],
+   "correct_indices": [
+    0,
+    1,
+    4
+   ],
+   "rationale": "Insomnia, weight loss, and mild heat intolerance are side effects of levothyroxine sodium. Bradycardia and constipation are not side effects associated with this medication, and rather are associated with hypothyroidism, which is the disorder that this medication is prescribed to treat.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 706,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0774_q09",
+   "type": "single_choice",
+   "nclex_category": "Safety and Infection Control",
+   "cjmm_step": "take_action",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse is preparing to give a bed bath to an immobilized client with tuberculosis. The nurse would wear which items when performing this care?",
+   "options": [
+    "Surgical mask and gloves",
+    "Particulate respirator, gown, and gloves",
+    "Particulate respirator and protective eyewear",
+    "Surgical mask, gown, and protective eyewear"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "The nurse who is in contact with a client with tuberculosis needs to wear an individually fitted particulate respirator. The nurse also would wear gloves as per standard precautions. The nurse wears a gown when the possibility exists that the clothing could become contaminated, such as when giving a bed bath.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "2.9"
+  }
+ ]
+}

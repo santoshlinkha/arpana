@@ -1,0 +1,411 @@
+{
+ "id": "exam_021",
+ "title": "Saunders Practice Set 21",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0463_q07",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A 4-year-old child is admitted to the hospital for abdominal pain. The parents report that the child has been pale and excessively tired and is bruising easily. On physical examination, lymphadenopathy and hepatosplenomegaly are noted. Diagnostic studies are being performed because acute lymphocytic leukemia is suspected. The nurse determines that which laboratory result confirms the diagnosis?",
+   "options": [
+    "Lumbar puncture showing no blast cells",
+    "Bone marrow biopsy showing blast cells",
+    "Platelet count of 350,000 mm3 (350 × 109/L)",
+    "White blood cell count of 4500 mm3 (4.5 × 109/L)"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Leukemia is a malignant increase in the number of leukocytes, usually at an immature stage, in the bone marrow. The confirmatory test for leukemia is microscopic examination of bone marrow obtained by bone marrow aspirate and biopsy, which is considered positive if blast cells are present. An altered platelet count occurs as a result of the disease but also may occur as a result of chemotherapy and does not confirm the diagnosis. The white blood cell count may be normal, high, or low in leukemia. A lumbar puncture may be done to look for blast cells in the spinal fluid, which would indicate central nervous system disease.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 463,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0232_q08",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "The nurse assesses a client’s surgical incision for signs of infection. Which finding by the nurse would be interpreted as a normal finding at the surgical site?",
+   "options": [
+    "Hard reddened skin",
+    "Serous drainage",
+    "Purulent drainage",
+    "Warm, tender skin"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Serous drainage is an expected finding at a surgical site. The other options indicate signs of wound infection. Signs and symptoms of infection include warm, red, and tender skin around the incision. Wound infection usually appears 3 to 6 days after surgery. The client also may have a fever and chills. Purulent material may exit from drains or from separated wound edges. Infection may be caused by poor aseptic technique or a contaminated wound before surgical exploration; existing client conditions such as diabetes mellitus or immunocompromise may place the client at risk.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p1192_q01",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client receiving routine preoperative fluids had a 1000-mL bag of 5% dextrose in 0.9% sodium chloride hung at 1500. The nurse making rounds at 1545 finds that the client is complaining of a pounding headache and is dyspneic, experiencing chills, and apprehensive, with an increased pulse rate. The intravenous (IV) bag has 400 mL remaining. The nurse would take which action first?",
+   "options": [
+    "Slow the IV infusion.",
+    "Sit the client up in bed.",
+    "Remove the IV catheter.",
+    "Call the primary health care provider (PHCP)."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The client’s symptoms are compatible with circulatory overload. This may be verified by noting that 600 mL has infused in the course of 45 minutes. As there are no data in the question to indicate that the client is in shock, the first action of the nurse is to slow the infusion. Other actions may follow in rapid sequence. The nurse may elevate the head of the bed to aid the client’s breathing, if necessary. The nurse also notifies the PHCP. The IV catheter is not removed; it may be needed for the administration of medications to resolve the complication.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1192,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Pharmacological and Parenteral Therapies",
+   "test_plan_topic": "8.7"
+  },
+  {
+   "id": "saunders_p1102_q10",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "recognize_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A moderately depressed client who was hospitalized 2 days ago suddenly begins smiling and reporting that the crisis is over. The client says to the nurse, “I’m finally cured.” Based on the client’s behavior and statement, which intervention would the nurse include in the plan?",
+   "options": [
+    "Suggesting a reduction of medication",
+    "Allowing increased “in-room” activities",
+    "Increasing the level of suicide precautions",
+    "Allowing the client off-unit privileges as needed"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "A client who is moderately depressed and has been in the hospital only 2 days is unlikely to have such a dramatic cure. When clients suddenly exhibit a lift in depression, it is likely that they may have made the decision to harm themselves. Suicide precautions are necessary to keep such clients safe. The remaining options are therefore incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1102,
+    "question_number": 10
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.5"
+  },
+  {
+   "id": "saunders_p0383_q06",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse has created a plan of care for a client experiencing dystocia and includes several nursing actions in the plan of care. What is the priority nursing action?",
+   "options": [
+    "Providing comfort measures",
+    "Monitoring the fetal heart rate",
+    "Changing the client’s position frequently",
+    "Keeping the significant other informed of the progress of the labor"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Dystocia is difficult labor that is prolonged or more painful than expected. The priority is to monitor the fetal heart rate. Although providing comfort measures, changing the client’s position frequently, and keeping the significant other informed of the progress of the labor are components of the plan of care, the fetal status would be the priority.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 383,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0660_q08",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "Tamoxifen citrate is prescribed for a client with metastatic breast carcinoma. The client asks the nurse if a family member with bladder cancer can also take this medication. The nurse most appropriately responds by making which statement?",
+   "options": [
+    "“This medication can be used only to treat breast cancer.”",
+    "“Yes, your family member can take this medication for bladder cancer as well.”",
+    "“This medication can be taken to prevent and treat clients with breast cancer.”",
+    "“This medication can be taken by anyone with cancer as long as their health care provider approves it.”"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Tamoxifen is an antineoplastic medication that competes with estradiol for binding to estrogen in tissues containing high concentrations of receptors. Tamoxifen is used to treat metastatic breast carcinoma. Tamoxifen is also effective in delaying the recurrence of cancer following mastectomy and for preventing breast cancer in those who are at high risk.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 8
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.5"
+  },
+  {
+   "id": "saunders_p0687_q17",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "analyze_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is teaching a client with hyperparathyroidism how to manage the condition at home. Which response by the client indicates the need for additional teaching?",
+   "options": [
+    "“I should consume less than 1 liter of fluid per day.”",
+    "“I should use my treadmill or go for walks daily.”",
+    "“I should follow a moderate-calcium, high-fiber diet.”",
+    "“My alendronate helps keep calcium from coming out of my bones.”"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "In hyperparathyroidism, clients experience excess parathyroid hormone (PTH) secretion. A role of PTH in the body is to maintain serum calcium homeostasis. When PTH levels are high, there is excess bone resorption (calcium is pulled from the bones). In clients with elevated serum calcium levels, there is a risk of nephrolithiasis. One to two liters of fluids daily should be encouraged to protect the kidneys and decrease the risk of nephrolithiasis. Moderate physical activity, particularly weight-bearing activity, minimizes bone resorption and helps protect against pathological fracture. Walking, as an exercise, should be encouraged in the client with hyperparathyroidism. Even though serum calcium is already high, clients should follow a moderate-calcium diet, because a lowcalcium diet will surge PTH. Calcium causes constipation, so a diet high in fiber is recommended. Alendronate is a bisphosphate that inhibits bone resorption. In bone resorption, bone is broken down and calcium is deposited into the serum.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 687,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0296_q02",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A 16-year-old client is admitted to the hospital for acute appendicitis, and an appendectomy is performed. Which nursing intervention is most appropriate to facilitate normal growth and development postoperatively?",
+   "options": [
+    "Encourage the client to rest and read.",
+    "Encourage the parents to room in with the client.",
+    "Allow the family to bring in the client’s favorite computer games.",
+    "Allow the client to interact with others in their same age group."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Adolescents often are not sure whether they want their parents with them when they are hospitalized. Because of the importance of their peer group, separation from friends is a source of anxiety. Ideally, the members of the peer group will support their ill friend. Options 1, 2, and 3 isolate the client from the peer group.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 296,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.3"
+  },
+  {
+   "id": "saunders_p1073_q03",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is admitted to the mental health unit with a diagnosis of depression. The nurse would develop a plan of care for the client that includes which intervention?",
+   "options": [
+    "Encouraging quiet reading and writing for the first few days",
+    "Identification of physical activities that will provide exercise",
+    "No socializing activities until the client asks to participate in milieu",
+    "A structured program of activities in which the client can participate"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A client with depression often is withdrawn while experiencing difficulty concentrating, loss of interest or pleasure, low energy, fatigue, and feelings of worthlessness and poor self-esteem. The plan of care needs to provide successful experiences in a stimulating yet structured environment. The remaining options are either too “restrictive” or offer little or no structure and stimulation.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0835_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Management of Care",
+   "stem": "A client is wearing a continuous cardiac monitor, which begins to sound its alarm. The nurse sees no electrocardiographic complexes on the screen. Which is the priority nursing action?",
+   "options": [
+    "Call a code.",
+    "Check the client’s status.",
+    "Call the primary health care provider.",
+    "Document the lack of complexes."
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Sudden loss of electrocardiographic complexes indicates ventricular asystole or possibly electrode displacement. Accurate assessment of the client is necessary to determine the cause and identify the appropriate intervention. The remaining options are secondary to client assessment. Test-Taking Strategy: Note the strategic word, priority. Use the steps of the nursing process. Always assess the client directly before taking any action related to equipment. The correct option is the only one that addresses assessment. Reference: Lewis, S., Harding, M., Kwong, J., Roberts, D., Hagler, D., & Reinisch, C. (2020). Medical-surgical nursing: Assessment and management of clinical problems. (11th ed.). St. Louis: Elsevier. p. 669.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Management of Care",
+   "test_plan_topic": "8.3"
+  },
+  {
+   "id": "saunders_p0736_q02",
+   "type": "sata",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "prioritize_hypotheses",
+   "topic": "Physiological Adaptation",
+   "stem": "A client admitted to the hospital with a suspected diagnosis of acute pancreatitis is being assessed by the nurse. Which assessment findings would be consistent with acute pancreatitis? Select all that apply.",
+   "options": [
+    "Diarrhea",
+    "Black, tarry stools",
+    "Hyperactive bowel sounds",
+    "Gray-blue color at the flank",
+    "Abdominal guarding and tenderness",
+    "Left upper quadrant pain with radiation to the back"
+   ],
+   "correct_indices": [
+    3,
+    4,
+    5
+   ],
+   "rationale": "Grayish-blue discoloration at the flank is known as Turner’s sign and occurs as a result of pancreatic enzyme leakage to cutaneous tissue from the peritoneal cavity. The client may demonstrate abdominal guarding and may complain of tenderness with palpation. The pain associated with acute pancreatitis is often sudden in onset and is located in the epigastric region or left upper quadrant with radiation to the back. The other options are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 736,
+    "question_number": 2
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0926_q03",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is performing an admission assessment on a client with a diagnosis of detached retina. Which sign or symptom is associated with this eye problem?",
+   "options": [
+    "Total loss of vision",
+    "Pain in the affected eye",
+    "A yellow discoloration of the sclera",
+    "A sense of a curtain falling across the field of vision"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "A characteristic manifestation of retinal detachment described by the client is the feeling that a shadow or curtain is falling across the field of vision. No pain is associated with detachment of the retina. Options 1 and 3 are not characteristics of this problem. A retinal detachment is an ophthalmic emergency, and even more so if visual acuity is still normal.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.6"
+  },
+  {
+   "id": "saunders_p0926_q07",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "A client arrives in the emergency department following an automobile crash. The client’s forehead hit the steering wheel, and a hyphema is diagnosed. The nurse would place the client in which position?",
+   "options": [
+    "Flat in bed",
+    "A semi-Fowler’s position",
+    "Lateral on the affected side",
+    "Lateral on the unaffected side"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A hyphema is the presence of blood in the anterior chamber. Hyphema is produced when a force is sufficient to break the integrity of the blood vessels in the eye and can be caused by direct injury, such as a penetrating injury from a BB or pellet, or indirectly, such as from striking the forehead on a steering wheel during an accident. The client is treated by bed rest in a semi-Fowler’s position to assist gravity in keeping the hyphema away from the optical center of the cornea.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 926,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0705_q01",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is teaching a client with diabetes mellitus how to mix regular insulin and NPH insulin in the same syringe. Which action, if performed by the client, indicates the need for further teaching?",
+   "options": [
+    "Withdraws the NPH insulin first",
+    "Withdraws the regular insulin first",
+    "Injects air into NPH insulin vial first",
+    "Injects an amount of air equal to the desired dose of insulin into each vial"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "When preparing a mixture of short-acting insulin, such as regular insulin, with another insulin preparation, the short-acting insulin is drawn into the syringe first. This sequence will avoid contaminating the vial of short-acting insulin with insulin of another type. Options 2, 3, and 4 identify correct actions for preparing NPH and short-acting insulin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 705,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0374_q03",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "analyze_cues",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse is performing an assessment of a client who is scheduled for a cesarean delivery at 39 weeks of gestation. Which assessment finding indicates the need to contact the primary health care provider (PHCP)?",
+   "options": [
+    "Hemoglobin of 11 g/dL (110 mmol/L)",
+    "Fetal heart rate of 180 beats per minute",
+    "Maternal pulse rate of 85 beats per minute",
+    "White blood cell count of 12,000/mm3 (12 × 109/L)"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "A normal fetal heart rate is 110 to 160 beats per minute. A fetal heart rate of 180 beats per minute could indicate fetal distress and would warrant immediate notification of the PHCP. By full term, a normal maternal hemoglobin range is 11 to 13 g/dL (110 to 130 mmol/L) because of the hemodilution caused by an increase in plasma volume during pregnancy. The maternal pulse rate during pregnancy increases 10 to 15 beats per minute over prepregnancy readings to facilitate increased cardiac output, oxygen transport, and kidney filtration. White blood cell counts in a normal pregnancy begin to increase in the second trimester and peak in the third trimester, with a normal range of 11,000 to 15,000/mm3 (11 to 15 × 109/L) up to 18,000/mm3 (18 × 109/L). During the immediate postpartum period, the white blood cell count may be 25,000 to 30,000/mm3 (25 to 30 × 109/L) because of increased leukocytosis that occurs during delivery.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 374,
+    "question_number": 3
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  }
+ ]
+}

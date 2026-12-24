@@ -1,0 +1,409 @@
+{
+ "id": "exam_033",
+ "title": "Saunders Practice Set 33",
+ "schema_version": 1,
+ "is_dry_run": false,
+ "generation_source": "user_supplied_textbook_extraction",
+ "review_status": "extracted_unreviewed",
+ "source_pdf_sha256": "1df07cd8a7377db2741275d2bc92c1645f9a5dbc459ad60150e476fc9bb89c41",
+ "questions": [
+  {
+   "id": "saunders_p0835_q05",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "generate_solutions",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with myocardial infarction is developing cardiogenic shock. Which potential condition would the nurse anticipate and monitor the client for to detect cardiogenic shock?",
+   "options": [
+    "Pulsus paradoxus",
+    "Ventricular dysrhythmias",
+    "Rising diastolic blood pressure",
+    "Falling central venous pressure"
+   ],
+   "correct_indices": [
+    1
+   ],
+   "rationale": "Dysrhythmias commonly occur as a result of decreased oxygenation and severe damage to greater than 40% of the myocardium. Classic signs of cardiogenic shock as they relate to myocardial ischemia include low blood pressure and tachycardia. The central venous pressure would rise as the backward effects of the severe left ventricular failure become apparent. Pulsus paradoxus is a finding associated with cardiac tamponade.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 835,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "7.6"
+  },
+  {
+   "id": "saunders_p0606_q07",
+   "type": "sata",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is applying a topical corticosteroid to a client with eczema. The nurse understands that it is safe to apply the medication to which body areas? Select all that apply.",
+   "options": [
+    "Back",
+    "Axilla",
+    "Eyelids",
+    "Soles of the feet",
+    "Palms of the hands"
+   ],
+   "correct_indices": [
+    0,
+    3,
+    4
+   ],
+   "rationale": "Topical corticosteroids can be absorbed into the systemic circulation. Absorption is higher from regions where the skin is especially permeable (scalp, axilla, face, eyelids, neck, perineum, genitalia) and lower from regions where permeability is poor (back, palms, soles). The nurse would avoid areas of higher absorption to prevent systemic absorption. 545",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 606,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0927_q17",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is preparing to test the visual acuity of a client, using a Snellen chart. Which identifies the accurate procedure for this visual acuity test?",
+   "options": [
+    "The right eye is tested, followed by the left eye, and then both eyes are tested.",
+    "Both eyes are assessed together, followed by an assessment of the right eye and then the left eye.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the largest line on the chart.",
+    "The client is asked to stand at a distance of 40 feet (12 meters) from the chart and to read the line that can be read 200 feet (60 meters) away by an individual with unimpaired vision."
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Visual acuity is assessed in one eye at a time, and then in both eyes together, with the client comfortably standing or sitting. The right eye is tested with the left eye covered; then the left eye is tested with the right eye covered. Both eyes are then tested together. Visual acuity is measured with or without corrective lenses, and the client stands at a distance of 20 feet (6 meters) from the chart.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 927,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Basic Care and Comfort",
+   "test_plan_topic": "3.9"
+  },
+  {
+   "id": "saunders_p0167_q09",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is caring for a client with cirrhosis of the liver. To minimize the effects of the disorder, the nurse teaches the client about foods that are high in thiamine. The nurse determines that the client has the best understanding of the dietary measures to follow if the client states an intention to increase the intake of which food?",
+   "options": [
+    "Milk",
+    "Chicken",
+    "Broccoli",
+    "Legumes"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The client with cirrhosis needs to consume foods high in thiamine. Thiamine is present in a variety of foods of plant and animal origin. Legumes are especially rich in this vitamin. Other good food sources include nuts, whole-grain cereals, and pork. Milk contains vitamins A, D, and B2. Poultry contains niacin. Broccoli contains vitamins C, E, and K and folic acid.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 167,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0421_q01",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "The nurse assisted with the birth of a newborn. Which nursing action is most effective in preventing heat loss by evaporation?",
+   "options": [
+    "Warming the crib pad",
+    "Closing the doors to the room",
+    "Drying the infant with a warm blanket",
+    "Turning on the overhead radiant warmer"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Evaporation of moisture from a wet body dissipates heat along with the moisture. Keeping the newborn dry by drying the wet newborn at birth prevents hypothermia via evaporation. Hypothermia caused by conduction occurs when the newborn is on a cold surface, such as a cold pad or mattress, and heat from the newborn’s body is transferred to the colder object (direct contact). Warming the crib pad assists in preventing hypothermia by conduction. Convection occurs as air moves across the newborn’s skin from an open door and heat is transferred to the air. Radiation occurs when heat from the newborn radiates to a colder surface (indirect contact).",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 421,
+    "question_number": 1
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "3.2"
+  },
+  {
+   "id": "saunders_p0309_q07",
+   "type": "single_choice",
+   "nclex_category": "Management of Care",
+   "cjmm_step": "take_action",
+   "topic": "Management of Care",
+   "stem": "The visiting nurse observes that an older client is confined by their child to the room. When the nurse suggests that he walk to the den and join the family, he says, “I’m in everyone’s way; my child needs me to stay here.” Which is the most important action for the nurse to take?",
+   "options": [
+    "Say to the child, “Confining your parent to their room is inhumane.”",
+    "Suggest to the client and child that they consider a nursing home for the client.",
+    "Say nothing, because it is best for the nurse to remain neutral and wait to be asked for help.",
+    "Suggest appropriate resources to the client and child, such as respite care and a senior citizens center."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Assisting clients and families to become aware of available community support systems is a role and responsibility of the nurse. Observing that the client has begun to be confined to their room makes it necessary for the nurse to intervene legally and ethically, so option 3 is not appropriate and is passive in terms of advocacy. Option 2 suggests committing the client to a nursing home and is a premature action on the nurse’s part. Although the data provided tell the nurse that this client requires nursing care, the nurse does not know the extent of the nursing care required. Option 1 is incorrect and judgmental.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 309,
+    "question_number": 7
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "1.16"
+  },
+  {
+   "id": "saunders_p1088_q06",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "take_action",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse is caring for a client who was admitted to the mental health unit recently for anorexia nervosa. The nurse enters the client’s room and notes that the client is engaged in rigorous push-ups. Which nursing action is most appropriate?",
+   "options": [
+    "Allow the client to complete the exercise program.",
+    "Interrupt the client and weigh the client immediately.",
+    "Tell the client that exercising rigorously is not allowed.",
+    "Interrupt the client and offer to take the client for a walk."
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Clients with anorexia nervosa frequently are preoccupied with rigorous exercise and push themselves beyond normal limits to work off caloric intake. The nurse must provide for appropriate exercise and place limits on rigorous activities. The correct option stops the harmful behavior yet provides the client with an activity to decrease anxiety that is not harmful. Weighing the client immediately reinforces the client’s preoccupation with weight. Allowing the client to complete the exercise program can be harmful to the client. Telling the client that completing the exercise is not allowed will increase the client’s anxiety.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1088,
+    "question_number": 6
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "4.2"
+  },
+  {
+   "id": "saunders_p0774_q11",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "analyze_cues",
+   "topic": "Safety and Infection Control",
+   "stem": "A client who is human immunodeficiency virus (HIV)–positive has had a tuberculin skin test (TST). The nurse notes a 7-mm area of induration at the site of the skin test and interprets the result as which finding?",
+   "options": [
+    "Positive",
+    "Negative",
+    "Inconclusive",
+    "Need for repeat testing"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The client with HIV infection is considered to have positive results on tuberculin skin testing with an area of induration larger than 5 mm. The client without HIV is positive with an induration larger than 10 mm. The client with HIV is immunosuppressed, making a smaller area of induration positive for this type of client. It is possible for the client infected with HIV to have false-negative readings because of the immunosuppression factor. Options 2, 3, and 4 are incorrect interpretations.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 774,
+    "question_number": 11
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "7.2"
+  },
+  {
+   "id": "saunders_p0232_q13",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "take_action",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse is reviewing a surgeon’s prescription sheet for a preoperative client that states that the client must be nothing by mouth (NPO) after midnight. The nurse needs to call the surgeon to clarify that which medication would be given to the client and not withheld?",
+   "options": [
+    "Prednisone",
+    "Ferrous sulfate",
+    "Cyclobenzaprine",
+    "Conjugated estrogen"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "Prednisone is a corticosteroid. With prolonged use, corticosteroids cause adrenal atrophy, which reduces the ability of the body to withstand stress. When stress is severe, corticosteroids are essential to life. Before and during surgery, dosages may be increased temporarily and may be given parenterally rather than orally. Ferrous sulfate is an oral iron preparation used to treat iron-deficiency anemia. Cyclobenzaprine is a skeletal muscle relaxant. Conjugated estrogen is an estrogen used for hormone replacement therapy in postmenopausal individuals. These last three medications may be withheld before surgery without undue effects on the client.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 232,
+    "question_number": 13
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0965_q17",
+   "type": "single_choice",
+   "nclex_category": "Physiological Adaptation",
+   "cjmm_step": "recognize_cues",
+   "topic": "Physiological Adaptation",
+   "stem": "The nurse is admitting a client with Guillain-Barré syndrome to the nursing unit. The client has complaints of inability to move both legs and reports a tingling sensation above the waistline. Knowing the complications of the disorder, the nurse would bring which most essential items into the client’s room?",
+   "options": [
+    "Nebulizer and pulse oximeter",
+    "Blood pressure cuff and flashlight",
+    "Nasal cannula and incentive spirometer",
+    "Electrocardiographic monitoring electrodes and intubation tray"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The client with Guillain-Barré syndrome is at risk for respiratory failure because of ascending paralysis. An intubation tray needs to be available for use. Another complication of this syndrome is cardiac dysrhythmias, which necessitates the use of electrocardiographic monitoring. Because the client is immobilized, the nurse needs to assess for deep vein thrombosis and pulmonary embolism routinely. Although items in the incorrect options may be used in care, they are not the most essential items from the options provided.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 965,
+    "question_number": 17
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "8.4"
+  },
+  {
+   "id": "saunders_p0794_q09",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "evaluate_outcomes",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "The nurse has given a client taking ethambutol information about the medication. The nurse determines that the client understands the instructions if the client states that they will immediately report which finding?",
+   "options": [
+    "Impaired sense of hearing",
+    "Gastrointestinal side effects",
+    "Orange-red discoloration of body secretions",
+    "Difficulty in discriminating the color red from green"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Ethambutol causes optic neuritis, which decreases visual acuity and the ability to discriminate between the colors red and green. This poses a potential safety hazard when a client is driving a motor vehicle. The client is taught to report this symptom immediately. The client also is taught to take the medication with food if gastrointestinal upset occurs. Impaired hearing results from antitubercular therapy with streptomycin. Orange-red discoloration of secretions occurs with rifampin.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 794,
+    "question_number": 9
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.1"
+  },
+  {
+   "id": "saunders_p0517_q04",
+   "type": "single_choice",
+   "nclex_category": "Health Promotion and Maintenance",
+   "cjmm_step": "take_action",
+   "topic": "Physiological Adaptation",
+   "stem": "The clinic nurse is providing instructions to the parent of a child with cystic fibrosis regarding the immunization schedule for the child. Which statement would the nurse make to the parent?",
+   "options": [
+    "“The immunization schedule will need to be altered.”",
+    "“The child should not receive any hepatitis vaccines.”",
+    "“The child will receive all of the immunizations except for the polio series.”",
+    "“The child will receive the recommended basic series of immunizations along with a yearly influenza vaccination.”"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "Cystic fibrosis is a chronic multisystem disorder (autosomal recessive trait disorder) characterized by exocrine gland dysfunction. The mucus produced by the exocrine glands is abnormally thick, tenacious, and copious, causing obstruction of the small passageways of the affected organs, particularly in the respiratory, gastrointestinal, and reproductive systems. Adequately protecting children with cystic fibrosis from communicable diseases by immunization is essential. In addition to the basic series of immunizations, a yearly influenza immunization is recommended for children with cystic fibrosis. Options 1, 2, and 3 are incorrect.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 517,
+    "question_number": 4
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Physiological Adaptation",
+   "test_plan_topic": "3.4"
+  },
+  {
+   "id": "saunders_p0153_q05",
+   "type": "single_choice",
+   "nclex_category": "Pharmacological and Parenteral Therapies",
+   "cjmm_step": "generate_solutions",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client is receiving a continuous intravenous infusion of heparin sodium to treat deep vein thrombosis. The client’s activated partial thromboplastin time (aPTT) is 65 seconds. The nurse anticipates that which action is needed?",
+   "options": [
+    "Discontinuing the heparin infusion",
+    "Increasing the rate of the heparin infusion",
+    "Decreasing the rate of the heparin infusion",
+    "Leaving the rate of the heparin infusion as is"
+   ],
+   "correct_indices": [
+    3
+   ],
+   "rationale": "The normal aPTT varies between 30 and 40 seconds (30 and 40 seconds), depending on the type of activator used in testing. The therapeutic dose of heparin for treatment of deep vein thrombosis is to keep the aPTT between 1.5 times (45 to 60) and 2.5 times (75 to 100) normal. This means that the client’s value should not be less than 45 seconds or greater than 100 seconds. Thus, the client’s aPTT is within the therapeutic range and the dose should remain unchanged.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 153,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "6.6"
+  },
+  {
+   "id": "saunders_p0660_q12",
+   "type": "single_choice",
+   "nclex_category": "Reduction of Risk Potential",
+   "cjmm_step": "take_action",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is analyzing the laboratory results of a client with leukemia who has received a regimen of chemotherapy. Which laboratory value would the nurse specifically note as a result of the massive cell destruction that occurred from the chemotherapy?",
+   "options": [
+    "Anemia",
+    "Decreased platelets",
+    "Increased uric acid level",
+    "Decreased leukocyte count"
+   ],
+   "correct_indices": [
+    2
+   ],
+   "rationale": "Hyperuricemia is especially common following treatment for leukemias and lymphomas, because chemotherapy results in massive cell kill. Although options 1, 2, and 4 also may be noted, an increased uric acid level is related specifically to cell destruction.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 660,
+    "question_number": 12
+   },
+   "review_status": "extracted_unreviewed",
+   "test_plan_topic": "7.3"
+  },
+  {
+   "id": "saunders_p1073_q05",
+   "type": "single_choice",
+   "nclex_category": "Psychosocial Integrity",
+   "cjmm_step": "generate_solutions",
+   "topic": "Safety and Infection Control",
+   "stem": "A client is unwilling to go to church because the ex-spouse goes there and the client feels that the ex-spouse will laugh at the client. Because of this hypersensitivity to a reaction from the spouse, the client remains homebound. The home care nurse develops a plan of care that addresses which personality disorder?",
+   "options": [
+    "Avoidant",
+    "Borderline",
+    "Schizotypal",
+    "Obsessive-compulsive"
+   ],
+   "correct_indices": [
+    0
+   ],
+   "rationale": "The avoidant personality disorder is characterized by social withdrawal and extreme sensitivity to potential rejection. The person retreats to social isolation. Borderline personality disorder is characterized by unstable mood and selfimage and impulsive and unpredictable behavior. Schizotypal personality disorder is characterized by the display of abnormal thoughts, perceptions, speech, and behaviors. Obsessivecompulsive personality disorder is characterized by perfectionism, the need to control others, and a devotion to work.",
+   "source": {
+    "kind": "user_supplied_textbook",
+    "file": "Saunders 9th ed. Review for the NCLEX-RN (2022).pdf",
+    "pdf_page": 1073,
+    "question_number": 5
+   },
+   "review_status": "extracted_unreviewed",
+   "original_category": "Safety and Infection Control",
+   "test_plan_topic": "4.10"
+  }
+ ]
+}
